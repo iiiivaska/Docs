@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Creating a dictionary | Yandex SpeechSense</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+        <link type="text/css" rel="stylesheet" href="_assets/cut-extension.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Create a &lt;a href=\"en/speechsense/concepts/dictionaries.html\"&gt;dictionary&lt;/a&gt; to group trigger phrases together and reuse them across multiple &lt;a href=\"en/speechsense/concepts/tags.html#dictionary-tags\"&gt;dictionary tags&lt;/a&gt;. If conversations uploaded to SpeechSense contain trigger phrases from a dictionary, they will get a tag with that dictionary.&lt;/p&gt;\n&lt;p&gt;To create a dictionary, you need the &lt;code&gt;Admin&lt;/code&gt; or &lt;code&gt;Editor&lt;/code&gt; role in the &lt;a href=\"en/speechsense/concepts/resources-hierarchy.html#space\"&gt;space&lt;/a&gt; or &lt;a href=\"en/speechsense/concepts/resources-hierarchy.html#project\"&gt;project&lt;/a&gt; where you a creating the dictionary.&lt;/p&gt;\n&lt;p&gt;To create a dictionary:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;\n&lt;p&gt;Open the SpeechSense &lt;a href=\"https://speechsense.yandex.cloud/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;home page&lt;/a&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Go to the space of your choice.&lt;/p&gt;\n&lt;p&gt;To create a project dictionary, select the project you need.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;In the &lt;strong&gt;Dictionaries&lt;/strong&gt; tab, click &lt;svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" fill=\"none\" viewBox=\"0 0 16 16\"&gt;&lt;path fill=\"currentColor\" fill-rule=\"evenodd\" d=\"M8 1.75a.75.75 0 0 1 .75.75v4.75h4.75a.75.75 0 0 1 0 1.5H8.75v4.75a.75.75 0 0 1-1.5 0V8.75H2.5a.75.75 0 0 1 0-1.5h4.75V2.5A.75.75 0 0 1 8 1.75\" clip-rule=\"evenodd\"&gt;&lt;/path&gt;&lt;/svg&gt; &lt;strong&gt;Create dictionary&lt;/strong&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Name your dictionary.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;(Optional) Describe your dictionary.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;In the &lt;strong&gt;Keywords&lt;/strong&gt; field, list trigger phrases. If a conversation contains one of these phrases, it will get a tag with this dictionary.&lt;/p&gt;\n&lt;p&gt;Each phrase can contain no more than 10 words, the total limit is 20,000 phrases.&lt;/p&gt;\n&lt;p&gt;Use a separate line for each one.&lt;/p&gt;\n&lt;details class=\"yfm-cut\"&gt;&lt;summary class=\"yfm-cut-title\"&gt;Field input example&lt;/summary&gt;&lt;div class=\"yfm-cut-content\"&gt;\n    &lt;div class=\"yfm-clipboard\"&gt;\n        &lt;pre&gt;&lt;code class=\"hljs text\"&gt;already contacted\ncontacted already\ncontacting again\ncontacting once again\ncontacted an agent\nan agent was contacted by\n&lt;/code&gt;&lt;/pre&gt;\n\n        &lt;button class=\"yfm-clipboard-button\"&gt;\n            &lt;svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" class=\"yfm-clipboard-icon\" data-animation=\"53\"&gt;\n                &lt;path fill=\"currentColor\" d=\"M19,21H8V7H19M19,5H8A2,2 0 0,0 6,7V21A2,2 0 0,0 8,23H19A2,2 0 0,0 21,21V7A2,2 0 0,0 19,5M16,1H4A2,2 0 0,0 2,3V17H4V3H16V1Z\"&gt;&lt;/path&gt;\n                &lt;path stroke=\"currentColor\" fill=\"transparent\" stroke-width=\"1.5\" d=\"M9.5 13l3 3l5 -5\" visibility=\"hidden\"&gt;\n                    &lt;animate id=\"visibileAnimation-53\" attributeName=\"visibility\" from=\"hidden\" to=\"visible\" dur=\"0.2s\" fill=\"freeze\" begin&gt;&lt;/animate&gt;\n                    &lt;animate id=\"hideAnimation-53\" attributeName=\"visibility\" from=\"visible\" to=\"hidden\" dur=\"1s\" begin=\"visibileAnimation-53.end+1\" fill=\"freeze\"&gt;&lt;/animate&gt;\n                &lt;/path&gt;\n            &lt;/svg&gt;\n        &lt;/button&gt;\n    &lt;/div&gt;\n&lt;/div&gt;&lt;/details&gt;&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Click &lt;strong&gt;Create dictionary&lt;/strong&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ol&gt;\n&lt;p&gt;Now you can &lt;a href=\"en/speechsense/operations/dictionary/add.html\"&gt;add the dictionary&lt;/a&gt; to the existing dictionary tags or specify it when &lt;a href=\"en/speechsense/operations/project/tag/create-dictionary-tag.html#new-tag\"&gt;creating a new dictionary tag&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Dictionaries created in a space are available in projects within that space by default.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}],"style":["_assets/cut-extension.css"],"script":["_assets/cut-extension.js"]},"headings":[],"title":"Creating a dictionary"},"router":{"pathname":"en/speechsense/operations/dictionary/create","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/speechsense/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        <script type="application/javascript" defer src="_assets/cut-extension.js"></script>
+        
+    </body>
+</html>

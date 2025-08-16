@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Как создать бэкап виртуальной машины с возможностью отката | Все решения</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"case-description\"&gt;&lt;a href=\"ru/troubleshooting/compute/how-to/create-vm-backups.html#case-description\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Описание сценария&lt;/span&gt;&lt;/a&gt;Описание сценария&lt;/h2&gt;\n&lt;p&gt;Необходимо создать бэкап виртуальной машины, предусматривающий возможность отката.&lt;/p&gt;\n&lt;h2 id=\"case-resolution\"&gt;&lt;a href=\"ru/troubleshooting/compute/how-to/create-vm-backups.html#case-resolution\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Решение&lt;/span&gt;&lt;/a&gt;Решение&lt;/h2&gt;\n&lt;p&gt;Можно самостоятнельно настроить &lt;a href=\"ru/compute/operations/snapshot-control/create-schedule.html\"&gt;создание снимков дисков по расписанию&lt;/a&gt;, но откатить изменения виртуальной машины с помощью снимка диска не получится. Для этого необходимо создать новую  ВМ из снимка. Как это сделать, мы пишем &lt;a href=\"ru/compute/operations/vm-create/create-from-snapshots.html\"&gt;здесь&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Также рекомендуем сервис Yandex Cloud Backup – в нем есть возможность делать резервные копии ВМ по расписанию. Сейчас поддерживается создание резервных копий виртуальных машин на базе Ubuntu и CentOS. Вы можете прочитать об этом в нашей &lt;a href=\"ru/backup/concepts/backup.html\"&gt;документации&lt;/a&gt;.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Описание сценария","href":"ru/troubleshooting/compute/how-to/create-vm-backups.html#case-description","level":2},{"title":"Решение","href":"ru/troubleshooting/compute/how-to/create-vm-backups.html#case-resolution","level":2}],"title":"Как создать бэкап виртуальной машины с возможностью отката"},"router":{"pathname":"ru/troubleshooting/compute/how-to/create-vm-backups","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/troubleshooting/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

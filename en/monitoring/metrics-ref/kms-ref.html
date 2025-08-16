@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Yandex Key Management Service metrics | Yandex Monitoring</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="In this tutorial, you will learn about Key Management Service metrics.">
+        <meta name="editable" content="false">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;This section describes &lt;a href=\"en/kms/\"&gt;Key Management Service&lt;/a&gt; metrics delivered to Monitoring.&lt;/p&gt;\n&lt;p&gt;The &lt;code&gt;name&lt;/code&gt; label contains the metric name.&lt;/p&gt;\n&lt;p&gt;All Key Management Service metrics share the &lt;code&gt;kms&lt;/code&gt; label.&lt;/p&gt;\n&lt;p&gt;Service metrics:&lt;/p&gt;\n&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th&gt;Metric name&lt;br /&gt;Type, units&lt;/th&gt;\n&lt;th&gt;Description&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;asymmetricEncryptionKey.asymmetric_encryption_crypto_operations_rate&lt;/code&gt;&lt;br /&gt;&lt;code&gt;RATE&lt;/code&gt;, operations per second&lt;/td&gt;\n&lt;td&gt;Rate of cryptographic operations with asymmetric encryption keys. This metric features the &lt;code&gt;key&lt;/code&gt; special label containing the ID of the asymmetric &lt;a href=\"kms/concepts/asymmetric-encryption-key.html\"&gt;encryption key pair&lt;/a&gt;.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;asymmetricSignatureKey.asymmetric_signature_crypto_operations_rate&lt;/code&gt;&lt;br /&gt;&lt;code&gt;RATE&lt;/code&gt;, operations per second&lt;/td&gt;\n&lt;td&gt;Rate of cryptographic operations with a digital signature. This metric features the &lt;code&gt;key&lt;/code&gt; special label containing the ID of the asymmetric &lt;a href=\"kms/concepts/asymmetric-signature-key.html\"&gt;signature key pair&lt;/a&gt;.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;key.active_versions_count&lt;/code&gt;&lt;br /&gt;&lt;code&gt;DGAUGE&lt;/code&gt;, count&lt;/td&gt;\n&lt;td&gt;Number of active versions of the symmetric encryption key. This metric features the &lt;code&gt;key&lt;/code&gt; special label containing the ID of the &lt;a href=\"kms/concepts/key.html\"&gt;symmetric encryption key&lt;/a&gt;.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;key.crypto_operations_rate&lt;/code&gt;&lt;br /&gt;&lt;code&gt;RATE&lt;/code&gt;, operations per second&lt;/td&gt;\n&lt;td&gt;Rate of cryptographic operations with symmetric encryption keys. This metric features the &lt;code&gt;key&lt;/code&gt; special label containing the ID of the &lt;a href=\"kms/concepts/key.html\"&gt;symmetric encryption key&lt;/a&gt;.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;key_asymmetric_encryption_crypto_operations_rate_created&lt;/code&gt;&lt;br /&gt;&lt;code&gt;DGAUGE&lt;/code&gt;, operations&lt;/td&gt;\n&lt;td&gt;Number of cryptographic operations with asymmetric encryption keys. This metric features the &lt;code&gt;key&lt;/code&gt; special label containing the ID of the asymmetric &lt;a href=\"kms/concepts/asymmetric-encryption-key.html\"&gt;encryption key pair&lt;/a&gt;.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;key_asymmetric_signature_crypto_operations_rate_created&lt;/code&gt;&lt;br /&gt;&lt;code&gt;DGAUGE&lt;/code&gt;, operations&lt;/td&gt;\n&lt;td&gt;Number of cryptographic operations with a digital signature. This metric features the &lt;code&gt;key&lt;/code&gt; special label containing the ID of the asymmetric &lt;a href=\"kms/concepts/asymmetric-signature-key.html\"&gt;signature key pair&lt;/a&gt;.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;key_crypto_operations_rate_created&lt;/code&gt;&lt;br /&gt;&lt;code&gt;DGAUGE&lt;/code&gt;, operations&lt;/td&gt;\n&lt;td&gt;Total cryptographic operations with symmetric encryption keys, asymmetric encryption key pairs, and digital signatures. This metric features the &lt;code&gt;key&lt;/code&gt; special label containing the key ID.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"In this tutorial, you will learn about Key Management Service metrics."}],"title":"Yandex Key Management Service metrics","description":"In this tutorial, you will learn about Key Management Service metrics.","editable":false},"headings":[],"title":"Yandex Key Management Service metrics"},"router":{"pathname":"en/monitoring/metrics-ref/kms-ref","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/monitoring/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Moving an external static IP address to another cloud | All solutions</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"issue-description\"&gt;&lt;a href=\"en/troubleshooting/vpc/how-to/move-external-ip-between-cloud.html#issue-description\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Issue description&lt;/span&gt;&lt;/a&gt;Issue description&lt;/h2&gt;\n&lt;p&gt;You need to transfer an external IP address to another cloud.&lt;/p&gt;\n&lt;h2 id=\"case-resolution\"&gt;&lt;a href=\"en/troubleshooting/vpc/how-to/move-external-ip-between-cloud.html#case-resolution\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Solution&lt;/span&gt;&lt;/a&gt;Solution&lt;/h2&gt;\n&lt;p&gt;Before transferring an external IP address to another cloud, perform these actions:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;&lt;a href=\"en/vpc/operations/set-static-ip.html\"&gt;Make the required IP address static&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;If the IP address is used on a VM instance, it should be &lt;a href=\"en/compute/operations/vm-control/vm-detach-public-ip.html\"&gt;detached&lt;/a&gt; from the VM.&lt;/li&gt;\n&lt;li&gt;Check the quota for external IP addresses and static IP addresses in the cloud the address will be transferred to.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;p&gt;To transfer the IP address directly, create two &lt;a href=\"https://console.cloud.yandex.ru/support?section=contact\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;support requests&lt;/a&gt;: one from each cloud involved in the transfer.&lt;/p&gt;\n&lt;p&gt;In each of the requests, please specify:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;External IP address that you want to transfer to another cloud (or the ID of this IP address).&lt;/li&gt;\n&lt;li&gt;Confirmation of the transfer operation from owners of both clouds.&lt;/li&gt;\n&lt;li&gt;Link to the support request created in the other cloud, or the ID of the request initiated from the other cloud. They will be available after creating the requests. You can provide them in a new response after creating the requests.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;p&gt;This data will help us transfer your IP address to another cloud as quickly as possible.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Issue description","href":"en/troubleshooting/vpc/how-to/move-external-ip-between-cloud.html#issue-description","level":2},{"title":"Solution","href":"en/troubleshooting/vpc/how-to/move-external-ip-between-cloud.html#case-resolution","level":2}],"title":"Moving an external static IP address to another cloud"},"router":{"pathname":"en/troubleshooting/vpc/how-to/move-external-ip-between-cloud","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/troubleshooting/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Migration from GitLab to Managed Service for GitLab | Yandex Managed Service for GitLab</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Before starting, check the &lt;a href=\"en/managed-gitlab/concepts/migration.html\"&gt;procedure for running&lt;/a&gt; migration from a GitLab custom installation to Managed Service for GitLab.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;The migration service is at the &lt;a href=\"en/overview/concepts/launch-stages.html\"&gt;Preview&lt;/a&gt; stage.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;To migrate data to the cloud:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;a href=\"en/managed-gitlab/operations/instance/instance-create.html\"&gt;Create a Managed Service for GitLab instance&lt;/a&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Add to the Managed Service for GitLab instance the same settings that are in the custom installation. For example, &lt;a href=\"https://docs.gitlab.com/ee/integration/omniauth.html\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;OmniAuth&lt;/a&gt; or &lt;a href=\"https://docs.gitlab.com/ee/user/group/access_and_permissions.html\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;group access rights restrictions&lt;/a&gt; if you used them. Such entities as users, groups, and pipelines will be migrated later when working with a backup of your custom installation.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Find out your custom installation's GitLab version. For correct migration, the custom installation version must match the Managed Service for GitLab version.&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;\n&lt;p&gt;Open your GitLab custom installation.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;In the menu on the left, click &lt;strong&gt;Help&lt;/strong&gt;.&lt;/p&gt;\n&lt;p&gt;A pop-up window will display the GitLab version.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ol&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Test the migration:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;a href=\"https://docs.gitlab.com/ee/administration/backup_restore/backup_gitlab.html#simple-back-up-procedure\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Create a backup&lt;/a&gt; of the custom installation and configuration files.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;a href=\"https://center.yandex.cloud/support\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Provide to the technical support&lt;/a&gt; this backup and your custom installation's GitLab version. The technical support will restore the instance from your backup in Managed Service for GitLab.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;After the support reports that the instance has been restored, &lt;a href=\"en/managed-gitlab/operations/instance/instance-list.html#get\"&gt;open it&lt;/a&gt; and make sure that in Managed Service for GitLab:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;All necessary settings, data, and projects are present.&lt;/li&gt;\n&lt;li&gt;You can send commits and update branches.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;/ol&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Perform the production migration:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;Inform the technical support of your planned migration date.&lt;/li&gt;\n&lt;li&gt;On the eve of the migration day, &lt;a href=\"https://docs.gitlab.com/ee/administration/read_only_gitlab.html\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;place your GitLab custom installation&lt;/a&gt; into a read-only state.&lt;/li&gt;\n&lt;li&gt;Back up your custom installation and configuration files.&lt;/li&gt;\n&lt;li&gt;Provide this backup to the technical support.&lt;/li&gt;\n&lt;li&gt;On the specified migration day, the technical support will restore your instance from the backup in Managed Service for GitLab.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;(Optional) Configure your instance domain name:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;If you used a &lt;a href=\"https://docs.gitlab.com/ee/user/project/pages/custom_domains_ssl_tls_certification/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;custom domain name&lt;/a&gt; for your custom installation and want to keep it, please provide that domain name to the technical support. They will configure it for your Managed Service for GitLab instance.&lt;/li&gt;\n&lt;li&gt;In your custom installation, &lt;a href=\"https://docs.gitlab.com/ee/user/project/pages/custom_domains_ssl_tls_certification/#for-subdomains\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;configure a &lt;code&gt;CNAME&lt;/code&gt; DNS record&lt;/a&gt; to redirect users from the Managed Service for GitLab &lt;a href=\"en/managed-gitlab/concepts/index.html#config\"&gt;instance domain&lt;/a&gt; to your custom domain.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;/li&gt;\n&lt;/ol&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[],"title":"Migration from GitLab to Managed Service for GitLab"},"router":{"pathname":"en/managed-gitlab/operations/instance/migration","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/managed-gitlab/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Как делегировать домен на серверы Cloud DNS | Все решения</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"case-description\"&gt;&lt;a href=\"ru/troubleshooting/dns/how-to/delegate-public-zone.html#case-description\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Описание задачи&lt;/span&gt;&lt;/a&gt;Описание задачи&lt;/h2&gt;\n&lt;p&gt;Необходимо передать управление доменным именем на серверы Cloud DNS.&lt;/p&gt;\n&lt;h2 id=\"case-resolution\"&gt;&lt;a href=\"ru/troubleshooting/dns/how-to/delegate-public-zone.html#case-resolution\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Решение&lt;/span&gt;&lt;/a&gt;Решение&lt;/h2&gt;\n&lt;p&gt;Вы можете передать управление вашим доменом в Yandex Cloud, чтобы затем управлять ресурсными записями с помощью сервиса Cloud DNS.&lt;/p&gt;\n&lt;p&gt;Для передачи управления доменом выполните следующие действия:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;Делегируйте домен на серверы Yandex Cloud. Для этого укажите адреса серверов имен Yandex Cloud в NS-записях вашего регистратора:\n&lt;ul&gt;\n&lt;li&gt;&lt;code&gt;ns1.yandexcloud.net.&lt;/code&gt;;&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;ns2.yandexcloud.net.&lt;/code&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/dns/operations/zone-create-public.html\"&gt;Создайте публичную зону Cloud DNS&lt;/a&gt; для вашего домена.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/dns/operations/resource-record-create.html\"&gt;Создайте необходимые ресурсные записи&lt;/a&gt;.&lt;br /&gt;\n​&lt;/li&gt;\n&lt;/ol&gt;\n&lt;p&gt;После создания записей дождитесь, пока изменения вступят в силу. Обмен данными о новых записях на публичных серверах может занимать до 72 часов.&lt;/p&gt;\n&lt;p&gt;&lt;/p&gt;\n&lt;h2 id=\"if-nothing-worked\"&gt;&lt;a href=\"ru/troubleshooting/dns/how-to/delegate-public-zone.html#if-nothing-worked\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Если проблема осталась&lt;/span&gt;&lt;/a&gt;Если проблема осталась&lt;/h2&gt;\n&lt;p&gt;Если по истечении 72 часов ресурсные записи, созданные в публичной DNS-зоне в Yandex Cloud, не разрешаются с помощью других публичных DNS-серверов в интернете, &lt;a href=\"https://center.yandex.cloud/support\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;создайте запрос в техническую поддержку&lt;/a&gt;. При создании запроса укажите следующую информацию:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;Наименование или идентификатор публичной DNS-зоны.&lt;/li&gt;\n&lt;li&gt;Описание проблемы.&lt;/li&gt;\n&lt;li&gt;Скриншот с конфигурацией NS-записей из панели управления регистратора домена&lt;/li&gt;\n&lt;li&gt;Дату и время изменения настроек NS-серверов в панели управления регистратора домена.&lt;/li&gt;\n&lt;/ol&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Описание задачи","href":"ru/troubleshooting/dns/how-to/delegate-public-zone.html#case-description","level":2},{"title":"Решение","href":"ru/troubleshooting/dns/how-to/delegate-public-zone.html#case-resolution","level":2},{"title":"Если проблема осталась","href":"ru/troubleshooting/dns/how-to/delegate-public-zone.html#if-nothing-worked","level":2}],"title":"Как делегировать домен на серверы Cloud DNS"},"router":{"pathname":"ru/troubleshooting/dns/how-to/delegate-public-zone","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/troubleshooting/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Searching with Elasticsearch | Yandex Managed Service for Elasticsearch</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Elasticsearch acts both as a document storage and a tool for searching and analyzing data in documents.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;div class=\"yfm-note yfm-accent-warning\" note-type=\"warning\"&gt;&lt;p class=\"yfm-note-title\"&gt;Важно&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Yandex Managed Service for Elasticsearch is unavailable as of April 11, 2024.&lt;/p&gt;\n&lt;p&gt;You can &lt;a href=\"managed-opensearch/operations/cluster-create.html\"&gt;create an OpenSearch cluster&lt;/a&gt; in Yandex Cloud as an alternative to Elasticsearch.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;Elasticsearch acts both as a document storage and a tool for searching and analyzing data in the documents using:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;Structured queries similar to SQL queries: to find documents with a set of fields that meet the specified conditions.&lt;/li&gt;\n&lt;li&gt;Full text queries: to find a certain string in the documents and sort the results by relevance. These queries also allow you to use additional search functions, including autocomplete and search for phrases and similar strings. To learn more about full-text search, see the &lt;a href=\"https://www.elastic.co/guide/en/elasticsearch/reference/current/analysis-overview.html\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Elasticsearch documentation&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;Complex queries that combine the above types of queries.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;p&gt;In Managed Service for Elasticsearch, you can perform all these types of queries using the following tools:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"https://www.elastic.co/guide/en/elasticsearch/reference/current/search-search.html\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Request JSON&lt;/a&gt; written in &lt;a href=\"https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl.html\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Elasticsearch QueryDSL&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"https://www.elastic.co/guide/en/elasticsearch/reference/6.8/search-uri-request.html\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Requests URI&lt;/a&gt; in which a Lucene query string is provided in the GET parameter: &lt;code&gt;?q=&amp;lt;query_string&amp;gt;&lt;/code&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"https://www.elastic.co/guide/en/elasticsearch/reference/current/sql-overview.html\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;SQL queries&lt;/a&gt;. Elasticsearch fully supports SQL queries without any intermediary between itself and SQL.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Search features in Elasticsearch include the following:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;You can run search within a specific &lt;a href=\"en/managed-elasticsearch/concepts/indexing.html\"&gt;index&lt;/a&gt; in a cluster or across multiple indexes.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"https://www.elastic.co/guide/en/elasticsearch/reference/current/async-search-intro.html\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Asynchronous search&lt;/a&gt; is supported for large queries that can be performed over a long period of time.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;To learn more about search options, see the &lt;a href=\"https://www.elastic.co/guide/en/elasticsearch/reference/current/search-your-data.html\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Elasticsearch documentation&lt;/a&gt;.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Elasticsearch acts both as a document storage and a tool for searching and analyzing data in documents."}],"title":"Searching with Elasticsearch","description":"Elasticsearch acts both as a document storage and a tool for searching and analyzing data in documents."},"headings":[],"title":"Searching with Elasticsearch"},"router":{"pathname":"en/managed-elasticsearch/concepts/searching","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/managed-elasticsearch/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

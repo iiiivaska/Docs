@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Том Docker в Container Registry | Yandex Container Registry</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;&lt;em&gt;Том Docker&lt;/em&gt; — это средство для постоянного хранения информации на &lt;a href=\"ru/compute/concepts/vm.html\"&gt;виртуальной машине&lt;/a&gt;. Данные в томе хранятся независимо от контейнеров. Если вы удалите контейнер, тома и данные в томах останутся. Удаление тома — отдельная операция.&lt;/p&gt;\n&lt;h2 id=\"volume-compose\"&gt;&lt;a href=\"ru/container-registry/concepts/docker-volume.html#volume-compose\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Тома и Docker Compose&lt;/span&gt;&lt;/a&gt;Тома и Docker Compose&lt;/h2&gt;\n&lt;p&gt;Вы можете использовать &lt;a href=\"ru/cos/concepts/coi-specifications.html#compose-spec\"&gt;Docker Compose&lt;/a&gt; для создания и управления несколькими томами. При первом вызове &lt;code&gt;docker-compose up&lt;/code&gt; будут созданы описанные тома. Эти же тома будут использоваться при последующих вызовах.&lt;/p&gt;\n&lt;p&gt;Если вы запускаете контейнер, который создает новый том, контент из каталога монтирования будет скопирован в том. Контейнеры, которые смонтируют том себе, получат доступ к данным в томе.&lt;/p&gt;\n&lt;h2 id=\"examples\"&gt;&lt;a href=\"ru/container-registry/concepts/docker-volume.html#examples\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Примеры использования&lt;/span&gt;&lt;/a&gt;Примеры использования&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/container-registry/tutorials/loadtesting-external-agent.html\"&gt;Запуск внешних агентов для нагрузочного тестирования&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Тома и Docker Compose","href":"ru/container-registry/concepts/docker-volume.html#volume-compose","level":2},{"title":"Примеры использования","href":"ru/container-registry/concepts/docker-volume.html#examples","level":2}],"title":"Том Docker в Container Registry"},"router":{"pathname":"ru/container-registry/concepts/docker-volume","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/container-registry/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

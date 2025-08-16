@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>How to work with disks in Yandex Container Solution | Yandex Container Solution</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="In this article, you will learn about working with boot and secondary disks when creating a VM from a Container Optimized Image.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"boot-disk\"&gt;&lt;a href=\"en/cos/concepts/disks.html#boot-disk\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Working with a boot disk&lt;/span&gt;&lt;/a&gt;Working with a boot disk&lt;/h2&gt;\n&lt;p&gt;When &lt;a href=\"en/cos/tutorials/vm-create.html\"&gt;creating&lt;/a&gt; a Container Optimized Image VM, keep in mind that:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;You cannot create a boot disk from a &lt;a href=\"en/compute/concepts/snapshot.html\"&gt;disk snapshot&lt;/a&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;By default, you create a disk the same size as the image. Therefore, a Container Optimized Image VM may not have enough free space to deploy a Docker container. To avoid this, specify the required boot disk size using this parameter: &lt;code&gt;--create-boot-disk size=&amp;lt;disk_size_in_GB&amp;gt;&lt;/code&gt;.&lt;/p&gt;\n&lt;p&gt;To get the minimum boot disk size required for installing an image, run this command:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;code&gt;yc compute image get-latest-from-family container-optimized-image --folder-id standard-images&lt;/code&gt; if you are installing a Container Optimized Image.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;yc compute image get-latest-from-family container-optimized-image-gpu --folder-id standard-images&lt;/code&gt; if you are installing a GPU Container Optimized Image.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;You can find the minimum boot disk size in the &lt;code&gt;min_disk_size&lt;/code&gt; property.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h3 id=\"examples-boot-disk\"&gt;&lt;a href=\"en/cos/concepts/disks.html#examples-boot-disk\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Use cases&lt;/span&gt;&lt;/a&gt;Use cases&lt;/h3&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/cos/tutorials/docker-compose.html\"&gt;Creating a VM from a {{ coi }} with multiple Docker containers&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/cos/tutorials/deploy-app-container.html\"&gt;Running a containerized app in {{ serverless-containers-full-name }}&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"second-disk\"&gt;&lt;a href=\"en/cos/concepts/disks.html#second-disk\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Working with secondary disks&lt;/span&gt;&lt;/a&gt;Working with secondary disks&lt;/h2&gt;\n&lt;p&gt;You can &lt;a href=\"en/cos/tutorials/vm-create-with-second-disk.html\"&gt;mount&lt;/a&gt; a secondary disk into the container by using the &lt;code&gt;x-yc-disks&lt;/code&gt; section of the &lt;a href=\"en/cos/concepts/coi-specifications.html#compose-spec\"&gt;Docker Compose specification&lt;/a&gt;:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;To mount a disk into a Container Optimized Image VM and search in the &lt;code&gt;/dev/disk/by-id/virtio-...&lt;/code&gt; tree, use the disk &lt;code&gt;device-name&lt;/code&gt;. If you do not specify this parameter when connecting the disk to the VM, you may get a &lt;a href=\"en/cos/error/index.html#disk-mount\"&gt;mount error&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;When using a partitioned secondary disk, provide the &lt;code&gt;partition: x&lt;/code&gt; parameter in the &lt;a href=\"en/cos/concepts/coi-specifications.html#compose-spec-example\"&gt;Docker Compose specification&lt;/a&gt;, where &lt;code&gt;x&lt;/code&gt; is the number of the partition to mount.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h3 id=\"examples-second-disk\"&gt;&lt;a href=\"en/cos/concepts/disks.html#examples-second-disk\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Use cases&lt;/span&gt;&lt;/a&gt;Use cases&lt;/h3&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/cos/tutorials/vm-create-with-second-disk.html\"&gt;Creating a VM from a {{ coi }} with an additional volume for a Docker container&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"In this article, you will learn about working with boot and secondary disks when creating a VM from a Container Optimized Image."}],"title":"How to work with disks in Yandex Container Solution","description":"In this article, you will learn about working with boot and secondary disks when creating a VM from a Container Optimized Image."},"headings":[{"title":"Working with a boot disk","href":"en/cos/concepts/disks.html#boot-disk","level":2,"items":[{"title":"Use cases","href":"en/cos/concepts/disks.html#examples-boot-disk","level":3}]},{"title":"Working with secondary disks","href":"en/cos/concepts/disks.html#second-disk","level":2,"items":[{"title":"Use cases","href":"en/cos/concepts/disks.html#examples-second-disk","level":3}]}],"title":"How to work with disks"},"router":{"pathname":"en/cos/concepts/disks","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/cos/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

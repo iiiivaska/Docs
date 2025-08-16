@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Metrics and measurement units | Yandex Monitoring</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h4 id=\"comma\"&gt;&lt;a href=\"en/monitoring/qa/metrics-measure.html#comma\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;What does the dot mean?&lt;/span&gt;&lt;/a&gt;What does the dot mean?&lt;/h4&gt;\n&lt;p&gt;It separates integer and fractional parts of a number. For example, the &lt;code&gt;123,456&lt;/code&gt; means 123 and 456 thousandths.&lt;/p&gt;\n&lt;h4 id=\"cpu-usage\"&gt;&lt;a href=\"en/monitoring/qa/metrics-measure.html#cpu-usage\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Why does cpu_usage exceed 100%?&lt;/span&gt;&lt;/a&gt;Why does cpu_usage exceed 100%?&lt;/h4&gt;\n&lt;p&gt;You're using a VM with &lt;a href=\"en/compute/concepts/performance-levels.html\"&gt;guaranteed vCPU performance&lt;/a&gt; under 100%. For example, a VM guarantees you 20% of vCPU performance. The monitoring system considers this value as 100% of the expected load. If you are the only one using a physical core, your VM can use up to 100% of vCPU, which is 5 times higher than guaranteed vCPU performance. In this case, the chart can show values as high as 500%.&lt;/p&gt;\n&lt;p&gt;If the charts indicate that the 100% upper limit is exceeded consistently, we recommend increasing the guaranteed vCPU performance. At any time, concurrent activities on the physical core can reduce the actual vCPU usage to guaranteed 20%, i.e., about 400 MHz for Intel Cascade Lake.&lt;/p&gt;\n&lt;h4 id=\"metrics-description\"&gt;&lt;a href=\"en/monitoring/qa/metrics-measure.html#metrics-description\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Where can I find DB metric descriptions?&lt;/span&gt;&lt;/a&gt;Where can I find DB metric descriptions?&lt;/h4&gt;\n&lt;p&gt;Metrics are described in our service guides, such as:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/managed-postgresql/operations/monitoring.html\"&gt;Yandex Managed Service for PostgreSQL&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/managed-mysql/operations/monitoring.html\"&gt;Yandex Managed Service for MySQL®&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/managed-redis/operations/monitoring.html\"&gt;Yandex Managed Service for Valkey™&lt;/a&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;You can see the most important metrics on a service dashboard. If you need a list of all service metrics, navigate to &lt;strong&gt;Metrics&lt;/strong&gt;. To export a full list of metrics, follow this &lt;a href=\"en/monitoring/operations/metric/list.html\"&gt;guide&lt;/a&gt;.&lt;/p&gt;\n&lt;h4 id=\"graph-units\"&gt;&lt;a href=\"en/monitoring/qa/metrics-measure.html#graph-units\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;How can I configure chart measurement units?&lt;/span&gt;&lt;/a&gt;How can I configure chart measurement units?&lt;/h4&gt;\n&lt;p&gt;You can set up measurement units in the &lt;strong&gt;Axes&lt;/strong&gt; chart configuration tab. There you can select the measurement unit type, specify the number format, choose a linear or logarithmic scale, and set the maximum and minimum values.&lt;/p&gt;\n&lt;h4 id=\"graph-peaks\"&gt;&lt;a href=\"en/monitoring/qa/metrics-measure.html#graph-peaks\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;How the maximum (peak) values are displayed on a chart?&lt;/span&gt;&lt;/a&gt;How the maximum (peak) values are displayed on a chart?&lt;/h4&gt;\n&lt;p&gt;When creating a point, Monitoring averages metric values received for a certain period of time. As you shorten the time scale, the sample size grows, leading to higher peak chart values.&lt;/p&gt;\n&lt;p&gt;The opposite is also true; if you expand the time scale, peaks are averaged out and may not show up on the chart.&lt;/p&gt;\n&lt;h4 id=\"graph-lost\"&gt;&lt;a href=\"en/monitoring/qa/metrics-measure.html#graph-lost\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;The chart is missing or looks cut off. Why?&lt;/span&gt;&lt;/a&gt;The chart is missing or looks cut off. Why?&lt;/h4&gt;\n&lt;p&gt;The data may lie beyond the chart scale. Check the chart scale and its maximum and minimum values in the &lt;strong&gt;Axes&lt;/strong&gt; tab.&lt;/p&gt;\n&lt;h4 id=\"function-description\"&gt;&lt;a href=\"en/monitoring/qa/metrics-measure.html#function-description\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Does query language contain function descriptions?&lt;/span&gt;&lt;/a&gt;Does query language contain function descriptions?&lt;/h4&gt;\n&lt;p&gt;You can find function descriptions in the &lt;a href=\"en/monitoring/concepts/querying.html#functions\"&gt;Reference&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;You can test the functions in the &lt;strong&gt;Metrics&lt;/strong&gt; section.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[],"title":"Metrics and measurement units"},"router":{"pathname":"en/monitoring/qa/metrics-measure","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/monitoring/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

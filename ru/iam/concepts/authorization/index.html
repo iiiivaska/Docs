@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Как выбрать правильный способ аутентификации в Yandex Cloud | Yandex Identity and Access Management</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="В этой статье вы узнаете, как выбрать правильный способ аутентификации в Yandex Cloud.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Пользователи и &lt;a href=\"ru/iam/concepts/users/service-accounts.html\"&gt;сервисные аккаунты&lt;/a&gt; получают разрешения на выполнение действий с ресурсами Yandex Cloud вместе с &lt;a href=\"ru/iam/roles-reference.html\"&gt;ролями&lt;/a&gt; на эти ресурсы. Сервис Identity and Access Management проверяет наличие необходимых разрешений, когда пользователь или сервисный аккаунт выполняет операцию с ресурсом Yandex Cloud.&lt;/p&gt;\n&lt;p&gt;Подробнее о назначении ролей и проверке списка разрешений читайте в разделе &lt;a href=\"ru/iam/concepts/access-control/index.html\"&gt;Как устроено управление доступом в Yandex Cloud&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Для аутентификации используйте подходящий тип учетных данных:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;a href=\"ru/iam/concepts/authorization/iam-token.html\"&gt;IAM-токен&lt;/a&gt; — рекомендуемый и наиболее безопасный тип. Подходит для большинства операций, например для &lt;a href=\"ru/compute/operations/vm-create/create-linux-vm.html\"&gt;создания виртуальной машины&lt;/a&gt;. Не работает для сервисов с AWS-совместимым API.&lt;/p&gt;\n&lt;p&gt;Для федеративных пользователей можно настроить автоматический перевыпуск IAM-токенов с помощью &lt;a href=\"ru/iam/concepts/authorization/refresh-token.html\"&gt;refresh-токенов&lt;/a&gt;. Это позволит федеративным пользователям организации использовать &lt;a href=\"ru/cli/index.html\"&gt;Yandex Cloud CLI&lt;/a&gt; без необходимости повторно аутентифицироваться в браузере по истечении срока жизни IAM-токена.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;a href=\"ru/iam/concepts/authorization/api-key.html\"&gt;API-ключ&lt;/a&gt; — применяется для &lt;a href=\"ru/iam/concepts/authorization/api-key.html#supported-services\"&gt;сервисов&lt;/a&gt;, которые не поддерживают аутентификацию с помощью IAM-токенов. API-ключ можно ограничить по &lt;a href=\"ru/iam/concepts/authorization/api-key.html#scoped-api-keys\"&gt;сроку и области действия&lt;/a&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;a href=\"ru/iam/concepts/authorization/access-key.html\"&gt;Статический ключ доступа&lt;/a&gt; — подходит для аутентификации в сервисах с AWS-совместимым API, например в &lt;a href=\"ru/storage/index.html\"&gt;Yandex Object Storage&lt;/a&gt; и &lt;a href=\"ru/ydb/index.html\"&gt;Yandex Managed Service for YDB&lt;/a&gt;. На основе статического ключа можно создать &lt;a href=\"ru/iam/concepts/authorization/sts.html\"&gt;временный ключ доступа&lt;/a&gt; к бакетам Object Storage.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;a href=\"ru/iam/concepts/authorization/key.html\"&gt;Авторизованный ключ&lt;/a&gt; — применяется в сценариях, где нужно контролировать все этапы получения IAM-токена. Это может потребоваться при получении IAM-токена для &lt;a href=\"ru/iam/operations/iam-token/create-for-sa#via-jwt\"&gt;сервисного аккаунта&lt;/a&gt;. Авторизованный ключ используется непосредственно для аутентификации только приложениями из &lt;a href=\"/marketplace\"&gt;Yandex Cloud Marketplace&lt;/a&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;a href=\"ru/iam/concepts/authorization/oauth-token.html\"&gt;OAuth-токен&lt;/a&gt; — используется для получения IAM-токена от имени пользователя с &lt;a href=\"ru/iam/concepts/users/accounts.html#passport\"&gt;аккаунтом на Яндексе&lt;/a&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;a href=\"ru/iam/concepts/authorization/id-token.html\"&gt;ID-токен&lt;/a&gt; — используется для аутентификации сервисного аккаунта Yandex Cloud в сторонних системах с поддержкой &lt;a href=\"https://ru.wikipedia.org/wiki/OpenID\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;OIDC&lt;/a&gt;. Не подходит для аутентификации внутри Yandex Cloud.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;a href=\"ru/iam/concepts/authorization/cookie.html\"&gt;Cookie&lt;/a&gt; — используется только для служебных целей.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h4 id=\"see-also\"&gt;&lt;a href=\"ru/iam/concepts/authorization/index.html#see-also\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;См. также&lt;/span&gt;&lt;/a&gt;См. также&lt;/h4&gt;\n&lt;p&gt;&lt;a href=\"ru/iam/concepts/users/accounts.html\"&gt;Аккаунты в Yandex Cloud&lt;/a&gt;&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"В этой статье вы узнаете, как выбрать правильный способ аутентификации в Yandex Cloud."}],"title":"Как выбрать правильный способ аутентификации в Yandex Cloud","description":"В этой статье вы узнаете, как выбрать правильный способ аутентификации в Yandex Cloud."},"headings":[],"title":"Как выбрать подходящий способ аутентификации в Yandex Cloud"},"router":{"pathname":"ru/iam/concepts/authorization/index","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/iam/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

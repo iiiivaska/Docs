@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Целевые группы | Yandex Application Load Balancer</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Целевая группа L7-балансировщика — это набор IP-адресов ВМ, на которых запущены ваши сетевые приложения. Чтобы балансировщик распределял запросы между ВМ целевой группы, ее нужно указать в конфигурации &lt;a href=\"ru/application-load-balancer/concepts/backend-group.html\"&gt;группы бэкендов&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Основными целевыми ресурсами в группе являются ВМ, которые подключены к &lt;a href=\"ru/vpc/concepts/network.html#subnet\"&gt;подсетям&lt;/a&gt; Virtual Private Cloud. Чтобы L7-балансировщик работал корректно, подсети целевых ресурсов должны находиться в одной &lt;a href=\"ru/vpc/concepts/network.html#network\"&gt;облачной сети&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Также вы можете добавлять в целевую группу ресурсы, которые размещены вне Virtual Private Cloud, например в вашем ЦОД, подключенном к Yandex Cloud через &lt;a href=\"ru/interconnect/index.html\"&gt;Cloud Interconnect&lt;/a&gt;. Адреса ресурсов должны входить в &lt;a href=\"https://datatracker.ietf.org/doc/html/rfc1918#section-3\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;частные диапазоны из RFC 1918&lt;/a&gt;. Подробнее см. &lt;a href=\"ru/vpc/concepts/network.html#subnet\"&gt;Подсети&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Целевые группы можно создавать:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/application-load-balancer/operations/target-group-create.html\"&gt;Вручную&lt;/a&gt;. В этом случае при изменении внутреннего IP-адреса ВМ, например при ее переносе в другую подсеть, целевую группу нужно обновить самостоятельно — удалить и заново добавить в нее измененную ВМ.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/compute/operations/instance-groups/create-with-load-balancer.html\"&gt;Через Instance Groups&lt;/a&gt;. При изменении конфигурации ВМ Instance Groups будет автоматически поддерживать актуальность IP-адресов машин в целевой группе. Если целевая группа подключена к группе бэкендов, Instance Groups будет следить и за результатами проверок состояния, которые отправляет L7-балансировщик.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Если целевая группа используется хотя бы в одной группе бэкендов, удалить ее нельзя. Сначала &lt;a href=\"ru/application-load-balancer/operations/backend-group-update.html#update-group\"&gt;удалите&lt;/a&gt; ее из всех групп бэкендов.&lt;/p&gt;\n&lt;h2 id=\"examples\"&gt;&lt;a href=\"ru/application-load-balancer/concepts/target-group.html#examples\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Примеры использования&lt;/span&gt;&lt;/a&gt;Примеры использования&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/application-load-balancer/tutorials/virtual-hosting.html\"&gt;Организация виртуального хостинга&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/application-load-balancer/tutorials/alb-with-ddos-protection/console.html\"&gt;Создание L7-балансировщика с защитой от DDoS с помощью консоли управления или CLI&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/application-load-balancer/tutorials/migration-from-nlb-to-alb/nlb-as-target-resource-alb/index.html\"&gt;Миграция сервисов с внешнего балансировщика NLB на L7-балансировщик ALB с целевым ресурсом — внутренним сетевым балансировщиком NLB&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/application-load-balancer/tutorials/migration-from-nlb-to-alb/nlb-with-target-resource-group-vm/index.html\"&gt;Миграция сервисов с балансировщика NLB с целевыми ресурсами из группы виртуальных машин (Instance Groups) на L7-балансировщик ALB&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/application-load-balancer/tutorials/tls-termination/console.html\"&gt;Терминирование TLS-соединений с помощью консоли управления&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/application-load-balancer/tutorials/logging.html\"&gt;Запись логов балансировщика в {{ PG }}&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/application-load-balancer/tutorials/application-load-balancer-website/index.html\"&gt;Отказоустойчивый сайт с балансировкой нагрузки через {{ alb-full-name }}&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Примеры использования","href":"ru/application-load-balancer/concepts/target-group.html#examples","level":2}],"title":"Целевые группы"},"router":{"pathname":"ru/application-load-balancer/concepts/target-group","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/application-load-balancer/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>How to manage your computing costs in Yandex DataSphere | Yandex DataSphere</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="In this tutorial, you will learn how to control your spending in DataSphere and what consumption thresholds the service has.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;You can manage your computing costs in a few ways:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;Yandex Cloud Billing enables you to &lt;a href=\"en/billing/operations/budgets.html\"&gt;set up notifications&lt;/a&gt; about exceeding the budget set for DataSphere. The budget does not affect consumption: DataSphere will continue running even if the budget is exceeded.&lt;/li&gt;\n&lt;li&gt;In DataSphere, you can &lt;a href=\"en/datasphere/operations/projects/restrictions.html\"&gt;set up consumption thresholds&lt;/a&gt; for a project. Once the consumption threshold is exceeded, all computations in the project are stopped. Project consumption thresholds are set in &lt;a href=\"en/datasphere/pricing.html#unit\"&gt;billing units&lt;/a&gt;.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;p&gt;As consumption thresholds, you can use:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;Project balance, which is the total number of units available for the project. Each cell execution will reduce the balance by the number of units that is needed to perform one second of computations in the selected &lt;a href=\"en/datasphere/concepts/configurations.html\"&gt;configuration&lt;/a&gt;. You can run cells as long as the balance is positive. If the balance drops to zero or lower during computations in one of the cells, all running computations will stop and a warning will appear, saying that the project balance is insufficient.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Limit on the number of units per project, per hour. If the &lt;a href=\"en/datasphere/pricing.html\"&gt;price per hour&lt;/a&gt; for the selected configuration exceeds this value, the cell will not start. If the current project consumption per hour exceeds the set limit during computations in a cell, all cells with active computations will be stopped.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Limit on the number of units available per computation. If a cell exceeds the set limit during computations, it will be stopped.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;You will need the following roles to manage costs:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;code&gt;datasphere.community-projects.editor&lt;/code&gt;: To view project limits.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;datasphere.community-projects.admin&lt;/code&gt;: To set project limits.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;For more information about roles and access management in DataSphere, see &lt;a href=\"en/datasphere/security/index.html\"&gt;Access management in DataSphere&lt;/a&gt;.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"In this tutorial, you will learn how to control your spending in DataSphere and what consumption thresholds the service has."}],"title":"How to manage your computing costs in Yandex DataSphere","description":"In this tutorial, you will learn how to control your spending in DataSphere and what consumption thresholds the service has."},"headings":[],"title":"Cost management"},"router":{"pathname":"en/datasphere/concepts/budget","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/datasphere/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

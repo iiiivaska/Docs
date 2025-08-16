@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Коды ответов на запросы в Yandex SpeechKit | Yandex SpeechKit</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Ответ в SpeechKit может содержать результат выполнения запроса в случае успеха, а также код и описание ошибки, если в результате запроса произошла ошибка.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;В ответ на запрос SpeechKit возвращает сообщение, содержащее код и статус обработки запроса. Если при обработке запроса произошла ошибка, сообщение также будет содержать возможную причину ее возникновения.&lt;/p&gt;\n&lt;p&gt;При обработке ответов моделей в своем приложении ориентируйтесь на код и статус запроса. Сообщения об ошибках содержат полезную информацию, но могут меняться при обновлении сервиса.&lt;/p&gt;\n&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th&gt;gRPC&lt;/th&gt;\n&lt;th&gt;REST&lt;/th&gt;\n&lt;th&gt;Статус&lt;/th&gt;\n&lt;th&gt;Причина&lt;/th&gt;\n&lt;th&gt;Решение&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;0&lt;/td&gt;\n&lt;td&gt;200&lt;/td&gt;\n&lt;td&gt;&lt;code&gt;OK&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Операция выполнена&lt;/td&gt;\n&lt;td&gt;—&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;3&lt;/td&gt;\n&lt;td&gt;400&lt;/td&gt;\n&lt;td&gt;&lt;code&gt;INVALID_ARGUMENT&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Некорректный запрос&lt;/td&gt;\n&lt;td&gt;Проверьте формат запроса. Возможно, указан неправильный URI или параметры запроса&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;4&lt;/td&gt;\n&lt;td&gt;504&lt;/td&gt;\n&lt;td&gt;&lt;code&gt;DEADLINE_EXCEEDED&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Превышен срок выполнения запроса&lt;/td&gt;\n&lt;td&gt;Проблемы в сети между клиентом и сервером. Попробуйте отправить запрос повторно или обратитесь в &lt;a href=\"ru/support/overview.html\"&gt;техническую поддержку&lt;/a&gt;&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;7&lt;/td&gt;\n&lt;td&gt;403&lt;/td&gt;\n&lt;td&gt;&lt;code&gt;PERMISSION_DENIED&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Недостаточно прав&lt;/td&gt;\n&lt;td&gt;Проверьте наличие необходимых &lt;a href=\"ru/speechkit/security/index.html\"&gt;ролей&lt;/a&gt; у &lt;a href=\"ru/iam/concepts/users/service-accounts.html\"&gt;сервисного аккаунта&lt;/a&gt;, от имени которого вы делаете запрос&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;8&lt;/td&gt;\n&lt;td&gt;429&lt;/td&gt;\n&lt;td&gt;&lt;code&gt;RESOURCE_EXHAUSTED&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Превышена &lt;a href=\"ru/speechkit/concepts/limits.html\"&gt;квота&lt;/a&gt;&lt;/td&gt;\n&lt;td&gt;В зависимости от квоты, подождите или обратитесь в техническую поддержку, чтобы увеличить квоту&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;12&lt;/td&gt;\n&lt;td&gt;501&lt;/td&gt;\n&lt;td&gt;&lt;code&gt;UNIMPLEMENTED&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Проблема на стороне сервиса&lt;/td&gt;\n&lt;td&gt;Обратитесь в техническую поддержку&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;13&lt;/td&gt;\n&lt;td&gt;500&lt;/td&gt;\n&lt;td&gt;&lt;code&gt;INTERNAL&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Внутренняя ошибка сервиса&lt;/td&gt;\n&lt;td&gt;Обратитесь в техническую поддержку&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;14&lt;/td&gt;\n&lt;td&gt;503&lt;/td&gt;\n&lt;td&gt;&lt;code&gt;UNAVAILABLE&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Сервис недоступен&lt;/td&gt;\n&lt;td&gt;Попробуйте отправить запрос повторно или обратитесь в техническую поддержку&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;16&lt;/td&gt;\n&lt;td&gt;401&lt;/td&gt;\n&lt;td&gt;&lt;code&gt;UNAUTHENTICATED&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Ошибка авторизации&lt;/td&gt;\n&lt;td&gt;Проверьте, от имени какого аккаунта вы отправляете запрос, правильно ли указан &lt;a href=\"ru/iam/concepts/authorization/api-key.html\"&gt;API-ключ&lt;/a&gt; или &lt;a href=\"ru/iam/concepts/authorization/iam-token.html\"&gt;IAM-токен&lt;/a&gt;, и не истек ли срок действия токена&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Ответ в SpeechKit может содержать результат выполнения запроса в случае успеха, а также код и описание ошибки, если в результате запроса произошла ошибка."}],"title":"Коды ответов на запросы в Yandex SpeechKit","description":"Ответ в SpeechKit может содержать результат выполнения запроса в случае успеха, а также код и описание ошибки, если в результате запроса произошла ошибка."},"headings":[],"title":"Коды ответов на запросы"},"router":{"pathname":"ru/speechkit/concepts/response","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/speechkit/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

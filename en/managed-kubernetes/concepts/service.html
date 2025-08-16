@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Service | Yandex Managed Service for Kubernetes</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Each pod in the Kubernetes cluster is assigned an internal IP address. Since pods are created and deleted and their IP addresses change, it makes no sense to use IP addresses for pods directly. Use &lt;em&gt;services&lt;/em&gt; to get permanent access to the pods and stop using internal IP addresses.&lt;/p&gt;\n&lt;p&gt;A &lt;em&gt;service&lt;/em&gt; is a &lt;a href=\"https://kubernetes.io/docs/reference/kubernetes-api/service-resources/service-v1\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Kubernetes API object (Service)&lt;/a&gt; designed to provide access to an app running as a set of pods in a Kubernetes cluster.&lt;/p&gt;\n&lt;p&gt;If you use a service, you get a permanent IP address that exists throughout the service lifecycle, even if pods change their IP addresses. It also provides load balancing. Clients send requests to a single IP address, and their requests are balanced between the pods belonging to the service.&lt;/p&gt;\n&lt;p&gt;The set of pods belonging to the service is defined by a selector. The selector is configured by the user when creating the pod and allows filtering the list of resources based on labels (key-value pairs assigned to the resource). The pod belongs to the service if it has all the Kubernetes labels specified in the selector.&lt;/p&gt;\n&lt;p&gt;Depending on your task, you can use &lt;a href=\"en/managed-kubernetes/concepts/service.html#type\"&gt;different types&lt;/a&gt; of services.&lt;/p&gt;\n&lt;h2 id=\"type\"&gt;&lt;a href=\"en/managed-kubernetes/concepts/service.html#type\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Service types&lt;/span&gt;&lt;/a&gt;Service types&lt;/h2&gt;\n&lt;p&gt;You can use various types of services in your Kubernetes clusters, including:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;code&gt;ClusterIP&lt;/code&gt;\n&lt;ul&gt;\n&lt;li&gt;The service is accessible only within the Kubernetes cluster network via an internal IP address.&lt;/li&gt;\n&lt;li&gt;Requires no additional cloud resources.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;NodePort&lt;/code&gt;: A &lt;code&gt;ClusterIP&lt;/code&gt; type extension.\n&lt;ul&gt;\n&lt;li&gt;Provides access to the service via internal or public Kubernetes cluster node IP addresses.&lt;/li&gt;\n&lt;li&gt;Requires no additional cloud resources.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;LoadBalancer&lt;/code&gt;: A &lt;code&gt;NodePort&lt;/code&gt; type extension.\n&lt;ul&gt;\n&lt;li&gt;Provides access to the service via a cloud network load balancer you create.&lt;/li&gt;\n&lt;li&gt;Requires additional cloud resources (network load balancer).&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;To &lt;a href=\"en/managed-kubernetes/operations/create-load-balancer.html\"&gt;publish your app&lt;/a&gt;, use a &lt;code&gt;LoadBalancer&lt;/code&gt; service based on a &lt;a href=\"en/network-load-balancer/concepts/index.html\"&gt;network load balancer&lt;/a&gt; with a public or internal IP address.&lt;/p&gt;\n&lt;p&gt;If &lt;a href=\"en/vpc/ddos-protection/index.html\"&gt;DDoS protection&lt;/a&gt; is required, &lt;a href=\"en/vpc/operations/enable-ddos-protection.html\"&gt;reserve&lt;/a&gt; a public IP address with protection enabled and &lt;a href=\"en/managed-kubernetes/operations/create-load-balancer.html#advanced\"&gt;specify&lt;/a&gt; it using the &lt;code&gt;loadBalancerIP&lt;/code&gt; option.&lt;/p&gt;\n&lt;p&gt;Read more about types of services in the &lt;a href=\"https://kubernetes.io/docs/concepts/services-networking/service/#publishing-services-service-types\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Kubernetes documentation&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"examples\"&gt;&lt;a href=\"en/managed-kubernetes/concepts/service.html#examples\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Use cases&lt;/span&gt;&lt;/a&gt;Use cases&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/managed-kubernetes/tutorials/marketplace/jaeger-over-ydb.html\"&gt;Using Jaeger to trace requests in Managed Service for YDB&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h4 id=\"see-also\"&gt;&lt;a href=\"en/managed-kubernetes/concepts/service.html#see-also\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;See also&lt;/span&gt;&lt;/a&gt;See also&lt;/h4&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/managed-kubernetes/operations/create-load-balancer.html\"&gt;Granting access to an app running in a Kubernetes cluster&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Service types","href":"en/managed-kubernetes/concepts/service.html#type","level":2},{"title":"Use cases","href":"en/managed-kubernetes/concepts/service.html#examples","level":2}],"title":"Service"},"router":{"pathname":"en/managed-kubernetes/concepts/service","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/managed-kubernetes/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

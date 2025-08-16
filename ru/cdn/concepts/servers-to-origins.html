@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Настройки обмена данными между CDN-серверами и источниками | Yandex Cloud CDN</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;CDN-серверы не поддерживают протокол IPv6 и могут обращаться к источникам только по IPv4-адресам.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;Для коммуникаций между CDN-серверами и источниками можно выбрать протокол: всегда HTTP, всегда HTTPS или тот протокол, по которому &lt;a href=\"ru/cdn/concepts/clients-to-servers.html\"&gt;CDN обменивается данными с клиентом&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Чтобы CDN-серверы могли устанавливать HTTPS-соединения с источниками, вам нужно самостоятельно настроить доменные имена источников, в том числе выпустить для них TLS-сертификаты. Например, вы можете использовать Yandex Certificate Manager: &lt;a href=\"ru/certificate-manager/operations/managed/cert-create.html\"&gt;выпустить сертификат от Let's Encrypt&lt;sup&gt;®&lt;/sup&gt;&lt;/a&gt; и &lt;a href=\"ru/certificate-manager/operations/managed/cert-get-content.html\"&gt;получить его содержимое&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Также для ресурса вы можете настроить:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;значение HTTP-заголовка &lt;code&gt;Host&lt;/code&gt; в запросах CDN-серверов к источникам: основное &lt;a href=\"ru/cdn/concepts/resource.html#hostnames\"&gt;доменное имя для раздачи контента&lt;/a&gt;, повтор значения из запроса клиента или произвольное значение;&lt;/li&gt;\n&lt;li&gt;другие HTTP-заголовки в запросах CDN-серверов к источникам (см. &lt;a href=\"ru/cdn/operations/resources/configure-headers.html\"&gt;инструкцию&lt;/a&gt;);&lt;/li&gt;\n&lt;li&gt;получение CDN-серверами файлов от источников по частям — &lt;a href=\"ru/cdn/concepts/slicing.html\"&gt;сегментацию контента&lt;/a&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Для CDN-ресурса с провайдером EdgeCDN можно задать дополнительные настройки. Полная функциональность описана в &lt;a href=\"https://apidocs.edgecenter.ru/cdn\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;документации API&lt;/a&gt; CDN-провайдера. Чтобы включить дополнительные опции, &lt;a href=\"https://center.yandex.cloud/support\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;запросите&lt;/a&gt; доступ к ним в технической поддержке.&lt;/p&gt;\n&lt;p&gt;Ресурс и источники должны быть настроены так, чтобы запросы от CDN-серверов были разрешены, обрабатывались корректно и не перенаправлялись.&lt;/p&gt;\n&lt;blockquote&gt;\n&lt;p&gt;Например, если источники перенаправляют запросы с URI со схемой &lt;code&gt;http&lt;/code&gt; на URI со схемой &lt;code&gt;https&lt;/code&gt;, для ресурса нужно выбрать протокол HTTPS, и наоборот.&lt;/p&gt;\n&lt;/blockquote&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[],"title":"Настройки обмена данными между CDN-серверами и источниками"},"router":{"pathname":"ru/cdn/concepts/servers-to-origins","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/cdn/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

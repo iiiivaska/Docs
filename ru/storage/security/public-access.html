@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Публичный доступ в бакет | Yandex Object Storage</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="noIndex" content="true">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;В Object Storage реализовано несколько механизмов для управления доступом к ресурсам. Алгоритм взаимодействия этих механизмов см. в &lt;a href=\"storage/security/overview.html\"&gt;Обзор способов управления доступом в Object Storage&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;По умолчанию бакеты создаются с ограниченным доступом, который определяется настройками в &lt;a href=\"iam/concepts/index.html\"&gt;IAM&lt;/a&gt;. Вы можете &lt;a href=\"storage/operations/buckets/bucket-availability.html\"&gt;открыть публичный доступ&lt;/a&gt;:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/storage/s3/api-ref/object/get.html\"&gt;На чтение объектов&lt;/a&gt; в бакете.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/storage/s3/api-ref/bucket/listobjects.html\"&gt;К списку объектов&lt;/a&gt; в бакете.&lt;/li&gt;\n&lt;li&gt;На чтение настроек:\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/storage/s3/api-ref/cors/get.html\"&gt;CORS&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/storage/s3/api-ref/hosting/get.html\"&gt;Хостинг статического сайта&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/storage/s3/api-ref/lifecycles/get.html\"&gt;Жизненные циклы объектов&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Публичный доступ к каждой операции выдается отдельно. То есть, если вы открыли доступ только на чтение объектов, то операции получения списка объектов и настроек бакета недоступны анонимному пользователю.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-warning\" note-type=\"warning\"&gt;&lt;p class=\"yfm-note-title\"&gt;Важно&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Публичный доступ предоставляется неограниченному кругу анонимных пользователей. Используйте его только в случае, когда нет возможности применить другие механизмы предоставления доступа.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;При необходимости, вы можете выполнить настройку разрешений для бакетов и находящихся в них объектов с помощью &lt;a href=\"storage/concepts/acl.html\"&gt;ACL&lt;/a&gt; или &lt;a href=\"storage/concepts/policy.html\"&gt;политики доступа&lt;/a&gt;.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}],"noIndex":true},"headings":[],"title":"Публичный доступ в бакет"},"router":{"pathname":"ru/storage/security/public-access","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/storage/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

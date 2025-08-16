@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Creating a load balancer with DDoS protection | Yandex Smart Web Security</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="canonical" content="https://yandex.cloud/en/docs/tutorials/security/alb-with-ddos-protection/">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Distributed denial of service, or &lt;a href=\"https://en.wikipedia.org/wiki/Denial-of-service_attack\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;DDoS&lt;/a&gt;, is a type of cyberattack that involves sending massive numbers of requests to a server or network to overwhelm it or make it inoperable.&lt;/p&gt;\n&lt;p&gt;In this tutorial, you will deploy a DDoS protection infrastructure for app backends in Yandex Cloud. To do this, you will create a cloud network, set up &lt;a href=\"en/smartwebsecurity/vpc/\"&gt;Yandex Virtual Private Cloud&lt;/a&gt; security groups, create a &lt;a href=\"en/smartwebsecurity/compute/\"&gt;Yandex Compute Cloud&lt;/a&gt; instance group to serve as backends, and link it to the infrastructure of a &lt;a href=\"en/smartwebsecurity/application-load-balancer/\"&gt;Yandex Application Load Balancer&lt;/a&gt; L7 load balancer with a DDoS-protected public IP address.&lt;/p&gt;\n&lt;p&gt;You can create a DDoS protection infrastructure using the following tools:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/smartwebsecurity/tutorials/alb-with-ddos-protection/console.html\"&gt;Management console, CLI&lt;/a&gt;: Use the Yandex Cloud management console or the CLI to create your infrastructure step by step.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/smartwebsecurity/tutorials/alb-with-ddos-protection/terraform.html\"&gt;Terraform&lt;/a&gt;: Streamline creating and managing your resources using the infrastructure-as-code (IaC) approach. Download a Terraform configuration example and deploy your infrastructure using the &lt;a href=\"https://terraform-provider.yandexcloud.net\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Yandex Cloud Terraform provider&lt;/a&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}],"canonical":"https://yandex.cloud/en/docs/tutorials/security/alb-with-ddos-protection/"},"headings":[],"title":"Creating a load balancer with DDoS protection"},"router":{"pathname":"en/smartwebsecurity/tutorials/alb-with-ddos-protection/index","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/smartwebsecurity/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

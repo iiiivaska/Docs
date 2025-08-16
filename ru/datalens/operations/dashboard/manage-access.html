@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Как настроить права доступа к дашборду в Yandex DataLens | Yandex DataLens</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Следуя данной инструкции, вы сможете настроить права доступа к дашборду.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Чтобы настроить права доступа к дашборду:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;\n&lt;p&gt;На панели слева нажмите &lt;svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" fill=\"none\" viewBox=\"0 0 16 16\"&gt;&lt;path fill=\"currentColor\" fill-rule=\"evenodd\" d=\"M12 3.5H8.75v3.75h4.75V5A1.5 1.5 0 0 0 12 3.5m1.5 5.25H8.75v3.75H12a1.5 1.5 0 0 0 1.5-1.5zm-6.25-1.5V3.5H4A1.5 1.5 0 0 0 2.5 5v2.25zM2.5 8.75h4.75v3.75H4A1.5 1.5 0 0 1 2.5 11zM4 2a3 3 0 0 0-3 3v6a3 3 0 0 0 3 3h8a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3z\" clip-rule=\"evenodd\"&gt;&lt;/path&gt;&lt;/svg&gt; &lt;strong&gt;Дашборды&lt;/strong&gt;.&lt;/p&gt;\n&lt;p&gt;&lt;img src=\"ru/_assets/datalens/operations/dashboard/manage-access/screen01.png\" alt=\"screen01\" /&gt;&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;В строке с нужным дашбордом нажмите значок &lt;svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" fill=\"none\" viewBox=\"0 0 16 16\"&gt;&lt;path fill=\"currentColor\" fill-rule=\"evenodd\" d=\"M3 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3M9.5 8a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0m5 0a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0\" clip-rule=\"evenodd\"&gt;&lt;/path&gt;&lt;/svg&gt; и выберите &lt;strong&gt;Права доступа&lt;/strong&gt;.&lt;/p&gt;\n&lt;p&gt;&lt;img src=\"ru/_assets/datalens/operations/dashboard/manage-access/screen02.png\" alt=\"screen02\" /&gt;&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Нажмите кнопку &lt;strong&gt;Права на дашборд&lt;/strong&gt;.&lt;/p&gt;\n&lt;p&gt;&lt;img src=\"ru/_assets/datalens/operations/dashboard/manage-access/screen03.png\" alt=\"screen03\" /&gt;&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Введите имя пользователя или группу &lt;strong&gt;Все&lt;/strong&gt;.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Назначение прав &lt;a href=\"ru/organization/concepts/groups.html\"&gt;группам пользователей&lt;/a&gt; поддерживается для &lt;a href=\"ru/datalens/workbooks-collections/index.html\"&gt;воркбуков и коллекций&lt;/a&gt;.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;(опционально) Напишите комментарий для пользователя, которому выдаете доступ.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Укажите права доступа и нажмите кнопку &lt;strong&gt;Добавить&lt;/strong&gt;.&lt;/p&gt;\n&lt;p&gt;&lt;img src=\"ru/_assets/datalens/operations/dashboard/manage-access/screen04.png\" alt=\"screen04\" /&gt;&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ol&gt;\n&lt;p&gt;Федеративный пользователь может сразу перейти к нужному дашборду, используя для аутентификации ссылку вида:&lt;/p&gt;\n\n    &lt;div class=\"yfm-clipboard\"&gt;\n        &lt;pre&gt;&lt;code class=\"hljs html\"&gt;https://datalens.yandex.cloud/&lt;span class=\"hljs-tag\"&gt;&amp;lt;&lt;span class=\"hljs-name\"&gt;идентификатор_дашборда&lt;/span&gt;&amp;gt;&lt;/span&gt;?__yc_federation_id=&lt;span class=\"hljs-tag\"&gt;&amp;lt;&lt;span class=\"hljs-name\"&gt;идентификатор_федерации&lt;/span&gt;&amp;gt;&lt;/span&gt;\n&lt;/code&gt;&lt;/pre&gt;\n\n        &lt;button class=\"yfm-clipboard-button\"&gt;\n            &lt;svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" class=\"yfm-clipboard-icon\" data-animation=\"60\"&gt;\n                &lt;path fill=\"currentColor\" d=\"M19,21H8V7H19M19,5H8A2,2 0 0,0 6,7V21A2,2 0 0,0 8,23H19A2,2 0 0,0 21,21V7A2,2 0 0,0 19,5M16,1H4A2,2 0 0,0 2,3V17H4V3H16V1Z\"&gt;&lt;/path&gt;\n                &lt;path stroke=\"currentColor\" fill=\"transparent\" stroke-width=\"1.5\" d=\"M9.5 13l3 3l5 -5\" visibility=\"hidden\"&gt;\n                    &lt;animate id=\"visibileAnimation-60\" attributeName=\"visibility\" from=\"hidden\" to=\"visible\" dur=\"0.2s\" fill=\"freeze\" begin&gt;&lt;/animate&gt;\n                    &lt;animate id=\"hideAnimation-60\" attributeName=\"visibility\" from=\"visible\" to=\"hidden\" dur=\"1s\" begin=\"visibileAnimation-60.end+1\" fill=\"freeze\"&gt;&lt;/animate&gt;\n                &lt;/path&gt;\n            &lt;/svg&gt;\n        &lt;/button&gt;\n    &lt;/div&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Следуя данной инструкции, вы сможете настроить права доступа к дашборду."}],"title":"Как настроить права доступа к дашборду в Yandex DataLens","description":"Следуя данной инструкции, вы сможете настроить права доступа к дашборду."},"headings":[],"title":"Управление доступом к дашборду"},"router":{"pathname":"ru/datalens/operations/dashboard/manage-access","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/datalens/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

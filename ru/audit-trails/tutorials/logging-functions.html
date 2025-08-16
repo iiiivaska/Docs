@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Настройка реагирования в Yandex Cloud Logging и Yandex Cloud Functions | Yandex Audit Trails</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Следуя данному руководству, вы сможете настроить реагирование в Cloud Logging и Cloud Functions.">
+        <meta name="canonical" content="https://yandex.cloud/ru/docs/tutorials/serverless/logging-functions">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Вы можете использовать сервис &lt;a href=\"ru/functions/\"&gt;Cloud Functions&lt;/a&gt; для настройки автоматического реагирования на события аудитного лога. Например, отправлять сообщения по удобным каналам оповещения или автоматически изменять настройки ресурсов Yandex Cloud в качестве компенсационных мер.&lt;/p&gt;\n&lt;h2 id=\"scheme\"&gt;&lt;a href=\"ru/audit-trails/tutorials/logging-functions.html#scheme\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Схема работы&lt;/span&gt;&lt;/a&gt;Схема работы&lt;/h2&gt;\n&lt;p&gt;В общем виде для настройки реагирования через Cloud Functions понадобятся следующие компоненты:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;Трейл — &lt;a href=\"ru/audit-trails/operations/create-trail.html\"&gt;загружает аудитные логи в лог-группу&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/logging/concepts/log-group.html\"&gt;Лог-группа&lt;/a&gt; — выступает промежуточным звеном между трейлом и триггером Cloud Functions.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/functions/concepts/trigger/cloud-logging-trigger.html\"&gt;Триггер для Yandex Cloud Logging&lt;/a&gt; — вызывает функцию при добавлении записи в лог-группу.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/functions/concepts/function.html\"&gt;Функция Cloud Functions&lt;/a&gt; — выполняет логику реагирования.&lt;/li&gt;\n&lt;li&gt;Опциональный вспомогательный компонент, например, Telegram-бот или почтовый сервер.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;h2 id=\"example\"&gt;&lt;a href=\"ru/audit-trails/tutorials/logging-functions.html#example\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Пример реализации&lt;/span&gt;&lt;/a&gt;Пример реализации&lt;/h2&gt;\n&lt;p&gt;В &lt;a href=\"https://github.com/yandex-cloud-examples/yc-security-solutions-library\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Yc-security-solutions-library&lt;/a&gt; содержится пример &lt;a href=\"https://github.com/yandex-cloud-examples/yc-audit-trails-automatic-response\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;решения&lt;/a&gt;, которое использует Cloud Functions для оповещения о заданных событиях через Telegram-бота и компенсирующего воздействия на ресурсы Yandex Cloud через методы &lt;a href=\"ru/glossary/rest-api.html\"&gt;API&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Оповещение реализовано для следующих событий:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Группы безопасности: разрешение входящего трафика на все внутренние адреса (&lt;code&gt;0.0.0.0/0&lt;/code&gt;).&lt;/li&gt;\n&lt;li&gt;Object Storage: включение публичного доступа к бакету.&lt;/li&gt;\n&lt;li&gt;Yandex Lockbox: назначение прав на секрет.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Компенсирующее воздействие на ресурсы Yandex Cloud:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Группы безопасности: удаление правила.&lt;/li&gt;\n&lt;li&gt;Yandex Lockbox: удаление назначенных прав на секрет.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;&lt;a href=\"https://github.com/yandex-cloud-examples/yc-security-solutions-library\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Yandex Cloud Security Solution Library&lt;/a&gt; — это набор примеров и рекомендаций по построению безопасной инфраструктуры в Yandex Cloud, собранных в публичном репозитории на GitHub.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;Решение содержит исходные коды Python-функции и скрипта Terraform, который выполняет настройку всех компонентов Yandex Cloud, необходимых для выполнение процедуры.&lt;/p&gt;\n&lt;h2 id=\"whats-next\"&gt;&lt;a href=\"ru/audit-trails/tutorials/logging-functions.html#whats-next\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Что дальше&lt;/span&gt;&lt;/a&gt;Что дальше&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Узнайте о &lt;a href=\"ru/audit-trails/concepts/format.html\"&gt;формате аудитных логов&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;Узнайте о существующих решениях по &lt;a href=\"ru/audit-trails/concepts/export-siem.html\"&gt;экспорту аудитных логов в SIEM&lt;/a&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Следуя данному руководству, вы сможете настроить реагирование в Cloud Logging и Cloud Functions."}],"title":"Настройка реагирования в Yandex Cloud Logging и Yandex Cloud Functions","description":"Следуя данному руководству, вы сможете настроить реагирование в Cloud Logging и Cloud Functions.","canonical":"https://yandex.cloud/ru/docs/tutorials/serverless/logging-functions"},"headings":[{"title":"Схема работы","href":"ru/audit-trails/tutorials/logging-functions.html#scheme","level":2},{"title":"Пример реализации","href":"ru/audit-trails/tutorials/logging-functions.html#example","level":2},{"title":"Что дальше","href":"ru/audit-trails/tutorials/logging-functions.html#whats-next","level":2}],"title":"Настройка реагирования в Yandex Cloud Logging и Yandex Cloud Functions"},"router":{"pathname":"ru/audit-trails/tutorials/logging-functions","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/audit-trails/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

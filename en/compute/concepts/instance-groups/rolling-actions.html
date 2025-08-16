@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Restarting and recreating instances in a group one by one | Yandex Compute Cloud</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Instances in a group can be automatically &lt;a href=\"en/compute/operations/instance-groups/rolling-restart.html\"&gt;restarted&lt;/a&gt; or &lt;a href=\"en/compute/operations/instance-groups/rolling-recreate.html\"&gt;recreated&lt;/a&gt; one by one based on the parameters specified in the instance group &lt;a href=\"en/compute/concepts/instance-groups/policies/deploy-policy.html\"&gt;deployment policy&lt;/a&gt;. These actions can apply both to all instances in the group and to specified instances only.&lt;/p&gt;\n&lt;p&gt;For example, if the maximum number of unhealthy instances per group set in the deployment policy is &lt;code&gt;1&lt;/code&gt;, then, when restarting or recreating instances one by one, only one instance will be unavailable at any given time and each next instance will be restarted or recreated only after the status of the previous instance changes to &lt;code&gt;Running&lt;/code&gt;.&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;Restarting group instances one by one&lt;/em&gt; may be useful, for example, when updating the VM software. This feature allows performing automatic software updates with no downtime of the instance group resources for end users.&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;Recreating group instances one by one&lt;/em&gt; may be useful, for example, when migrating an instance group to a different &lt;a href=\"en/overview/concepts/geo-scope.html\"&gt;availability zone&lt;/a&gt;. This feature allows recreating instances in a group automatically with no downtime of the instance group resources for end users.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-warning\" note-type=\"warning\"&gt;&lt;p class=\"yfm-note-title\"&gt;Важно&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;With the &lt;a href=\"en/compute/compute/concepts/instance-groups/policies/deploy-policy.html#strategy\"&gt;instance stopping strategy&lt;/a&gt;, Instance Groups will restart or recreate a VM instance if at least one of the following conditions is met:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;The user &lt;a href=\"en/compute/compute/operations/vm-control/vm-stop-and-start.html#stop\"&gt;stops&lt;/a&gt; the instance in Compute Cloud.&lt;/li&gt;\n&lt;li&gt;The application or user stops the instance internally.&lt;/li&gt;\n&lt;li&gt;The instance fails the application &lt;a href=\"en/compute/compute/concepts/instance-groups/autohealing.html#functional-healthcheck\"&gt;health check&lt;/a&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;To restart or recreate instances in a group one by one, use the Yandex Cloud &lt;a href=\"en/cli/quickstart.html\"&gt;CLI&lt;/a&gt; or make an API request.&lt;/p&gt;\n&lt;h3 id=\"see-also\"&gt;&lt;a href=\"en/compute/concepts/instance-groups/rolling-actions.html#see-also\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;See also&lt;/span&gt;&lt;/a&gt;See also&lt;/h3&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/compute/operations/instance-groups/rolling-restart.html\"&gt;Sequentially restarting instances in a group&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/compute/operations/instance-groups/rolling-recreate.html\"&gt;Sequentially recreating instances in a group&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[],"title":"Restarting and recreating instances in a group one by one"},"router":{"pathname":"en/compute/concepts/instance-groups/rolling-actions","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/compute/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

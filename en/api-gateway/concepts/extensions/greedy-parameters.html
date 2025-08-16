@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Greedy parameters | Yandex API Gateway</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;&lt;a href=\"https://github.com/OAI/OpenAPI-Specification\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;OpenAPI Specification 3.0&lt;/a&gt; only allows capturing a single URL segment. To capture multiple segments, add &lt;code&gt;+&lt;/code&gt; after the parameter name, such as &lt;code&gt;/prefix/{param+}/suffix&lt;/code&gt;.&lt;/p&gt;\n&lt;p&gt;For example, to capture &lt;code&gt;/static/js/main.js&lt;/code&gt;, add &lt;code&gt;/static/{file+}&lt;/code&gt; instead of &lt;code&gt;/static/{file}&lt;/code&gt; to the specification.&lt;/p&gt;\n&lt;p&gt;Greedy parameters are compatible with all the &lt;a href=\"en/api-gateway/concepts/extensions/index.html#integration\"&gt;x-yc-apigateway-integration&lt;/a&gt; extension types.&lt;/p&gt;\n&lt;h2 id=\"spec\"&gt;&lt;a href=\"en/api-gateway/concepts/extensions/greedy-parameters.html#spec\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Extension specification&lt;/span&gt;&lt;/a&gt;Extension specification&lt;/h2&gt;\n&lt;p&gt;Specification example:&lt;/p&gt;\n\n    &lt;div class=\"yfm-clipboard\"&gt;\n        &lt;pre&gt;&lt;code class=\"hljs yaml\"&gt;&lt;span class=\"hljs-string\"&gt;/static/{file+}:&lt;/span&gt;\n    &lt;span class=\"hljs-attr\"&gt;get:&lt;/span&gt;\n      &lt;span class=\"hljs-attr\"&gt;summary:&lt;/span&gt; &lt;span class=\"hljs-string\"&gt;Serve&lt;/span&gt; &lt;span class=\"hljs-string\"&gt;static&lt;/span&gt; &lt;span class=\"hljs-string\"&gt;file&lt;/span&gt; &lt;span class=\"hljs-string\"&gt;from&lt;/span&gt; &lt;span class=\"hljs-string\"&gt;Yandex&lt;/span&gt; &lt;span class=\"hljs-string\"&gt;Cloud&lt;/span&gt; &lt;span class=\"hljs-string\"&gt;Object&lt;/span&gt; &lt;span class=\"hljs-string\"&gt;Storage&lt;/span&gt;\n      &lt;span class=\"hljs-attr\"&gt;parameters:&lt;/span&gt;\n        &lt;span class=\"hljs-bullet\"&gt;-&lt;/span&gt; &lt;span class=\"hljs-attr\"&gt;name:&lt;/span&gt; &lt;span class=\"hljs-string\"&gt;file&lt;/span&gt;\n          &lt;span class=\"hljs-attr\"&gt;in:&lt;/span&gt; &lt;span class=\"hljs-string\"&gt;path&lt;/span&gt;\n          &lt;span class=\"hljs-attr\"&gt;required:&lt;/span&gt; &lt;span class=\"hljs-literal\"&gt;true&lt;/span&gt;\n          &lt;span class=\"hljs-attr\"&gt;schema:&lt;/span&gt;\n            &lt;span class=\"hljs-attr\"&gt;type:&lt;/span&gt; &lt;span class=\"hljs-string\"&gt;string&lt;/span&gt;\n      &lt;span class=\"hljs-attr\"&gt;x-yc-apigateway-integration:&lt;/span&gt;\n        &lt;span class=\"hljs-attr\"&gt;type:&lt;/span&gt; &lt;span class=\"hljs-string\"&gt;object_storage&lt;/span&gt;\n        &lt;span class=\"hljs-attr\"&gt;bucket:&lt;/span&gt; &lt;span class=\"hljs-string\"&gt;my-example-bucket&lt;/span&gt;\n        &lt;span class=\"hljs-attr\"&gt;object:&lt;/span&gt; &lt;span class=\"hljs-string\"&gt;'{file}'&lt;/span&gt;\n        &lt;span class=\"hljs-attr\"&gt;error_object:&lt;/span&gt; &lt;span class=\"hljs-string\"&gt;error.html&lt;/span&gt;\n&lt;/code&gt;&lt;/pre&gt;\n\n        &lt;button class=\"yfm-clipboard-button\"&gt;\n            &lt;svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" class=\"yfm-clipboard-icon\" data-animation=\"15\"&gt;\n                &lt;path fill=\"currentColor\" d=\"M19,21H8V7H19M19,5H8A2,2 0 0,0 6,7V21A2,2 0 0,0 8,23H19A2,2 0 0,0 21,21V7A2,2 0 0,0 19,5M16,1H4A2,2 0 0,0 2,3V17H4V3H16V1Z\"&gt;&lt;/path&gt;\n                &lt;path stroke=\"currentColor\" fill=\"transparent\" stroke-width=\"1.5\" d=\"M9.5 13l3 3l5 -5\" visibility=\"hidden\"&gt;\n                    &lt;animate id=\"visibileAnimation-15\" attributeName=\"visibility\" from=\"hidden\" to=\"visible\" dur=\"0.2s\" fill=\"freeze\" begin&gt;&lt;/animate&gt;\n                    &lt;animate id=\"hideAnimation-15\" attributeName=\"visibility\" from=\"visible\" to=\"hidden\" dur=\"1s\" begin=\"visibileAnimation-15.end+1\" fill=\"freeze\"&gt;&lt;/animate&gt;\n                &lt;/path&gt;\n            &lt;/svg&gt;\n        &lt;/button&gt;\n    &lt;/div&gt;\n&lt;h2 id=\"examples\"&gt;&lt;a href=\"en/api-gateway/concepts/extensions/greedy-parameters.html#examples\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Use cases&lt;/span&gt;&lt;/a&gt;Use cases&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/api-gateway/tutorials/deploy-app-container.html\"&gt;Running a containerized app in {{ serverless-containers-full-name }}&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Extension specification","href":"en/api-gateway/concepts/extensions/greedy-parameters.html#spec","level":2},{"title":"Use cases","href":"en/api-gateway/concepts/extensions/greedy-parameters.html#examples","level":2}],"title":"Greedy parameters"},"router":{"pathname":"en/api-gateway/concepts/extensions/greedy-parameters","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/api-gateway/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

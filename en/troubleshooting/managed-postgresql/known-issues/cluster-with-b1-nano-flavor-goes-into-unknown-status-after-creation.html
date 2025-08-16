@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Managed Service for PostgreSQL cluster switches to the Unknown state immediately after creation | All solutions</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"issue-description\"&gt;&lt;a href=\"en/troubleshooting/managed-postgresql/known-issues/cluster-with-b1-nano-flavor-goes-into-unknown-status-after-creation.html#issue-description\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Issue description&lt;/span&gt;&lt;/a&gt;Issue description&lt;/h2&gt;\n&lt;p&gt;Trying to create a cluster with the &lt;code&gt;b1.nano&lt;/code&gt; host class fails, and the cluster switches to the &lt;code&gt;Unknown&lt;/code&gt; status.&lt;/p&gt;\n&lt;h2 id=\"issue-resolution\"&gt;&lt;a href=\"en/troubleshooting/managed-postgresql/known-issues/cluster-with-b1-nano-flavor-goes-into-unknown-status-after-creation.html#issue-resolution\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Solution&lt;/span&gt;&lt;/a&gt;Solution&lt;/h2&gt;\n&lt;p&gt;It may take a long time to deploy a cluster with this host type. This is because of too low a percentage of guaranteed CPU uptime: 5% for &lt;code&gt;b1.nano&lt;/code&gt;.&lt;br /&gt;\nClusters with this host type have two vCPUs with the guaranteed uptime of 5% and 2 GB RAM.&lt;/p&gt;\n&lt;p&gt;We cannot consistently forecast the behavior for the guaranteed CPU uptime of less than 50%. Generally speaking, creating clusters with &lt;code&gt;b1.nano&lt;/code&gt; host classes is a longer process because of limited resources used for deploying components to the hosts.&lt;/p&gt;\n&lt;p&gt;When creating your clusters, better select more powerful configurations with CPU uptime of more than 50%, for example, &lt;code&gt;c3-c2-m4&lt;/code&gt;.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-alert\" note-type=\"alert\"&gt;&lt;p class=\"yfm-note-title\"&gt;Внимание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;The &lt;code&gt;b1.nano&lt;/code&gt; host class is being phased out.&lt;br /&gt;\nYou will not be able to create a new cluster with this host class.&lt;/p&gt;\n&lt;p&gt;For an up-to-date list of host classes, see the &lt;a href=\"https://cloud.yandex.ru/docs/managed-postgresql/concepts/instance-types#available-flavors\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;documentation section&lt;/a&gt;.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Issue description","href":"en/troubleshooting/managed-postgresql/known-issues/cluster-with-b1-nano-flavor-goes-into-unknown-status-after-creation.html#issue-description","level":2},{"title":"Solution","href":"en/troubleshooting/managed-postgresql/known-issues/cluster-with-b1-nano-flavor-goes-into-unknown-status-after-creation.html#issue-resolution","level":2}],"title":"Managed Service for PostgreSQL cluster switches to the Unknown state immediately after creation"},"router":{"pathname":"en/troubleshooting/managed-postgresql/known-issues/cluster-with-b1-nano-flavor-goes-into-unknown-status-after-creation","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/troubleshooting/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

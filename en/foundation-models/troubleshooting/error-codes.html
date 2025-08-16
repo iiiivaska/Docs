@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Error codes Foundation Models | Yandex Foundation Models</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="In response to any request, Foundation Models models return a message containing a request processing code and status. If there is an error processing a request, the message will also include its possible cause.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;In response to any request, Foundation Models models return a message containing a request processing code and status. If there is an error processing the request, the message will also include its possible cause.&lt;/p&gt;\n&lt;p&gt;When processing model responses in your app, refer to the request code and status. Error messages contain useful information, but may change with model updates.&lt;/p&gt;\n&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th&gt;gRPC&lt;/th&gt;\n&lt;th&gt;REST&lt;/th&gt;\n&lt;th&gt;Status&lt;/th&gt;\n&lt;th&gt;Cause&lt;/th&gt;\n&lt;th&gt;Solution&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;0&lt;/td&gt;\n&lt;td&gt;200&lt;/td&gt;\n&lt;td&gt;&lt;code&gt;OK&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Operation completed&lt;/td&gt;\n&lt;td&gt;—&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;3&lt;/td&gt;\n&lt;td&gt;400&lt;/td&gt;\n&lt;td&gt;&lt;code&gt;INVALID_ARGUMENT&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Invalid request&lt;/td&gt;\n&lt;td&gt;Check the request format. You may have specified an incorrect model URI, exceeded the prompt length, set an invalid parameter value, or failed to comply with the YandexART ethical guidelines.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;4&lt;/td&gt;\n&lt;td&gt;504&lt;/td&gt;\n&lt;td&gt;&lt;code&gt;DEADLINE_EXCEEDED&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Request timed out&lt;/td&gt;\n&lt;td&gt;Network issues between the client and server. Try again or &lt;a href=\"en/support/overview.html\"&gt;contact support&lt;/a&gt;.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;7&lt;/td&gt;\n&lt;td&gt;403&lt;/td&gt;\n&lt;td&gt;&lt;code&gt;PERMISSION_DENIED&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Not enough permissions&lt;/td&gt;\n&lt;td&gt;Make sure that the &lt;a href=\"en/iam/concepts/users/service-accounts.html\"&gt;service account&lt;/a&gt; you are using to send your request has the required &lt;a href=\"en/foundation-models/security/index.html\"&gt;roles&lt;/a&gt;. If access to the model you selected is provided upon request, make sure you got it.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;8&lt;/td&gt;\n&lt;td&gt;429&lt;/td&gt;\n&lt;td&gt;&lt;code&gt;RESOURCE_EXHAUSTED&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;&lt;a href=\"en/foundation-models/concepts/limits.html\"&gt;Quota&lt;/a&gt; exceeded&lt;/td&gt;\n&lt;td&gt;Depending on your quota, wait or contact support to increase your quota. When requesting a quota increase, specify the model, working mode, and the name of the quota to increase. Our support team may request additional information.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;12&lt;/td&gt;\n&lt;td&gt;501&lt;/td&gt;\n&lt;td&gt;&lt;code&gt;UNIMPLEMENTED&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Service-side issue&lt;/td&gt;\n&lt;td&gt;Contact support.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;13&lt;/td&gt;\n&lt;td&gt;500&lt;/td&gt;\n&lt;td&gt;&lt;code&gt;INTERNAL&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Internal service error&lt;/td&gt;\n&lt;td&gt;Contact support.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;14&lt;/td&gt;\n&lt;td&gt;503&lt;/td&gt;\n&lt;td&gt;&lt;code&gt;UNAVAILABLE&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Service unavailable&lt;/td&gt;\n&lt;td&gt;Try again or contact support.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;16&lt;/td&gt;\n&lt;td&gt;401&lt;/td&gt;\n&lt;td&gt;&lt;code&gt;UNAUTHENTICATED&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Authorization error&lt;/td&gt;\n&lt;td&gt;Check that you are using the correct account, &lt;a href=\"en/iam/concepts/authorization/api-key.html\"&gt;API key&lt;/a&gt;, and &lt;a href=\"en/iam/concepts/authorization/iam-token.html\"&gt;IAM token&lt;/a&gt;, and that the token has not expired.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"In response to any request, Foundation Models models return a message containing a request processing code and status. If there is an error processing a request, the message will also include its possible cause."}],"title":"Error codes Foundation Models","description":"In response to any request, Foundation Models models return a message containing a request processing code and status. If there is an error processing a request, the message will also include its possible cause."},"headings":[],"title":"Error codes"},"router":{"pathname":"en/foundation-models/troubleshooting/error-codes","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/foundation-models/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Assigning your own domain to a VM with a web server | Tutorials</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Follow this guide to assign your own domain to a web server on a Yandex Compute Cloud VM.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;In this tutorial, you will assign your own domain name to a &lt;a href=\"en/tutorials/compute/\"&gt;Yandex Compute Cloud&lt;/a&gt; web server &lt;a href=\"en/tutorials/compute/concepts/vm.html\"&gt;VM&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;To create a VM, you will use a public &lt;a href=\"/marketplace/products/yc/lamp\"&gt;LAMP&lt;/a&gt; image with a pre-installed &lt;a href=\"https://httpd.apache.org/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Apache HTTP server&lt;/a&gt;. Alternatively, you can use a public &lt;a href=\"/marketplace/products/yc/lemp\"&gt;LEMP&lt;/a&gt; image with an &lt;a href=\"https://www.nginx.com/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;NGINX&lt;/a&gt; web server.&lt;/p&gt;\n&lt;p&gt;As an example, we will use the &lt;code&gt;example.com&lt;/code&gt; domain name mapped to your VM IP address through &lt;a href=\"en/tutorials/dns/concepts/resource-record.html\"&gt;DNS records&lt;/a&gt; in &lt;a href=\"en/tutorials/dns/\"&gt;Yandex Cloud DNS&lt;/a&gt;. You can register your domain name at any domain name registrar.&lt;/p&gt;\n&lt;p&gt;You can use one of the following tools to create an infrastructure for assigning a domain name to your web server VM:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/tutorials/web/bind-domain-vm/console.html\"&gt;Management console, CLI, or API&lt;/a&gt;: Use the Yandex Cloud management console, CLI, or API to create your infrastructure step by step.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/tutorials/web/bind-domain-vm/terraform.html\"&gt;Terraform&lt;/a&gt;: Streamline creating and managing your resources using the &lt;em&gt;infrastructure as code&lt;/em&gt; (IaC) approach. Download a Terraform configuration example from the GitHub repository and then deploy the infrastructure using the &lt;a href=\"https://terraform-provider.yandexcloud.net\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Yandex Cloud Terraform provider&lt;/a&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h4 id=\"see-also\"&gt;&lt;a href=\"en/tutorials/web/bind-domain-vm/index.html#see-also\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;See also&lt;/span&gt;&lt;/a&gt;See also&lt;/h4&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/dns/concepts/compute-integration.html\"&gt;Cloud DNS integration with Compute Cloud&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Follow this guide to assign your own domain to a web server on a Yandex Compute Cloud VM."}],"title":"Assigning your own domain to a VM with a web server","description":"Follow this guide to assign your own domain to a web server on a Yandex Compute Cloud VM."},"headings":[],"title":"Assigning a domain name to a web server VM"},"router":{"pathname":"en/tutorials/web/bind-domain-vm/index","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/tutorials/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

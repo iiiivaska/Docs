@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Setting up logging | Yandex Cloud Notification Service</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+        <link type="text/css" rel="stylesheet" href="_assets/tabs-extension.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;div class=\"yfm-tabs\" data-diplodoc-group=\"instructions\" data-diplodoc-variant=\"regular\"&gt;\n&lt;div class=\"yfm-tab-list\" role=\"tablist\"&gt;\n&lt;div data-diplodoc-id=\"console\" data-diplodoc-key=\"console\" class=\"yfm-tab yfm-tab-group active\" role=\"tab\" tabindex=\"0\" data-diplodoc-is-active=\"true\"&gt;Management console&lt;/div&gt;\n&lt;div data-diplodoc-id=\"aws-cli\" data-diplodoc-key=\"aws-cli\" class=\"yfm-tab yfm-tab-group\" role=\"tab\" tabindex=\"-1\" data-diplodoc-is-active=\"false\"&gt;AWS CLI&lt;/div&gt;\n&lt;/div&gt;\n&lt;div id=\"34ilbx4z\" class=\"yfm-tab-panel active\" role=\"tabpanel\" data-title=\"Management console\"&gt;\n&lt;ol&gt;\n&lt;li&gt;In the &lt;a href=\"https://console.yandex.cloud\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;management console&lt;/a&gt;, select the folder containing the notification channel.&lt;/li&gt;\n&lt;li&gt;From the list of services, select &lt;strong&gt;Cloud Notification Service&lt;/strong&gt;.&lt;/li&gt;\n&lt;li&gt;Select a channel.&lt;/li&gt;\n&lt;li&gt;At the top right, click &lt;svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" fill=\"currentColor\" aria-hidden=\"true\" class=\"yc-icon\"&gt;&lt;svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 16 16\"&gt;&lt;path fill-opacity=\".85\" fill-rule=\"evenodd\" d=\"M3.561 14.998H1.319A.317.317 0 0 1 1 14.68v-2.242c0-.176.1-.42.222-.54L9.739 3.38a.318.318 0 0 1 .448.005l2.428 2.428a.318.318 0 0 1 .005.447l-8.518 8.518a.867.867 0 0 1-.541.222zM14.024 4.855a.32.32 0 0 1-.449-.003l-2.428-2.429a.318.318 0 0 1-.004-.448l.738-.738c.333-.313.652-.32.96 0l1.92 1.92c.324.32.313.652 0 .96l-.737.738z\" clip-rule=\"evenodd\"&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/svg&gt; &lt;strong&gt;Edit&lt;/strong&gt;.&lt;/li&gt;\n&lt;li&gt;Under &lt;strong&gt;Logging&lt;/strong&gt;, enable the &lt;strong&gt;Write logs&lt;/strong&gt; option.&lt;/li&gt;\n&lt;li&gt;In the &lt;strong&gt;Folder&lt;/strong&gt; list, select a folder to house the &lt;a href=\"en/logging/concepts/log-group.html\"&gt;log group&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;In the &lt;strong&gt;Log group&lt;/strong&gt; field, select an existing log group or create a new one.&lt;/li&gt;\n&lt;li&gt;To stop logging, disable &lt;strong&gt;Write logs&lt;/strong&gt;.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;/div&gt;\n&lt;div id=\"fen5dqh8\" class=\"yfm-tab-panel\" role=\"tabpanel\" data-title=\"AWS CLI\"&gt;\n&lt;ol&gt;\n&lt;li&gt;\n&lt;p&gt;If you do not have the AWS CLI yet, &lt;a href=\"en/storage/tools/aws-cli.html\"&gt;install and configure it&lt;/a&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Run this command:&lt;/p&gt;\n\n    &lt;div class=\"yfm-clipboard\"&gt;\n        &lt;pre&gt;&lt;code class=\"hljs bash\"&gt;aws sns set-endpoint-attributes \\\n    --endpoint-arn &amp;lt;endpoint_ARN&amp;gt; \\\n    --attributes LoggingPath=&amp;lt;folder_ID&amp;gt;/&amp;lt;log_group_ID&amp;gt;\n&lt;/code&gt;&lt;/pre&gt;\n\n        &lt;button class=\"yfm-clipboard-button\"&gt;\n            &lt;svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" class=\"yfm-clipboard-icon\" data-animation=\"64\"&gt;\n                &lt;path fill=\"currentColor\" d=\"M19,21H8V7H19M19,5H8A2,2 0 0,0 6,7V21A2,2 0 0,0 8,23H19A2,2 0 0,0 21,21V7A2,2 0 0,0 19,5M16,1H4A2,2 0 0,0 2,3V17H4V3H16V1Z\"&gt;&lt;/path&gt;\n                &lt;path stroke=\"currentColor\" fill=\"transparent\" stroke-width=\"1.5\" d=\"M9.5 13l3 3l5 -5\" visibility=\"hidden\"&gt;\n                    &lt;animate id=\"visibileAnimation-64\" attributeName=\"visibility\" from=\"hidden\" to=\"visible\" dur=\"0.2s\" fill=\"freeze\" begin&gt;&lt;/animate&gt;\n                    &lt;animate id=\"hideAnimation-64\" attributeName=\"visibility\" from=\"visible\" to=\"hidden\" dur=\"1s\" begin=\"visibileAnimation-64.end+1\" fill=\"freeze\"&gt;&lt;/animate&gt;\n                &lt;/path&gt;\n            &lt;/svg&gt;\n        &lt;/button&gt;\n    &lt;/div&gt;\n&lt;p&gt;Where:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;code&gt;--endpoint-arn&lt;/code&gt;: Endpoint ID (ARN).&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;--attributes&lt;/code&gt;: Endpoint parameters. To configure logging, use the &lt;code&gt;LoggingPath&lt;/code&gt; parameter.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;folder_ID&lt;/code&gt;: ID of the folder housing the &lt;a href=\"en/logging/concepts/log-group.html\"&gt;log group&lt;/a&gt;. The folder must be in the same cloud as the app.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;log_group_ID&lt;/code&gt;: ID of the log group to send logs to. This is an optional parameter; if no ID is specified, the default log group is used.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;To disable logging, provide an empty value for the &lt;code&gt;LoggingPath&lt;/code&gt; attribute.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ol&gt;\n&lt;p&gt;For more information about the &lt;code&gt;aws sns set-endpoint-attributes&lt;/code&gt; command, see the &lt;a href=\"https://awscli.amazonaws.com/v2/documentation/api/latest/reference/sns/set-endpoint-attributes.html\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;AWS documentation&lt;/a&gt;.&lt;/p&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}],"style":["_assets/tabs-extension.css"],"script":["_assets/tabs-extension.js"]},"headings":[],"title":"Setting up logging"},"router":{"pathname":"en/notifications/operations/configure-logging","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/notifications/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        <script type="application/javascript" defer src="_assets/tabs-extension.js"></script>
+        
+    </body>
+</html>

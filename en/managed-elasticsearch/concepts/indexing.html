@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Elasticsearch indexes | Yandex Managed Service for Elasticsearch</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="When saving a document to Elasticsearch, it is indexed and placed in a specific Elasticsearch index of the user's choice. This makes it available for search and analysis. One may think of an index as a data table in a traditional DBMS.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;div class=\"yfm-note yfm-accent-warning\" note-type=\"warning\"&gt;&lt;p class=\"yfm-note-title\"&gt;Важно&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Yandex Managed Service for Elasticsearch is unavailable as of April 11, 2024.&lt;/p&gt;\n&lt;p&gt;You can &lt;a href=\"managed-opensearch/operations/cluster-create.html\"&gt;create an OpenSearch cluster&lt;/a&gt; in Yandex Cloud as an alternative to Elasticsearch.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;When saving a document to Elasticsearch, it is indexed and placed in a user-specified &lt;em&gt;index&lt;/em&gt;, making it available for search and analysis. One may think of an index as a data table in a traditional DBMS.&lt;/p&gt;\n&lt;p&gt;In Elasticsearch, a document is a set of fields where each field is a &lt;code&gt;key: value&lt;/code&gt; pair. The index stores optimized documents to enable quickly searching documents by field. Such optimization is achieved with each document field having a specific type. This is how the field data is effectively stored in the index.&lt;/p&gt;\n&lt;p&gt;Unlike a traditional DBMS, to save the document in the index, Elasticsearch does not require the explicit specification of the schema, i.e., links between document fields and their types. Even though it is the recommended approach, you can save documents to the index without explicitly specifying the field types; Elasticsearch will try to determine the type automatically for each field in the document. As a result, you can quickly add documents to Elasticsearch storage and start working with them.&lt;/p&gt;\n&lt;p&gt;To learn more about how indexes work, see the &lt;a href=\"https://www.elastic.co/guide/en/elasticsearch/reference/current/documents-indices.html\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;documentation Elasticsearch&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;In multihost clusters, index &lt;a href=\"en/managed-elasticsearch/concepts/scalability-and-resilience.html\"&gt;sharding and replication&lt;/a&gt; are supported. This makes it easier to scale a cluster and improves its fault tolerance.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"When saving a document to Elasticsearch, it is indexed and placed in a specific Elasticsearch index of the user's choice. This makes it available for search and analysis. One may think of an index as a data table in a traditional DBMS."}],"title":"Elasticsearch indexes","description":"When saving a document to Elasticsearch, it is indexed and placed in a specific Elasticsearch index of the user's choice. This makes it available for search and analysis. One may think of an index as a data table in a traditional DBMS."},"headings":[],"title":"Indexes"},"router":{"pathname":"en/managed-elasticsearch/concepts/indexing","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/managed-elasticsearch/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

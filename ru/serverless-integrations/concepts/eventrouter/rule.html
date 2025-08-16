@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Правило Yandex EventRouter | Yandex Serverless Integrations</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Правило EventRouter — компонент маршрутизации, состоящий из фильтра и приемников.">
+        <meta name="keywords" content="eventrouter,event router,шина,таргет,выход,правило,фильтр,приемник">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;&lt;em&gt;Правило&lt;/em&gt; — компонент маршрутизации, состоящий из фильтра и 1-5 &lt;a href=\"ru/serverless-integrations/concepts/eventrouter/rule.html#target\"&gt;приемников&lt;/a&gt;. К &lt;a href=\"ru/serverless-integrations/concepts/eventrouter/bus.html\"&gt;шине&lt;/a&gt; могут быть привязаны несколько правил. Каждое событие, поступившее в шину, проходит через все правила шины. Прежде чем срабатывает правило, проверяется, соответствует ли событие условиям, заданным в &lt;a href=\"ru/serverless-integrations/concepts/eventrouter/rule.html#filter\"&gt;фильтре&lt;/a&gt;. Если соответствует, правило срабатывает, и событие отправляется всем приемникам, указанным в правиле.&lt;/p&gt;\n&lt;h2 id=\"filter\"&gt;&lt;a href=\"ru/serverless-integrations/concepts/eventrouter/rule.html#filter\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Фильтр&lt;/span&gt;&lt;/a&gt;Фильтр&lt;/h2&gt;\n&lt;p&gt;&lt;em&gt;Фильтр&lt;/em&gt; — выражение в &lt;a href=\"https://jqlang.github.io/jq/manual/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;формате jq&lt;/a&gt;, которое применяется к каждому событию в шине. Фильтр возвращает булевый ответ и определяет, нужно ли отправлять событие указанным в правиле приемникам (например, &lt;code&gt;.firstName == \"Ivan\"&lt;/code&gt;). Если фильтр пустой, правило считается сработавшим и события отправляются всем приемникам. Если не получается распарсить событие или тело события не удовлетворяет условиям, заданным в фильтре, правило не срабатывает.&lt;/p&gt;\n&lt;h2 id=\"target\"&gt;&lt;a href=\"ru/serverless-integrations/concepts/eventrouter/rule.html#target\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Приемник&lt;/span&gt;&lt;/a&gt;Приемник&lt;/h2&gt;\n&lt;p&gt;&lt;em&gt;Приемник&lt;/em&gt; — это получатель события. Поддерживаемые приемники:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/api-gateway/concepts/extensions/websocket.html\"&gt;WebSocket-соединения&lt;/a&gt;, подключенные к API-шлюзу API Gateway;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/functions/concepts/function.html\"&gt;функции&lt;/a&gt; Cloud Functions;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/logging/concepts/log-group.html\"&gt;лог-группы&lt;/a&gt; Cloud Logging;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/data-streams/concepts/glossary.html#stream-concepts\"&gt;потоки данных&lt;/a&gt; Data Streams;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/message-queue/concepts/queue.html\"&gt;очереди&lt;/a&gt; Message Queue;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/serverless-containers/concepts/container.html\"&gt;контейнеры&lt;/a&gt; Serverless Containers;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/serverless-integrations/concepts/workflows/workflow.html\"&gt;рабочие процессы&lt;/a&gt; Workflows.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;EventRouter поддерживает гарантию доставки &lt;code&gt;At least once&lt;/code&gt;. Если временно невозможно доставить или получить подтверждение о доставке, EventRouter будет повторно пытаться отправить событие до истечения времени жизни события. Количество повторных попыток и максимальное время жизни события задаются в настройках приемника. Событие, которое не удалось обработать, перемещается в указанную клиентом очередь Dead Letter Queue.&lt;/p&gt;\n&lt;p&gt;В целях оптимизации EventRouter позволяет задать настройки группирования событий для некоторых типов приемников. В приемнике может быть задан jq-шаблон, в соответствии с которым события преобразовываются перед отправкой в приемник.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Правило EventRouter — компонент маршрутизации, состоящий из фильтра и приемников."}],"title":"Правило Yandex EventRouter","description":"Правило EventRouter — компонент маршрутизации, состоящий из фильтра и приемников.","keywords":["eventrouter","event router","шина","таргет","выход","правило","фильтр","приемник"]},"headings":[{"title":"Фильтр","href":"ru/serverless-integrations/concepts/eventrouter/rule.html#filter","level":2},{"title":"Приемник","href":"ru/serverless-integrations/concepts/eventrouter/rule.html#target","level":2}],"title":"Правило"},"router":{"pathname":"ru/serverless-integrations/concepts/eventrouter/rule","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/serverless-integrations/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

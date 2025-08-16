@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Коннекторы | Yandex Managed Service for Apache Kafka®</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Коннекторы — это &lt;a href=\"ru/managed-kafka/concepts/connectors.html#supported\"&gt;встроенные в Managed Service for Apache Kafka®&lt;/a&gt; компоненты инструмента Kafka Connect для передачи информации между Apache Kafka® и другими хранилищами данных. Коннектор можно использовать для непрерывной миграции данных в кластер Managed Service for Apache Kafka® или из него. Работа с данными в коннекторе выполняется в отдельных потоках &lt;em&gt;процесса-исполнителя&lt;/em&gt; Kafka Connect (worker). Подробнее о Kafka Connect см. в &lt;a href=\"https://kafka.apache.org/documentation/#connect\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;документации Apache Kafka®&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Коннектор выполняет следующие функции:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Подключение к кластеру Managed Service for Apache Kafka® и другим хранилищам данных.&lt;/li&gt;\n&lt;li&gt;Чтение и запись данных.&lt;/li&gt;\n&lt;li&gt;Управление процессом работы с данными.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Для любого типа коннекторов можно указать:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Лимит задач. Определяет количество одновременно запущенных процессов-исполнителей.&lt;/li&gt;\n&lt;li&gt;Дополнительные свойства.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Пошаговые инструкции по работе с коннекторами см. в разделе &lt;a href=\"ru/managed-kafka/operations/cluster-connector.html\"&gt;Управление коннекторами&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"supported-connectors\"&gt;&lt;a href=\"ru/managed-kafka/concepts/connectors.html#supported-connectors\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Поддерживаемые коннекторы&lt;/span&gt;&lt;/a&gt;Поддерживаемые коннекторы&lt;/h2&gt;\n&lt;h3 id=\"mirrormaker\"&gt;&lt;a href=\"ru/managed-kafka/concepts/connectors.html#mirrormaker\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;MirrorMaker&lt;/span&gt;&lt;/a&gt;MirrorMaker&lt;/h3&gt;\n&lt;p&gt;Коннектор &lt;strong&gt;MirrorMaker&lt;/strong&gt; используется для межкластерной репликации топиков Apache Kafka®.&lt;/p&gt;\n&lt;p&gt;Процесс-исполнитель обращается к хостам-брокерам кластера Managed Service for Apache Kafka® и реплицирует топики, указанные в шаблоне фильтрации коннектора. В зависимости от фактора репликации коннектора, подключение происходит к одному или нескольким брокерам.&lt;/p&gt;\n&lt;p&gt;Названия топиков в кластере-приемнике совпадают с их названиями в кластере-источнике.&lt;/p&gt;\n&lt;p&gt;Подробнее о том, как MirrorMaker выполняет перенос данных, см. &lt;a href=\"https://kafka.apache.org/documentation/#georeplication\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;в документации Apache Kafka®&lt;/a&gt;.&lt;/p&gt;\n&lt;h3 id=\"s3-sink\"&gt;&lt;a href=\"ru/managed-kafka/concepts/connectors.html#s3-sink\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;S3 Sink&lt;/span&gt;&lt;/a&gt;S3 Sink&lt;/h3&gt;\n&lt;p&gt;Коннектор &lt;strong&gt;S3 Sink&lt;/strong&gt; используется только в качестве приемника для экспорта данных из топиков Apache Kafka® в хранилище S3.&lt;/p&gt;\n&lt;p&gt;Коннектор периодически запрашивает данные из Apache Kafka® и загружает их в хранилище S3. Данные разделяются на куски (chunks), которые представляют собой файл-объекты S3. Размер каждого такого куска данных зависит от заданного максимального количества записей в нем.&lt;/p&gt;\n&lt;p&gt;Подробнее о том, как S3 Sink выполняет перенос данных, см. в &lt;a href=\"https://github.com/aiven/s3-connector-for-apache-kafka\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;документации коннектора&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"examples\"&gt;&lt;a href=\"ru/managed-kafka/concepts/connectors.html#examples\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Примеры использования&lt;/span&gt;&lt;/a&gt;Примеры использования&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/managed-kafka/tutorials/kafka-connect.html\"&gt;Настройка Kafka Connect для работы с кластером Managed Service for Apache Kafka®&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/managed-kafka/tutorials/kafka-connectors.html\"&gt;Миграция базы данных из стороннего кластера Apache Kafka®&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/managed-kafka/tutorials/mkf-to-mkf-transfer.html\"&gt;Перенос данных между кластерами Managed Service for Apache Kafka® с помощью Yandex Data Transfer&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Поддерживаемые коннекторы","href":"ru/managed-kafka/concepts/connectors.html#supported-connectors","level":2,"items":[{"title":"MirrorMaker","href":"ru/managed-kafka/concepts/connectors.html#mirrormaker","level":3},{"title":"S3 Sink","href":"ru/managed-kafka/concepts/connectors.html#s3-sink","level":3}]},{"title":"Примеры использования","href":"ru/managed-kafka/concepts/connectors.html#examples","level":2}],"title":"Коннекторы"},"router":{"pathname":"ru/managed-kafka/concepts/connectors","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/managed-kafka/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

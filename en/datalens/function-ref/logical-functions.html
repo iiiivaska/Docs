@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Logical functions | Yandex DataLens</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="editable" content="false">
+        <meta name="sourcePath" content="en/_api-ref/datalens/function-ref/logical-functions.md">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"case\"&gt;&lt;a href=\"en/datalens/function-ref/logical-functions.html#case\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;CASE&lt;/span&gt;&lt;/a&gt;&lt;a href=\"en/datalens/function-ref/CASE.html\"&gt;CASE&lt;/a&gt;&lt;/h2&gt;\n&lt;p&gt;&lt;strong&gt;Syntax:&lt;/strong&gt;&lt;br /&gt;&lt;code&gt;CASE expression     WHEN value_1 THEN result_1     [ WHEN value_2 THEN result_2       ... ]     ELSE default_result END&lt;/code&gt;&lt;br /&gt;or&lt;br /&gt;&lt;code&gt;CASE(     expression,     value_1, result_1,   [ value_2, result_2,     ... ]     default_result )&lt;/code&gt;&lt;/p&gt;\n&lt;p&gt;Compares &lt;code&gt;expression&lt;/code&gt; to &lt;code&gt;value_1&lt;/code&gt;, &lt;code&gt;value_2&lt;/code&gt;, ... consecutively and returns the corresponding result for the first match. If no match is found, it returns &lt;code&gt;default_result&lt;/code&gt;.&lt;/p&gt;\n&lt;h2 id=\"if\"&gt;&lt;a href=\"en/datalens/function-ref/logical-functions.html#if\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;IF&lt;/span&gt;&lt;/a&gt;&lt;a href=\"en/datalens/function-ref/IF.html\"&gt;IF&lt;/a&gt;&lt;/h2&gt;\n&lt;p&gt;&lt;strong&gt;Syntax:&lt;/strong&gt;&lt;br /&gt;&lt;code&gt;IF condition_1     THEN result_1 [ ELSEIF condition_2     THEN result_2   ... ] ELSE     default_result END&lt;/code&gt;&lt;br /&gt;or&lt;br /&gt;&lt;code&gt;IF(     condition_1, result_1,   [ condition_2, result_2,     ... ]     default_result )&lt;/code&gt;&lt;/p&gt;\n&lt;p&gt;Checks conditional expressions &lt;code&gt;condition_1&lt;/code&gt;, &lt;code&gt;result_1&lt;/code&gt;, ... and returns the matching result for the first condition found to be &lt;code&gt;TRUE&lt;/code&gt;. IF all conditional expressions are &lt;code&gt;FALSE&lt;/code&gt;, it returns &lt;code&gt;default_result&lt;/code&gt;. The expressions to be checked are set using logical operators.&lt;/p&gt;\n&lt;h2 id=\"ifnull\"&gt;&lt;a href=\"en/datalens/function-ref/logical-functions.html#ifnull\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;IFNULL&lt;/span&gt;&lt;/a&gt;&lt;a href=\"en/datalens/function-ref/IFNULL.html\"&gt;IFNULL&lt;/a&gt;&lt;/h2&gt;\n&lt;p&gt;&lt;strong&gt;Syntax:&lt;/strong&gt;&lt;code&gt;IFNULL( check_value, alt_value )&lt;/code&gt;&lt;/p&gt;\n&lt;p&gt;Returns &lt;code&gt;check_value&lt;/code&gt; if it's not &lt;code&gt;NULL&lt;/code&gt;. Otherwise returns &lt;code&gt;alt_value&lt;/code&gt;.&lt;/p&gt;\n&lt;h2 id=\"isnull\"&gt;&lt;a href=\"en/datalens/function-ref/logical-functions.html#isnull\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;ISNULL&lt;/span&gt;&lt;/a&gt;&lt;a href=\"en/datalens/function-ref/ISNULL.html\"&gt;ISNULL&lt;/a&gt;&lt;/h2&gt;\n&lt;p&gt;&lt;strong&gt;Syntax:&lt;/strong&gt;&lt;br /&gt;&lt;code&gt;ISNULL( expression )&lt;/code&gt;&lt;br /&gt;or&lt;br /&gt;&lt;code&gt;expression IS [ NOT ] NULL&lt;/code&gt;&lt;/p&gt;\n&lt;p&gt;Returns &lt;code&gt;TRUE&lt;/code&gt; if &lt;code&gt;expression&lt;/code&gt; is &lt;code&gt;NULL&lt;/code&gt;, otherwise returns &lt;code&gt;FALSE&lt;/code&gt;.&lt;/p&gt;\n&lt;p&gt;&lt;code&gt;expression IS NOT NULL&lt;/code&gt; returns the opposite result.&lt;/p&gt;\n&lt;h2 id=\"zn\"&gt;&lt;a href=\"en/datalens/function-ref/logical-functions.html#zn\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;ZN&lt;/span&gt;&lt;/a&gt;&lt;a href=\"en/datalens/function-ref/ZN.html\"&gt;ZN&lt;/a&gt;&lt;/h2&gt;\n&lt;p&gt;&lt;strong&gt;Syntax:&lt;/strong&gt;&lt;code&gt;ZN( expression )&lt;/code&gt;&lt;/p&gt;\n&lt;p&gt;Returns &lt;code&gt;expression&lt;/code&gt; if it's not &lt;code&gt;NULL&lt;/code&gt;. Otherwise returns 0.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}],"title":"Logical functions","editable":false,"sourcePath":"en/_api-ref/datalens/function-ref/logical-functions.md"},"headings":[{"title":"CASE","href":"en/datalens/function-ref/logical-functions.html#case","level":2},{"title":"IF","href":"en/datalens/function-ref/logical-functions.html#if","level":2},{"title":"IFNULL","href":"en/datalens/function-ref/logical-functions.html#ifnull","level":2},{"title":"ISNULL","href":"en/datalens/function-ref/logical-functions.html#isnull","level":2},{"title":"ZN","href":"en/datalens/function-ref/logical-functions.html#zn","level":2}],"title":"Logical functions"},"router":{"pathname":"en/datalens/function-ref/logical-functions","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/datalens/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

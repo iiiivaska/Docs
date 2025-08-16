@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Workbooks and collections | Yandex DataLens</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="This section includes answers to frequently asked user questions about workbooks and collections.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h3 id=\"switch-to-workbooks\"&gt;&lt;a href=\"en/datalens/qa/workbooks-collections.html#switch-to-workbooks\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Do I have to switch to workbooks?&lt;/span&gt;&lt;/a&gt;Do I have to switch to workbooks?&lt;/h3&gt;\n&lt;p&gt;Yes. Eventually, all navigation inside DataLens will be switched from folders to &lt;a href=\"en/datalens/workbooks-collections/index.html\"&gt;workbooks&lt;/a&gt;, so we recommend that you:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Create new objects in workbooks.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/datalens/workbooks-collections/migrations.html\"&gt;Migrate&lt;/a&gt; your existing objects to workbooks.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h3 id=\"permissions-transfer\"&gt;&lt;a href=\"en/datalens/qa/workbooks-collections.html#permissions-transfer\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;How will access rights be migrated?&lt;/span&gt;&lt;/a&gt;How will access rights be migrated?&lt;/h3&gt;\n&lt;p&gt;Immediately after the migration, you will become the sole administrator of the &lt;a href=\"en/datalens/workbooks-collections/index.html\"&gt;workbook&lt;/a&gt; and will be able to assign &lt;a href=\"en/datalens/workbooks-collections/security.html\"&gt;access rights&lt;/a&gt; to other users and user groups.&lt;/p&gt;\n&lt;h3 id=\"related-objects-migration\"&gt;&lt;a href=\"en/datalens/qa/workbooks-collections.html#related-objects-migration\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;How does DataLens find linked objects during migration?&lt;/span&gt;&lt;/a&gt;How does DataLens find linked objects during migration?&lt;/h3&gt;\n&lt;p&gt;Link search depends on the selected type of &lt;a href=\"en/datalens/workbooks-collections/migrations.html\"&gt;migration&lt;/a&gt;:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;During migration &lt;a href=\"en/datalens/workbooks-collections/migrations.html#migration-transfer\"&gt;by transfer&lt;/a&gt;, DataLens finds linked objects recursively across all links. This enables you to start migration from any object. For example, you can do it from a dashboard. DataLens will find all linked charts, datasets, and connections. Then, it will perform a search for links for the objects it has found. Once finished, the service will prompt you to place all found objects in a &lt;a href=\"en/datalens/workbooks-collections/index.html\"&gt;workbook&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;During migration &lt;a href=\"en/datalens/workbooks-collections/migrations.html#migration-copy\"&gt;by copying&lt;/a&gt;, DataLens searches for linked objects down the &lt;a href=\"en/datalens/concepts/index.html#component-interrelation\"&gt;hierarchy&lt;/a&gt;. You can start copying from any object. The object's original copy remains in the directory. DataLens will prompt you to put its copy and copies of all found objects in a single workbook.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h3 id=\"workbook-for-dashboard\"&gt;&lt;a href=\"en/datalens/qa/workbooks-collections.html#workbook-for-dashboard\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;I used a single connection for multiple dashboards, DataLens prompts to place all of them in the same workbook. How can I get a separate workbook for each dashboard?&lt;/span&gt;&lt;/a&gt;I used a single connection for multiple dashboards, DataLens prompts to place all of them in the same workbook. How can I get a separate workbook for each dashboard?&lt;/h3&gt;\n&lt;p&gt;We recommend placing objects in different &lt;a href=\"en/datalens/workbooks-collections/index.html\"&gt;workbooks&lt;/a&gt; if they have different &lt;a href=\"en/datalens/workbooks-collections/security.html\"&gt;access rights&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;To get a separate workbook for each dashboard, use one of the following methods:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;First, &lt;a href=\"en/datalens/workbooks-collections/migrations.html#migration-copy\"&gt;copy&lt;/a&gt; all the dashboards from different workbooks. Then, clear the original objects from the folder structure.&lt;/li&gt;\n&lt;li&gt;First, migrate all object to one large workbook. Then, &lt;a href=\"en/datalens/workbooks-collections/migrations.html#copy-workbook\"&gt;create copies of the workbook&lt;/a&gt; and clear each copy of unwanted objects, only leaving the ones required for the corresponding dashboard.&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"This section includes answers to frequently asked user questions about workbooks and collections."}],"title":"Workbooks and collections","description":"This section includes answers to frequently asked user questions about workbooks and collections."},"headings":[],"title":"Workbooks and collections"},"router":{"pathname":"en/datalens/qa/workbooks-collections","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/datalens/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Сборка и управление зависимостями функции на .NET Core | Yandex Cloud Functions</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Сервис Cloud Functions поддерживает два способа управления зависимостями функции на .NET Core — автоматическую установку через &lt;code&gt;nuget&lt;/code&gt; и ручную поставку зависимостей вместе с исходным кодом.&lt;/p&gt;\n&lt;h2 id=\"nuget\"&gt;&lt;a href=\"ru/functions/lang/csharp/dependencies.html#nuget\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;NuGet&lt;/span&gt;&lt;/a&gt;NuGet&lt;/h2&gt;\n&lt;p&gt;&lt;a href=\"https://docs.microsoft.com/ru-ru/nuget/what-is-nuget\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;NuGet&lt;/a&gt; — система управления пакетами для платформы &lt;code&gt;.net&lt;/code&gt;.&lt;/p&gt;\n&lt;p&gt;Для поставки зависимостей при помощи &lt;code&gt;nuget&lt;/code&gt; следует добавить ссылку на необходимый пакет в файл проекта &lt;code&gt;*.csproj&lt;/code&gt;. Никаких дополнительных действий не требуется. Это можно сделать с помощью &lt;a href=\"https://docs.microsoft.com/ru-ru/dotnet/core/tools/dotnet-add-package\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;.NET Core CLI&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"ruchnaya-postavka-zavisimostej\"&gt;&lt;a href=\"ru/functions/lang/csharp/dependencies.html#ruchnaya-postavka-zavisimostej\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Ручная поставка зависимостей&lt;/span&gt;&lt;/a&gt;Ручная поставка зависимостей&lt;/h2&gt;\n&lt;p&gt;Чтобы настроить зависимости вручную, положите скомпилированный проект со всеми зависимостями в корень архива с проектом.&lt;br /&gt;\nЭто можно сделать при помощи команды &lt;code&gt;publish&lt;/code&gt; &lt;a href=\"https://docs.microsoft.com/ru-ru/dotnet/core/tools/dotnet-publish\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;.NET Core CLI&lt;/a&gt;&lt;br /&gt;\nВ этом случае не нужно добавлять исходный код и файлы проекта в архив.&lt;/p&gt;\n&lt;p&gt;Процесс установки зависимостей имеет ограничения по ресурсам и времени исполнения. Подробнее об этом читайте в разделе &lt;a href=\"ru/functions/concepts/limits.html\"&gt;Квоты и лимиты в Cloud Functions&lt;/a&gt;. Ознакомиться с журналом установки зависимостей можно по ссылке, которая отображается в списке операций.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"NuGet","href":"ru/functions/lang/csharp/dependencies.html#nuget","level":2},{"title":"Ручная поставка зависимостей","href":"ru/functions/lang/csharp/dependencies.html#ruchnaya-postavka-zavisimostej","level":2}],"title":"Сборка и управление зависимостями функции на .NET Core"},"router":{"pathname":"ru/functions/lang/csharp/dependencies","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/functions/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

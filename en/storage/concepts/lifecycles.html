@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Bucket object lifecycles | Yandex Object Storage</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;With &lt;em&gt;object lifecycles&lt;/em&gt;, you can &lt;a href=\"en/storage/operations/buckets/lifecycles.html\"&gt;configure&lt;/a&gt; automatic actions on individual objects or groups of objects in a bucket at specified points in time.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;In buckets with &lt;a href=\"en/storage/concepts/server-logs.html\"&gt;logging enabled&lt;/a&gt;, actions performed on objects as part of the object lifecycle are not logged.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;Types of actions include:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Change the &lt;a href=\"en/storage/concepts/storage-class.html\"&gt;storage class&lt;/a&gt; of objects or their non-current &lt;a href=\"en/storage/concepts/versioning.html\"&gt;versions&lt;/a&gt; to a colder one. You can configure the change to the &lt;code&gt;ICE&lt;/code&gt; class using the Yandex Cloud CLI, AWS CLI, Terraform, and the API.&lt;/li&gt;\n&lt;li&gt;Delete objects or their non-current versions.&lt;/li&gt;\n&lt;li&gt;Delete incomplete multipart uploads.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Filters for grouping objects include:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Object &lt;a href=\"en/storage/concepts/object.html#key\"&gt;key&lt;/a&gt; prefix.&lt;/li&gt;\n&lt;li&gt;Minimum or maximum object size.&lt;/li&gt;\n&lt;li&gt;Object &lt;a href=\"en/storage/concepts/tags.html#object-tags\"&gt;label&lt;/a&gt;; unavailable in the &lt;a href=\"https://console.yandex.cloud\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;management console&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;AND&lt;/strong&gt; logical operator that allows you to group objects using a combination of multiple filters.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;You can only specify one filter per lifecycle rule. To specify more than one filter type for a lifecycle at a time, use the logical &lt;code&gt;AND&lt;/code&gt;. For more information, see &lt;a href=\"en/storage/s3/api-ref/lifecycles/xml-config.html\"&gt;Lifecycle configuration&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;If you use the &lt;a href=\"en/storage/s3/index.html\"&gt;S3 API&lt;/a&gt;, specify the lifecycle configuration in &lt;a href=\"en/storage/s3/api-ref/lifecycles/xml-config.html\"&gt;XML format&lt;/a&gt;. Various &lt;a href=\"en/storage/tools/index.html\"&gt;tools&lt;/a&gt; with the S3 API support may require other configuration formats. The AWS CLI, for example, uses the JSON format.&lt;/p&gt;\n&lt;p&gt;You can only &lt;a href=\"en/storage/operations/buckets/lifecycles.html\"&gt;configure&lt;/a&gt; object lifecycles for each individual bucket, not for a bucket group, folder, or cloud.&lt;/p&gt;\n&lt;p&gt;Object lifecycles are updated daily at 00:00 UTC. This operation takes a few hours to complete.&lt;/p&gt;\n&lt;h4 id=\"see-also\"&gt;&lt;a href=\"en/storage/concepts/lifecycles.html#see-also\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;See also&lt;/span&gt;&lt;/a&gt;See also&lt;/h4&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/storage/operations/buckets/lifecycles.html\"&gt;Managing bucket object lifecycles&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[],"title":"Bucket object lifecycles"},"router":{"pathname":"en/storage/concepts/lifecycles","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/storage/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

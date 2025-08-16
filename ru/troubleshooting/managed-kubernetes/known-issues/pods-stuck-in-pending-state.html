@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Поды кластера слишком долго находятся в состоянии <code>PENDING</code> | Все решения</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"issue-description\"&gt;&lt;a href=\"ru/troubleshooting/managed-kubernetes/known-issues/pods-stuck-in-pending-state.html#issue-description\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Описание проблемы&lt;/span&gt;&lt;/a&gt;Описание проблемы&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;При попытке запустить новые поды в кластере Managed Service for Kubernetes, создаваемые поды имеют статус &lt;code&gt;PENDING&lt;/code&gt; и не переходят в состояние &lt;code&gt;RUNNING&lt;/code&gt; спустя длительное время;&lt;/li&gt;\n&lt;li&gt;Вновь создаваемые поды зависают в состоянии &lt;code&gt;PENDING&lt;/code&gt;;&lt;/li&gt;\n&lt;li&gt;Состояние одного или нескольких подов кластера Managed Service for Kubernetes не изменяется на &lt;code&gt;RUNNING&lt;/code&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"issue-resolution\"&gt;&lt;a href=\"ru/troubleshooting/managed-kubernetes/known-issues/pods-stuck-in-pending-state.html#issue-resolution\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Решение&lt;/span&gt;&lt;/a&gt;Решение&lt;/h2&gt;\n&lt;p&gt;Одной из причин зависания подов в состоянии &lt;code&gt;PENDING&lt;/code&gt; может быть то, что выполнение процессов в контейнере инициализации одного или нескольких создаваемых подов не смогло завершиться корректно. Например, внутри проблемных подов может постоянно завершаться с ошибкой демон kubelet. При этом kubelet в таких подах будет сразу же перезапускаться из-за политики &lt;code&gt;restartPolicy: Always&lt;/code&gt;.&lt;/p&gt;\n&lt;p&gt;Подробнее про Init Containers – &lt;a href=\"https://kubernetes.io/docs/concepts/workloads/pods/init-containers/#detailed-behavior\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;в официальной документации Kubernetes&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"if-issue-still-persists\"&gt;&lt;a href=\"ru/troubleshooting/managed-kubernetes/known-issues/pods-stuck-in-pending-state.html#if-issue-still-persists\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Если проблема осталась&lt;/span&gt;&lt;/a&gt;Если проблема осталась&lt;/h2&gt;\n&lt;p&gt;Для более подробной диагностики проблем с выполнением kubelet во вновь создаваемых подах потребуется &lt;a href=\"https://center.yandex.cloud/support\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;создать запрос в техническую поддержку&lt;/a&gt;. При создании запроса укажите следующую информацию:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;Идентификатор проблемного кластера Managed Service for Kubernetes&lt;/li&gt;\n&lt;li&gt;Журналы с syslog-тегами &lt;code&gt;kubelet/kernel/system&lt;/code&gt; с одного или нескольких узлов кластера Managed Service for Kubernetes, на которых возникают проблемы с запуском новых подов.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;p&gt;Также вы можете воспользоваться &lt;a href=\"https://github.com/yandex-cloud/yc-architect-solution-library/tree/main/yc-k8s-capture-nodes-logs\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;нашим скриптом для автоматического сбора диагностических журналов Managed Service for Kubernetes&lt;/a&gt;.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Описание проблемы","href":"ru/troubleshooting/managed-kubernetes/known-issues/pods-stuck-in-pending-state.html#issue-description","level":2},{"title":"Решение","href":"ru/troubleshooting/managed-kubernetes/known-issues/pods-stuck-in-pending-state.html#issue-resolution","level":2},{"title":"Если проблема осталась","href":"ru/troubleshooting/managed-kubernetes/known-issues/pods-stuck-in-pending-state.html#if-issue-still-persists","level":2}],"title":"Поды кластера слишком долго находятся в состоянии &lt;code&gt;PENDING&lt;/code&gt;"},"router":{"pathname":"ru/troubleshooting/managed-kubernetes/known-issues/pods-stuck-in-pending-state","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/troubleshooting/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

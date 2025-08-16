@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Networking in Yandex Data Processing | Yandex Data Processing</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;All subclusters of a cluster belong to the same &lt;a href=\"en/vpc/concepts/network.html\"&gt;cloud network&lt;/a&gt;, while all hosts of each subcluster are in a certain subnet of that network.&lt;/p&gt;\n&lt;p&gt;When creating a cluster, public access can be enabled for any subcluster to make its hosts available online. You can only connect to subcluster hosts without public access through Yandex Cloud VMs located in the same cloud network as the cluster.&lt;/p&gt;\n&lt;h2 id=\"hostname\"&gt;&lt;a href=\"en/data-proc/concepts/network.html#hostname\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Cluster host addresses&lt;/span&gt;&lt;/a&gt;Cluster host addresses&lt;/h2&gt;\n&lt;p&gt;When you create a host in a subcluster, Yandex Data Processing generates an FQDN and IP address for it. You can use them to access the host within a single cloud network.&lt;/p&gt;\n&lt;p&gt;The host IP address may change during operation; however, its FQDN is permanent.&lt;/p&gt;\n&lt;p&gt;To learn how to get a host FQDN, see &lt;a href=\"en/data-proc/operations/connect.html#fqdn\"&gt;this guide&lt;/a&gt;.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-warning\" note-type=\"warning\"&gt;&lt;p class=\"yfm-note-title\"&gt;Важно&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;When you reduce the number of hosts in a subcluster, it is Yandex Data Processing that selects the hosts to remove. The FQDNs of the removed hosts stop working.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;h3 id=\"fqdn-reconnect\"&gt;&lt;a href=\"en/data-proc/concepts/network.html#fqdn-reconnect\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Assigning network aliases to hosts&lt;/span&gt;&lt;/a&gt;Assigning network aliases to hosts&lt;/h3&gt;\n&lt;p&gt;To maintain external network access to Yandex Data Processing services, create a network alias (&lt;code&gt;CNAME&lt;/code&gt; record) in Yandex Cloud DNS to point to the relevant name of the Yandex Data Processing cluster master host.&lt;/p&gt;\n&lt;p&gt;To reconfigure external connections when recreating a cluster or moving the workload to a different cluster, you can just change the &lt;code&gt;CNAME&lt;/code&gt; record you created.&lt;/p&gt;\n&lt;p&gt;For a configuration example, see the &lt;a href=\"en/data-proc/tutorials/reconnect-network.html\"&gt;Reconfiguring a network connection when recreating a cluster&lt;/a&gt; section.&lt;/p&gt;\n&lt;h2 id=\"security-groups\"&gt;&lt;a href=\"en/data-proc/concepts/network.html#security-groups\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Security groups&lt;/span&gt;&lt;/a&gt;Security groups&lt;/h2&gt;\n&lt;p&gt;Security groups follow the &lt;em&gt;All traffic that is not allowed is prohibited&lt;/em&gt; principle. If the security group settings are missing the required rules, you will not be able to connect to the cluster. Furthermore, there will be no connectivity between the subclusters, the cluster, and the intermediate VM instance used for &lt;a href=\"en/data-proc/concepts/interfaces.html\"&gt;port forwarding&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;For example, let's assume you use a VM located on the 10.128.0.0/16 subnet to connect to the cluster. If only the 10.133.0.0/24 subnet is specified in the security group rules, you will not be able to connect to the cluster. Moreover, you will not be able to connect to a cluster with a VM located in the 10.128.0.0/16 subnet, for which the permissions for the required ports have not been specified.&lt;/p&gt;\n&lt;p&gt;Before creating a cluster, you should create and configure security groups so that service traffic between cluster hosts is enabled. For more information, see &lt;a href=\"en/data-proc/operations/cluster-create.html\"&gt;Creating a cluster&lt;/a&gt;.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Cluster host addresses","href":"en/data-proc/concepts/network.html#hostname","level":2,"items":[{"title":"Assigning network aliases to hosts","href":"en/data-proc/concepts/network.html#fqdn-reconnect","level":3}]},{"title":"Security groups","href":"en/data-proc/concepts/network.html#security-groups","level":2}],"title":"Networking in Yandex Data Processing"},"router":{"pathname":"en/data-proc/concepts/network","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/data-proc/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Asymmetric encryption key pair in KMS | Yandex Key Management Service</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="This guide describes the specifics of using an asymmetric encryption key pair in KMS.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;An asymmetric encryption key pair consists of two parts: a public key and a private key. The public key is used for encryption and the private key is used for decryption.&lt;/p&gt;\n&lt;p&gt;Key Management Service allows you to export the public key to encrypt text on the client side. To decrypt such text in KMS, you can use the private key. You cannot access the private key in KMS directly.&lt;/p&gt;\n&lt;p&gt;Each key pair counts towards KMS &lt;a href=\"en/kms/concepts/limits.html#kms-quotas\"&gt;quotas&lt;/a&gt; as a single key.&lt;/p&gt;\n&lt;h2 id=\"parameters\"&gt;&lt;a href=\"en/kms/concepts/asymmetric-encryption-key.html#parameters\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Encryption key pair parameters&lt;/span&gt;&lt;/a&gt;Encryption key pair parameters&lt;/h2&gt;\n&lt;p&gt;A KMS encryption key pair may have the following parameters:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;ID: Unique key pair identifier in Yandex Cloud. It is used for working with key pairs via the SDK, API, and CLI.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Name: Non-unique key pair name. It can be used to work with key pairs in the CLI if the folder only contains a single key pair with this name.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Encryption algorithm: Algorithm used for encryption. The following asymmetric encryption algorithms are supported:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;code&gt;rsa-2048-enc-oaep-sha-256&lt;/code&gt;&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;rsa-3072-enc-oaep-sha-256&lt;/code&gt;&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;rsa-4096-enc-oaep-sha-256&lt;/code&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Status: Current state of the key pair. The following statuses are possible:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;code&gt;Creating&lt;/code&gt;: Key pair is being created.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;Active&lt;/code&gt;: Key pair can be used for encryption and decryption.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;Inactive&lt;/code&gt;: Key pair cannot be used.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;You can change the key pair status from &lt;code&gt;Active&lt;/code&gt; to &lt;code&gt;Inactive&lt;/code&gt; and back using the &lt;a href=\"en/kms/asymmetricencryption/api-ref/grpc/AsymmetricEncryptionKey/update.html\"&gt;AsymmetricEncryptionKeyService/Update&lt;/a&gt; gRPC API call.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"use\"&gt;&lt;a href=\"en/kms/concepts/asymmetric-encryption-key.html#use\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Using encryption key pairs&lt;/span&gt;&lt;/a&gt;Using encryption key pairs&lt;/h2&gt;\n&lt;p&gt;You can use an asymmetric encryption key pair in data encryption and decryption operations if you have the appropriate &lt;a href=\"en/kms/security/index.html#roles-list\"&gt;roles&lt;/a&gt; assigned. You can temporarily disable operations with a key pair by revoking the roles or changing its status to &lt;code&gt;Inactive&lt;/code&gt;. For more information, see &lt;a href=\"en/kms/security/index.html\"&gt;Access management in Key Management Service&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"delete\"&gt;&lt;a href=\"en/kms/concepts/asymmetric-encryption-key.html#delete\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Deleting encryption key pairs&lt;/span&gt;&lt;/a&gt;Deleting encryption key pairs&lt;/h2&gt;\n&lt;p&gt;If you delete an encryption key pair or its parent resource (folder or cloud), this destroys the cryptographic material contained in it. After that, you will not be able to decrypt the data encrypted with the public key of the key pair.&lt;/p&gt;\n&lt;h2 id=\"examples\"&gt;&lt;a href=\"en/kms/concepts/asymmetric-encryption-key.html#examples\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Use cases&lt;/span&gt;&lt;/a&gt;Use cases&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/kms/tutorials/sign-cr-with-cosign.html\"&gt;Signing and verifying {{ container-registry-full-name }} Docker images in {{ managed-k8s-full-name }}&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"This guide describes the specifics of using an asymmetric encryption key pair in KMS."}],"title":"Asymmetric encryption key pair in KMS","description":"This guide describes the specifics of using an asymmetric encryption key pair in KMS."},"headings":[{"title":"Encryption key pair parameters","href":"en/kms/concepts/asymmetric-encryption-key.html#parameters","level":2},{"title":"Using encryption key pairs","href":"en/kms/concepts/asymmetric-encryption-key.html#use","level":2},{"title":"Deleting encryption key pairs","href":"en/kms/concepts/asymmetric-encryption-key.html#delete","level":2},{"title":"Use cases","href":"en/kms/concepts/asymmetric-encryption-key.html#examples","level":2}],"title":"Asymmetric encryption key pair in KMS"},"router":{"pathname":"en/kms/concepts/asymmetric-encryption-key","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/kms/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Что такое Long Polling? | Yandex Message Queue</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Long Polling – это технология, которая позволяет оптимизировать использование Yandex Message Queue за счет снижения количества отправляемых запросов ReceiveMessage к пустым очередям.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Технология Long Polling позволяет оптимизировать использование Yandex Message Queue за счет снижения количества отправляемых запросов &lt;a href=\"ru/message-queue/api-ref/message/ReceiveMessage.html\"&gt;ReceiveMessage&lt;/a&gt; к пустым очередям. Вместо повторения запросов Yandex Message Queue позволяет получателям ожидать поступления сообщений в очередь и сразу читать их. Кроме того, за счет увеличенного времени опроса Long Polling позволяет избежать ложных пустых ответов.&lt;/p&gt;\n&lt;h2 id=\"set-up-long-polling\"&gt;&lt;a href=\"ru/message-queue/concepts/long-polling.html#set-up-long-polling\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Использование&lt;/span&gt;&lt;/a&gt;Использование&lt;/h2&gt;\n&lt;p&gt;Использовать Long Polling можно задав ненулевое значение параметру &lt;code&gt;WaitTimeSeconds&lt;/code&gt; метода &lt;code&gt;ReceiveMessage&lt;/code&gt;. Этот параметр определяет, в течение какого времени клиент будет ожидать поступления сообщений в пустую очередь. Только по истечении этого времени клиенту будет возвращен пустой ответ. Максимальное значение &lt;code&gt;WaitTimeSeconds&lt;/code&gt; — 20 секунд.&lt;/p&gt;\n&lt;p&gt;В ответ на &lt;code&gt;ReceiveMessage&lt;/code&gt; возвращается как минимум одно из доступных в очереди сообщений. Максимальное количество получаемых сообщений ограничивается параметром &lt;code&gt;MaxNumberOfMessages&lt;/code&gt;.&lt;/p&gt;\n&lt;h2 id=\"advantages\"&gt;&lt;a href=\"ru/message-queue/concepts/long-polling.html#advantages\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Преимущества перед Short Polling&lt;/span&gt;&lt;/a&gt;Преимущества перед Short Polling&lt;/h2&gt;\n&lt;p&gt;Стандартное поведение метода &lt;code&gt;ReceiveMessage&lt;/code&gt; подразумевает использование технологии Short Polling: метод не ожидает поступления сообщений в очередь, а вызовом опрашивается только часть шардов очереди. При этом в выбранных шардах может не оказаться новых сообщений, в то время как в шардах, не попавших в выборку, новые сообщения останутся непрочитанными. Это приводит к ложным пустым ответам — &lt;code&gt;ReceiveMessage&lt;/code&gt; сообщает об отсутствии сообщений, в то время как сообщения есть в очереди.&lt;/p&gt;\n&lt;p&gt;Использование Long Polling исключает ложные пустые ответы путем опроса всех шардов очереди за установленное время ожидания, а не только попавших в выборку при выполнении запроса с нулевым параметром &lt;code&gt;WaitTimeSeconds&lt;/code&gt;.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Long Polling – это технология, которая позволяет оптимизировать использование Yandex Message Queue за счет снижения количества отправляемых запросов ReceiveMessage к пустым очередям."}],"title":"Что такое Long Polling?","description":"Long Polling – это технология, которая позволяет оптимизировать использование Yandex Message Queue за счет снижения количества отправляемых запросов ReceiveMessage к пустым очередям."},"headings":[{"title":"Использование","href":"ru/message-queue/concepts/long-polling.html#set-up-long-polling","level":2},{"title":"Преимущества перед Short Polling","href":"ru/message-queue/concepts/long-polling.html#advantages","level":2}],"title":"Long Polling"},"router":{"pathname":"ru/message-queue/concepts/long-polling","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/message-queue/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

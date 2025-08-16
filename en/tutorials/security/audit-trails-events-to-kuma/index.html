@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Uploading Yandex Audit Trails audit logs to KUMA SIEM | Tutorials</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Follow this guide to configure the infrastructure to export Audit Trails audit logs to the KUMA SIEM system.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;In this tutorial, you will create an Audit Trails &lt;a href=\"en/tutorials/audit-trails/concepts/trail.html\"&gt;trail&lt;/a&gt; to provide audit logs to the &lt;a href=\"https://www.kaspersky.com/enterprise-security/unified-monitoring-and-analysis-platform\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;KUMA&lt;/a&gt; collector.&lt;/p&gt;\n&lt;p&gt;The &lt;a href=\"https://support.kaspersky.com/help/KUMA/3.2/en-US/290821.htm\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;solution&lt;/a&gt; described in the tutorial works as follows:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;A trail uploads logs to an Yandex Object Storage &lt;a href=\"en/tutorials/storage/concepts/bucket.html\"&gt;bucket&lt;/a&gt; with &lt;a href=\"en/tutorials/storage/concepts/encryption.html\"&gt;encryption&lt;/a&gt; enabled.&lt;/li&gt;\n&lt;li&gt;The bucket is mounted as a part of the &lt;a href=\"https://en.wikipedia.org/wiki/Filesystem_in_Userspace\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;file system&lt;/a&gt; on the server with the KUMA collector installed.&lt;/li&gt;\n&lt;li&gt;The KUMA collector receives event data from the mounted bucket and forwards it for processing.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;p&gt;You can use the following tools to create an audit log upload infrastructure:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/tutorials/security/audit-trails-events-to-kuma/console.html\"&gt;Management console, CLI&lt;/a&gt;: Use the Yandex Cloud management console, CLI, or API to create your infrastructure step by step.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/tutorials/security/audit-trails-events-to-kuma/terraform.html\"&gt;Terraform&lt;/a&gt;: Streamline creating and managing your resources using the &lt;em&gt;infrastructure as code&lt;/em&gt; (IaC) approach. Download a Terraform configuration example and then deploy the infrastructure using the &lt;a href=\"https://terraform-provider.yandexcloud.net\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Yandex Cloud Terraform&lt;/a&gt; provider.&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Follow this guide to configure the infrastructure to export Audit Trails audit logs to the KUMA SIEM system."}],"title":"Uploading Yandex Audit Trails audit logs to KUMA SIEM","description":"Follow this guide to configure the infrastructure to export Audit Trails audit logs to the KUMA SIEM system."},"headings":[],"title":"Uploading Yandex Audit Trails audit logs to KUMA SIEM"},"router":{"pathname":"en/tutorials/security/audit-trails-events-to-kuma/index","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/tutorials/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

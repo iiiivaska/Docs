@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Сегментация контента | Yandex Cloud CDN</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Контент в CDN можно &lt;em&gt;сегментировать&lt;/em&gt; — запрашивать у источников и хранить на серверах по частям. Сегментация включается в настройках ресурса.&lt;/p&gt;\n&lt;p&gt;Если настройка включена:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;Файлы размером от 10 МБ запрашиваются у источников по частям. Размер каждой части — не больше 10 МБ.&lt;/p&gt;\n&lt;blockquote&gt;\n&lt;p&gt;Например, файл размером 42 МБ будет разбит на четыре части по 10 МБ и одну часть размером 2 МБ.&lt;/p&gt;\n&lt;/blockquote&gt;\n&lt;p&gt;Все части запрашиваются параллельно, каждая в своем потоке. Это позволяет быстрее скачать весь файл и начать отправлять его клиенту.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-warning\" note-type=\"warning\"&gt;&lt;p class=\"yfm-note-title\"&gt;Важно&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Чтобы сегментация работала корректно, источники должны поддерживать частичные GET-запросы, с заголовком &lt;code&gt;Range&lt;/code&gt;. Вне зависимости от того, у какого источника из группы запрашивается часть файла, ответы с этой частью должны содержать одни и те же значения заголовков &lt;code&gt;Content-Length&lt;/code&gt; и &lt;code&gt;ETag&lt;/code&gt;.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Клиенту файл отправляется целиком. Для этого перед отправкой все части обратно соединяются в один файл.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Если включено &lt;a href=\"ru/cdn/concepts/caching.html#server-side\"&gt;кеширование на CDN-серверах&lt;/a&gt;, файл продолжит храниться на сервере по частям.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h4 id=\"see-also\"&gt;&lt;a href=\"ru/cdn/concepts/slicing.html#see-also\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;См. также&lt;/span&gt;&lt;/a&gt;См. также&lt;/h4&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/cdn/operations/resources/enable-segmentation.html\"&gt;Инструкция по включению сегментации&lt;/a&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[],"title":"Сегментация контента"},"router":{"pathname":"ru/cdn/concepts/slicing","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/cdn/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

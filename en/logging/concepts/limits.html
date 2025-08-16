@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Quotas and limits in Yandex Cloud Logging | Yandex Cloud Logging</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Yandex Cloud Logging has quotas and limits. For more information about the service restrictions, read this article.">
+        <meta name="editable" content="false">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Cloud Logging has the following limits:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"https://console.yandex.cloud/cloud?section=quotas\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;&lt;em&gt;Quotas&lt;/em&gt;&lt;/a&gt; are organizational constraints that can be changed by support on request.&lt;/li&gt;\n&lt;li&gt;&lt;em&gt;Limits&lt;/em&gt; are technical constraints of the Yandex Cloud architecture. You cannot change the limits.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;If you need more resources, you can increase your quotas in one of the following ways:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"https://console.yandex.cloud/cloud?section=quotas\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Make a request to increase your quotas&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;Contact &lt;a href=\"https://center.yandex.cloud/support\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;support&lt;/a&gt; and specify which quotas you want increased and by how much.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;To have your request processed, you must have the &lt;code&gt;quota-manager.requestOperator&lt;/code&gt; &lt;a href=\"en/logging/iam/roles-reference.html#quota-manager-requestoperator\"&gt;role&lt;/a&gt; or higher, e.g., &lt;code&gt;editor&lt;/code&gt; or &lt;code&gt;admin&lt;/code&gt;.&lt;/p&gt;\n&lt;p&gt;You can manage your quotas with &lt;a href=\"en/logging/quota-manager/quickstart.html\"&gt;Cloud Quota Manager&lt;/a&gt;.&lt;/p&gt;\n&lt;h4 id=\"logging-quotas\"&gt;&lt;a href=\"en/logging/concepts/limits.html#logging-quotas\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Quotas&lt;/span&gt;&lt;/a&gt;Quotas&lt;/h4&gt;\n&lt;table&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;Type of limitation&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;Value&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;Number of custom log groups per cloud&lt;br /&gt;\n&lt;code&gt;logging.groups.count&lt;/code&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;10&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;Maximum write speed&lt;br /&gt;\n&lt;code&gt;logging.write.rate&lt;/code&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;1,000 records per second&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;Maximum record retention period&lt;br /&gt;\n&lt;code&gt;logging.retentionDays.count&lt;/code&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;31 days&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n&lt;p&gt;There is no guarantee that records will be deleted as soon as the specified retention period expires: deletion may occur later.&lt;/p&gt;\n&lt;h4 id=\"logging-limits\"&gt;&lt;a href=\"en/logging/concepts/limits.html#logging-limits\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Limits&lt;/span&gt;&lt;/a&gt;Limits&lt;/h4&gt;\n&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th&gt;Type of limitation&lt;/th&gt;\n&lt;th&gt;Value&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;strong&gt;Adding records&lt;/strong&gt;&lt;/td&gt;\n&lt;td&gt;&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Maximum number of records per request&lt;/td&gt;\n&lt;td&gt;100&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Maximum record size&lt;/td&gt;\n&lt;td&gt;1.6 MB&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Maximum &lt;code&gt;message&lt;/code&gt; size&lt;/td&gt;\n&lt;td&gt;0.8 MB&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Maximum &lt;code&gt;json-payload&lt;/code&gt; size&lt;/td&gt;\n&lt;td&gt;0.8 MB&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;strong&gt;Reading records&lt;/strong&gt;&lt;/td&gt;\n&lt;td&gt;&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Maximum number of requests per second&lt;/td&gt;\n&lt;td&gt;5&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;strong&gt;Other restrictions&lt;/strong&gt;&lt;/td&gt;\n&lt;td&gt;&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Minimum record retention period&lt;/td&gt;\n&lt;td&gt;1 hour&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Maximum &lt;a href=\"en/logging/concepts/filter.html#how-to\"&gt;filter&lt;/a&gt; length&lt;/td&gt;\n&lt;td&gt;1,000 characters&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Yandex Cloud Logging has quotas and limits. For more information about the service restrictions, read this article."}],"title":"Quotas and limits in Yandex Cloud Logging","description":"Yandex Cloud Logging has quotas and limits. For more information about the service restrictions, read this article.","editable":false},"headings":[],"title":"Quotas and limits Cloud Logging"},"router":{"pathname":"en/logging/concepts/limits","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/logging/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

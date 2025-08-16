@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Errors when using a Spark connector | Yandex DataSphere</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;When using Spark, a hidden directory named &lt;code&gt;.spark/&lt;/code&gt; is created in the project storage, and that directory contains service information about all Spark connectors available in the project. To see hidden files and directories, in the panel at the top of the JupyterLab interface, click &lt;strong&gt;View&lt;/strong&gt; ⟶ &lt;strong&gt;Show Hidden Files&lt;/strong&gt;.&lt;/p&gt;\n&lt;p&gt;A Spark session is created before the start of the first notebook cell and can be accessed via the &lt;code&gt;spark&lt;/code&gt; variable. If an error occurs during session creation, the &lt;code&gt;spark&lt;/code&gt; variable will not be available, and an error report will appear in a file named &lt;code&gt;.spark/connector/&amp;lt;connector_ID&amp;gt;/session_creation_err_&amp;lt;error_time&amp;gt;.txt&lt;/code&gt;. Attach this file when you contact &lt;a href=\"https://center.yandex.cloud/support\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;technical support&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"s3-load-data\"&gt;&lt;a href=\"en/datasphere/troubleshooting/troubles-with-spark.html#s3-load-data\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Error writing data to S3&lt;/span&gt;&lt;/a&gt;Error writing data to S3&lt;/h2&gt;\n&lt;p&gt;If a &lt;code&gt;Could not find any valid local directory for s3ablock-0001&lt;/code&gt; error occurs when writing data to S3, add one of the following parameters in the Spark connector settings under &lt;strong&gt;Spark settings&lt;/strong&gt;:&lt;/p&gt;\n&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th&gt;Parameter&lt;/th&gt;\n&lt;th&gt;Description&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;spark.hadoop.fs.s3a.fast.upload.buffer&lt;/code&gt; = &lt;code&gt;bytebuffer&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Fast file upload using RAM. The file size must not exceed the available RAM size.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;spark.hadoop.fs.s3a.buffer.dir&lt;/code&gt; = &lt;code&gt;/tmp&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Standard upload to disk&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Error writing data to S3","href":"en/datasphere/troubleshooting/troubles-with-spark.html#s3-load-data","level":2}],"title":"Errors when using a Spark connector"},"router":{"pathname":"en/datasphere/troubleshooting/troubles-with-spark","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/datasphere/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

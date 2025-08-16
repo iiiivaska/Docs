@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Как включить автоматическую расстановку знаков препинания в распознанном тексте | Все решения</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+        <link type="text/css" rel="stylesheet" href="_assets/tabs-extension.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"case-description\"&gt;&lt;a href=\"ru/troubleshooting/speechkit/how-to/enabling-punctuator-in-speechkit.html#case-description\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Описание задачи&lt;/span&gt;&lt;/a&gt;Описание задачи&lt;/h2&gt;\n&lt;p&gt;Необходимо включить автоматическую расстановку знаков препинания в распознанном тексте.&lt;/p&gt;\n&lt;h2 id=\"case-resolution\"&gt;&lt;a href=\"ru/troubleshooting/speechkit/how-to/enabling-punctuator-in-speechkit.html#case-resolution\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Решение&lt;/span&gt;&lt;/a&gt;Решение&lt;/h2&gt;\n&lt;p&gt;Пунктуатор доступен в четырех наших инструментах: REST API v1 для синхронного распознавания, REST API v2 для асинхронного распознавания, gRPC API v2 для потокового распознавания и API v3.&lt;/p&gt;\n&lt;div class=\"yfm-tabs\" data-diplodoc-group=\"defaultTabsGroup-24ho8qmc\" data-diplodoc-variant=\"regular\"&gt;\n&lt;div class=\"yfm-tab-list\" role=\"tablist\"&gt;\n&lt;div data-diplodoc-id=\"rest-api-v1\" data-diplodoc-key=\"rest%20api%20v1\" class=\"yfm-tab yfm-tab-group active\" role=\"tab\" tabindex=\"0\" data-diplodoc-is-active=\"true\"&gt;REST API v1&lt;/div&gt;\n&lt;div data-diplodoc-id=\"rest-api-v2\" data-diplodoc-key=\"rest%20api%20v2\" class=\"yfm-tab yfm-tab-group\" role=\"tab\" tabindex=\"-1\" data-diplodoc-is-active=\"false\"&gt;REST API v2&lt;/div&gt;\n&lt;div data-diplodoc-id=\"grpc-api-v2\" data-diplodoc-key=\"grpc%20api%20v2\" class=\"yfm-tab yfm-tab-group\" role=\"tab\" tabindex=\"-1\" data-diplodoc-is-active=\"false\"&gt;gRPC API v2&lt;/div&gt;\n&lt;div data-diplodoc-id=\"api-v3\" data-diplodoc-key=\"api%20v3\" class=\"yfm-tab yfm-tab-group\" role=\"tab\" tabindex=\"-1\" data-diplodoc-is-active=\"false\"&gt;API v3&lt;/div&gt;\n&lt;/div&gt;\n&lt;div id=\"8spevvm4\" class=\"yfm-tab-panel active\" role=\"tabpanel\" data-title=\"REST API v1\"&gt;\n&lt;p&gt;За функциональность пунктуатора отвечает параметр &lt;code&gt;config.specification.literature_text&lt;/code&gt;. Описание допустимых значений параметра приведено &lt;a href=\"ru/speechkit/stt/api/transcribation-api.html#sendfile-params\"&gt;в соответствующем разделе API-спецификации SpeechKit&lt;/a&gt;.&lt;/p&gt;\n&lt;/div&gt;\n&lt;div id=\"4obp9b1i\" class=\"yfm-tab-panel\" role=\"tabpanel\" data-title=\"REST API v2\"&gt;\n&lt;p&gt;За функциональность пунктуатора отвечает параметр &lt;code&gt;x-normalize-partials&lt;/code&gt;. Значение этого флага &lt;code&gt;true&lt;/code&gt; позволяет получать промежуточные результаты распознавания, то есть части распознанного высказывания, в нормализованном виде: числа передаются цифрами, включен фильтр ненормативной лексики и так далее. Описание допустимых значений параметра приведено &lt;a href=\"ru/speechkit/stt/api/streaming-api.html#additional-settings\"&gt;в соответствующем разделе API-спецификации SpeechKit&lt;/a&gt;.&lt;/p&gt;\n&lt;/div&gt;\n&lt;div id=\"1f8lbaw3\" class=\"yfm-tab-panel\" role=\"tabpanel\" data-title=\"gRPC API v2\"&gt;\n&lt;p&gt;За функциональность пунктуатора отвечает параметр &lt;code&gt;TEXT_NORMALIZATION_ENABLED&lt;/code&gt;. Этот параметр включает режим нормализации текста и расстановку пунктуации. Описание допустимых значений параметра приведено &lt;a href=\"ru/speechkit/stt-v3/api-ref/grpc/AsyncRecognizer/recognizeFile.html#speechkit.stt.v3.TextNormalizationOptions\"&gt;в соответствующем разделе API-спецификации SpeechKit&lt;/a&gt;.&lt;/p&gt;\n&lt;/div&gt;\n&lt;div id=\"sqwc4cm9\" class=\"yfm-tab-panel\" role=\"tabpanel\" data-title=\"API v3\"&gt;\n&lt;p&gt;За функциональность пунктуатора отвечает параметр &lt;code&gt;literature_text=true&lt;/code&gt; при включенном параметре &lt;code&gt;text_normalization&lt;/code&gt;. Помимо расстановки знаков препинания также производится добавление прописной буквы в начале предложения и в именах собственных. Описание допустимых значений параметра приведено &lt;a href=\"ru/speechkit/stt/api/streaming-api.html#additional-settings\"&gt;в соответствующем разделе API-спецификации SpeechKit&lt;/a&gt;.&lt;/p&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;div class=\"yfm-note yfm-accent-warning\" note-type=\"warning\"&gt;&lt;p class=\"yfm-note-title\"&gt;Важно&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Нормализация текста в синхронном режиме распознавания сейчас недоступна.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}],"style":["_assets/tabs-extension.css"],"script":["_assets/tabs-extension.js"]},"headings":[{"title":"Описание задачи","href":"ru/troubleshooting/speechkit/how-to/enabling-punctuator-in-speechkit.html#case-description","level":2},{"title":"Решение","href":"ru/troubleshooting/speechkit/how-to/enabling-punctuator-in-speechkit.html#case-resolution","level":2}],"title":"Как включить автоматическую расстановку знаков препинания в распознанном тексте"},"router":{"pathname":"ru/troubleshooting/speechkit/how-to/enabling-punctuator-in-speechkit","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/troubleshooting/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        <script type="application/javascript" defer src="_assets/tabs-extension.js"></script>
+        
+    </body>
+</html>

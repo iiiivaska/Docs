@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Как ограничить доступ к бакету для пользователя | Все решения</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"case-description\"&gt;&lt;a href=\"ru/troubleshooting/storage/how-to/restrict-bucket-access.html#case-description\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Описание сценария&lt;/span&gt;&lt;/a&gt;Описание сценария&lt;/h2&gt;\n&lt;p&gt;Необходимо ограничить другому пользователю или сервисному аккаунту доступ к бакету.&lt;/p&gt;\n&lt;h2 id=\"case-resolution\"&gt;&lt;a href=\"ru/troubleshooting/storage/how-to/restrict-bucket-access.html#case-resolution\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Решение&lt;/span&gt;&lt;/a&gt;Решение&lt;/h2&gt;\n&lt;p&gt;Пользователи с сервисными ролями &lt;code&gt;storage.viewer&lt;/code&gt;, &lt;code&gt;storage.configViewer&lt;/code&gt;, &lt;code&gt;storage.configurer&lt;/code&gt;, &lt;code&gt;storage.editor&lt;/code&gt; или &lt;code&gt;storage.admin&lt;/code&gt; иимеют разные полномочия и права доступа к бакетам:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Роли &lt;code&gt;storage.viewer&lt;/code&gt;, &lt;code&gt;storage.editor&lt;/code&gt; и &lt;code&gt;storage.admin&lt;/code&gt; дают доступ на просмотр или редактирование файлов в бакетах;&lt;/li&gt;\n&lt;li&gt;Роль &lt;code&gt;storage.configViewer&lt;/code&gt; позволяет просматривать настройки безопасности бакетов и объектов в них, но не дает доступа к объектам;&lt;/li&gt;\n&lt;li&gt;Роль &lt;code&gt;storage.configurer&lt;/code&gt; позволяет изменять эти настройки.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Подробнее о сервисных ролях в Object Storage пишем в &lt;a href=\"ru/storage/security/\"&gt;документации&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Можно &lt;a href=\"ru/storage/concepts/acl.html\"&gt;настроить доступ к бакету через ACL&lt;/a&gt;, удалив при этом сервисные роли у нужных пользователей, или настроить политики доступа к каждому бакету. Подробнее &lt;a href=\"ru/storage/concepts/policy.html\"&gt;пишем здесь&lt;/a&gt;.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Описание сценария","href":"ru/troubleshooting/storage/how-to/restrict-bucket-access.html#case-description","level":2},{"title":"Решение","href":"ru/troubleshooting/storage/how-to/restrict-bucket-access.html#case-resolution","level":2}],"title":"Как ограничить доступ к бакету для пользователя"},"router":{"pathname":"ru/troubleshooting/storage/how-to/restrict-bucket-access","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/troubleshooting/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Руководство по проектированию промтов | Yandex Foundation Models</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;&lt;em&gt;Проектирование промтов&lt;/em&gt; или &lt;em&gt;промт-инжиниринг&lt;/em&gt; — это относительно новая дисциплина, направленная на разработку и оптимизацию запросов для эффективного использования языковых моделей (&lt;em&gt;Language models, LM&lt;/em&gt;) в широком спектре приложений и исследовательских задач. Навыки создания промтов помогают лучше понять возможности и ограничения больших языковых моделей (&lt;em&gt;Large language models, LLM&lt;/em&gt;), таких как YandexGPT.&lt;/p&gt;\n&lt;p&gt;Проектирование промтов предполагает не только разработку и создание запросов. Оно также охватывает широкий спектр навыков и техник, полезных для взаимодействия с LLM и &lt;em&gt;создания новых решений&lt;/em&gt; на их основе.&lt;/p&gt;\n&lt;p&gt;Исследователи используют инжиниринг промтов, чтобы расширить возможности LLM в решении различных задач, будь то ответы на вопросы или выполнение арифметических рассуждений. Разработчики применяют эти техники для создания надежных и эффективных методов взаимодействия с LLM и другими инструментами.&lt;/p&gt;\n&lt;p&gt;Данное руководство по проектированию запросов содержит все последние научные статьи, передовые техники промт-инжиниринга, учебные материалы, руководства по использованию конкретных моделей, лекции, справочные материалы, новые возможности LLM и инструменты, связанные с созданием запросов.&lt;/p&gt;\n&lt;p&gt;Все примеры протестированы на модели YandexGPT последней версии в августе 2024 года. Модель использует параметры по умолчанию, такие как &lt;code&gt;temperature=0.3&lt;/code&gt;. Промты также должны работать с другими моделями, обладающими схожими возможностями, но ответы моделей могут различаться.&lt;/p&gt;\n&lt;h2 id=\"chapters\"&gt;&lt;a href=\"ru/foundation-models/gpt-prompting-guide/about.html#chapters\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;О чем это руководство?&lt;/span&gt;&lt;/a&gt;О чем это руководство?&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;На странице &lt;a href=\"ru/foundation-models/gpt-prompting-guide/popular-problems-solving.html\"&gt;Рекомендации по использованию YandexGPT&lt;/a&gt; мы разобрали часто возникающие проблемы и методы их решения.&lt;/li&gt;\n&lt;li&gt;Раздел &lt;a href=\"ru/foundation-models/gpt-prompting-guide/introduction/basics.html\"&gt;Введение в инжиниринг промтов&lt;/a&gt; содержит базовые знания о проектировании промтов и взаимодействии с LLM. Обязательно прочитайте ее, если до этого никогда не работали с большими языковыми моделями или только начинаете свое знакомство с ними.&lt;/li&gt;\n&lt;li&gt;Раздел &lt;a href=\"ru/foundation-models/gpt-prompting-guide/techniques/about.html\"&gt;Техники работы с промтами&lt;/a&gt; рассказывает о продвинутых техниках проектирования промтов.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h4 id=\"webinar\"&gt;&lt;a href=\"ru/foundation-models/gpt-prompting-guide/about.html#webinar\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Вебинар «Мастерство промт-инжиниринга»&lt;/span&gt;&lt;/a&gt;Вебинар «Мастерство промт-инжиниринга»&lt;/h4&gt;\n&lt;iframe width=\"640\" height=\"360\" src=\"https://runtime.strm.yandex.ru/player/video/vplvywzbgdqqbw5vqi5e?autoplay=0&amp;amp;mute=0\" allow=\"autoplay; fullscreen; picture-in-picture; encrypted-media\" frameborder=\"0\" scrolling=\"no\"&gt;&lt;/iframe&gt;\n&lt;p&gt;&lt;a href=\"https://www.youtube.com/embed/ttZSnuO-xXI?si=sB0-kxs0EIrhfILx\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Смотреть видео на YouTube&lt;/a&gt;.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"О чем это руководство?","href":"ru/foundation-models/gpt-prompting-guide/about.html#chapters","level":2}],"title":"Руководство по проектированию промтов"},"router":{"pathname":"ru/foundation-models/gpt-prompting-guide/about","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/foundation-models/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Apache Kafka® cluster user roles in Yandex Managed Service for Apache Kafka® | Yandex Managed Service for Apache Kafka®</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="In this article, you will learn about user types in a Apache Kafka® cluster.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;A role is a set of permissions &lt;a href=\"en/managed-kafka/operations/cluster-accounts.html#grant-permission\"&gt;assigned to a user&lt;/a&gt; to manage Apache Kafka® cluster resources.&lt;/p&gt;\n&lt;h4 id=\"access-role-consumer\"&gt;&lt;a href=\"en/managed-kafka/concepts/account-roles.html#access-role-consumer\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;ACCESS_ROLE_CONSUMER&lt;/span&gt;&lt;/a&gt;ACCESS_ROLE_CONSUMER&lt;/h4&gt;\n&lt;p&gt;The &lt;code&gt;ACCESS_ROLE_CONSUMER&lt;/code&gt; role grants these resource management permissions:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Topic: Viewing info and configuration, reading.&lt;/li&gt;\n&lt;li&gt;Cluster: Viewing info.&lt;/li&gt;\n&lt;li&gt;Consumer group: Reading.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;You can issue the role for a specific topic or group of topics with names sharing the same prefix (&lt;code&gt;&amp;lt;prefix&amp;gt;*&lt;/code&gt;).&lt;/p&gt;\n&lt;h4 id=\"access-role-producer\"&gt;&lt;a href=\"en/managed-kafka/concepts/account-roles.html#access-role-producer\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;ACCESS_ROLE_PRODUCER&lt;/span&gt;&lt;/a&gt;ACCESS_ROLE_PRODUCER&lt;/h4&gt;\n&lt;p&gt;The &lt;code&gt;ACCESS_ROLE_PRODUCER&lt;/code&gt; role grants these resource management permissions:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Transaction ID: Writing.&lt;/li&gt;\n&lt;li&gt;Topic: Viewing info and configuration, writing to a topic, and creating a topic.&lt;/li&gt;\n&lt;li&gt;Cluster: Viewing info, idempotent writing.&lt;/li&gt;\n&lt;li&gt;Consumer group: Viewing info, reading.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;You can issue the role for a specific topic or group of topics with names sharing the same prefix (&lt;code&gt;&amp;lt;prefix&amp;gt;*&lt;/code&gt;).&lt;/p&gt;\n&lt;h4 id=\"access-role-topic-admin\"&gt;&lt;a href=\"en/managed-kafka/concepts/account-roles.html#access-role-topic-admin\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;ACCESS_ROLE_TOPIC_ADMIN&lt;/span&gt;&lt;/a&gt;ACCESS_ROLE_TOPIC_ADMIN&lt;/h4&gt;\n&lt;p&gt;The &lt;code&gt;ACCESS_ROLE_TOPIC_ADMIN&lt;/code&gt; role grants these resource management permissions:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Topic: Reading from a topic, writing to a topic, creating/deleting a topic.&lt;/li&gt;\n&lt;li&gt;Consumer group: Viewing info, reading.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;You can issue the role for a specific topic or group of topics with names sharing the same prefix (&lt;code&gt;&amp;lt;prefix&amp;gt;*&lt;/code&gt;).&lt;/p&gt;\n&lt;h4 id=\"access-role-admin\"&gt;&lt;a href=\"en/managed-kafka/concepts/account-roles.html#access-role-admin\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;ACCESS_ROLE_ADMIN&lt;/span&gt;&lt;/a&gt;ACCESS_ROLE_ADMIN&lt;/h4&gt;\n&lt;p&gt;The &lt;code&gt;ACCESS_ROLE_ADMIN&lt;/code&gt; role grants these resource management permissions:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Transaction ID: Writing.&lt;/li&gt;\n&lt;li&gt;Topic: Viewing/editing info and configuration, reading from a topic, writing to a topic, creating/deleting a topic.&lt;/li&gt;\n&lt;li&gt;Cluster: Viewing info and configuration, idempotent writing, creating a cluster.&lt;/li&gt;\n&lt;li&gt;Consumer group: Viewing info, reading, deleting a group.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;A role can be assigned only for all topics at once (&lt;code&gt;*&lt;/code&gt;).&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"In this article, you will learn about user types in a Apache Kafka® cluster."}],"title":"Apache Kafka® cluster user roles in Yandex Managed Service for Apache Kafka®","description":"In this article, you will learn about user types in a Apache Kafka® cluster."},"headings":[],"title":"User roles in Yandex Managed Service for Apache Kafka®"},"router":{"pathname":"en/managed-kafka/concepts/account-roles","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/managed-kafka/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

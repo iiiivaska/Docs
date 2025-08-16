@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Порядок предоставления услуги по миграции из GitLab в Managed Service for GitLab | Yandex Managed Service for GitLab</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;В ходе миграции из пользовательской инсталляции GitLab в сервис Managed Service for GitLab можно перенести такие сущности, как проекты, пользователи, &lt;a href=\"https://docs.gitlab.com/ee/user/group/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;группы пользователей&lt;/a&gt;, настроенные права доступа, пайплайны. Также можно перенастроить &lt;a href=\"https://docs.gitlab.com/ee/user/project/pages/custom_domains_ssl_tls_certification/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;кастомизированное доменное имя&lt;/a&gt; на новый &lt;a href=\"ru/managed-gitlab/concepts/index.html#instance\"&gt;инстанс GitLab&lt;/a&gt;. В результате вы перенесете все необходимые данные и настройки в облако.&lt;/p&gt;\n&lt;p&gt;Миграция доступна только для &lt;em&gt;пользовательской инсталляции&lt;/em&gt; — GitLab, установленного на сервер или локальный компьютер (self-managed GitLab). Перенести данные из GitLab.com нельзя.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Услуга по миграции находится на стадии &lt;a href=\"ru/overview/concepts/launch-stages.html\"&gt;Preview&lt;/a&gt;.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;h2 id=\"process\"&gt;&lt;a href=\"ru/managed-gitlab/concepts/migration.html#process\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Как происходит миграция&lt;/span&gt;&lt;/a&gt;Как происходит миграция&lt;/h2&gt;\n&lt;p&gt;Миграция состоит из двух этапов: тестовая и промышленная. В начале в тестовом режиме проверяется, что данные в облако переносятся корректно. Затем назначается дата промышленной миграции, во время которой данные снова переносятся в облако.&lt;/p&gt;\n&lt;p&gt;На каждом этапе миграции подразумевается, что данные переносятся с помощью резервной копии пользовательской инсталляции GitLab. Вы передаете эту копию технической поддержке Yandex Cloud, и поддержка разворачивает инстанс Managed Service for GitLab из резервной копии.&lt;/p&gt;\n&lt;p&gt;Подробнее о том, как провести миграцию, читайте в &lt;a href=\"ru/managed-gitlab/operations/instance/migration.html\"&gt;инструкции&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Версия GitLab в пользовательской инсталляции должна совпадать с версией GitLab в инстансе Managed Service for GitLab. Точная версия для облака согласуется с технической поддержкой во время миграции, так как GitLab регулярно выпускает новые версии.&lt;/p&gt;\n&lt;h2 id=\"packages\"&gt;&lt;a href=\"ru/managed-gitlab/concepts/migration.html#packages\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Пакеты услуг по миграции&lt;/span&gt;&lt;/a&gt;Пакеты услуг по миграции&lt;/h2&gt;\n&lt;p&gt;Для миграции в Managed Service for GitLab действуют два пакета услуг:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;strong&gt;Базовый пакет&lt;/strong&gt; — во время миграции вы самостоятельно настраиваете инстанс Managed Service for GitLab, в случае проблем можно завести отдельное обращение в поддержку. На каждую проблему заводится отдельное обращение.&lt;/p&gt;\n&lt;p&gt;Чтобы воспользоваться базовым пакетом, должно выполняться хотя бы одно из условий:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Тип инстанса GitLab, который определяет &lt;a href=\"ru/compute/concepts/vm-platforms.html\"&gt;количество ядер (vCPU) и объем памяти (RAM)&lt;/a&gt;, — &lt;code&gt;s2.small&lt;/code&gt; или выше.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"https://yandex.cloud/ru/support\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Тарифный план&lt;/a&gt; Yandex Cloud — &lt;q&gt;Бизнес&lt;/q&gt; или &lt;q&gt;Премиум&lt;/q&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;strong&gt;Расширенный пакет&lt;/strong&gt; — вы сообщаете технической поддержке необходимые настройки инстанса и свои пожелания по миграции, далее поддержка помогает провести миграцию и консультирует по настройке инстанса в рамках одного обращения. Поддержка в том числе помогает задать &lt;a href=\"ru/managed-gitlab/concepts/approval-rules.html\"&gt;правила ревью кода&lt;/a&gt; и решить возникающие с ними трудности. В результате вы можете перенести данные в облако и настроить инстанс быстрее по сравнению с базовым пакетом.&lt;/p&gt;\n&lt;p&gt;Чтобы воспользоваться расширенным пакетом, должно выполняться одно из условий:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Тарифный план — &lt;q&gt;Премиум&lt;/q&gt;.&lt;/li&gt;\n&lt;li&gt;Тарифный план — &lt;q&gt;Бизнес&lt;/q&gt;, и тип инстанса — &lt;code&gt;s2.small&lt;/code&gt; или выше.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Как происходит миграция","href":"ru/managed-gitlab/concepts/migration.html#process","level":2},{"title":"Пакеты услуг по миграции","href":"ru/managed-gitlab/concepts/migration.html#packages","level":2}],"title":"Порядок предоставления услуги по миграции из GitLab в Managed Service for GitLab"},"router":{"pathname":"ru/managed-gitlab/concepts/migration","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/managed-gitlab/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

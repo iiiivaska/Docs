@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Dead Letter Queue в Cloud Functions | Yandex Cloud Functions</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Dead Letter Queue (DLQ) — это очередь, куда перенаправляются сообщения, которые не смогли обработать вызываемые триггером функцию или контейнер. Сообщение считается обработанным, если функция или контейнер, которые его получили, завершились без ошибок. Перенаправленные в DLQ сообщения хранятся в ней для дальнейшей диагностики.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;&lt;em&gt;Dead Letter Queue (DLQ)&lt;/em&gt; — это &lt;a href=\"ru/message-queue/concepts/queue.html\"&gt;очередь&lt;/a&gt;, куда перенаправляются сообщения, которые не смогла обработать вызываемая триггером &lt;a href=\"ru/functions/concepts/function.html\"&gt;функция&lt;/a&gt; Cloud Functions. Сообщение считается обработанным, если функция, которая его получила, завершилась без ошибок. Перенаправленные в DLQ сообщения хранятся в ней для дальнейшей диагностики.&lt;/p&gt;\n&lt;p&gt;Если функция не обработала сообщение за заданное количество попыток, оно перенаправляется в DLQ. Количество попыток вызова функции и очередь, которая будет использоваться в качестве DLQ, определяются политикой перенаправления. DLQ в Cloud Functions может быть только &lt;a href=\"ru/message-queue/concepts/queue.html#standard-queues\"&gt;стандартной очередью&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Если политика перенаправления не настроена, необработанные функцией сообщения удаляются.&lt;/p&gt;\n&lt;h2 id=\"redrive-policy\"&gt;&lt;a href=\"ru/functions/concepts/dlq.html#redrive-policy\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Политика перенаправления&lt;/span&gt;&lt;/a&gt;Политика перенаправления&lt;/h2&gt;\n&lt;p&gt;Условия перенаправления сообщений в DLQ задаются политикой перенаправления.&lt;/p&gt;\n&lt;p&gt;Чтобы настроить политику перенаправления для всех триггеров, кроме триггера для Yandex Message Queue, при создании триггера необходимо указать:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;очередь, куда будут перенаправляться сообщения;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/iam/concepts/users/service-accounts.html\"&gt;сервисный аккаунт&lt;/a&gt; с правами на запись в очередь;&lt;/li&gt;\n&lt;li&gt;время, через которое будет сделан повторный вызов функции, если текущий завершился неуспешно;&lt;/li&gt;\n&lt;li&gt;количество повторных вызовов, которые будут сделаны, прежде чем триггер отправит сообщение в очередь.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;a href=\"ru/message-queue/concepts/dlq.html#redrive-policy\"&gt;Политика перенаправления&lt;/a&gt; для триггера для Yandex Message Queue настраивается при создании очереди, сообщения из которой обрабатывает вызываемая триггером функция.&lt;/p&gt;\n&lt;p&gt;При перемещении в DLQ сообщение сохраняет свой идентификатор.&lt;/p&gt;\n&lt;h2 id=\"examples\"&gt;&lt;a href=\"ru/functions/concepts/dlq.html#examples\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Примеры использования&lt;/span&gt;&lt;/a&gt;Примеры использования&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/functions/tutorials/datalens.html\"&gt;Мониторинг состояния географически распределенных устройств&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/functions/tutorials/monitoring.html\"&gt;Мониторинг показаний датчиков и уведомления о событиях&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Dead Letter Queue (DLQ) — это очередь, куда перенаправляются сообщения, которые не смогли обработать вызываемые триггером функцию или контейнер. Сообщение считается обработанным, если функция или контейнер, которые его получили, завершились без ошибок. Перенаправленные в DLQ сообщения хранятся в ней для дальнейшей диагностики."}],"title":"Dead Letter Queue в Cloud Functions","description":"Dead Letter Queue (DLQ) — это очередь, куда перенаправляются сообщения, которые не смогли обработать вызываемые триггером функцию или контейнер. Сообщение считается обработанным, если функция или контейнер, которые его получили, завершились без ошибок. Перенаправленные в DLQ сообщения хранятся в ней для дальнейшей диагностики."},"headings":[{"title":"Политика перенаправления","href":"ru/functions/concepts/dlq.html#redrive-policy","level":2},{"title":"Примеры использования","href":"ru/functions/concepts/dlq.html#examples","level":2}],"title":"Dead Letter Queue в Cloud Functions"},"router":{"pathname":"ru/functions/concepts/dlq","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/functions/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

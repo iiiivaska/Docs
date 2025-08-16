@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>История изменений в Yandex Data Transfer в январе 2025 | Yandex Data Transfer</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="В разделе представлены изменения, которые произошли в сервисе Data Transfer в январе 2025 года.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"new-features\"&gt;&lt;a href=\"ru/data-transfer/release-notes/2501.html#new-features\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Новые возможности&lt;/span&gt;&lt;/a&gt;Новые возможности&lt;/h2&gt;\n&lt;ol&gt;\n&lt;li&gt;\n&lt;p&gt;Методы API &lt;a href=\"ru/data-transfer/api-ref/Endpoint/create.html\"&gt;Endpoint.Create&lt;/a&gt;, &lt;a href=\"ru/data-transfer/api-ref/Endpoint/update.html\"&gt;Endpoint.Update&lt;/a&gt; и &lt;a href=\"ru/data-transfer/api-ref/Endpoint/delete.html\"&gt;Endpoint.Delete&lt;/a&gt; стали &lt;a href=\"ru/api-design-guide/concepts/async.html\"&gt;асинхронными&lt;/a&gt;. В случае успеха они возвращают &lt;a href=\"ru/api-design-guide/concepts/operation.html\"&gt;операцию&lt;/a&gt;, в которой поле &lt;code&gt;done&lt;/code&gt; равно &lt;code&gt;false&lt;/code&gt;, а поле &lt;code&gt;response&lt;/code&gt; не заполнено.&lt;br /&gt;\nВ соответствии с контрактом асинхронного API необходимо дождаться выполнения этой операции, вызывая метод &lt;a href=\"ru/data-transfer/api-ref/Operation/get.html\"&gt;Operation.Get&lt;/a&gt;, пока в ответ не придет операция с &lt;code&gt;done&lt;/code&gt; равным &lt;code&gt;true&lt;/code&gt;. В этой операции будет заполнено также и поле &lt;code&gt;response&lt;/code&gt;. Только после этого можно операцию считать завершенной и использовать созданный или обновленный эндпоинт.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;В трансферах из &lt;a href=\"ru/data-transfer/operations/endpoint/source/ydb.html\"&gt;Managed Service for YDB&lt;/a&gt; реализована возможность распараллеливать копирование таблицы.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Для репликации из &lt;a href=\"ru/data-transfer/operations/endpoint/source/ydb.html\"&gt;Managed Service for YDB&lt;/a&gt; можно настраивать retention period потока изменений (changefeed).&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ol&gt;\n&lt;h2 id=\"problems-solved\"&gt;&lt;a href=\"ru/data-transfer/release-notes/2501.html#problems-solved\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Решенные проблемы&lt;/span&gt;&lt;/a&gt;Решенные проблемы&lt;/h2&gt;\n&lt;ol&gt;\n&lt;li&gt;\n&lt;p&gt;Исправлено отображение ошибок при падении трансфера.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Исправлено поведение трансфера из &lt;a href=\"ru/data-transfer/operations/endpoint/source/postgresql.html\"&gt;PostgreSQL&lt;/a&gt; в &lt;a href=\"ru/data-transfer/operations/endpoint/target/yandex-database.html\"&gt;Managed Service for YDB&lt;/a&gt; при обновлении первичных ключей в источнике.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Трансфер из пользовательской инсталляции &lt;a href=\"ru/data-transfer/operations/endpoint/source/postgresql.html\"&gt;PostgreSQL&lt;/a&gt; теперь обращается к репликам, если это возможно.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Исправлена ошибка &lt;a href=\"ru/data-transfer/concepts/serializer.html\"&gt;сериализации&lt;/a&gt; типа &lt;code&gt;Decimal&lt;/code&gt; в Debezium.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Исправлена ошибка сброса пароля в настройках парсера Confluent Schema Registry.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Исправлено поведение настройки &lt;strong&gt;Метод репликации&lt;/strong&gt; &lt;a href=\"ru/data-transfer/operations/endpoint/source/mssql.html\"&gt;источника данных SQL Server&lt;/a&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ol&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"В разделе представлены изменения, которые произошли в сервисе Data Transfer в январе 2025 года."}],"title":"История изменений в Yandex Data Transfer в январе 2025","description":"В разделе представлены изменения, которые произошли в сервисе Data Transfer в январе 2025 года."},"headings":[{"title":"Новые возможности","href":"ru/data-transfer/release-notes/2501.html#new-features","level":2},{"title":"Решенные проблемы","href":"ru/data-transfer/release-notes/2501.html#problems-solved","level":2}],"title":"История изменений Data Transfer в январе 2025"},"router":{"pathname":"ru/data-transfer/release-notes/2501","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/data-transfer/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

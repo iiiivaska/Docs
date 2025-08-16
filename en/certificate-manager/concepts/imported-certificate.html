@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Custom certificate in Yandex Certificate Manager | Yandex Certificate Manager</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="In this tutorial, you will learn what a custom certificate is.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Certificate Manager allows you to import certificates provided by third-party authorities and self-signed certificates. To import:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;A self-signed certificate: Specify the certificate and its private key.&lt;/li&gt;\n&lt;li&gt;A certificate issued by a third-party certificate authority: Specify the certificate, its private key, and the intermediate certificate chain.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Supported cryptographic algorithms for creating private keys:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;RSA-2048&lt;/li&gt;\n&lt;li&gt;RSA-4096&lt;/li&gt;\n&lt;/ul&gt;\n&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;GOST certificates are not supported.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;h2 id=\"requirements\"&gt;&lt;a href=\"en/certificate-manager/concepts/imported-certificate.html#requirements\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Certificate requirements&lt;/span&gt;&lt;/a&gt;Certificate requirements&lt;/h2&gt;\n&lt;p&gt;Custom certificate requirements:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;The certificate must meet the X.509 ver.3 standard.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;The certificate must contain the public key, website domain name, and publisher information.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;You only import valid certificates.&lt;/p&gt;\n&lt;p&gt;You cannot import a certificate before it becomes valid or after its expiration date.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Make sure to decrypt the private key of the certificate.&lt;/p&gt;\n&lt;p&gt;You cannot import a private key that is password-protected.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Import the certificate, intermediate certificate chain, and private key in &lt;a href=\"https://en.wikipedia.org/wiki/Privacy-Enhanced_Mail\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;PEM&lt;/a&gt;-encoded format.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"renew\"&gt;&lt;a href=\"en/certificate-manager/concepts/imported-certificate.html#renew\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Renewing a certificate&lt;/span&gt;&lt;/a&gt;Renewing a certificate&lt;/h2&gt;\n&lt;p&gt;Certificate Manager does not manage custom certificates. To make your certificate continuously available to your resources, be sure to renew it on time.&lt;/p&gt;\n&lt;p&gt;To renew a certificate:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;\n&lt;p&gt;Get a new TLS certificate from a third-party certificate authority.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;a href=\"en/certificate-manager/operations/import/cert-update.html\"&gt;Renew a certificate&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;All the resources that use the certificate will get its new version.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ol&gt;\n&lt;h2 id=\"examples\"&gt;&lt;a href=\"en/certificate-manager/concepts/imported-certificate.html#examples\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Use cases&lt;/span&gt;&lt;/a&gt;Use cases&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/certificate-manager/tutorials/nginx-ingress-certificate-manager.html\"&gt;Installing an NGINX Ingress controller with a Certificate Manager certificate&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/certificate-manager/tutorials/gatsby-static-website.html\"&gt;Hosting a static Gatsby website in {{ objstorage-full-name }}&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/certificate-manager/tutorials/virtual-hosting.html\"&gt;Setting up virtual hosting&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/certificate-manager/tutorials/tls-termination/index.html\"&gt;Terminating TLS connections&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h4 id=\"see-also\"&gt;&lt;a href=\"en/certificate-manager/concepts/imported-certificate.html#see-also\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;See also&lt;/span&gt;&lt;/a&gt;See also&lt;/h4&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/certificate-manager/concepts/services.html\"&gt;Integration with Yandex Cloud services&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"In this tutorial, you will learn what a custom certificate is."}],"title":"Custom certificate in Yandex Certificate Manager","description":"In this tutorial, you will learn what a custom certificate is."},"headings":[{"title":"Certificate requirements","href":"en/certificate-manager/concepts/imported-certificate.html#requirements","level":2},{"title":"Renewing a certificate","href":"en/certificate-manager/concepts/imported-certificate.html#renew","level":2},{"title":"Use cases","href":"en/certificate-manager/concepts/imported-certificate.html#examples","level":2}],"title":"Custom certificate"},"router":{"pathname":"en/certificate-manager/concepts/imported-certificate","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/certificate-manager/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

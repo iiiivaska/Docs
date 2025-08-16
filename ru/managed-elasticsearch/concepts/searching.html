@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Поиск с помощью Elasticsearch | Yandex Managed Service for Elasticsearch</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Elasticsearch выступает не только как хранилище документов, но также и как инструмент для поиска и анализа данных в документах.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;div class=\"yfm-note yfm-accent-warning\" note-type=\"warning\"&gt;&lt;p class=\"yfm-note-title\"&gt;Важно&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Сервис Yandex Managed Service for Elasticsearch недоступен с 11 апреля 2024 года.&lt;/p&gt;\n&lt;p&gt;Вы можете &lt;a href=\"managed-opensearch/operations/cluster-create.html\"&gt;создать кластер OpenSearch&lt;/a&gt; в Yandex Cloud в качестве альтернативы Elasticsearch.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;Elasticsearch выступает не только как хранилище документов, но также и как инструмент для поиска и &lt;a href=\"ru/glossary/data-analytics.html\"&gt;анализа данных&lt;/a&gt; в документах с помощью:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;Структурированных запросов (structured queries) по типу SQL-запросов: они позволяют найти документы с набором полей, которые удовлетворяют заданным условиям.&lt;/li&gt;\n&lt;li&gt;Полнотекстовых запросов (full text queries): они позволяют найти заданную строку в документах и отсортировать результаты по степени релевантности. В том числе такие запросы позволяют выполнять поиск с автодополнением, поиск фраз, поиск похожих строк и так далее. Дополнительную информацию о полнотекстовом поиске см. в &lt;a href=\"https://www.elastic.co/guide/en/elasticsearch/reference/current/analysis-overview.html\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;документации Elasticsearch&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;Сложносоставных запросов (complex queries), сочетающих в себе предыдущие типы запросов.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;p&gt;В Managed Service for Elasticsearch запросы всех этих типов можно выполнять, используя следующие инструменты:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"https://www.elastic.co/guide/en/elasticsearch/reference/current/search-search.html\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;JSON-запросы&lt;/a&gt;, написанные с использованием &lt;a href=\"https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl.html\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Elasticsearch QueryDSL&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"https://www.elastic.co/guide/en/elasticsearch/reference/6.8/search-uri-request.html\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;URI-запросы&lt;/a&gt;, в которых строка запроса в формате Lucene передается в GET-параметре: &lt;code&gt;?q=&amp;lt;строка_запроса&amp;gt;&lt;/code&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"https://www.elastic.co/guide/en/elasticsearch/reference/current/sql-overview.html\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;SQL-запросы&lt;/a&gt;. Elasticsearch полностью поддерживает SQL-запросы, не требуя наличия какого-либо промежуточного посредника между собой и SQL.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Некоторые возможности поиска в Elasticsearch:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Поиск может производиться как по конкретному &lt;a href=\"ru/managed-elasticsearch/concepts/indexing.html\"&gt;индексу&lt;/a&gt; в кластере, так и по нескольким индексам.&lt;/li&gt;\n&lt;li&gt;Поддерживается &lt;a href=\"https://www.elastic.co/guide/en/elasticsearch/reference/current/async-search-intro.html\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;асинхронный поиск&lt;/a&gt; для больших запросов, которые могут выполняться длительное время.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Подробную информацию о возможностях поиска см. &lt;a href=\"https://www.elastic.co/guide/en/elasticsearch/reference/current/search-your-data.html\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;в документации Elasticsearch&lt;/a&gt;.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Elasticsearch выступает не только как хранилище документов, но также и как инструмент для поиска и анализа данных в документах."}],"title":"Поиск с помощью Elasticsearch","description":"Elasticsearch выступает не только как хранилище документов, но также и как инструмент для поиска и анализа данных в документах."},"headings":[],"title":"Поиск с помощью Elasticsearch"},"router":{"pathname":"ru/managed-elasticsearch/concepts/searching","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/managed-elasticsearch/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Ошибочно определяется географическая принадлежность IP-адресов ресурсов Yandex Cloud | Все решения</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"issue-description\"&gt;&lt;a href=\"ru/troubleshooting/vpc/known-issues/external-ip-address-country-affiliation-issue.html#issue-description\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Описание проблемы&lt;/span&gt;&lt;/a&gt;Описание проблемы&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Государственные сайты блокируют подключения с виртуальной машины, считая IP-адрес источника не российским;&lt;/li&gt;\n&lt;li&gt;Исходя из информации со сторонних интернет-ресурсов, внешний IP-адрес принадлежит другой стране.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"issue-resolution\"&gt;&lt;a href=\"ru/troubleshooting/vpc/known-issues/external-ip-address-country-affiliation-issue.html#issue-resolution\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Решение&lt;/span&gt;&lt;/a&gt;Решение&lt;/h2&gt;\n&lt;p&gt;Все диапазоны внешних IP-адресов Yandex Cloud относятся к Российской Федерации. Однако информация о диапазонах IP адресов передается по интернету, и некоторые компании могут обновлять информацию о принадлежности адресов несвоевременно.&lt;/p&gt;\n&lt;p&gt;Если необходимо, вы можете получить другой публичный IP для своей виртуальной машины. Для этого достаточно остановить ее в &lt;a href=\"https://console.yandex.cloud\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Консоли управления&lt;/a&gt; и запустить снова. Если в параметрах виртуальной машины указано использование динамического публичного IP-адреса, при выключении и последующем запуске этой виртуальной машины ей будет назначен новый IP-адрес. При необходимости возможно сделать этот адрес статическим, тогда он не будет изменяться при перезапуске виртуальной машины.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Диапазоны публичных IP-адресов Yandex Cloud перечислены на этой &lt;a href=\"ru/vpc/concepts/ips.html\"&gt;странице&lt;/a&gt;. Проверить принадлежность IP-адреса к определенной стране можно с помощью команды &lt;code&gt;whois&lt;/code&gt; или на публичном ресурсе &lt;a href=\"https://apps.db.ripe.net/db-web-ui/query\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;RIPE&lt;/a&gt;.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;Также вы можете попробовать перенести вашу ВМ в другую зону доступности. Для этого вы можете воспользоваться этой &lt;a href=\"ru/compute/operations/vm-control/vm-change-zone.html\"&gt;инструкцией&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Чтобы сделать публичный адрес виртуальной машины статическим, нужно:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;При запущенной ВМ в консоли облака перейти в раздел &lt;strong&gt;Virtual Private Cloud&lt;/strong&gt;.&lt;/li&gt;\n&lt;li&gt;Перейти в раздел &lt;strong&gt;IP-адреса&lt;/strong&gt;.&lt;/li&gt;\n&lt;li&gt;Найти в списке нужный адрес.&lt;/li&gt;\n&lt;li&gt;Нажать в строке адреса на кнопку &lt;svg xmlns=\"http://www.w3.org/2000/svg\" width=\"21\" height=\"10\" fill=\"none\" viewBox=\"0 0 21 10\"&gt;&lt;path fill=\"currentColor\" fill-rule=\"evenodd\" d=\"M2.282 5c0-1.105.918-2 2.051-2 1.134 0 2.052.895 2.052 2s-.918 2-2.052 2C3.2 7 2.282 6.105 2.282 5Zm8.205-2c-1.133 0-2.051.895-2.051 2s.918 2 2.051 2 2.051-.895 2.051-2-.918-2-2.05-2Zm6.154 0c-1.133 0-2.051.895-2.051 2s.918 2 2.051 2 2.051-.895 2.051-2-.918-2-2.051-2Z\" clip-rule=\"evenodd\"&gt;&lt;/path&gt;&lt;/svg&gt;.&lt;/li&gt;\n&lt;li&gt;В выпадающем меню выбрать пункт &lt;strong&gt;Сделать статическим&lt;/strong&gt;.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;p&gt;Подробнее об этом мы пишем в &lt;a href=\"ru/vpc/operations/set-static-ip.html\"&gt;документации&lt;/a&gt;.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Описание проблемы","href":"ru/troubleshooting/vpc/known-issues/external-ip-address-country-affiliation-issue.html#issue-description","level":2},{"title":"Решение","href":"ru/troubleshooting/vpc/known-issues/external-ip-address-country-affiliation-issue.html#issue-resolution","level":2}],"title":"Ошибочно определяется географическая принадлежность IP-адресов ресурсов Yandex Cloud"},"router":{"pathname":"ru/troubleshooting/vpc/known-issues/external-ip-address-country-affiliation-issue","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/troubleshooting/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

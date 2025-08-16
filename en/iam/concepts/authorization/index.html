@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>How to choose the appropriate authentication method in Yandex Cloud | Yandex Identity and Access Management</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="In this article, you will learn how to choose the appropriate authentication method in Yandex Cloud.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Users and &lt;a href=\"en/iam/concepts/users/service-accounts.html\"&gt;service accounts&lt;/a&gt; get permissions to perform actions with Yandex Cloud resources along with &lt;a href=\"en/iam/roles-reference.html\"&gt;roles&lt;/a&gt; for these resources. Identity and Access Management verifies the required permissions when a user or service account runs an operation on a Yandex Cloud resource.&lt;/p&gt;\n&lt;p&gt;For more information about assigning roles and verifying the list of permissions, see &lt;a href=\"en/iam/concepts/access-control/index.html\"&gt;How access management works in Yandex Cloud&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Use the appropriate credential type for authentication:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;a href=\"en/iam/concepts/authorization/iam-token.html\"&gt;IAM token&lt;/a&gt; is the recommended and most secure type. It is suitable for most operations, such as &lt;a href=\"en/compute/operations/vm-create/create-linux-vm.html\"&gt;creating a VM&lt;/a&gt;. It is not suitable for services with AWS-compatible APIs.&lt;/p&gt;\n&lt;p&gt;For federated users, you can set up automatic IAM token renewal using &lt;a href=\"en/iam/concepts/authorization/refresh-token.html\"&gt;refresh tokens&lt;/a&gt;. This allows your organization's federated users to access &lt;a href=\"en/cli/index.html\"&gt;Yandex Cloud CLI&lt;/a&gt; without re-authenticating in the browser when their IAM token expires.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;a href=\"en/iam/concepts/authorization/api-key.html\"&gt;API key&lt;/a&gt; is used for &lt;a href=\"en/iam/concepts/authorization/api-key.html#supported-services\"&gt;services&lt;/a&gt; that do not support authentication with IAM tokens. You can limit the API key by &lt;a href=\"en/iam/concepts/authorization/api-key.html#scoped-api-keys\"&gt;validity period and scope&lt;/a&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;a href=\"en/iam/concepts/authorization/access-key.html\"&gt;Static access key&lt;/a&gt; is suitable for authentication in services with an AWS-compatible API, such as &lt;a href=\"en/storage/index.html\"&gt;Yandex Object Storage&lt;/a&gt; and &lt;a href=\"en/ydb/index.html\"&gt;Yandex Managed Service for YDB&lt;/a&gt;. From a static key, you can create a &lt;a href=\"en/iam/concepts/authorization/sts.html\"&gt;temporary access key&lt;/a&gt; for Object Storage buckets.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;a href=\"en/iam/concepts/authorization/key.html\"&gt;Authorized key&lt;/a&gt; is used in cases where you need to control all stages of issuing an IAM token. You may need it when obtaining an IAM token for a &lt;a href=\"en/iam/operations/iam-token/create-for-sa#via-jwt\"&gt;service account&lt;/a&gt;. Authorized keys are used for authentication only by applications form &lt;a href=\"/marketplace\"&gt;Yandex Cloud Marketplace&lt;/a&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;a href=\"en/iam/concepts/authorization/oauth-token.html\"&gt;OAuth token&lt;/a&gt; is used to obtain an IAM token on behalf of a user with a &lt;a href=\"en/iam/concepts/users/accounts.html#passport\"&gt;Yandex account&lt;/a&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;a href=\"en/iam/concepts/authorization/id-token.html\"&gt;ID token&lt;/a&gt; is used to for Yandex Cloud service account authentication in third-party systems with &lt;a href=\"https://en.wikipedia.org/wiki/OpenID#OpenID_Connect_(OIDC)\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;OIDC&lt;/a&gt; support. It is not suitable for authentication within Yandex Cloud.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;a href=\"en/iam/concepts/authorization/cookie.html\"&gt;Cookie&lt;/a&gt; is only used for service purposes.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h4 id=\"see-also\"&gt;&lt;a href=\"en/iam/concepts/authorization/index.html#see-also\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;See also&lt;/span&gt;&lt;/a&gt;See also&lt;/h4&gt;\n&lt;p&gt;&lt;a href=\"en/iam/concepts/users/accounts.html\"&gt;Accounts in Yandex Cloud&lt;/a&gt;&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"In this article, you will learn how to choose the appropriate authentication method in Yandex Cloud."}],"title":"How to choose the appropriate authentication method in Yandex Cloud","description":"In this article, you will learn how to choose the appropriate authentication method in Yandex Cloud."},"headings":[],"title":"How to choose the appropriate authentication method in Yandex Cloud"},"router":{"pathname":"en/iam/concepts/authorization/index","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/iam/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

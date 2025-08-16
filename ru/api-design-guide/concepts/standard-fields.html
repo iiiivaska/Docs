@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Стандартные поля в API | Концепции API Yandex Cloud</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Из статьи вы узнаете, какие стандартные поля могут содержаться в представлении ресурсов Yandex Cloud.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;В разделе перечислены стандартные поля, которые могут содержаться в представлении ресурсов Yandex Cloud. Эти поля унифицированы для всех сервисов.&lt;/p&gt;\n&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th&gt;Название поля&lt;/th&gt;\n&lt;th&gt;Описание&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;cloud_id&lt;/code&gt;*&lt;/td&gt;\n&lt;td&gt;&lt;b&gt;string&lt;/b&gt; &lt;br /&gt; Идентификатор облака, в котором находится каталог. Поле присутствует в представлении ресурса &lt;q&gt;каталог&lt;/q&gt;.&lt;br /&gt;&lt;br /&gt;Поля &lt;code&gt;cloud_id&lt;/code&gt; и &lt;code&gt;folder_id&lt;/code&gt; являются взаимоисключающими.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;folder_id&lt;/code&gt;*&lt;/td&gt;\n&lt;td&gt;&lt;b&gt;string&lt;/b&gt; &lt;br /&gt; Идентификатор каталога, в котором размещается ресурс. Поле присутствует только в представлении облачных ресурсов (дисков, &lt;a href=\"ru/glossary/vm.html\"&gt;виртуальных машин&lt;/a&gt; и пр.).&lt;br /&gt;&lt;br /&gt;Поля &lt;code&gt;cloud_id&lt;/code&gt; и &lt;code&gt;folder_id&lt;/code&gt; являются взаимоисключающими.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;id&lt;/code&gt;*&lt;/td&gt;\n&lt;td&gt;&lt;b&gt;string&lt;/b&gt; &lt;br /&gt; Идентификатор ресурса. Генерируется на стороне сервиса. Максимальная длина идентификатора: 50 символов.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;created_at&lt;/code&gt;*&lt;/td&gt;\n&lt;td&gt;&lt;a href=\"https://github.com/protocolbuffers/protobuf/blob/master/src/google/protobuf/timestamp.proto\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;google.protobuf.Timestamp&lt;/a&gt;&lt;br /&gt; Время создания ресурса в формате &lt;a href=\"https://www.ietf.org/rfc/rfc3339.txt\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;RFC3339 (Timestamps)&lt;/a&gt;.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;name&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;&lt;b&gt;string&lt;/b&gt; &lt;br /&gt;Имя ресурса. Задается пользователем. Максимальная длина имени: 64 символа.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;description&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;&lt;b&gt;string&lt;/b&gt; &lt;br /&gt; Описание ресурса. Задается пользователем. Максимальная длина описания: 256 символов.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;zone_id&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;&lt;b&gt;string&lt;/b&gt; &lt;br /&gt; Идентификатор зоны доступности, которой принадлежит ресурс.&lt;br /&gt;Поле отсутствует, если ресурс не имеет зональной принадлежности.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;status&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;&lt;b&gt;enum&lt;/b&gt; &lt;br /&gt; Состояние ресурса. Например: READY, CREATING.&lt;br /&gt;Это поле содержится у тех ресурсов, изменение которых требует длительного времени. Примеры таких ресурсов: виртуальные машины, диски.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;labels&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;&lt;b&gt;map&amp;lt;string, string&amp;gt;&lt;/b&gt; &lt;br /&gt; Метки ресурса в формате &lt;code&gt;ключ:значение&lt;/code&gt;. Задаются пользователем. В качестве меток ресурса может выступать метаинформация или другие произвольные данные.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n&lt;p&gt;* Обязательное поле, которое всегда присутствует в представлении всех ресурсов.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Из статьи вы узнаете, какие стандартные поля могут содержаться в представлении ресурсов Yandex Cloud."}],"title":"Стандартные поля в API","description":"Из статьи вы узнаете, какие стандартные поля могут содержаться в представлении ресурсов Yandex Cloud."},"headings":[],"title":"Стандартные поля"},"router":{"pathname":"ru/api-design-guide/concepts/standard-fields","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/api-design-guide/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

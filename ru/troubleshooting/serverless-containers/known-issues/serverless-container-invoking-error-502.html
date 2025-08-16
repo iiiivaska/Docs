@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Устранение ошибки <code>Code 502 Message Error during function invocation</code> | Все решения</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"issue-description\"&gt;&lt;a href=\"ru/troubleshooting/serverless-containers/known-issues/serverless-container-invoking-error-502.html#issue-description\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Описание проблемы&lt;/span&gt;&lt;/a&gt;Описание проблемы&lt;/h2&gt;\n&lt;p&gt;Приложение работало в CRI-совместимой среде внутри контейнера на виртуальной машине или физическом сервере, но после миграции приложения в Serverless Containers его вызов завершается ошибкой &lt;code&gt;502 Message Error during function invocation&lt;/code&gt;.&lt;/p&gt;\n&lt;h2 id=\"issue-resolution\"&gt;&lt;a href=\"ru/troubleshooting/serverless-containers/known-issues/serverless-container-invoking-error-502.html#issue-resolution\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Решение&lt;/span&gt;&lt;/a&gt;Решение&lt;/h2&gt;\n&lt;p&gt;Ошибка с кодом 502 может возникать, когда код в контейнере отправляет HTTP-запрос, однако этот запрос завершается с ошибкой.&lt;/p&gt;\n&lt;p&gt;Проверьте журнал работы контейнера. В нем может содержаться полный текст ошибки вместе с упоминанием проблемного запроса. Если в журнале работы контейнера нет полезных данных – сконфигурируйте &lt;a href=\"ru/serverless-containers/concepts/logs.html\"&gt;расширенное логирование&lt;/a&gt; для приложения внутри контейнера.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-alert\" note-type=\"alert\"&gt;&lt;p class=\"yfm-note-title\"&gt;Внимание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;При вызове контейнера через HTTPS некоторые HTTP-заголовки запроса и ответа изменяются согласно принципам, описанным &lt;a href=\"ru/serverless-containers/concepts/invoke.html#filter\"&gt;в документации&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;При миграции приложения в среду Serverless Containers следует учитывать эти изменения.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;h2 id=\"if-issue-still-persists\"&gt;&lt;a href=\"ru/troubleshooting/serverless-containers/known-issues/serverless-container-invoking-error-502.html#if-issue-still-persists\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Если проблема осталась&lt;/span&gt;&lt;/a&gt;Если проблема осталась&lt;/h2&gt;\n&lt;p&gt;Если вышеописанные действия не помогли решить проблему, &lt;a href=\"https://center.yandex.cloud/support\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;создайте запрос в техническую поддержку&lt;/a&gt;. При создании запроса укажите следующую информацию:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;Идентификатор контейнера.&lt;/li&gt;\n&lt;li&gt;Дату и время вызова контейнера, завершившегося с ошибкой.&lt;/li&gt;\n&lt;li&gt;Описание процедуры вызова контейнера: вызывается ли контейнер из кода стороннего приложения через API сервиса, напрямую из интерфейса &lt;a href=\"https://console.yandex.cloud\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Консоли управления&lt;/a&gt; или средствами утилиты YC CLI.&lt;/li&gt;\n&lt;li&gt;Полный текст ошибки из журнала контейнера Serverless Containers.&lt;/li&gt;\n&lt;/ol&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Описание проблемы","href":"ru/troubleshooting/serverless-containers/known-issues/serverless-container-invoking-error-502.html#issue-description","level":2},{"title":"Решение","href":"ru/troubleshooting/serverless-containers/known-issues/serverless-container-invoking-error-502.html#issue-resolution","level":2},{"title":"Если проблема осталась","href":"ru/troubleshooting/serverless-containers/known-issues/serverless-container-invoking-error-502.html#if-issue-still-persists","level":2}],"title":"Устранение ошибки &lt;code&gt;Code 502 Message Error during function invocation&lt;/code&gt;"},"router":{"pathname":"ru/troubleshooting/serverless-containers/known-issues/serverless-container-invoking-error-502","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/troubleshooting/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

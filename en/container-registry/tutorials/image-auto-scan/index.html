@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>How to run automatic Docker image scans on push | Yandex Container Registry</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="This guide describes how you can set up automatic Docker image scans on push to Yandex Container Registry.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;You can enable auto &lt;a href=\"en/container-registry/concepts/vulnerability-scanner.html\"&gt;scans&lt;/a&gt; of &lt;a href=\"en/container-registry/concepts/docker-image.html\"&gt;Docker images&lt;/a&gt; for vulnerabilities on push to &lt;a href=\"en/container-registry/\"&gt;Yandex Container Registry&lt;/a&gt; in the &lt;a href=\"en/container-registry/operations/scanning-docker-image.html#automatically\"&gt;vulnerability scanner settings&lt;/a&gt; without creating any &lt;a href=\"en/functions/\"&gt;Yandex Cloud Functions&lt;/a&gt; &lt;a href=\"en/functions/concepts/function.html\"&gt;functions&lt;/a&gt; and &lt;a href=\"en/functions/concepts/trigger/index.html\"&gt;triggers&lt;/a&gt;.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;In this tutorial, you will create a Container Registry &lt;a href=\"en/container-registry/concepts/registry.html\"&gt;registry&lt;/a&gt; to store a Docker image. You will also set up automatic scanning for vulnerabilities on push to the registry. A Cloud Functions trigger will track changes to the registry and invoke a function to start scanning when you push a Docker image to the registry.&lt;/p&gt;\n&lt;p&gt;To set up and run Docker image vulnerability &lt;a href=\"en/container-registry/concepts/vulnerability-scanner.html\"&gt;scanning&lt;/a&gt; on push to Container Registry, use the following tools:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/container-registry/tutorials/image-auto-scan/console.html\"&gt;Management console, CLI, and API&lt;/a&gt;: Use the Yandex Cloud management console, CLI, or API to create your infrastructure step by step.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/container-registry/tutorials/image-auto-scan/terraform.html\"&gt;Terraform&lt;/a&gt;: Streamline creating and managing your resources using the &lt;em&gt;infrastructure as code&lt;/em&gt; (IaC) approach. Download a Terraform configuration example from the GitHub repository and then deploy the infrastructure using the &lt;a href=\"https://terraform-provider.yandexcloud.net\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Yandex Cloud Terraform provider&lt;/a&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"This guide describes how you can set up automatic Docker image scans on push to Yandex Container Registry."}],"title":"How to run automatic Docker image scans on push","description":"This guide describes how you can set up automatic Docker image scans on push to Yandex Container Registry."},"headings":[],"title":"Automatic Docker image scan on push"},"router":{"pathname":"en/container-registry/tutorials/image-auto-scan/index","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/container-registry/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

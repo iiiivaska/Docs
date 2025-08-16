@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Setting up GUI and graphic environment on Linux VMs | All solutions</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"case-description\"&gt;&lt;a href=\"en/troubleshooting/compute/how-to/access-gui-and-xorg-on-linux-vm.html#case-description\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Issue description&lt;/span&gt;&lt;/a&gt;Issue description&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;You need to use graphical applications on VM instances with Linux OS&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"case-resolution\"&gt;&lt;a href=\"en/troubleshooting/compute/how-to/access-gui-and-xorg-on-linux-vm.html#case-resolution\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Solution&lt;/span&gt;&lt;/a&gt;Solution&lt;/h2&gt;\n&lt;p&gt;There are four options that allow you to use a graphical desktop environment on Linux VMs:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;Use VNC or RDP To do this:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;Install a desktop environment&lt;/li&gt;\n&lt;li&gt;After this, install xrdp or a VNC server (for connecting via RDP or VNC, respectively)&lt;br /&gt;\nWe recommend using a combination of a VNC server that listens only to localhost, and an SSH tunnel: in this case, you will eliminate the risk of attackers connecting to your VM via VNC, as well as encrypt your VNC traffic. The guide &lt;a href=\"https://habr.com/ru/company/ua-hosting/blog/273201/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;at this link&lt;/a&gt; might help you.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Forward Xorg to your local computer. There are also numerous articles online on how to do this. Use &lt;a href=\"https://sourceforge.net/projects/xming/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Xming&lt;/a&gt; for Windows:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;Install a desktop environment&lt;/li&gt;\n&lt;li&gt;Set up Xorg forwarding in your SSH client and connect to the VM&lt;/li&gt;\n&lt;li&gt;Start the graphical application from the terminal.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Use Terraform to create a VM with an installed graphical environment, like &lt;a href=\"https://nikolaymatrosov.medium.com/rdp-%D0%BD%D0%B0-ubuntu-%D0%B2-yandex-cloud-c9d7870a47cc\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;here&lt;/a&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Use Docker image with pre-installed desktop environment LXDE and x11vnc VNC-server&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;Install Docker.&lt;/li&gt;\n&lt;li&gt;Run ready-to-use lightweight Ubuntu image:&lt;/li&gt;\n&lt;/ol&gt;\n\n    &lt;div class=\"yfm-clipboard\"&gt;\n        &lt;pre&gt;&lt;code class=\"hljs\"&gt;docker run -p 127.0.0.1:6080:80 -e HTTP_PASSWORD=&amp;lt;your password&amp;gt; -v /dev/shm:/dev/shm dorowu/ubuntu-desktop-lxde-vnc\n&lt;/code&gt;&lt;/pre&gt;\n\n        &lt;button class=\"yfm-clipboard-button\"&gt;\n            &lt;svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" class=\"yfm-clipboard-icon\" data-animation=\"77\"&gt;\n                &lt;path fill=\"currentColor\" d=\"M19,21H8V7H19M19,5H8A2,2 0 0,0 6,7V21A2,2 0 0,0 8,23H19A2,2 0 0,0 21,21V7A2,2 0 0,0 19,5M16,1H4A2,2 0 0,0 2,3V17H4V3H16V1Z\"&gt;&lt;/path&gt;\n                &lt;path stroke=\"currentColor\" fill=\"transparent\" stroke-width=\"1.5\" d=\"M9.5 13l3 3l5 -5\" visibility=\"hidden\"&gt;\n                    &lt;animate id=\"visibileAnimation-77\" attributeName=\"visibility\" from=\"hidden\" to=\"visible\" dur=\"0.2s\" fill=\"freeze\" begin&gt;&lt;/animate&gt;\n                    &lt;animate id=\"hideAnimation-77\" attributeName=\"visibility\" from=\"visible\" to=\"hidden\" dur=\"1s\" begin=\"visibileAnimation-77.end+1\" fill=\"freeze\"&gt;&lt;/animate&gt;\n                &lt;/path&gt;\n            &lt;/svg&gt;\n        &lt;/button&gt;\n    &lt;/div&gt;\n&lt;ol start=\"3\" style=\"--hier-list-start:2\"&gt;\n&lt;li&gt;Forward 6080 port to your machine.&lt;/li&gt;\n&lt;li&gt;Open &lt;code&gt;http://&amp;lt;address&amp;gt;:6080&lt;/code&gt; in browser and authenicate with login root and your password. Use left menu for clipboard and keystrokes (such as Ctrl, Alt, Win, Tab).&lt;/li&gt;\n&lt;li&gt;Install and start graphical application.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;div class=\"yfm-note yfm-accent-alert\" note-type=\"alert\"&gt;&lt;p class=\"yfm-note-title\"&gt;Внимание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Our technical support does not provide advice on the setup and use of third-party software on VM instances.&lt;br /&gt;\nYandex Cloud users are solely responsible for administering operating systems, setting up third-party software, and writing code in various programming languages.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Issue description","href":"en/troubleshooting/compute/how-to/access-gui-and-xorg-on-linux-vm.html#case-description","level":2},{"title":"Solution","href":"en/troubleshooting/compute/how-to/access-gui-and-xorg-on-linux-vm.html#case-resolution","level":2}],"title":"Setting up GUI and graphic environment on Linux VMs"},"router":{"pathname":"en/troubleshooting/compute/how-to/access-gui-and-xorg-on-linux-vm","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/troubleshooting/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

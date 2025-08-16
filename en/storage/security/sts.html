@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Security Token Service | Yandex Object Storage</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="noIndex" content="true">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;&lt;em&gt;Security Token Service&lt;/em&gt;: Identity and Access Management component used to get &lt;em&gt;temporary access keys&lt;/em&gt; compatible with &lt;a href=\"en/storage/s3/index.html\"&gt;AWS S3 API&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Temporary access keys as an authentication method are only supported in &lt;a href=\"en/storage/\"&gt;Yandex Object Storage&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;With temporary keys, you can set up granular access to Object Storage &lt;a href=\"en/storage/concepts/bucket.html\"&gt;buckets&lt;/a&gt; for multiple users with a single &lt;a href=\"en/iam/concepts/users/service-accounts.html\"&gt;service account&lt;/a&gt;. The service account permissions must include all the permissions you want to grant using temporary keys.&lt;/p&gt;\n&lt;p&gt;A temporary access key is created based on a &lt;a href=\"en/iam/concepts/authorization/access-key.html\"&gt;static key&lt;/a&gt;, but, unlike it, it has a limited lifetime and access permissions. Access permissions and lifetime are set for each temporary key individually.&lt;/p&gt;\n&lt;p&gt;The maximum key lifetime is 12 hours.&lt;/p&gt;\n&lt;p&gt;To set up access permissions for the key, you need an &lt;a href=\"en/storage/security/policy.html\"&gt;access policy&lt;/a&gt; in JSON format based on &lt;a href=\"en/storage/s3/api-ref/policy/scheme.html\"&gt;this schema&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Temporary Security Token Service keys inherit the access permissions of the service account but are limited by the bucket-level access policy. If you set up a temporary key’s access policy to allow operations the service account has no permissions for, such operations will not be performed.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-tip\" note-type=\"tip\"&gt;&lt;p class=\"yfm-note-title\"&gt;Совет&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;If a service account has roles in Object Storage for a folder, users with temporary keys will get view access to buckets in that folder. We recommend assigning service account roles for specific buckets, rather than a folder.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;div class=\"yfm-note yfm-accent-warning\" note-type=\"warning\"&gt;&lt;p class=\"yfm-note-title\"&gt;Важно&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;The access is checked by object &lt;a href=\"en/storage/security/acl.html\"&gt;ACL&lt;/a&gt; after checking the Security Token Service policy. Therefore, if the service account through which you obtain temporary access keys has ACL permissions configured for objects in the bucket, those objects will become available for temporary access key requests, regardless of the specified policy. For more information, see &lt;a href=\"en/storage/security/overview.html\"&gt;how the access management works&lt;/a&gt; in Object Storage.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;This means you can, for instance, provide different users with temporary permissions to read and write objects to different &lt;a href=\"en/storage/concepts/object.html#folder\"&gt;prefixes (folders)&lt;/a&gt; of the same bucket. To solve this task using static keys, you would need to create a dedicated service account for each user, while the number of service accounts in the cloud is &lt;a href=\"en/iam/concepts/limits.html#iam-quotas\"&gt;limited&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;A temporary key consists of the following parts:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Key ID (same as the static key ID)&lt;/li&gt;\n&lt;li&gt;Secret key&lt;/li&gt;\n&lt;li&gt;Session token&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;To get a temporary access key using Security Token Service, use the &lt;a href=\"en/storage/tools/aws-cli.html\"&gt;AWS Command Line Interface (AWS CLI)&lt;/a&gt; or an HTTP API compatible with the &lt;a href=\"https://docs.aws.amazon.com/STS/latest/APIReference/welcome.html\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;AWS STS API&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;There is a separate &lt;a href=\"en/api-design-guide/concepts/endpoints.html\"&gt;API endpoint&lt;/a&gt; for Security Token Service: &lt;code&gt;https://sts.yandexcloud.net&lt;/code&gt;.&lt;/p&gt;\n&lt;p&gt;For more information, see this &lt;a href=\"en/iam/operations/sa/create-sts-key.html\"&gt;Creating a temporary access key using {{ sts-name }}&lt;/a&gt; article.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-warning\" note-type=\"warning\"&gt;&lt;p class=\"yfm-note-title\"&gt;Важно&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;You cannot revoke a temporary key. However, you can &lt;a href=\"en/iam/operations/authentication/manage-access-keys.html#delete-access-key\"&gt;delete&lt;/a&gt; a static key used to issue a temporary one.&lt;/p&gt;\n&lt;p&gt;This will revoke permissions for all temporary access keys created based on the deleted static key.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;h4 id=\"see-also\"&gt;&lt;a href=\"en/storage/security/sts.html#see-also\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;See also&lt;/span&gt;&lt;/a&gt;See also&lt;/h4&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/storage/security/overview.html\"&gt;Access management methods in Object Storage: Overview&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}],"noIndex":true},"headings":[],"title":"Security Token Service"},"router":{"pathname":"en/storage/security/sts","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/storage/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

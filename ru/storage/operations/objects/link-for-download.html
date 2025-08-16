@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Получение ссылки на скачивание объекта из бакета в Yandex Object Storage | Yandex Object Storage</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Следуя данной инструкции, вы сможете получить ссылку на скачивание объекта из бакета в Object Storage.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+        <link type="text/css" rel="stylesheet" href="_assets/tabs-extension.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Если у вас публичный бакет, объекты доступны всегда, даже если для бакета не настроен &lt;a href=\"ru/storage/concepts/hosting.html\"&gt;хостинг сайта&lt;/a&gt;. Ссылку можно получить по этой инструкции либо сформировать самостоятельно. &lt;a href=\"ru/storage/concepts/object.html#object-url\"&gt;Подробнее про формат ссылки&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Если у вас бакет с ограниченным доступом, то Object Storage позволяет сгенерировать подписанную ссылку на объект. Любой человек, получивший эту ссылку, сможет скачать объект даже из бакета с ограниченным доступом. &lt;a href=\"ru/storage/concepts/pre-signed-urls.html\"&gt;Подробнее про подписанные ссылки, их генерацию и использование&lt;/a&gt;.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Если для бакета настроена &lt;a href=\"ru/storage/operations/buckets/policy.html\"&gt;политика доступа&lt;/a&gt;, запрещающая создание подписанных ссылок, создать ссылку не получится.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;div class=\"yfm-tabs\" data-diplodoc-group=\"instructions\" data-diplodoc-variant=\"regular\"&gt;\n&lt;div class=\"yfm-tab-list\" role=\"tablist\"&gt;\n&lt;div data-diplodoc-id=\"console\" data-diplodoc-key=\"console\" class=\"yfm-tab yfm-tab-group active\" role=\"tab\" tabindex=\"0\" data-diplodoc-is-active=\"true\"&gt;Консоль управления&lt;/div&gt;\n&lt;/div&gt;\n&lt;div id=\"6fi2m8qu\" class=\"yfm-tab-panel active\" role=\"tabpanel\" data-title=\"Консоль управления\"&gt;\n&lt;ol&gt;\n&lt;li&gt;В &lt;a href=\"https://console.yandex.cloud\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;консоли управления&lt;/a&gt; выберите каталог.&lt;/li&gt;\n&lt;li&gt;Выберите сервис &lt;strong&gt;Object Storage&lt;/strong&gt;.&lt;/li&gt;\n&lt;li&gt;Нажмите на имя необходимого бакета.&lt;/li&gt;\n&lt;li&gt;Нажмите на имя объекта.&lt;/li&gt;\n&lt;li&gt;Нажмите &lt;svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" fill=\"currentColor\" aria-hidden=\"true\" class=\"g-icon\"&gt;&lt;svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 16 16\"&gt;&lt;path fill-rule=\"evenodd\" d=\"m13.035 4.17-1.222-1.223c-.728-.73-1.998-.73-2.727 0L7.864 4.171a1.93 1.93 0 0 0-.118 2.586l1.003-1.004a.53.53 0 0 1 .105-.59l1.222-1.224a.527.527 0 0 1 .747 0l1.222 1.223a.53.53 0 0 1 0 .75l-1.222 1.223a.54.54 0 0 1-.587.103L9.231 8.245a1.9 1.9 0 0 0 1.219.447c.515 0 .999-.2 1.363-.565l1.222-1.225a1.936 1.936 0 0 0 0-2.731m-3.01 2.783a.701.701 0 0 0-.989-.991l-.066.066-.99.991-.951.953-.99.991-.066.066a.701.701 0 0 0 .99.992l.066-.066.99-.992.951-.953.99-.991zm-2.88 3.866a.53.53 0 0 0 .105-.59l1.003-1.005a1.93 1.93 0 0 1-.118 2.587l-1.222 1.223a1.91 1.91 0 0 1-1.364.566c-.515 0-.999-.2-1.363-.566l-1.222-1.223a1.937 1.937 0 0 1 0-2.732l1.222-1.224c.683-.685 1.839-.718 2.581-.117L5.766 8.741a.52.52 0 0 0-.59.106L3.954 10.07a.53.53 0 0 0 0 .749l1.221 1.223c.2.198.55.198.748 0z\" clip-rule=\"evenodd\"&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/svg&gt; &lt;strong&gt;Получить ссылку&lt;/strong&gt; в правом верхнем углу.&lt;/li&gt;\n&lt;li&gt;Для бакета с ограниченным доступом укажите &lt;strong&gt;Время жизни&lt;/strong&gt; ссылки в часах или днях (максимум 30 дней).&lt;/li&gt;\n&lt;li&gt;Нажмите &lt;strong&gt;Получить ссылку&lt;/strong&gt;.&lt;/li&gt;\n&lt;li&gt;Скопируйте полученную ссылку.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Продлить срок действия подписанной ссылки на объект в бакете с ограниченным доступом нельзя. Если срок действия ссылки истек, сформируйте новую ссылку.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Следуя данной инструкции, вы сможете получить ссылку на скачивание объекта из бакета в Object Storage."}],"style":["_assets/tabs-extension.css"],"script":["_assets/tabs-extension.js"],"title":"Получение ссылки на скачивание объекта из бакета в Yandex Object Storage","description":"Следуя данной инструкции, вы сможете получить ссылку на скачивание объекта из бакета в Object Storage."},"headings":[],"title":"Получение ссылки на скачивание"},"router":{"pathname":"ru/storage/operations/objects/link-for-download","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/storage/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        <script type="application/javascript" defer src="_assets/tabs-extension.js"></script>
+        
+    </body>
+</html>

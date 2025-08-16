@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Как читать график <code>Connections quota utilization</code> | Все решения</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h1&gt;Как читать график &lt;code&gt;Connections quota utilization&lt;/code&gt;&lt;/h1&gt;\n&lt;h2 id=\"case-description\"&gt;&lt;a href=\"ru/troubleshooting/compute/how-to/connections-quota-utilization.html#case-description\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Описание сценария&lt;/span&gt;&lt;/a&gt;Описание сценария&lt;/h2&gt;\n&lt;p&gt;Необходимо разобраться, как читать график &lt;code&gt;Connections quota utilization&lt;/code&gt;.&lt;/p&gt;\n&lt;h2 id=\"case-resolution\"&gt;&lt;a href=\"ru/troubleshooting/compute/how-to/connections-quota-utilization.html#case-resolution\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Решение&lt;/span&gt;&lt;/a&gt;Решение&lt;/h2&gt;\n&lt;p&gt;&lt;code&gt;Connections quota utilization&lt;/code&gt; — это процент от лимита (50 000) на количество одновременно установленных TCP/UDP-соединений на виртуальной машине. Для каждого соединения мы храним некоторое состояние, которое живет в случаях:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;пока активно сетевое соединение;&lt;/li&gt;\n&lt;li&gt;пока не произошло закрытие сессии (&lt;code&gt;FIN&lt;/code&gt;/&lt;code&gt;RST&lt;/code&gt;);&lt;/li&gt;\n&lt;li&gt;пока не прошло три минуты после последнего пакета.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Некоторое ПО, например, оверлейные сети Docker Swarm, генерируют большое количество незакрытых UDP-соединений. В результате лимит может быть быстро исчерпан. Для обхода этого ограничения можно включить опцию &lt;code&gt;Superflow&lt;/code&gt;, которая позволяет увеличить лимит на количество соединений за счет того, что большие группы соединений учитываются гипервизором как одно.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;При работе сетевой подсистемы ВМ по умолчанию задействуется определенная часть ресурсов ее vCPU.&lt;/p&gt;\n&lt;p&gt;Например, несколько сетевых соединений в некоторых случаях могут объединяться гипервизором в одну сессию (&lt;em&gt;flow&lt;/em&gt;). Этот подход отличается от программно-ускоренной сети – другого способа ускорить операции ввода-вывода на ВМ.&lt;/p&gt;\n&lt;p&gt;Если при создании ВМ для нее была включена опция &lt;strong&gt;Программное ускорение сети&lt;/strong&gt;, то входящие сетевые пакеты будут обработаны на отдельных выделенных ядрах гипервизора. Это позволяет снизить уровень потребления vCPU виртуальной машины, делая работу сервисов, запущенных на ВМ, более стабильной при значительном уровне нагрузки.&lt;/p&gt;\n&lt;p&gt;Подробнее пишем в &lt;a href=\"ru/compute/concepts/software-accelerated-network.html\"&gt;документации&lt;/a&gt;.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Описание сценария","href":"ru/troubleshooting/compute/how-to/connections-quota-utilization.html#case-description","level":2},{"title":"Решение","href":"ru/troubleshooting/compute/how-to/connections-quota-utilization.html#case-resolution","level":2}],"title":"Как читать график &lt;code&gt;Connections quota utilization&lt;/code&gt;"},"router":{"pathname":"ru/troubleshooting/compute/how-to/connections-quota-utilization","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/troubleshooting/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

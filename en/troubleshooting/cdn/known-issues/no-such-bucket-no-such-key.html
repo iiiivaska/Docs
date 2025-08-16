@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Fixing the "no such bucket" and "no such key" errors when uploading objects from CDN | All solutions</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"issue-description\"&gt;&lt;a href=\"en/troubleshooting/cdn/known-issues/no-such-bucket-no-such-key.html#issue-description\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Issue description&lt;/span&gt;&lt;/a&gt;Issue description&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;You cannot download objects by CDN links the first time&lt;/li&gt;\n&lt;li&gt;Sometimes, objects by CDN links start downloading after you refresh the browser page.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"issue-resolution\"&gt;&lt;a href=\"en/troubleshooting/cdn/known-issues/no-such-bucket-no-such-key.html#issue-resolution\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Solution&lt;/span&gt;&lt;/a&gt;Solution&lt;/h2&gt;\n&lt;p&gt;Possibly, the value of the &lt;code&gt;origin&lt;/code&gt; field in CDN parameters is set to &lt;code&gt;&amp;lt;bucket_name&amp;gt;.website.yandexcloud.net&lt;/code&gt; and &lt;code&gt;header host&lt;/code&gt; is set to  &lt;code&gt;&amp;lt;bucket_name&amp;gt;.storage.yandexcloud.net&lt;/code&gt;. You need both parameters to have the same values.&lt;/p&gt;\n&lt;p&gt;Change the values if they differ and wait for some time (up to 15 minutes). Then check if you can download objects by CDN links.&lt;/p&gt;\n&lt;h2 id=\"if-issue-still-persists\"&gt;&lt;a href=\"en/troubleshooting/cdn/known-issues/no-such-bucket-no-such-key.html#if-issue-still-persists\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;If the issue persists&lt;/span&gt;&lt;/a&gt;If the issue persists&lt;/h2&gt;\n&lt;p&gt;If the above actions didn't help, &lt;a href=\"https://console.cloud.yandex.ru/support?section=contact\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;create a request for support&lt;/a&gt;.&lt;br /&gt;\nIn the request, specify the following information:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;CDN ID&lt;/li&gt;\n&lt;li&gt;One or more problematic CDN object links&lt;/li&gt;\n&lt;li&gt;Problem description.&lt;/li&gt;\n&lt;/ol&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Issue description","href":"en/troubleshooting/cdn/known-issues/no-such-bucket-no-such-key.html#issue-description","level":2},{"title":"Solution","href":"en/troubleshooting/cdn/known-issues/no-such-bucket-no-such-key.html#issue-resolution","level":2},{"title":"If the issue persists","href":"en/troubleshooting/cdn/known-issues/no-such-bucket-no-such-key.html#if-issue-still-persists","level":2}],"title":"Fixing the \"no such bucket\" and \"no such key\" errors when uploading objects from CDN"},"router":{"pathname":"en/troubleshooting/cdn/known-issues/no-such-bucket-no-such-key","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/troubleshooting/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

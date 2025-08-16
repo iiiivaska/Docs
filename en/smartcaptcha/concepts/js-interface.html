@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>JavaScript Interface object | Yandex SmartCaptcha</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;JavaScript Interface is an object Android transfers to &lt;strong&gt;WebView&lt;/strong&gt;. The front end will then access this object to send messages using a callback function on Android.&lt;/p&gt;\n&lt;h2 id=\"structure\"&gt;&lt;a href=\"en/smartcaptcha/concepts/js-interface.html#structure\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;JavaScript Interface structure&lt;/span&gt;&lt;/a&gt;JavaScript Interface structure&lt;/h2&gt;\n&lt;h3 id=\"ongettoken-method\"&gt;&lt;a href=\"en/smartcaptcha/concepts/js-interface.html#ongettoken-method\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;onGetToken(token: String): Unit method&lt;/span&gt;&lt;/a&gt;onGetToken(token: String): Unit method&lt;/h3&gt;\n&lt;p&gt;This is a required method, through which a token for passing CAPTCHA verification is transferred. It is called on the front end once the service has handled a user's attempt to pass CAPTCHA verification.&lt;/p&gt;\n&lt;h3 id=\"onchallengevisible-method\"&gt;&lt;a href=\"en/smartcaptcha/concepts/js-interface.html#onchallengevisible-method\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;onChallengeVisible(): Unit method&lt;/span&gt;&lt;/a&gt;onChallengeVisible(): Unit method&lt;/h3&gt;\n&lt;p&gt;This is an optional method which you may only need to embed an invisible CAPTCHA. It is called when the invisible CAPTCHA shows a challenge to the user. By default, &lt;strong&gt;WebView&lt;/strong&gt; with invisible CAPTCHA is hidden, so you need to track the moment when the &lt;strong&gt;WebView&lt;/strong&gt; needs to be displayed.&lt;/p&gt;\n&lt;h3 id=\"onchallengehidden-method\"&gt;&lt;a href=\"en/smartcaptcha/concepts/js-interface.html#onchallengehidden-method\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;onChallengeHidden(): Unit method&lt;/span&gt;&lt;/a&gt;onChallengeHidden(): Unit method&lt;/h3&gt;\n&lt;p&gt;This is an optional method which you may only need to embed an invisible CAPTCHA. If the user swiped CAPTCHA off, they cannot restore it on their own; you will need to show the previous screen to the user.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Note&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;When creating a class, the above methods are marked with the &lt;code&gt;@JavascriptInterface&lt;/code&gt; annotation.&lt;br /&gt;\nIf you develop your own website with CAPTCHA, you can change the names of these methods. In this case, you will need to change the method names on the front-end side, too.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"JavaScript Interface structure","href":"en/smartcaptcha/concepts/js-interface.html#structure","level":2,"items":[{"title":"onGetToken(token: String): Unit method","href":"en/smartcaptcha/concepts/js-interface.html#ongettoken-method","level":3},{"title":"onChallengeVisible(): Unit method","href":"en/smartcaptcha/concepts/js-interface.html#onchallengevisible-method","level":3},{"title":"onChallengeHidden(): Unit method","href":"en/smartcaptcha/concepts/js-interface.html#onchallengehidden-method","level":3}]}],"title":"JavaScript Interface object"},"router":{"pathname":"en/smartcaptcha/concepts/js-interface","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/smartcaptcha/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Связи чарта в дашбордах и отчетах | Yandex DataLens</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Из статьи вы узнаете про связи чарта в дашбордах и отчетах.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Функциональность доступна только в рамках &lt;a href=\"ru/datalens/datalens/pricing.html#service-plans\"&gt;тарифного плана&lt;/a&gt; Business.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;Чарты и селекторы, построенные в Editor на данный момент получают все параметры с дашборда, что может приводить к обновлению чарта, даже если он не использует параметр с таким именем. Поэтому в связях для такого случая будет указано значение &lt;code&gt;Не определено&lt;/code&gt;. Чтобы избежать лишней нагрузки на источники, добавьте тип связи &lt;code&gt;Не связано&lt;/code&gt; со всеми селекторами и чартами, которые не должны приводить к обновлению.&lt;/p&gt;\n&lt;p&gt;При этом, чтобы оперировать в чарте значениями параметров, которые были получены из вне (например, с дашборда с селектора), необходимо прописать дефолтные значения параметров в виджетах на дашборде/отчете.&lt;/p&gt;\n&lt;p&gt;В отличие от визардных чартов и селекторов, построенных на датасетах, которые связываются автоматически, чарты и селекторы, построенные в Editor связываются автоматически только при совпадении имени параметра этого чарта и id поля датасета в другом чарте/селекторе. Иначе для установки связи между необходимо добавить &lt;a href=\"ru/datalens/dashboard/link.html#alias\"&gt;алиасы&lt;/a&gt;.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Из статьи вы узнаете про связи чарта в дашбордах и отчетах."}],"title":"Связи чарта в дашбордах и отчетах","description":"Из статьи вы узнаете про связи чарта в дашбордах и отчетах."},"headings":[],"title":"Связи чарта в дашбордах и отчетах"},"router":{"pathname":"ru/datalens/charts/editor/links","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/datalens/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

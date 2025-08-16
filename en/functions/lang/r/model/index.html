@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../../" />
+        <title>R programming model in Yandex Cloud Functions | Yandex Cloud Functions</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Setting a function handler means writing an R function with the event and context parameters.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Setting a function handler means writing an R function with the following parameters:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;code&gt;event&lt;/code&gt;: &lt;a href=\"en/functions/concepts/function-invoke.html#request\"&gt;Request&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;context&lt;/code&gt;: &lt;a href=\"en/functions/lang/r/context.html\"&gt;Call context&lt;/a&gt; information&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"examples\"&gt;&lt;a href=\"en/functions/lang/r/model/index.html#examples\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Examples&lt;/span&gt;&lt;/a&gt;Examples&lt;/h2&gt;\n&lt;h3 id=\"http-req\"&gt;&lt;a href=\"en/functions/lang/r/model/index.html#http-req\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Working with HTTP request arguments&lt;/span&gt;&lt;/a&gt;Working with HTTP request arguments&lt;/h3&gt;\n&lt;p&gt;The following function outputs the value of the &lt;code&gt;arg&lt;/code&gt; request parameter:&lt;/p&gt;\n\n    &lt;div class=\"yfm-clipboard\"&gt;\n        &lt;pre&gt;&lt;code class=\"hljs R\"&gt;handler &lt;span class=\"hljs-operator\"&gt;&amp;lt;-&lt;/span&gt; &lt;span class=\"hljs-keyword\"&gt;function&lt;/span&gt;&lt;span class=\"hljs-punctuation\"&gt;(&lt;/span&gt;event&lt;span class=\"hljs-punctuation\"&gt;,&lt;/span&gt; context&lt;span class=\"hljs-punctuation\"&gt;)&lt;/span&gt; &lt;span class=\"hljs-punctuation\"&gt;{&lt;/span&gt;\n  &lt;span class=\"hljs-built_in\"&gt;return&lt;/span&gt; &lt;span class=\"hljs-punctuation\"&gt;(&lt;/span&gt;&lt;span class=\"hljs-built_in\"&gt;list&lt;/span&gt;&lt;span class=\"hljs-punctuation\"&gt;(&lt;/span&gt;statusCode &lt;span class=\"hljs-operator\"&gt;=&lt;/span&gt; &lt;span class=\"hljs-number\"&gt;200&lt;/span&gt;&lt;span class=\"hljs-punctuation\"&gt;,&lt;/span&gt; body &lt;span class=\"hljs-operator\"&gt;=&lt;/span&gt; event&lt;span class=\"hljs-operator\"&gt;$&lt;/span&gt;queryStringParameters&lt;span class=\"hljs-operator\"&gt;$&lt;/span&gt;arg&lt;span class=\"hljs-punctuation\"&gt;)&lt;/span&gt;&lt;span class=\"hljs-punctuation\"&gt;)&lt;/span&gt;\n&lt;span class=\"hljs-punctuation\"&gt;}&lt;/span&gt;\n&lt;/code&gt;&lt;/pre&gt;\n\n        &lt;button class=\"yfm-clipboard-button\"&gt;\n            &lt;svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" class=\"yfm-clipboard-icon\" data-animation=\"24\"&gt;\n                &lt;path fill=\"currentColor\" d=\"M19,21H8V7H19M19,5H8A2,2 0 0,0 6,7V21A2,2 0 0,0 8,23H19A2,2 0 0,0 21,21V7A2,2 0 0,0 19,5M16,1H4A2,2 0 0,0 2,3V17H4V3H16V1Z\"&gt;&lt;/path&gt;\n                &lt;path stroke=\"currentColor\" fill=\"transparent\" stroke-width=\"1.5\" d=\"M9.5 13l3 3l5 -5\" visibility=\"hidden\"&gt;\n                    &lt;animate id=\"visibileAnimation-24\" attributeName=\"visibility\" from=\"hidden\" to=\"visible\" dur=\"0.2s\" fill=\"freeze\" begin&gt;&lt;/animate&gt;\n                    &lt;animate id=\"hideAnimation-24\" attributeName=\"visibility\" from=\"visible\" to=\"hidden\" dur=\"1s\" begin=\"visibileAnimation-24.end+1\" fill=\"freeze\"&gt;&lt;/animate&gt;\n                &lt;/path&gt;\n            &lt;/svg&gt;\n        &lt;/button&gt;\n    &lt;/div&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Setting a function handler means writing an R function with the event and context parameters."}],"title":"R programming model in Yandex Cloud Functions","description":"Setting a function handler means writing an R function with the event and context parameters."},"headings":[{"title":"Examples","href":"en/functions/lang/r/model/index.html#examples","level":2,"items":[{"title":"Working with HTTP request arguments","href":"en/functions/lang/r/model/index.html#http-req","level":3}]}],"title":"R programming model"},"router":{"pathname":"en/functions/lang/r/model/index","depth":6,"base":"../../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/functions/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

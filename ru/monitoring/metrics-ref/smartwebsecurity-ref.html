@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Метрики Yandex Smart Web Security | Yandex Monitoring</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Из статьи вы узнаете про метрики Smart Web Security.">
+        <meta name="editable" content="false">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;В этом разделе описаны метрики сервиса &lt;a href=\"ru/smartwebsecurity/\"&gt;Smart Web Security&lt;/a&gt;, поставляемые в Monitoring сервисом &lt;a href=\"ru/application-load-balancer/\"&gt;Yandex Application Load Balancer&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Имя метрики пишется в метку &lt;code&gt;name&lt;/code&gt;.&lt;/p&gt;\n&lt;p&gt;Все метрики сервиса Application Load Balancer имеют общую метку &lt;code&gt;service=application-load-balancer&lt;/code&gt;.&lt;/p&gt;\n&lt;h2 id=\"sws-metrics\"&gt;&lt;a href=\"ru/monitoring/metrics-ref/smartwebsecurity-ref.html#sws-metrics\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Метрики сервиса&lt;/span&gt;&lt;/a&gt;Метрики сервиса&lt;/h2&gt;\n&lt;p&gt;Общие метки для всех метрик Smart Web Security:&lt;/p&gt;\n&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th&gt;Метка&lt;/th&gt;\n&lt;th&gt;Значение&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;strong&gt;Общие метки&lt;/strong&gt;&lt;/td&gt;\n&lt;td&gt;&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;load_balancer&lt;/td&gt;\n&lt;td&gt;Имя &lt;a href=\"application-load-balancer/concepts/application-load-balancer.html\"&gt;L7-балансировщика&lt;/a&gt;&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;http_router&lt;/td&gt;\n&lt;td&gt;Имя &lt;a href=\"application-load-balancer/concepts/http-router.html\"&gt;HTTP-роутера&lt;/a&gt;&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;virtual_host&lt;/td&gt;\n&lt;td&gt;Имя &lt;a href=\"application-load-balancer/concepts/http-router.html#virtual-host\"&gt;виртуального хоста&lt;/a&gt;&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;strong&gt;Специальные метки&lt;/strong&gt;&lt;/td&gt;\n&lt;td&gt;&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;security_profile&lt;/td&gt;\n&lt;td&gt;Идентификатор &lt;a href=\"smartwebsecurity/concepts/profiles.html\"&gt;профиля безопасности&lt;/a&gt;&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;rule_name&lt;/td&gt;\n&lt;td&gt;Имя &lt;a href=\"smartwebsecurity/concepts/rules.html\"&gt;правила безопасности&lt;/a&gt;&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th&gt;Имя&lt;br /&gt;Тип, единицы измерения&lt;/th&gt;\n&lt;th&gt;Описание&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;load_balancer.smart_web_security.&lt;/code&gt;&lt;br /&gt;&lt;code&gt;requests_per_second&lt;/code&gt;&lt;br /&gt;&lt;code&gt;DGAUGE&lt;/code&gt;, запросы/с&lt;/td&gt;\n&lt;td&gt;Количество запросов к защищаемому ресурсу в секунду.&lt;br /&gt;Общие метки:&lt;ul&gt;&lt;li&gt;&lt;code&gt;route&lt;/code&gt; — имя &lt;a href=\"application-load-balancer/concepts/http-router.html#routes\"&gt;маршрута&lt;/a&gt;.&lt;/li&gt;&lt;li&gt;&lt;code&gt;zone&lt;/code&gt; — &lt;a href=\"overview/concepts/geo-scope.html\"&gt;зона доступности&lt;/a&gt;.&lt;/li&gt;&lt;li&gt;&lt;code&gt;backend&lt;/code&gt; — имя бэкенда.&lt;/li&gt;&lt;li&gt;&lt;code&gt;backend_group&lt;/code&gt; — имя &lt;a href=\"application-load-balancer/concepts/backend-group.html\"&gt;группы бэкендов&lt;/a&gt;.&lt;/li&gt;&lt;/ul&gt;&lt;br /&gt;Специальная метка &lt;code&gt;antirobot_verdict&lt;/code&gt; — действие с запросом по результатам проверок. Возможные значения:&lt;ul&gt;&lt;li&gt;&lt;code&gt;allow&lt;/code&gt; — запрос направлен к виртуальному хосту.&lt;/li&gt;&lt;li&gt;&lt;code&gt;captcha&lt;/code&gt; — запрос направлен в сервис &lt;a href=\"smartcaptcha/\"&gt;Yandex SmartCaptcha&lt;/a&gt; для дополнительной верификации.&lt;/li&gt;&lt;li&gt;&lt;code&gt;deny&lt;/code&gt; — запрос заблокирован.&lt;/li&gt;&lt;/ul&gt;&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;load_balancer.smart_web_security.&lt;/code&gt;&lt;br /&gt;&lt;code&gt;arl_requests_per_second&lt;/code&gt;&lt;br /&gt;&lt;code&gt;DGAUGE&lt;/code&gt;, запросы/с&lt;/td&gt;\n&lt;td&gt;Количество запросов к защищаемому ресурсу в секунду, прошедшему через модуль &lt;a href=\"smartwebsecurity/concepts/arl.html\"&gt;Advanced Rate Limiter&lt;/a&gt;.&lt;br /&gt;Общая метка &lt;code&gt;folderId&lt;/code&gt; — идентификатор &lt;a href=\"resource-manager/concepts/resources-hierarchy.html#folder\"&gt;каталога&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;Специальные метки:&lt;ul&gt;&lt;li&gt;&lt;code&gt;arl_profile&lt;/code&gt; — идентификатор профиля Advanced Rate Limiter.&lt;/li&gt;&lt;li&gt;&lt;code&gt;arl_verdict&lt;/code&gt; — действие с запросом по результатам проверок. Возможные значения:&lt;ul&gt;&lt;li&gt;&lt;code&gt;allow&lt;/code&gt; — запрос направлен к виртуальному хосту.&lt;/li&gt;&lt;li&gt;&lt;code&gt;deny&lt;/code&gt; — запрос заблокирован.&lt;/li&gt;&lt;/ul&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Из статьи вы узнаете про метрики Smart Web Security."}],"title":"Метрики Yandex Smart Web Security","description":"Из статьи вы узнаете про метрики Smart Web Security.","editable":false},"headings":[{"title":"Метрики сервиса","href":"ru/monitoring/metrics-ref/smartwebsecurity-ref.html#sws-metrics","level":2}],"title":"Метрики Yandex Smart Web Security"},"router":{"pathname":"ru/monitoring/metrics-ref/smartwebsecurity-ref","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/monitoring/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

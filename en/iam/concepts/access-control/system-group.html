@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>System groups | Yandex Identity and Access Management</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="In this tutorial, you will learn about system groups and their types.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;A &lt;em&gt;system group&lt;/em&gt; is a group of users (subjects) to which you can assign &lt;a href=\"en/iam/concepts/access-control/roles.html\"&gt;roles&lt;/a&gt;. In Yandex Cloud, there are two types of system groups: &lt;code&gt;All users in organization X&lt;/code&gt; and &lt;code&gt;All users in federation N&lt;/code&gt;. These groups allow you to grant access to your resources for a specific user group, but only for the operations that are allowed by the assigned role. System groups do not include &lt;a href=\"en/iam/concepts/users/service-accounts.html\"&gt;service accounts&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;System groups are dynamic: any new user added to an organization or federation automatically inherits all the permissions assigned to that organization or federation. When a user is removed from an organization or federation, those permissions are automatically revoked.&lt;/p&gt;\n&lt;p&gt;It is unsafe to assign roles with extensive permissions, such as &lt;code&gt;editor&lt;/code&gt; or &lt;code&gt;admin&lt;/code&gt;, to system groups.&lt;/p&gt;\n&lt;h3 id=\"allOrganizationUsers\"&gt;&lt;a href=\"en/iam/concepts/access-control/system-group.html#allOrganizationUsers\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;All users in organization X&lt;/span&gt;&lt;/a&gt;All users in organization X&lt;/h3&gt;\n&lt;p&gt;&lt;code&gt;All users in organization X&lt;/code&gt; includes all &lt;a href=\"en/organization/quickstart.html\"&gt;organization&lt;/a&gt; &lt;code&gt;X&lt;/code&gt; users.&lt;/p&gt;\n&lt;p&gt;When assigning a role to &lt;code&gt;All users in organization X&lt;/code&gt; via the &lt;a href=\"en/cli/quickstart.html\"&gt;CLI&lt;/a&gt;, &lt;a href=\"https://terraform-provider.yandexcloud.net/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Terraform&lt;/a&gt;, or &lt;a href=\"en/api-design-guide/concepts/general.html\"&gt;API&lt;/a&gt;, use &lt;code&gt;group:organization:&amp;lt;organization_ID&amp;gt;:users&lt;/code&gt; as the &lt;a href=\"en/iam/concepts/access-control/index.html#subject\"&gt;subject&lt;/a&gt; ID, where &lt;code&gt;&amp;lt;organization_ID&amp;gt;&lt;/code&gt; is the unique ID assigned to &lt;a href=\"en/organization/quickstart.html\"&gt;organization&lt;/a&gt; &lt;code&gt;X&lt;/code&gt;.&lt;/p&gt;\n&lt;h3 id=\"allFederationUsers\"&gt;&lt;a href=\"en/iam/concepts/access-control/system-group.html#allFederationUsers\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;All users in federation N&lt;/span&gt;&lt;/a&gt;All users in federation N&lt;/h3&gt;\n&lt;p&gt;&lt;code&gt;All users in federation N&lt;/code&gt; includes all &lt;a href=\"en/organization/concepts/add-federation.html\"&gt;identity federation&lt;/a&gt; &lt;code&gt;N&lt;/code&gt; users.&lt;/p&gt;\n&lt;p&gt;When assigning a role to &lt;code&gt;All users in federation N&lt;/code&gt; via the &lt;a href=\"en/cli/quickstart.html\"&gt;CLI&lt;/a&gt;, &lt;a href=\"https://terraform-provider.yandexcloud.net/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Terraform&lt;/a&gt;, or &lt;a href=\"en/api-design-guide/concepts/general.html\"&gt;API&lt;/a&gt;, use &lt;code&gt;group:federation:&amp;lt;federation_ID&amp;gt;:users&lt;/code&gt; as the &lt;a href=\"en/iam/concepts/access-control/index.html#subject\"&gt;subject&lt;/a&gt; ID, where &lt;code&gt;&amp;lt;federation_ID&amp;gt;&lt;/code&gt; is the unique ID assigned to &lt;a href=\"en/organization/concepts/add-federation.html\"&gt;identity federation&lt;/a&gt; &lt;code&gt;N&lt;/code&gt;.&lt;/p&gt;\n&lt;h2 id=\"examples\"&gt;&lt;a href=\"en/iam/concepts/access-control/system-group.html#examples\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Use cases&lt;/span&gt;&lt;/a&gt;Use cases&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/tutorials/security/integration-adfs.html\"&gt;Authentication using {{ microsoft-idp.ad-short }}&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/tutorials/security/integration-azure.html\"&gt;Authentication using {{ microsoft-idp.entra-id-full }}&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"In this tutorial, you will learn about system groups and their types."}],"title":"System groups","description":"In this tutorial, you will learn about system groups and their types."},"headings":[{"title":"Use cases","href":"en/iam/concepts/access-control/system-group.html#examples","level":2}],"title":"System groups"},"router":{"pathname":"en/iam/concepts/access-control/system-group","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/iam/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Справочник метрик сервиса Yandex Audit Trails в Yandex Monitoring | Yandex Audit Trails</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="На этой странице приведен справочник метрик сервиса Audit Trails, поставляемых в Yandex Monitoring.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;В этом разделе описаны метрики сервиса Audit Trails, поставляемые в &lt;a href=\"ru/monitoring/\"&gt;Monitoring&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Имя метрики пишется в метку &lt;code&gt;name&lt;/code&gt;.&lt;/p&gt;\n&lt;p&gt;Общие метки для всех метрик Audit Trails:&lt;/p&gt;\n&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th&gt;Метка&lt;/th&gt;\n&lt;th&gt;Значение&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;service&lt;/td&gt;\n&lt;td&gt;Идентификатор сервиса: &lt;code&gt;audit-trails&lt;/code&gt;&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;trail&lt;/td&gt;\n&lt;td&gt;Идентификатор &lt;a href=\"audit-trails/concepts/trail.html\"&gt;трейла&lt;/a&gt;&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;status&lt;/td&gt;\n&lt;td&gt;&lt;a href=\"audit-trails/concepts/trail.html#status\"&gt;Статус&lt;/a&gt; трейла&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;event_type&lt;/td&gt;\n&lt;td&gt;Тип события&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;event_source&lt;/td&gt;\n&lt;td&gt;Сервис-источник события&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;destination_type&lt;/td&gt;\n&lt;td&gt;&lt;a href=\"audit-trails/concepts/trail.html#target\"&gt;Объект назначения&lt;/a&gt;&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n&lt;p&gt;Метрики сервиса:&lt;/p&gt;\n&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th&gt;Имя метрики&lt;br /&gt;Тип, единицы измерения&lt;/th&gt;\n&lt;th&gt;Описание&lt;br /&gt;Метки&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;trail.status&lt;/code&gt;&lt;br /&gt;&lt;code&gt;IGAUGE&lt;/code&gt;, &lt;code&gt;ACTIVE&lt;/code&gt;/&lt;code&gt;ERROR&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Текущий статус трейла.&lt;br /&gt;Метрика может использоваться для создания алерта перехода трейла в нерабочее состояние.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;trail.processed_events_count&lt;/code&gt;&lt;br /&gt;&lt;code&gt;RATE&lt;/code&gt;, событий/с&lt;/td&gt;\n&lt;td&gt;Частота принятых в обработку событий с &lt;a href=\"audit-trails/concepts/trail.html#collecting-area\"&gt;области сбора&lt;/a&gt; аудитных логов.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;trail.unauthorized_events_count&lt;/code&gt;&lt;br /&gt;&lt;code&gt;RATE&lt;/code&gt;, событий/с&lt;/td&gt;\n&lt;td&gt;Частота появления событий с неудачно прошедшей проверкой прав доступа.&lt;br /&gt;Метрика может использоваться для создания алерта, предупреждающего о попытках неавторизованного доступа к ресурсам.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;trail.delivered_events_count&lt;/code&gt;&lt;br /&gt;&lt;code&gt;RATE&lt;/code&gt;, событий/с&lt;/td&gt;\n&lt;td&gt;Частота событий, доставленных в объект назначения.&lt;br /&gt;Метрика может использоваться для создания алерта, предупреждающего о временном прекращении загрузки аудитных логов в объект назначения, например по причине нехватки свободного места в бакете или отзыва у сервисного аккаунта необходимой роли.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;quota.trails_count.limit&lt;/code&gt;&lt;br /&gt;&lt;code&gt;IGAUGE&lt;/code&gt;, штуки&lt;/td&gt;\n&lt;td&gt;Текущая &lt;a href=\"audit-trails/concepts/limits.html\"&gt;квота&lt;/a&gt; трейлов на облако.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;quota.trails_count.usage&lt;/code&gt;&lt;br /&gt;&lt;code&gt;IGAUGE&lt;/code&gt;, штуки&lt;/td&gt;\n&lt;td&gt;Текущее потребление квоты трейлов на облако; метрика может использоваться для создания &lt;a href=\"monitoring/concepts/alerting.html\"&gt;алерта&lt;/a&gt;, предупреждающего о приближении к квоте.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n&lt;h2 id=\"whats-next\"&gt;&lt;a href=\"ru/audit-trails/concepts/user-metrics.html#whats-next\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Что дальше&lt;/span&gt;&lt;/a&gt;Что дальше&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Ознакомьтесь со сценариями &lt;a href=\"ru/audit-trails/tutorials/alerts-monitoring.html\"&gt;настройки алертов&lt;/a&gt; Audit Trails в Monitoring.&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"На этой странице приведен справочник метрик сервиса Audit Trails, поставляемых в Yandex Monitoring."}],"title":"Справочник метрик сервиса Yandex Audit Trails в Yandex Monitoring","description":"На этой странице приведен справочник метрик сервиса Audit Trails, поставляемых в Yandex Monitoring."},"headings":[{"title":"Что дальше","href":"ru/audit-trails/concepts/user-metrics.html#whats-next","level":2}],"title":"Справочник метрик Yandex Monitoring"},"router":{"pathname":"ru/audit-trails/concepts/user-metrics","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/audit-trails/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

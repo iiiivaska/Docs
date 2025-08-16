@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Виджеты в DataLens | Yandex DataLens</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Виджет – это элемент дашборда. Между виджетами Селектор и Чарт можно строить связи.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;&lt;em&gt;Виджет&lt;/em&gt; – это элемент дашборда. Между виджетами &lt;strong&gt;Селектор&lt;/strong&gt; и &lt;strong&gt;Чарт&lt;/strong&gt; можно строить связи.&lt;/p&gt;\n&lt;p&gt;В DataLens поддерживаются следующие типы виджетов:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/datalens/dashboard/widget.html#chart\"&gt;Чарт&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/datalens/dashboard/widget.html#selector\"&gt;Селектор&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/datalens/dashboard/widget.html#js-selector\"&gt;Селектор (JS)&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/datalens/dashboard/widget.html#text\"&gt;Текст&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/datalens/dashboard/widget.html#title\"&gt;Заголовок&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"chart\"&gt;&lt;a href=\"ru/datalens/dashboard/widget.html#chart\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Чарт&lt;/span&gt;&lt;/a&gt;Чарт&lt;/h2&gt;\n&lt;p&gt;Визуализация в виде таблицы или диаграммы.&lt;br /&gt;\nВы можете размещать чарты в любом месте дашборда, а также изменять его размеры.&lt;br /&gt;\nЧарты могут быть связаны с селекторами.&lt;/p&gt;\n&lt;p&gt;Подробнее о чартах в разделе &lt;a href=\"ru/datalens/concepts/chart/index.html\"&gt;Чарт&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"selector\"&gt;&lt;a href=\"ru/datalens/dashboard/widget.html#selector\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Селектор&lt;/span&gt;&lt;/a&gt;Селектор&lt;/h2&gt;\n&lt;p&gt;Фильтр, который влияет на результаты запросов на связанных с ним виджетах. Чтобы добавить селектор на дашборд, перейдите в раздел &lt;a href=\"ru/datalens/operations/dashboard/add-selector.html\"&gt;Добавление селектора на дашборд&lt;/a&gt;.&lt;br /&gt;\nСелектор может быть связан с чартом или другим селектором. Подробнее в разделе &lt;a href=\"ru/datalens/dashboard/link.html\"&gt;Связь&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Подробнее о селекторах в разделе &lt;a href=\"ru/datalens/dashboard/selector.html\"&gt;Селекторы&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"js-selector\"&gt;&lt;a href=\"ru/datalens/dashboard/widget.html#js-selector\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Селектор (JS)&lt;/span&gt;&lt;/a&gt;Селектор (JS)&lt;/h2&gt;\n&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Функциональность доступна только в рамках &lt;a href=\"ru/datalens/pricing.html#service-plans\"&gt;тарифного плана&lt;/a&gt; Business.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;Гибкий фильтр, созданный с помощью &lt;a href=\"ru/datalens/charts/editor/index.html\"&gt;Editor&lt;/a&gt;, который влияет на результаты запросов на связанных с ним виджетах через параметры на дашборде. Чтобы добавить JS-селектор на дашборд, перейдите в раздел &lt;a href=\"ru/datalens/charts/editor/add-js-selector.html\"&gt;Добавление селектора JS на дашборд&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Подробнее о JS-селекторах в разделе &lt;a href=\"ru/datalens/charts/editor/widgets/controls.html\"&gt;Селектор&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"text\"&gt;&lt;a href=\"ru/datalens/dashboard/widget.html#text\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Текст&lt;/span&gt;&lt;/a&gt;Текст&lt;/h2&gt;\n&lt;p&gt;Виджет в виде текста. Позволяет разместить набор ссылок, поясняющие надписи на дашборде и т.д. В виджете можно использовать только текстовое содержимое, а также применять &lt;a href=\"https://ru.wikipedia.org/wiki/Markdown\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;язык разметки Markdown&lt;/a&gt;.&lt;br /&gt;\nПодробнее об использовании разметки Markdown в разделе &lt;a href=\"ru/datalens/dashboard/markdown.html\"&gt;Markdown&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"title\"&gt;&lt;a href=\"ru/datalens/dashboard/widget.html#title\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Заголовок&lt;/span&gt;&lt;/a&gt;Заголовок&lt;/h2&gt;\n&lt;p&gt;Виджет в виде заголовка. Позволяет отделить чарты по смыслу, разбить их на группы в рамках одной страницы дашборда и сформировать оглавление для дашборда. В виджете можно использовать только текстовое содержимое.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Виджет – это элемент дашборда. Между виджетами Селектор и Чарт можно строить связи."}],"title":"Виджеты в DataLens","description":"Виджет – это элемент дашборда. Между виджетами Селектор и Чарт можно строить связи."},"headings":[{"title":"Чарт","href":"ru/datalens/dashboard/widget.html#chart","level":2},{"title":"Селектор","href":"ru/datalens/dashboard/widget.html#selector","level":2},{"title":"Селектор (JS)","href":"ru/datalens/dashboard/widget.html#js-selector","level":2},{"title":"Текст","href":"ru/datalens/dashboard/widget.html#text","level":2},{"title":"Заголовок","href":"ru/datalens/dashboard/widget.html#title","level":2}],"title":"Виджеты"},"router":{"pathname":"ru/datalens/dashboard/widget","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/datalens/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

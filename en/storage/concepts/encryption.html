@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Encryption in Object Storage | Yandex Object Storage</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;When using &lt;a href=\"en/storage/\"&gt;Yandex Object Storage&lt;/a&gt;, you have to make sure to encrypt critical data.&lt;/p&gt;\n&lt;p&gt;We recommend encrypting Object Storage buckets using &lt;a href=\"en/kms/\"&gt;Yandex Key Management Service&lt;/a&gt; keys (server-side encryption) to protect against accidental or intentional publication of the bucket contents on the web.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-alert\" note-type=\"alert\"&gt;&lt;p class=\"yfm-note-title\"&gt;Внимание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Data in Object Storage is encrypted using &lt;a href=\"en/kms/concepts/envelope.html\"&gt;envelope encryption&lt;/a&gt;, thus, deleting a key is the same as destroying all data encrypted with that key.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;Server-side encryption requires keys stored in Key Management Service. You should specify the created KMS key in the bucket settings. It will be used for encrypting all new objects or when &lt;a href=\"en/storage/s3/api-ref/object/upload.html\"&gt;uploading an object via the API&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Objects are encrypted before you save them to a bucket and decrypted when you download them from the bucket. By default, encryption applies to all new objects, while previously uploaded ones remain unchanged.&lt;/p&gt;\n&lt;p&gt;To work with objects in an &lt;a href=\"en/storage/concepts/encryption.html\"&gt;encrypted&lt;/a&gt; bucket, a user or &lt;a href=\"en/iam/concepts/users/service-accounts.html\"&gt;service account&lt;/a&gt; must have the following &lt;a href=\"en/kms/operations/key-access.html\"&gt;roles for the encryption key&lt;/a&gt; in addition to the &lt;code&gt;storage.configurer&lt;/code&gt; &lt;a href=\"en/storage/security/index.html#storage-configurer\"&gt;role&lt;/a&gt;:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;code&gt;kms.keys.encrypter&lt;/code&gt;: To read the key, &lt;a href=\"en/kms/security/index.html#kms-keys-encrypter\"&gt;encrypt&lt;/a&gt; and upload objects.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;kms.keys.decrypter&lt;/code&gt;: To read the key, &lt;a href=\"en/kms/security/index.html#kms-keys-decrypter\"&gt;decrypt&lt;/a&gt; and download objects.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;kms.keys.encrypterDecrypter&lt;/code&gt;: This role includes the &lt;code&gt;kms.keys.encrypter&lt;/code&gt; and &lt;code&gt;kms.keys.decrypter&lt;/code&gt; &lt;a href=\"en/kms/security/index.html#kms-keys-encrypterDecrypter\"&gt;permissions&lt;/a&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;For more information, see &lt;a href=\"en/kms/security/index.html#service-roles\"&gt;Key Management Service service roles&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;In addition to Key Management Service key-based encryption, you can also use the following approaches:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Integrating Object Storage with Key Management Service for client-side encryption. For more information, see &lt;a href=\"en/security/standard/encryption.html\"&gt;Requirements for data encryption and key and secret management&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;Using third-party client-side encryption libraries prior to sending data to Object Storage. If you use third-party data encryption libraries and your own key management methods, make sure your operation scheme, algorithms, and key lengths comply with regulatory requirements.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"examples\"&gt;&lt;a href=\"en/storage/concepts/encryption.html#examples\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Use cases&lt;/span&gt;&lt;/a&gt;Use cases&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/storage/tutorials/server-side-encryption.html\"&gt;Server-side encryption&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/storage/tutorials/static-key-in-lockbox/index.html\"&gt;Using a Yandex Lockbox secret to store a static access key&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/storage/tutorials/export-logs-to-arcsight.html\"&gt;Uploading audit logs to ArcSight SIEM&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/storage/tutorials/export-logs-to-splunk.html\"&gt;Exporting audit logs to SIEM Splunk systems&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h4 id=\"see-also\"&gt;&lt;a href=\"en/storage/concepts/encryption.html#see-also\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;See also&lt;/span&gt;&lt;/a&gt;See also&lt;/h4&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/storage/operations/buckets/encrypt.html\"&gt;Bucket encryption&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/kms/operations/key.html\"&gt;Key management&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Use cases","href":"en/storage/concepts/encryption.html#examples","level":2}],"title":"Encryption in Object Storage"},"router":{"pathname":"en/storage/concepts/encryption","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/storage/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

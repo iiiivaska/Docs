@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>IP-based access policy | Yandex Cloud CDN</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;&lt;em&gt;IP-based access policy&lt;/em&gt; allows you to restrict access to content distributed over a CDN by setting an &lt;em&gt;allow&lt;/em&gt; or &lt;em&gt;block&lt;/em&gt; policy for &lt;a href=\"en/cdn/concepts/resource.html\"&gt;CDN resources&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;You can configure the access policy when &lt;a href=\"en/cdn/operations/resources/create-resource.html\"&gt;creating&lt;/a&gt; or &lt;a href=\"en/cdn/operations/resources/configure-basics.html\"&gt;updating&lt;/a&gt; a CDN resource using the &lt;a href=\"https://console.yandex.cloud\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;management console&lt;/a&gt;, &lt;a href=\"en/cli/quickstart.html\"&gt;CLI&lt;/a&gt;, &lt;a href=\"https://terraform-provider.yandexcloud.net/resources/cdn_resource\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Terraform&lt;/a&gt;, and &lt;a href=\"en/api-design-guide/concepts/general.html\"&gt;API&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;The IP-based access policy is defined by the &lt;a href=\"en/cdn/concepts/ip-address-acl.html#policy-type\"&gt;policy type&lt;/a&gt; and the &lt;a href=\"en/cdn/concepts/ip-address-acl.html#ip-list\"&gt;list of IP addresses&lt;/a&gt; to exclude from the policy.&lt;/p&gt;\n&lt;p&gt;For more information about IP-based access policies, see the EdgeCenter &lt;a href=\"https://support.edgecenter.ru/knowledge_base/item/257918?sid=57227\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;CDN provider documentation&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"policy-type\"&gt;&lt;a href=\"en/cdn/concepts/ip-address-acl.html#policy-type\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Policy type&lt;/span&gt;&lt;/a&gt;Policy type&lt;/h2&gt;\n&lt;p&gt;You can set up an &lt;em&gt;allow&lt;/em&gt; or &lt;em&gt;block&lt;/em&gt; policy for a resource.&lt;/p&gt;\n&lt;p&gt;The allow policy allows access to the CDN resource content for any IP addresses other than those excluded by the user. The &lt;code&gt;allow&lt;/code&gt; value defines the policy.&lt;/p&gt;\n&lt;p&gt;The block policy denies access to the CDN resource content for any IP addresses other than those excluded by the user. The &lt;code&gt;deny&lt;/code&gt; value defines the policy.&lt;/p&gt;\n&lt;p&gt;You can activate either one allow or one block access policy for a CDN resource. You cannot configure more than one IP access policy for one CDN resource at the same time.&lt;/p&gt;\n&lt;h2 id=\"ip-list\"&gt;&lt;a href=\"en/cdn/concepts/ip-address-acl.html#ip-list\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;List of excluded IP addresses&lt;/span&gt;&lt;/a&gt;List of excluded IP addresses&lt;/h2&gt;\n&lt;p&gt;IP addresses excluded from the access policy must have a subnet prefix in the &lt;a href=\"https://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing#CIDR_notation\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;CIDR notation&lt;/a&gt;, e.g., &lt;code&gt;192.168.3.2/32&lt;/code&gt; or &lt;code&gt;2a03:d000:2980:7::8/128&lt;/code&gt;. For each user-specified address, the service determines the IP range of the network covering the address in question and puts all addresses from this range on the exclusion list.&lt;/p&gt;\n&lt;p&gt;For example, if a user specifies the &lt;code&gt;1.2.3.4/24&lt;/code&gt; address, the service will put the entire range of IP addresses from &lt;code&gt;1.2.3.1&lt;/code&gt; to &lt;code&gt;1.2.3.254&lt;/code&gt; on the exclusion list as all of them belong to the &lt;code&gt;1.2.3.0/24&lt;/code&gt; network containing the user-specified address.&lt;/p&gt;\n&lt;p&gt;You can add &lt;a href=\"en/cdn/concepts/limits.html#cdn-limits\"&gt;multiple&lt;/a&gt; IP addresses (subnet prefixes) to the list of excluded IP addresses.&lt;/p&gt;\n&lt;p&gt;Changing the IP address exclusion list will completely overwrite the existing exclusion list. To add new IP addresses to the exclusion list or remove unnecessary addresses from the list, redefine a complete, up-to-date list of excluded IP addresses with all required changes.&lt;/p&gt;\n&lt;h4 id=\"see-also\"&gt;&lt;a href=\"en/cdn/concepts/ip-address-acl.html#see-also\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;See also&lt;/span&gt;&lt;/a&gt;See also&lt;/h4&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/cdn/operations/resources/create-resource.html\"&gt;Creating a resource&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/cdn/operations/resources/configure-basics.html\"&gt;Updating the basic settings of a resource&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Policy type","href":"en/cdn/concepts/ip-address-acl.html#policy-type","level":2},{"title":"List of excluded IP addresses","href":"en/cdn/concepts/ip-address-acl.html#ip-list","level":2}],"title":"IP-based access policy"},"router":{"pathname":"en/cdn/concepts/ip-address-acl","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/cdn/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

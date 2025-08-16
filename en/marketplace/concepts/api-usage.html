@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Billing of products based on publisher metrics | Yandex Cloud Marketplace</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Marketplace provides an API to account for product consumption so that products can track consumption and invoice Yandex Cloud users through Yandex Cloud Billing. Integration with the API is required for any product that uses one or more pricing plans with custom metrics to account for consumption events.&lt;/p&gt;\n&lt;p&gt;Based on the metrics you set, an application (product) should register consumption events and send this data using the consumption metering API. You can send one or more consumption events per request.&lt;/p&gt;\n&lt;p&gt;For the specification of the service plan-based billing API, see &lt;a href=\"en/marketplace/metering/api-ref/index.html\"&gt;Marketplace Metering API: REST reference&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"guidelines\"&gt;&lt;a href=\"en/marketplace/concepts/api-usage.html#guidelines\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Development and testing recommendations&lt;/span&gt;&lt;/a&gt;Development and testing recommendations&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;To authenticate your app, use the &lt;a href=\"en/iam/concepts/users/service-accounts.html\"&gt;service account&lt;/a&gt; with the &lt;code&gt;marketplace.meteringAgent&lt;/code&gt; role.&lt;/li&gt;\n&lt;li&gt;To create a pricing plan for a product with custom metrics, submit a request in the Marketplace partner's account. Use the &lt;code&gt;skuId&lt;/code&gt; assigned to the plan to send product consumption records.&lt;/li&gt;\n&lt;li&gt;During installation, your application must verify the user has enough permissions to work with it and that sending consumption events is possible. To do this, send the &lt;a href=\"en/marketplace/metering/api-ref/ImageProductUsage/write.html\"&gt;write&lt;/a&gt; request with the &lt;code&gt;validateOnly: true&lt;/code&gt; parameter.&lt;/li&gt;\n&lt;li&gt;The application should take into account that an attempt to send consumption events may fail.&lt;/li&gt;\n&lt;li&gt;Before you list your product, we recommend testing its integration with the API using the demo product ID and SKU: &lt;code&gt;productId: f2e4tmlj4qqciunhr7e6&lt;/code&gt; and &lt;code&gt;skuId: dn272e8979uvek5cnuhk&lt;/code&gt;. For examples of working with the API, see &lt;a href=\"en/marketplace/api-ref/quickstart.html\"&gt;How to get started with Marketplace Metering API&lt;/a&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"test\"&gt;&lt;a href=\"en/marketplace/concepts/api-usage.html#test\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Integration testing&lt;/span&gt;&lt;/a&gt;Integration testing&lt;/h2&gt;\n&lt;p&gt;For code examples and a test server you can use to check the Metering API integration, see &lt;a href=\"https://github.com/yandex-cloud-examples/yc-marketplace-api-usage-examples/blob/main/metering/README.md\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;this Github repository&lt;/a&gt;.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Development and testing recommendations","href":"en/marketplace/concepts/api-usage.html#guidelines","level":2},{"title":"Integration testing","href":"en/marketplace/concepts/api-usage.html#test","level":2}],"title":"Billing of products based on publisher metrics"},"router":{"pathname":"en/marketplace/concepts/api-usage","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/marketplace/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

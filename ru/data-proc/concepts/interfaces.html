@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Интерфейсы и порты компонентов Yandex Data Processing | Yandex Data Processing</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Из статьи вы узнаете, какие интерфейсы и порты компонентов поддерживаются в Yandex Data Processing, а также как их использовать.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Пользовательские веб-интерфейсы некоторых компонентов Yandex Data Processing, например Hadoop, Spark, Yarn и Zeppelin, доступны на хосте-мастере кластера. Эти интерфейсы могут быть использованы:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;для управления и мониторинга ресурсов кластеров — YARN Resource Manager и HDFS Name Node;&lt;/li&gt;\n&lt;li&gt;для просмотра статуса и отладки заданий — Spark History и JobHistory;&lt;/li&gt;\n&lt;li&gt;для совместной работы, экспериментов или ad-hoc операций — Apache Zeppelin.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Yandex Data Processing позволяет создавать кластеры с доступом из интернета или только из облачной сети, однако при любой конфигурации интерфейсы компонентов сервиса рекомендуется делать недоступными извне Yandex Cloud. Вы можете подключиться к интерфейсам компонентов Yandex Data Processing либо с помощью &lt;a href=\"ru/data-proc/operations/connect-interfaces.html#ui-proxy\"&gt;UI Proxy&lt;/a&gt;, либо с помощью &lt;a href=\"ru/data-proc/operations/connect-interfaces.html#routing\"&gt;промежуточной виртуальной машины&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;UI Proxy — это механизм, который позволяет проксировать интерфейс компонентов кластера с шифрованием HTTP-трафика и аутентификацией через IAM Yandex Cloud. Чтобы получить доступ к интерфейсам, пользователь должен быть авторизован в Yandex Cloud, иметь права на просмотр кластера и обладать ролью &lt;code&gt;dataproc.user&lt;/code&gt;.&lt;/p&gt;\n&lt;p&gt;UI Proxy по умолчанию отключен. Чтобы воспользоваться UI Proxy, включите его при &lt;a href=\"ru/data-proc/operations/cluster-create.html#create\"&gt;создании&lt;/a&gt; или &lt;a href=\"ru/data-proc/operations/connect-interfaces.html#ui-proxy-enable\"&gt;настройке&lt;/a&gt; кластера и &lt;a href=\"ru/data-proc/operations/connect-interfaces.html#ui-proxy-list\"&gt;посмотрите&lt;/a&gt; список доступных веб-интерфейсов для подключения.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-warning\" note-type=\"warning\"&gt;&lt;p class=\"yfm-note-title\"&gt;Важно&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Для использования UI Proxy может потребоваться дополнительная &lt;a href=\"ru/data-proc/operations/connect.html#configuring-security-groups\"&gt;настройка групп безопасности&lt;/a&gt;.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;h2 id=\"port-numbers\"&gt;&lt;a href=\"ru/data-proc/concepts/interfaces.html#port-numbers\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Компоненты и порты&lt;/span&gt;&lt;/a&gt;Компоненты и порты&lt;/h2&gt;\n&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th&gt;Сервис&lt;/th&gt;\n&lt;th&gt;Порт&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;HBase Master&lt;/td&gt;\n&lt;td&gt;16010&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;HBase REST&lt;/td&gt;\n&lt;td&gt;8085&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;HDFS Name Node&lt;/td&gt;\n&lt;td&gt;9870&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Hive Server2&lt;/td&gt;\n&lt;td&gt;10002&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Livy&lt;/td&gt;\n&lt;td&gt;8998&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;MapReduce Application History&lt;/td&gt;\n&lt;td&gt;19888&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Oozie&lt;/td&gt;\n&lt;td&gt;11000&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Spark History&lt;/td&gt;\n&lt;td&gt;18080&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;YARN Application History&lt;/td&gt;\n&lt;td&gt;8188&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;YARN Resource Manager&lt;/td&gt;\n&lt;td&gt;8088&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Zeppelin&lt;/td&gt;\n&lt;td&gt;8890&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Из статьи вы узнаете, какие интерфейсы и порты компонентов поддерживаются в Yandex Data Processing, а также как их использовать."}],"title":"Интерфейсы и порты компонентов Yandex Data Processing","description":"Из статьи вы узнаете, какие интерфейсы и порты компонентов поддерживаются в Yandex Data Processing, а также как их использовать."},"headings":[{"title":"Компоненты и порты","href":"ru/data-proc/concepts/interfaces.html#port-numbers","level":2}],"title":"Интерфейсы и порты компонентов Yandex Data Processing"},"router":{"pathname":"ru/data-proc/concepts/interfaces","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/data-proc/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

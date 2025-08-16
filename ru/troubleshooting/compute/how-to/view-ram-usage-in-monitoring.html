@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Как узнать о потреблении оперативной памяти виртуальными машинами в Compute Cloud | Все решения</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"case-description\"&gt;&lt;a href=\"ru/troubleshooting/compute/how-to/view-ram-usage-in-monitoring.html#case-description\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Описание задачи&lt;/span&gt;&lt;/a&gt;Описание задачи&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Необходимо получать информацию по использованию оперативной памяти виртуальной машиной Compute Cloud;&lt;/li&gt;\n&lt;li&gt;Необходимо поставлять метрики использования оперативной памяти виртуальных машин в Yandex Monitoring.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"case-resolution\"&gt;&lt;a href=\"ru/troubleshooting/compute/how-to/view-ram-usage-in-monitoring.html#case-resolution\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Решение&lt;/span&gt;&lt;/a&gt;Решение&lt;/h2&gt;\n&lt;p&gt;Сервис Yandex Compute Cloud не может измерить потребление vRAM внутри гостевой операционной системы. Для сервиса потребление памяти ВМ всегда одинаковое — то, которое выделено в момент ее запуска.&lt;/p&gt;\n&lt;p&gt;Вы можете самостоятельно настроить сбор пользовательских метрик через API. Например, для ОС, работающих на ядре Linux, имеется возможность использовать работающую внутри ВМ &lt;a href=\"ru/monitoring/concepts/data-collection/unified-agent/index.html\"&gt;службу агента&lt;/a&gt; для поставки системных метрик. Агент позволяет собирать статистику использования большинства системных ресурсов: процессора, памяти, сети, дисков.&lt;/p&gt;\n&lt;p&gt;Более подробно мы рассказываем об этом в соответствующих материалах документации:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/monitoring/qa/metrics-export.html\"&gt;Сбор и экспорт метрик&lt;/a&gt;;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/monitoring/operations/unified-agent/linux_metrics.html\"&gt;Поставка системных метрик Linux&lt;/a&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Описание задачи","href":"ru/troubleshooting/compute/how-to/view-ram-usage-in-monitoring.html#case-description","level":2},{"title":"Решение","href":"ru/troubleshooting/compute/how-to/view-ram-usage-in-monitoring.html#case-resolution","level":2}],"title":"Как узнать о потреблении оперативной памяти виртуальными машинами в Compute Cloud"},"router":{"pathname":"ru/troubleshooting/compute/how-to/view-ram-usage-in-monitoring","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/troubleshooting/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

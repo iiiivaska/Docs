@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Группы виртуальных машин | Yandex Compute Cloud</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h4 id=\"what-is\"&gt;&lt;a href=\"ru/compute/qa/instance-groups.html#what-is\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Что такое Instance Groups?&lt;/span&gt;&lt;/a&gt;Что такое Instance Groups?&lt;/h4&gt;\n&lt;p&gt;Instance Groups — это компонент, с помощью которого можно создавать, эксплуатировать и масштабировать группы однотипных виртуальных машин в инфраструктуре Yandex Compute Cloud.&lt;/p&gt;\n&lt;p&gt;С Instance Groups вы можете:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;создавать группы с необходимым количеством виртуальных машин и параметрами производительности;&lt;/li&gt;\n&lt;li&gt;увеличивать вычислительные мощности по мере необходимости и уменьшать, если нагрузка снизилась.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Вы взаимодействуете с группой виртуальных машин как с единой сущностью в инфраструктуре Yandex Compute Cloud. Благодаря этому вы можете управлять внутренними настройками группы виртуальных машин в соответствии с требованиями вашего приложения.&lt;/p&gt;\n&lt;h4 id=\"ig-cost\"&gt;&lt;a href=\"ru/compute/qa/instance-groups.html#ig-cost\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Как рассчитывается стоимость использования групп виртуальных машин?&lt;/span&gt;&lt;/a&gt;Как рассчитывается стоимость использования групп виртуальных машин?&lt;/h4&gt;\n&lt;p&gt;Создание группы виртуальных машин не тарифицируется.&lt;/p&gt;\n&lt;p&gt;Все остальные услуги Yandex Cloud, например создание виртуальных машин или выделение внешних IP-адресов, тарифицируются обычным образом.&lt;/p&gt;\n&lt;h4 id=\"not-overpaying\"&gt;&lt;a href=\"ru/compute/qa/instance-groups.html#not-overpaying\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Как не переплатить лишнего?&lt;/span&gt;&lt;/a&gt;Как не переплатить лишнего?&lt;/h4&gt;\n&lt;p&gt;Чтобы выбрать подходящее вам количество виртуальных машин и платить минимальную стоимость:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Оцените, сколько потребуется вычислительных ресурсов для вашего сервиса, и посмотрите примеры расчетов и &lt;a href=\"ru/compute/pricing.html\"&gt;правила тарификации&lt;/a&gt; для Yandex Compute Cloud.&lt;/li&gt;\n&lt;li&gt;Старайтесь чаще следить за нагрузкой на сервис в разное время суток.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h4 id=\"sa-deletion\"&gt;&lt;a href=\"ru/compute/qa/instance-groups.html#sa-deletion\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Почему я не могу удалить сервисный аккаунт, привязанный к группе ВМ?&lt;/span&gt;&lt;/a&gt;Почему я не могу удалить сервисный аккаунт, привязанный к группе ВМ?&lt;/h4&gt;\n&lt;p&gt;Сервисный аккаунт, от имени которого управляется группа ВМ, нельзя удалить, пока он связан с группой. Сначала &lt;a href=\"ru/compute/operations/instance-groups/update.html\"&gt;измените&lt;/a&gt; сервисный аккаунт в настройках группы ВМ или &lt;a href=\"ru/compute/operations/instance-groups/delete.html\"&gt;удалите&lt;/a&gt; группу ВМ, а потом удалите сервисный аккаунт.&lt;/p&gt;\n&lt;h4 id=\"preinstall-software\"&gt;&lt;a href=\"ru/compute/qa/instance-groups.html#preinstall-software\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Можно ли установить необходимое ПО на ВМ группы при ее создании?&lt;/span&gt;&lt;/a&gt;Можно ли установить необходимое ПО на ВМ группы при ее создании?&lt;/h4&gt;\n&lt;p&gt;Можно. Для этого в секции метаданных шаблона создаваемой виртуальной машины задайте пользовательский скрипт с командами для установки необходимого программного обеспечения. Подробнее читайте в разделе &lt;a href=\"ru/compute/operations/vm-create/create-with-cloud-init-scripts.html\"&gt;Создать виртуальную машину с пользовательским скриптом конфигурации&lt;/a&gt;.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[],"title":"Группы виртуальных машин"},"router":{"pathname":"ru/compute/qa/instance-groups","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/compute/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

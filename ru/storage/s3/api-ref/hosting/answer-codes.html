@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../../" />
+        <title>Коды ответов статического сайта | Yandex Object Storage</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Если бакет сконфигурирован для хостинга статических сайтов, то при обращении к нему пользователь может получить ответы с кодами, описанными в таблице ниже.&lt;/p&gt;\n&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th&gt;Код&lt;/th&gt;\n&lt;th&gt;Описание&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;200 OK&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Успешный ответ.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;302 Found&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Если в Object Storage поступил запрос к ресурсу &lt;code&gt;http://website.yandexcloud.net/bucket/x&lt;/code&gt; без конечного &lt;code&gt;/&lt;/code&gt;, то сначала Object Storage попытается найти объект &lt;code&gt;x&lt;/code&gt; и, если объекта не существует, но существует &lt;code&gt;x/index.html&lt;/code&gt;, который установлен как главная страница сайта, то пользователь получит ответ с кодом 302 и редиректом к ресурсу &lt;code&gt;http://website.yandexcloud.net/bucket/x/&lt;/code&gt;.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;304 Not Modified&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Object Storage использует заголовки запроса &lt;code&gt;If-Modified-Since&lt;/code&gt;, &lt;code&gt;If-Unmodified-Since&lt;/code&gt;, &lt;code&gt;If-Match&lt;/code&gt;, &lt;code&gt;If-None-Match&lt;/code&gt; чтобы определить изменился ли объект по отношению к ранее закешированному на стороне клиента. Если объект не изменился, то пользователь получит ответ &lt;code&gt;304 Not Modified&lt;/code&gt;.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;403 Forbidden&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Возвращается, если для бакета, к которому направлен запрос, не настроен публичный доступ.&lt;br /&gt;&lt;br /&gt;&lt;a href=\"ru/storage/operations/buckets/bucket-availability.html\"&gt;Настройка публичного доступа к бакету&lt;/a&gt;.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;404 Not Found&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Возвращается, если ресурс, к которому направлен запрос не существует, или бакет, в котором находится запрошенный ресурс, не сконфигурирован для хостинга статических сайтов.&lt;br /&gt;&lt;br /&gt;&lt;a href=\"ru/storage/operations/hosting/setup.html\"&gt;Настройка хостинга&lt;/a&gt;.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;500 Service Error&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Внутренняя ошибка Object Storage.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;503 Service Unavailable&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Слишком высокая нагрузка на сервис. Необходимо снизить частоту запросов.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n&lt;h4 id=\"see-also\"&gt;&lt;a href=\"ru/storage/s3/api-ref/hosting/answer-codes.html#see-also\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;См. также&lt;/span&gt;&lt;/a&gt;См. также&lt;/h4&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;a href=\"ru/storage/s3/storage/s3/s3-api-quickstart.html\"&gt;Начало работы с AWS S3 API в Yandex Object Storage&lt;/a&gt;&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;a href=\"ru/storage/s3/storage/s3/signing-requests.html#debugging\"&gt;Отладка запросов с помощью утилиты AWS CLI&lt;/a&gt;&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;a href=\"ru/storage/s3/storage/api-ref/authentication.html#s3-api-example\"&gt;Пример отправки подписанного запроса с помощью утилиты curl&lt;/a&gt;&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;a href=\"ru/storage/s3/storage/concepts/pre-signed-urls.html#code-examples\"&gt;Пример кода для генерации подписи&lt;/a&gt;&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[],"title":"Коды ответов статического сайта"},"router":{"pathname":"ru/storage/s3/api-ref/hosting/answer-codes","depth":6,"base":"../../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/storage/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

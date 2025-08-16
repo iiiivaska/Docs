@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Особенности работы с дисками в Yandex Container Solution | Yandex Container Solution</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Из статьи вы узнаете про особенности работы с загрузочным и дополнительными дисками при создании виртуальной машины с Container Optimized Image.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"boot-disk\"&gt;&lt;a href=\"ru/cos/concepts/disks.html#boot-disk\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Работа с загрузочным диском&lt;/span&gt;&lt;/a&gt;Работа с загрузочным диском&lt;/h2&gt;\n&lt;p&gt;При &lt;a href=\"ru/cos/tutorials/vm-create.html\"&gt;создании&lt;/a&gt; виртуальной машины с Container Optimized Image учитывайте следующие особенности:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;Невозможно создать загрузочный диск из &lt;a href=\"ru/compute/concepts/snapshot.html\"&gt;снимка диска&lt;/a&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;По умолчанию создается диск, размер которого равен размеру образа. Поэтому на ВМ с Container Optimized Image может возникнуть проблема недостаточного свободного места при развертывании &lt;a href=\"/blog/posts/2022/03/docker-containers\"&gt;Docker-контейнера&lt;/a&gt;. Чтобы этого избежать, укажите необходимый размер загрузочного диска с помощью параметра &lt;code&gt;--create-boot-disk size=&amp;lt;размер_диска_гб&amp;gt;&lt;/code&gt;.&lt;/p&gt;\n&lt;p&gt;Чтобы узнать минимальный размер загрузочного диска, необходимый для установки образа, выполните команду:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;code&gt;yc compute image get-latest-from-family container-optimized-image --folder-id standard-images&lt;/code&gt; — если устанавливаете образ Container Optimized Image;&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;yc compute image get-latest-from-family container-optimized-image-gpu --folder-id standard-images&lt;/code&gt; — если устанавливаете образ Container Optimized Image GPU.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Минимальный размер загрузочного диска указан в параметре &lt;code&gt;min_disk_size&lt;/code&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h3 id=\"examples-boot-disk\"&gt;&lt;a href=\"ru/cos/concepts/disks.html#examples-boot-disk\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Примеры использования&lt;/span&gt;&lt;/a&gt;Примеры использования&lt;/h3&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/cos/tutorials/docker-compose.html\"&gt;Создание ВМ с {{ coi }} и несколькими Docker-контейнерами&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/cos/tutorials/deploy-app-container.html\"&gt;Запуск контейнерного приложения в {{ serverless-containers-full-name }}&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"second-disk\"&gt;&lt;a href=\"ru/cos/concepts/disks.html#second-disk\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Работа с дополнительными дисками&lt;/span&gt;&lt;/a&gt;Работа с дополнительными дисками&lt;/h2&gt;\n&lt;p&gt;Вы можете &lt;a href=\"ru/cos/tutorials/vm-create-with-second-disk.html\"&gt;смонтировать&lt;/a&gt; дополнительный диск внутрь контейнера, используя раздел-расширение &lt;code&gt;x-yc-disks&lt;/code&gt; в &lt;a href=\"ru/cos/concepts/coi-specifications.html#compose-spec\"&gt;спецификации Docker Compose&lt;/a&gt;:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Для монтирования диска внутрь ВМ с Container Optimized Image и поиска по дереву &lt;code&gt;/dev/disk/by-id/virtio-...&lt;/code&gt; используется &lt;code&gt;device-name&lt;/code&gt; диска. Если при подключении диска к ВМ не указать этот параметр, может возникнуть &lt;a href=\"ru/cos/error/index.html#disk-mount\"&gt;ошибка монтирования&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;При использовании дополнительного диска, разбитого на разделы, в &lt;a href=\"ru/cos/concepts/coi-specifications.html#compose-spec-example\"&gt;спецификации Docker Compose&lt;/a&gt; используйте параметр &lt;code&gt;partition: x&lt;/code&gt;, где &lt;code&gt;x&lt;/code&gt; — номер раздела для монтирования.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h3 id=\"examples-second-disk\"&gt;&lt;a href=\"ru/cos/concepts/disks.html#examples-second-disk\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Примеры использования&lt;/span&gt;&lt;/a&gt;Примеры использования&lt;/h3&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/cos/tutorials/vm-create-with-second-disk.html\"&gt;Создание ВМ с {{ coi }} и дополнительным томом для Docker-контейнера&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Из статьи вы узнаете про особенности работы с загрузочным и дополнительными дисками при создании виртуальной машины с Container Optimized Image."}],"title":"Особенности работы с дисками в Yandex Container Solution","description":"Из статьи вы узнаете про особенности работы с загрузочным и дополнительными дисками при создании виртуальной машины с Container Optimized Image."},"headings":[{"title":"Работа с загрузочным диском","href":"ru/cos/concepts/disks.html#boot-disk","level":2,"items":[{"title":"Примеры использования","href":"ru/cos/concepts/disks.html#examples-boot-disk","level":3}]},{"title":"Работа с дополнительными дисками","href":"ru/cos/concepts/disks.html#second-disk","level":2,"items":[{"title":"Примеры использования","href":"ru/cos/concepts/disks.html#examples-second-disk","level":3}]}],"title":"Особенности работы с дисками"},"router":{"pathname":"ru/cos/concepts/disks","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/cos/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

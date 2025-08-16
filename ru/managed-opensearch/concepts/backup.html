@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Резервные копии в Managed Service for OpenSearch | Yandex Managed Service for OpenSearch</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Managed Service for OpenSearch обеспечивает автоматическое и ручное резервное копирование &lt;a href=\"ru/managed-opensearch/concepts/indexing.html\"&gt;индексов&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"size\"&gt;&lt;a href=\"ru/managed-opensearch/concepts/backup.html#size\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Создание резервной копии&lt;/span&gt;&lt;/a&gt;Создание резервной копии&lt;/h2&gt;\n&lt;p&gt;Резервные копии создаются только на работающих кластерах.&lt;/p&gt;\n&lt;p&gt;Автоматическое резервное копирование выполняется каждый час, и отключить его нельзя.&lt;/p&gt;\n&lt;p&gt;О том, как вручную создать резервную копию, читайте в разделе &lt;a href=\"ru/managed-opensearch/operations/cluster-backups.html\"&gt;Управление резервными копиями&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"storage\"&gt;&lt;a href=\"ru/managed-opensearch/concepts/backup.html#storage\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Хранение резервной копии&lt;/span&gt;&lt;/a&gt;Хранение резервной копии&lt;/h2&gt;\n&lt;p&gt;Особенности хранения резервных копий в Managed Service for OpenSearch:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;Все автоматические и &lt;a href=\"ru/managed-opensearch/operations/cluster-backups.html\"&gt;созданные вручную&lt;/a&gt; резервные копии — инкрементные. Это значит, что стартовая резервная копия содержит все сегменты индекса, а все последующие резервные копии содержат только &lt;em&gt;инкремент&lt;/em&gt; — разницу с предыдущей резервной копией. Это позволяет экономить место в хранилище и снижает стоимость использования ресурсов.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;При &lt;a href=\"ru/managed-opensearch/operations/cluster-backups.html#get-backup\"&gt;получении информации о резервной копии&lt;/a&gt; отображается полный размер данных, которые можно восстановить из нее, но тарифицируется только размер инкремента.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Резервные копии хранятся в объектном хранилище в виде бинарных файлов.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;После создания резервная копия сжимается для дальнейшего хранения.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Автоматические резервные копии хранятся две недели и изменить этот срок нельзя. Созданные вручную резервные копии хранятся бессрочно, до момента их удаления пользователем.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;На хранилище резервных копий не распространяется действие &lt;a href=\"https://console.yandex.cloud/cloud?section=quotas\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;квот&lt;/a&gt; и лимитов для хранилища кластера.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Резервные копии содержатся в объектном хранилище и не занимают место в хранилище кластера. При этом если в кластере есть N свободных гигабайт места, то хранение первых N гигабайт резервных копий не тарифицируется.&lt;/p&gt;\n&lt;p&gt;Подробнее см. в разделе &lt;a href=\"ru/managed-opensearch/pricing.html#rules-storage\"&gt;Правила тарификации для Managed Service for OpenSearch&lt;/a&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"capabilities\"&gt;&lt;a href=\"ru/managed-opensearch/concepts/backup.html#capabilities\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Проверка восстановления из резервной копии&lt;/span&gt;&lt;/a&gt;Проверка восстановления из резервной копии&lt;/h2&gt;\n&lt;p&gt;Чтобы проверить возможности резервного копирования, вы можете &lt;a href=\"ru/managed-opensearch/operations/cluster-backups.html#restore\"&gt;восстановить кластер из любой резервной копии&lt;/a&gt; и проверить целостность данных.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Создание резервной копии","href":"ru/managed-opensearch/concepts/backup.html#size","level":2},{"title":"Хранение резервной копии","href":"ru/managed-opensearch/concepts/backup.html#storage","level":2},{"title":"Проверка восстановления из резервной копии","href":"ru/managed-opensearch/concepts/backup.html#capabilities","level":2}],"title":"Резервные копии в Managed Service for OpenSearch"},"router":{"pathname":"ru/managed-opensearch/concepts/backup","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/managed-opensearch/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Yandex Cloud Backup agent | Yandex Cloud Backup</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="The Cloud Backup agent interfaces the resources with Cloud Backup and the backup provider.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;The Cloud Backup agent interfaces the resources with Cloud Backup and the backup provider. It is installed on &lt;a href=\"en/compute/index.html\"&gt;Yandex Compute Cloud&lt;/a&gt; VMs or &lt;a href=\"en/baremetal/index.html\"&gt;Yandex BareMetal&lt;/a&gt; servers.&lt;/p&gt;\n&lt;p&gt;For more information about the backup provider and the data sent to it, see &lt;a href=\"en/backup/concepts/index.html#providers\"&gt;Service activation and backup provider&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;The Cloud Backup agent performs the following actions on the resource:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Registers the resource in Cloud Backup under a &lt;a href=\"en/backup/concepts/vm-connection.html#sa\"&gt;service account&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;Reports the resource's connection status to Cloud Backup.&lt;/li&gt;\n&lt;li&gt;Backs up the resource according to the &lt;a href=\"en/backup/concepts/policy.html\"&gt;backup policy&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;Recovers the resource from a backup.&lt;/li&gt;\n&lt;li&gt;Disconnects the resource from Cloud Backup.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;To perform operations in Cloud Backup, including deleting backups, your &lt;a href=\"en/resource-manager/concepts/resources-hierarchy.html#folder\"&gt;folder&lt;/a&gt; must have at least one active resource (VM in &lt;code&gt;RUNNING&lt;/code&gt; status or BareMetal server in &lt;code&gt;READY&lt;/code&gt; status) with the Cloud Backup agent installed. If there are no such VMs or servers, &lt;a href=\"en/backup/operations/create-vm.html\"&gt;create&lt;/a&gt; a temporary new VM connected to Cloud Backup to take the actions you need.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;You can install the Cloud Backup agent on a VM &lt;a href=\"en/backup/concepts/vm-connection.html#self-install\"&gt;manually&lt;/a&gt; or create a VM from Yandex Cloud Marketplace &lt;a href=\"en/backup/concepts/vm-connection.html#os\"&gt;images&lt;/a&gt; with a pre-installed Cloud Backup agent.&lt;/p&gt;\n&lt;p&gt;BareMetal servers only support manual installation of the Cloud Backup agent. For more information, see &lt;a href=\"en/backup/operations/backup-baremetal/backup-baremetal.html\"&gt;Connecting a BareMetal server to Cloud Backup&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"examples\"&gt;&lt;a href=\"en/backup/concepts/agent.html#examples\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Use cases&lt;/span&gt;&lt;/a&gt;Use cases&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/backup/tutorials/backup-baremetal.html\"&gt;Connecting a Yandex BareMetal server to Cloud Backup&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/backup/tutorials/vm-with-backup-policy/index.html\"&gt;Associating a {{ backup-full-name }} policy to a VM automatically&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h4 id=\"see-also\"&gt;&lt;a href=\"en/backup/concepts/agent.html#see-also\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;See also&lt;/span&gt;&lt;/a&gt;See also&lt;/h4&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/backup/operations/connect-vm-linux.html\"&gt;Connecting an existing Linux VM to Cloud Backup&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/backup/operations/connect-vm-oslogin-linux.html\"&gt;Connecting an existing Linux VM with OS Login to Cloud Backup&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/backup/operations/connect-vm-windows.html\"&gt;Connecting an existing Windows Server VM to Cloud Backup&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/backup/operations/refresh-connection.html\"&gt;Reconnecting a VM to Cloud Backup&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/backup/operations/update-backup-agent.html\"&gt;Updating or recovering the Yandex Cloud Backup agent on a VM&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/backup/operations/refresh-connection-oslogin-linux.html\"&gt;Reconnecting a Linux VM with OS Login to Cloud Backup&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/backup/operations/backup-baremetal/backup-baremetal.html\"&gt;Connecting an existing Yandex BareMetal server to Yandex Cloud Backup&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/backup/operations/backup-baremetal/refresh-connection.html\"&gt;Reconnecting a Yandex BareMetal server to Cloud Backup&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/backup/operations/limit-agent-memory-usage.html\"&gt;Limiting RAM usage by the Cloud Backup agent&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"The Cloud Backup agent interfaces the resources with Cloud Backup and the backup provider."}],"title":"Yandex Cloud Backup agent","description":"The Cloud Backup agent interfaces the resources with Cloud Backup and the backup provider."},"headings":[{"title":"Use cases","href":"en/backup/concepts/agent.html#examples","level":2}],"title":"Cloud Backup agent"},"router":{"pathname":"en/backup/concepts/agent","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/backup/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

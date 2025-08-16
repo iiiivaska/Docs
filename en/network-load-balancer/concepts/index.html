@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Network load balancer | Yandex Network Load Balancer</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Network load balancers (NLBs) are designed to build fault-tolerant and scalable applications and services in Yandex Cloud. Fault tolerance and scalability are achieved by distributing the traffic entering the load balancer among the cloud resources behind it.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;&lt;em&gt;Network load balancers&lt;/em&gt; (NLBs) are designed to build fault-tolerant and scalable applications and services in Yandex Cloud.&lt;/p&gt;\n&lt;p&gt;Fault tolerance and scalability are achieved by distributing the traffic entering the load balancer among the cloud resources behind it.&lt;/p&gt;\n&lt;p&gt;Network load balancers operate at Level 4 of the OSI network model. Yet they employ technologies operating at Level 3 to accelerate data packet processing.&lt;/p&gt;\n&lt;h2 id=\"nlb-apps\"&gt;&lt;a href=\"en/network-load-balancer/concepts/index.html#nlb-apps\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Using a network load balancer&lt;/span&gt;&lt;/a&gt;Using a network load balancer&lt;/h2&gt;\n&lt;p&gt;A network load balancer can be used together with the following resources and services in Yandex Cloud:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/network-load-balancer/concepts/scenarios.html#nlb-vm\"&gt;VMs&lt;/a&gt;: individual VM instances added to the balancer's target group directly, without using integrations with other services.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/network-load-balancer/concepts/scenarios.html#nlb-ig\"&gt;Instance groups (Instance Groups)&lt;/a&gt;. The instance group tracks the number of VMs in the group and changes the composition of the balancer's target group as needed.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/network-load-balancer/concepts/scenarios.html#nlb-mk8s\"&gt;Clusters (Managed Service for Kubernetes)&lt;/a&gt;. The master node of the Kubernetes cluster tracks the number of VMs in the cluster node groups and changes the composition of the balancer's target group as needed.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;A load balancer’s incoming traffic is distributed in a certain way among VMs located downstream of the load balancer.&lt;/p&gt;\n&lt;p&gt;The structure of the network load balancer includes the following key components:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/network-load-balancer/concepts/listener.html\"&gt;Traffic Listener&lt;/a&gt; accepts traffic on the balancer.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/network-load-balancer/concepts/target-resources.html\"&gt;Target Group&lt;/a&gt;: Set of resources that receive traffic from the listener.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/network-load-balancer/concepts/health-check.html\"&gt;Resource health checker for target groups&lt;/a&gt; checks the availability of resources in the target group.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;You can create a network load balancer by specifying only its name. The other parameters are optional. An &lt;a href=\"en/network-load-balancer/concepts/index.html#nlb-types\"&gt;external balancer&lt;/a&gt; is created by default. Traffic listeners and target groups can be created later and linked to the previously created network load balancer.&lt;/p&gt;\n&lt;h2 id=\"tools\"&gt;&lt;a href=\"en/network-load-balancer/concepts/index.html#tools\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Deployment tools&lt;/span&gt;&lt;/a&gt;Deployment tools&lt;/h2&gt;\n&lt;p&gt;A network load balancer can be deployed in Yandex Cloud using the following tools:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"https://console.yandex.cloud\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Cloud console&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/cli/quickstart.html\"&gt;CLI&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"https://terraform-provider.yandexcloud.net/Resources/lb_network_load_balancer\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Terraform&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Network load balancers (NLBs) are designed to build fault-tolerant and scalable applications and services in Yandex Cloud. Fault tolerance and scalability are achieved by distributing the traffic entering the load balancer among the cloud resources behind it."}],"title":"Network load balancer","description":"Network load balancers (NLBs) are designed to build fault-tolerant and scalable applications and services in Yandex Cloud. Fault tolerance and scalability are achieved by distributing the traffic entering the load balancer among the cloud resources behind it."},"headings":[{"title":"Using a network load balancer","href":"en/network-load-balancer/concepts/index.html#nlb-apps","level":2},{"title":"Deployment tools","href":"en/network-load-balancer/concepts/index.html#tools","level":2}],"title":"Network load balancer. Overview"},"router":{"pathname":"en/network-load-balancer/concepts/index","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/network-load-balancer/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

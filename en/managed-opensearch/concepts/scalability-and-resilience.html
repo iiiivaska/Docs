@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Sharding and replication in Yandex Managed Service for OpenSearch | Yandex Managed Service for OpenSearch</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="You can use sharding to enable OpenSearch clusters to scale as the amount of index data grows. With replication, you can improve cluster fault tolerance and index data protection.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;In an OpenSearch cluster:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;You can use sharding to enable the cluster to scale as the amount of index data grows.&lt;/li&gt;\n&lt;li&gt;With replication, you can improve cluster fault tolerance and index data protection (only for multi-host cluster configurations).&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"sharding\"&gt;&lt;a href=\"en/managed-opensearch/concepts/scalability-and-resilience.html#sharding\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Index sharding&lt;/span&gt;&lt;/a&gt;Index sharding&lt;/h2&gt;\n&lt;p&gt;Yandex Managed Service for OpenSearch uses the regular OpenSearch index sharding feature. For each index, you can create one or more primary shards across which the index write requests are distributed. The number of primary shards can only be set when creating an index. You cannot change this number afterwards.&lt;/p&gt;\n&lt;p&gt;OpenSearch evenly distributes primary shards across the hosts in the cluster. This reduces the load on an individual host and makes it easy to scale the cluster if the load spikes.&lt;/p&gt;\n&lt;h2 id=\"replication\"&gt;&lt;a href=\"en/managed-opensearch/concepts/scalability-and-resilience.html#replication\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Index replication&lt;/span&gt;&lt;/a&gt;Index replication&lt;/h2&gt;\n&lt;p&gt;Managed Service for OpenSearch uses the regular OpenSearch index replication feature. To enable it, when creating an index, specify the replication factor, i.e., the number of replicas for each primary shard of the index. As a result, the required number of replica shards will be created for each primary shard.&lt;/p&gt;\n&lt;p&gt;When replication is pre-configured:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Writing to the index is performed only through the primary shards.&lt;/li&gt;\n&lt;li&gt;The index can be read simultaneously from both primary shards and replica shards.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;OpenSearch automatically manages replica shards, moving them between hosts in the cluster if the size of the cluster changes.&lt;/p&gt;\n&lt;p&gt;The number of replica shards can be modified: unlike primary shards, their number is not fixed when creating an index.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"You can use sharding to enable OpenSearch clusters to scale as the amount of index data grows. With replication, you can improve cluster fault tolerance and index data protection."}],"title":"Sharding and replication in Yandex Managed Service for OpenSearch","description":"You can use sharding to enable OpenSearch clusters to scale as the amount of index data grows. With replication, you can improve cluster fault tolerance and index data protection."},"headings":[{"title":"Index sharding","href":"en/managed-opensearch/concepts/scalability-and-resilience.html#sharding","level":2},{"title":"Index replication","href":"en/managed-opensearch/concepts/scalability-and-resilience.html#replication","level":2}],"title":"Sharding and replication in Managed Service for OpenSearch"},"router":{"pathname":"en/managed-opensearch/concepts/scalability-and-resilience","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/managed-opensearch/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

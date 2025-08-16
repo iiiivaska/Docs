@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>What versioning policies Yandex Managed Service for OpenSearch supports | Yandex Managed Service for OpenSearch</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="In this tutorial, you will learn about versioning policies supported by Managed Service for OpenSearch.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+        <link type="text/css" rel="stylesheet" href="_assets/tabs-extension.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"versioning-policy\"&gt;&lt;a href=\"en/managed-opensearch/concepts/update-policy.html#versioning-policy\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Version support policy&lt;/span&gt;&lt;/a&gt;Version support policy&lt;/h2&gt;\n&lt;p&gt;Managed Service for OpenSearch works only with manufacturer-supported OpenSearch versions. For information about the EOL (end of life) for individual versions, see the vendor's &lt;a href=\"https://opensearch.org/releases.html\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;maintenance tables&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Managed Service for OpenSearch uses two types of OpenSearch versions:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;strong&gt;Major versions&lt;/strong&gt;.&lt;/p&gt;\n&lt;p&gt;Two major versions are supported: the current and the previous one. When a new major version is released in Managed Service for OpenSearch, the oldest available major version support is discontinued.&lt;/p&gt;\n&lt;p&gt;The only exception is major version 1, which is not supported. Until major version 3 is released, only major version 2 is supported.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;strong&gt;Minor versions&lt;/strong&gt;.&lt;/p&gt;\n&lt;p&gt;The latest OpenSearch minor version is supported for each available major version. When a new minor OpenSearch version is released in Managed Service for OpenSearch, support for the previous minor version is discontinued.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;div class=\"yfm-note yfm-accent-warning\" note-type=\"warning\"&gt;&lt;p class=\"yfm-note-title\"&gt;Важно&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;ul&gt;\n&lt;li&gt;You cannot create new hosts in clusters on a discontinued version of OpenSearch.&lt;/li&gt;\n&lt;li&gt;Clusters based on a deprecated OpenSearch version are automatically updated according to the &lt;a href=\"en/managed-opensearch/concepts/update-policy.html#update-policy\"&gt;update policy&lt;/a&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;h2 id=\"update-policy\"&gt;&lt;a href=\"en/managed-opensearch/concepts/update-policy.html#update-policy\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Update policy&lt;/span&gt;&lt;/a&gt;Update policy&lt;/h2&gt;\n&lt;div class=\"yfm-tabs\" data-diplodoc-group=\"defaultTabsGroup-oqnsmooj\" data-diplodoc-variant=\"regular\"&gt;\n&lt;div class=\"yfm-tab-list\" role=\"tablist\"&gt;\n&lt;div data-diplodoc-id=\"major-versions\" data-diplodoc-key=\"major%20versions\" class=\"yfm-tab yfm-tab-group active\" role=\"tab\" tabindex=\"0\" data-diplodoc-is-active=\"true\"&gt;Major versions&lt;/div&gt;\n&lt;div data-diplodoc-id=\"minor-versions\" data-diplodoc-key=\"minor%20versions.\" class=\"yfm-tab yfm-tab-group\" role=\"tab\" tabindex=\"-1\" data-diplodoc-is-active=\"false\"&gt;Minor versions.&lt;/div&gt;\n&lt;/div&gt;\n&lt;div id=\"9w5epgg0\" class=\"yfm-tab-panel active\" role=\"tabpanel\" data-title=\"Major versions\"&gt;\n&lt;p&gt;A Managed Service for OpenSearch cluster running a discontinued OpenSearch version is updated to the next major version (listed as LTS).&lt;/p&gt;\n&lt;/div&gt;\n&lt;div id=\"x9cu0i7j\" class=\"yfm-tab-panel\" role=\"tabpanel\" data-title=\"Minor versions.\"&gt;\n&lt;p&gt;A Managed Service for OpenSearch cluster running a discontinued OpenSearch version will be updated either to a major version, if available (listed as LTS), or the latest minor version.&lt;/p&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;p&gt;The owner of the affected clusters receives an email notification on the expected automatic update. When your OpenSearch version approaches its EOL, we recommend that you update the cluster to a newer version.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"In this tutorial, you will learn about versioning policies supported by Managed Service for OpenSearch."}],"style":["_assets/tabs-extension.css"],"script":["_assets/tabs-extension.js"],"title":"What versioning policies Yandex Managed Service for OpenSearch supports","description":"In this tutorial, you will learn about versioning policies supported by Managed Service for OpenSearch."},"headings":[{"title":"Version support policy","href":"en/managed-opensearch/concepts/update-policy.html#versioning-policy","level":2},{"title":"Update policy","href":"en/managed-opensearch/concepts/update-policy.html#update-policy","level":2}],"title":"OpenSearch versioning policy"},"router":{"pathname":"en/managed-opensearch/concepts/update-policy","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/managed-opensearch/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        <script type="application/javascript" defer src="_assets/tabs-extension.js"></script>
+        
+    </body>
+</html>

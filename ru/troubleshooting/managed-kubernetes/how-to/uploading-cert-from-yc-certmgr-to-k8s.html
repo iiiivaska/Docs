@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Как использовать сертификаты из Certificate Manager в балансировщиках нагрузки или в Managed Service for Kubernetes | Все решения</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"case-description\"&gt;&lt;a href=\"ru/troubleshooting/managed-kubernetes/how-to/uploading-cert-from-yc-certmgr-to-k8s.html#case-description\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Описание сценария&lt;/span&gt;&lt;/a&gt;Описание сценария&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Необходимо использовать сертификат, выпущенный в Certificate Manager для приложения, запущенного в кластере Managed Service for Kubernetes;&lt;/li&gt;\n&lt;li&gt;Необходимо получить сертификат, выпущенный в Certificate Manager для его загрузки в Managed Service for Kubernetes.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"case-resolution\"&gt;&lt;a href=\"ru/troubleshooting/managed-kubernetes/how-to/uploading-cert-from-yc-certmgr-to-k8s.html#case-resolution\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Решение&lt;/span&gt;&lt;/a&gt;Решение&lt;/h2&gt;\n&lt;p&gt;Сертификаты, выпущенные в Certificate Manager, не подгружаются автоматически в приложения, запущенные в кластерах Managed Service for Kubernetes, а также внутри Application Load Balancer и Network Load Balancer.&lt;/p&gt;\n&lt;p&gt;Однократно получить файл с цепочкой сертификатов в формате PEM вы можете с помощью команды:&lt;/p&gt;\n\n    &lt;div class=\"yfm-clipboard\"&gt;\n        &lt;pre&gt;&lt;code class=\"hljs\"&gt;yc certificate-manager certificate content --id &amp;lt;CERTIFICATE_ID&amp;gt; --chain CERT_FILE_NAME_HERE.PEM\n&lt;/code&gt;&lt;/pre&gt;\n\n        &lt;button class=\"yfm-clipboard-button\"&gt;\n            &lt;svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" class=\"yfm-clipboard-icon\" data-animation=\"24\"&gt;\n                &lt;path fill=\"currentColor\" d=\"M19,21H8V7H19M19,5H8A2,2 0 0,0 6,7V21A2,2 0 0,0 8,23H19A2,2 0 0,0 21,21V7A2,2 0 0,0 19,5M16,1H4A2,2 0 0,0 2,3V17H4V3H16V1Z\"&gt;&lt;/path&gt;\n                &lt;path stroke=\"currentColor\" fill=\"transparent\" stroke-width=\"1.5\" d=\"M9.5 13l3 3l5 -5\" visibility=\"hidden\"&gt;\n                    &lt;animate id=\"visibileAnimation-24\" attributeName=\"visibility\" from=\"hidden\" to=\"visible\" dur=\"0.2s\" fill=\"freeze\" begin&gt;&lt;/animate&gt;\n                    &lt;animate id=\"hideAnimation-24\" attributeName=\"visibility\" from=\"visible\" to=\"hidden\" dur=\"1s\" begin=\"visibileAnimation-24.end+1\" fill=\"freeze\"&gt;&lt;/animate&gt;\n                &lt;/path&gt;\n            &lt;/svg&gt;\n        &lt;/button&gt;\n    &lt;/div&gt;\n&lt;p&gt;Этот вариант не предусматривает автоматического обновления сертификата в веб-приложении при перевыпуске сертификата. Если сертификат требуется автоматически перевыпускать и загружать в ваше приложение, следует воспользоваться сценарием, описывающим установку Ingress-контроллера NGINX с сертификатом из Certificate Manager. Описание сценария и последовательность действий вы можете найти &lt;a href=\"ru/certificate-manager/tutorials/nginx-ingress-certificate-manager.html\"&gt;по этой ссылке&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"if-issue-still-persists\"&gt;&lt;a href=\"ru/troubleshooting/managed-kubernetes/how-to/uploading-cert-from-yc-certmgr-to-k8s.html#if-issue-still-persists\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Если ничего не получилось&lt;/span&gt;&lt;/a&gt;Если ничего не получилось&lt;/h2&gt;\n&lt;p&gt;Если вышеописанные действия не помогли решить задачу, &lt;a href=\"https://center.yandex.cloud/support\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;создайте запрос в техническую поддержку&lt;/a&gt;. При создании запроса укажите следующую информацию:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;Идентификатор сертификата в Certificate Manager.&lt;/li&gt;\n&lt;li&gt;Идентификатор кластера Managed Service for Kubernetes, Application Load Balancer или Network Load Balancer.&lt;/li&gt;\n&lt;li&gt;Описание желаемого результата.&lt;/li&gt;\n&lt;/ol&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Описание сценария","href":"ru/troubleshooting/managed-kubernetes/how-to/uploading-cert-from-yc-certmgr-to-k8s.html#case-description","level":2},{"title":"Решение","href":"ru/troubleshooting/managed-kubernetes/how-to/uploading-cert-from-yc-certmgr-to-k8s.html#case-resolution","level":2},{"title":"Если ничего не получилось","href":"ru/troubleshooting/managed-kubernetes/how-to/uploading-cert-from-yc-certmgr-to-k8s.html#if-issue-still-persists","level":2}],"title":"Как использовать сертификаты из Certificate Manager в балансировщиках нагрузки или в Managed Service for Kubernetes"},"router":{"pathname":"ru/troubleshooting/managed-kubernetes/how-to/uploading-cert-from-yc-certmgr-to-k8s","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/troubleshooting/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

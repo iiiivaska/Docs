@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>How to view a chart of network connections in Yandex Virtual Private Cloud | Yandex Virtual Private Cloud</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Follow this guide to view a chart of network connections.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+        <link type="text/css" rel="stylesheet" href="_assets/tabs-extension.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;To view the chart of your VM or cluster &lt;a href=\"en/vpc/concepts/monitoring-connections.html\"&gt;network connections&lt;/a&gt;:&lt;/p&gt;\n&lt;div class=\"yfm-tabs\" data-diplodoc-group=\"instructions\" data-diplodoc-variant=\"regular\"&gt;\n&lt;div class=\"yfm-tab-list\" role=\"tablist\"&gt;\n&lt;div data-diplodoc-id=\"console\" data-diplodoc-key=\"console\" class=\"yfm-tab yfm-tab-group active\" role=\"tab\" tabindex=\"0\" data-diplodoc-is-active=\"true\"&gt;Management console&lt;/div&gt;\n&lt;/div&gt;\n&lt;div id=\"9d08g7hd\" class=\"yfm-tab-panel active\" role=\"tabpanel\" data-title=\"Management console\"&gt;\n&lt;ol&gt;\n&lt;li&gt;In the &lt;a href=\"https://console.yandex.cloud\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;management console&lt;/a&gt;, select the folder with the resource you need.&lt;/li&gt;\n&lt;li&gt;Select the appropriate service from the list of services, such as &lt;strong&gt;Compute Cloud&lt;/strong&gt; for VMs or &lt;strong&gt;Yandex Data Processing&lt;/strong&gt; for clusters.&lt;/li&gt;\n&lt;li&gt;Select the resource from the list.&lt;/li&gt;\n&lt;li&gt;Navigate to the &lt;strong&gt;Monitoring&lt;/strong&gt; tab.&lt;/li&gt;\n&lt;li&gt;Find the &lt;strong&gt;Connections quota utilization&lt;/strong&gt; chart.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;p&gt;The chart values may be higher than the values within the resource. This is due to the record deletion delay:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Three minutes after sending the last packet in any direction.&lt;/li&gt;\n&lt;li&gt;For a TCP connection, shortly after receiving the &lt;a href=\"https://en.wikipedia.org/wiki/TCP_reset_attack\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;RST&lt;/a&gt; packet or a packet with the &lt;a href=\"https://en.wikipedia.org/wiki/Transmission_Control_Protocol\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;FIN flag&lt;/a&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Follow this guide to view a chart of network connections."}],"style":["_assets/tabs-extension.css"],"script":["_assets/tabs-extension.js"],"title":"How to view a chart of network connections in Yandex Virtual Private Cloud","description":"Follow this guide to view a chart of network connections."},"headings":[],"title":"Chart of network connections"},"router":{"pathname":"en/vpc/operations/connections-view","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/vpc/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        <script type="application/javascript" defer src="_assets/tabs-extension.js"></script>
+        
+    </body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Контекст вызова функции на Python | Yandex Cloud Functions</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;&lt;em&gt;Контекст вызова&lt;/em&gt; — это объект, который содержит некоторые параметры &lt;a href=\"ru/functions/concepts/runtime/execution-context.html\"&gt;контекста выполнения&lt;/a&gt; и параметры вызова самой функции на Python. Принимается &lt;a href=\"ru/functions/lang/python/handler.html\"&gt;обработчиком запросов&lt;/a&gt; в качестве второго аргумента.&lt;/p&gt;\n&lt;p&gt;Контекст вызова содержит:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;code&gt;function_name&lt;/code&gt; — идентификатор функции;&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;function_version&lt;/code&gt; — идентификатор версии функции;&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;memory_limit_in_mb&lt;/code&gt; — объем памяти, указанный при создании версии, МБ;&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;request_id&lt;/code&gt; — идентификатор обрабатываемого запроса;&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;token&lt;/code&gt; — параметры для аутентификации в API сервисов Yandex Cloud.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Контекст также содержит вспомогательные методы:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;code&gt;get_remaining_time_in_millis()&lt;/code&gt; — возвращает время, оставшееся на выполнение текущего запроса, в миллисекундах.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;a href=\"ru/functions/lang/python/handler.html#http-req\"&gt;Пример контекста вызова&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"use\"&gt;&lt;a href=\"ru/functions/lang/python/context.html#use\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Использование контекста вызова&lt;/span&gt;&lt;/a&gt;Использование контекста вызова&lt;/h2&gt;\n&lt;p&gt;Контекст вызова нужен, чтобы функция имела доступ к информации об окружении: могла контролировать расход памяти, отслеживать время на выполнение запроса и &lt;a href=\"ru/functions/lang/python/context.html#token\"&gt;аутентифицироваться&lt;/a&gt; в API сервисов Yandex Cloud.&lt;/p&gt;\n&lt;h3 id=\"token\"&gt;&lt;a href=\"ru/functions/lang/python/context.html#token\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Аутентификация в API сервисов Yandex Cloud&lt;/span&gt;&lt;/a&gt;Аутентификация в API сервисов Yandex Cloud&lt;/h3&gt;\n&lt;p&gt;Если в функции указан сервисный аккаунт, то параметр &lt;code&gt;token&lt;/code&gt; содержит информацию для аутентификации от имени этого сервисного аккаунта:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;code&gt;access_token&lt;/code&gt; — &lt;a href=\"ru/iam/concepts/authorization/iam-token.html\"&gt;IAM-токен&lt;/a&gt;;&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;expires_in&lt;/code&gt; — время жизни токена в секундах;&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;token_type&lt;/code&gt; — тип токена (&lt;code&gt;Bearer&lt;/code&gt;).&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Также данную информацию можно получить с помощью сервиса метаданных. Подробнее об этом способе читайте в разделе &lt;a href=\"ru/compute/operations/vm-connect/auth-inside-vm.html#auth-inside-vm\"&gt;Аутентификация изнутри ВМ&lt;/a&gt;.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Использование контекста вызова","href":"ru/functions/lang/python/context.html#use","level":2,"items":[{"title":"Аутентификация в API сервисов Yandex Cloud","href":"ru/functions/lang/python/context.html#token","level":3}]}],"title":"Контекст вызова функции на Python"},"router":{"pathname":"ru/functions/lang/python/context","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/functions/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

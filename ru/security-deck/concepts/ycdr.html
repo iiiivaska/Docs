@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Yandex Cloud Detection and Response | Yandex Security Deck</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="YCDR — это модуль сервиса Security Deck, собирающий данные о настройках инфраструктуры ваших сервисов в Yandex Cloud.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Функциональность находится на стадии &lt;a href=\"ru/security-deck/overview/concepts/launch-stages.html\"&gt;Preview&lt;/a&gt;. Чтобы получить доступ, обратитесь в &lt;a href=\"https://center.yandex.cloud/support\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;техническую поддержку&lt;/a&gt; или к вашему аккаунт-менеджеру.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;Yandex Cloud Detection and Response — это модуль Yandex Security Deck для мониторинга и реагирования на инциденты в Yandex Cloud. YCDR разработан на базе собственного центра мониторинга безопасности (SOC) платформы Yandex Cloud. Модуль собирает данные с облачной инфраструктуры для выявления аномалий. При обнаружении аномалий YCDR создает алерты, указывающие на потенциальный инцидент.&lt;/p&gt;\n&lt;p&gt;Собранные данные анализируются с помощью SIEM-системы Yandex Cloud. В SIEM-систему события попадают через &lt;em&gt;коллектор&lt;/em&gt;. Коллектор устанавливается в кластере Managed Service for Kubernetes, что позволяет обеспечить его масштабируемость и отказоустойчивость.&lt;/p&gt;\n&lt;p&gt;Коллектор должен иметь доступ ко внешней сети для отправки событий в SIEM Yandex Cloud. При этом отправка событий происходит по протоколу TLS, и так как физически SIEM расположен в инфраструктуре Yandex Cloud, данные не покидают пределов дата-центра.&lt;/p&gt;\n&lt;p&gt;Коллектор работает на уровне &lt;a href=\"ru/resource-manager/concepts/resources-hierarchy.html\"&gt;облака&lt;/a&gt;. В каждом облаке должен быть отдельный коллектор отправки событий.&lt;/p&gt;\n&lt;p&gt;Архитектура коллектора включает два модуля:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;Компонент сбора и отправки событий на базе &lt;code&gt;Vector&lt;/code&gt;. Позволяет получать события от агентов &lt;code&gt;osquery&lt;/code&gt; и произвольные события по протоколу HTTP.&lt;/li&gt;\n&lt;li&gt;Компонент сбора событий &lt;code&gt;syslog&lt;/code&gt; собирает события и отправляет их на компонент на базе Vector для дальнейшей обработки.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;p&gt;В Yandex Cloud Detection and Response можно выбрать обнаруженный инцидент из списка и получить рекомендации по его устранению, дополнительный контекст и классификацию, а также изучить детали инцидента. Статистика по обнаруженным инцидентам отображается на дашборде на главной странице модуля.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"YCDR — это модуль сервиса Security Deck, собирающий данные о настройках инфраструктуры ваших сервисов в Yandex Cloud."}],"title":"Yandex Cloud Detection and Response","description":"YCDR — это модуль сервиса Security Deck, собирающий данные о настройках инфраструктуры ваших сервисов в Yandex Cloud."},"headings":[],"title":"О модуле Yandex Cloud Detection and Response"},"router":{"pathname":"ru/security-deck/concepts/ycdr","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/security-deck/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

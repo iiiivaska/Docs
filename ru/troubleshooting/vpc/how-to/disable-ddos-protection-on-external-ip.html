@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Как отключить защиту от DDoS | Все решения</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"case-description\"&gt;&lt;a href=\"ru/troubleshooting/vpc/how-to/disable-ddos-protection-on-external-ip.html#case-description\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Описание задачи&lt;/span&gt;&lt;/a&gt;Описание задачи&lt;/h2&gt;\n&lt;p&gt;Необходимо отключить защиту от DDoS на существующем IP.&lt;/p&gt;\n&lt;h2 id=\"case-resolution\"&gt;&lt;a href=\"ru/troubleshooting/vpc/how-to/disable-ddos-protection-on-external-ip.html#case-resolution\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Решение&lt;/span&gt;&lt;/a&gt;Решение&lt;/h2&gt;\n&lt;p&gt;Адреса с защитой от DDoS выдаются из отдельного пула IP-адресов. Отключить или включить защиту от DDoS на внешнем IP-адресе, уже подключенном к ВМ, невозможно.&lt;/p&gt;\n&lt;p&gt;Вы можете отвязать от ВМ существующий IP и подключить новый, без включенной защиты от DDoS.&lt;/p&gt;\n&lt;p&gt;Для этого следует проделать следующие действия в &lt;a href=\"https://console.yandex.cloud\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Консоли управления&lt;/a&gt;:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;Перейти на страницу со свойствами виртуальной машины в &lt;a href=\"https://console.yandex.cloud\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Консоли управления&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;На вкладке &lt;strong&gt;Обзор&lt;/strong&gt; выбрать &lt;svg xmlns=\"http://www.w3.org/2000/svg\" width=\"21\" height=\"10\" fill=\"none\" viewBox=\"0 0 21 10\"&gt;&lt;path fill=\"currentColor\" fill-rule=\"evenodd\" d=\"M2.282 5c0-1.105.918-2 2.051-2 1.134 0 2.052.895 2.052 2s-.918 2-2.052 2C3.2 7 2.282 6.105 2.282 5Zm8.205-2c-1.133 0-2.051.895-2.051 2s.918 2 2.051 2 2.051-.895 2.051-2-.918-2-2.05-2Zm6.154 0c-1.133 0-2.051.895-2.051 2s.918 2 2.051 2 2.051-.895 2.051-2-.918-2-2.051-2Z\" clip-rule=\"evenodd\"&gt;&lt;/path&gt;&lt;/svg&gt; в правой верхней части раздела &lt;strong&gt;Сеть&lt;/strong&gt;.&lt;/li&gt;\n&lt;li&gt;Выбрать пункт &lt;strong&gt;Отвязать публичный IP-адрес&lt;/strong&gt;.&lt;/li&gt;\n&lt;li&gt;После удаления публичного IP повторить действие и выбрать &lt;strong&gt;Добавить публичный IP-адрес&lt;/strong&gt;.&lt;/li&gt;\n&lt;li&gt;Во всплывающем окне не выбирать опцию &lt;strong&gt;Защита от DDoS-атак&lt;/strong&gt;.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;div class=\"yfm-note yfm-accent-alert\" note-type=\"alert\"&gt;&lt;p class=\"yfm-note-title\"&gt;Внимание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Это действие приведет к смене публичного IP адреса ВМ и ее недоступности по этому адресу.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Описание задачи","href":"ru/troubleshooting/vpc/how-to/disable-ddos-protection-on-external-ip.html#case-description","level":2},{"title":"Решение","href":"ru/troubleshooting/vpc/how-to/disable-ddos-protection-on-external-ip.html#case-resolution","level":2}],"title":"Как отключить защиту от DDoS"},"router":{"pathname":"ru/troubleshooting/vpc/how-to/disable-ddos-protection-on-external-ip","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/troubleshooting/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Decommissioning Yandex Data Processing subclusters and hosts | Yandex Data Processing</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Decommissioning is the process of reducing the cluster capacity (the number of hosts and their class) without stopping the cluster and interrupting its workload. Decommissioning is supported for Yandex Data Processing clusters version 1.2 and higher.&lt;/p&gt;\n&lt;p&gt;Yandex Data Processing implements decommissioning based on &lt;a href=\"https://hadoop.apache.org/docs/current/hadoop-yarn/hadoop-yarn-site/YARN.html\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;YARN&lt;/a&gt; and &lt;a href=\"https://hadoop.apache.org/docs/current/hadoop-project-dist/hadoop-hdfs/HdfsDesign.html\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;HDFS&lt;/a&gt;. Decommissioning will not interrupt running user tasks or cause data to be lost.&lt;/p&gt;\n&lt;p&gt;You can specify a decommissioning timeout for YARN clusters. In this case, the cluster will wait for the current operations to complete, but not longer than the specified time. Without a timeout, subcluster hosts will terminate immediately. The hosts being decommissioned will not perform new operations or accept new data.&lt;/p&gt;\n&lt;p&gt;The decommissioning duration depends on the timeout and the time spent modifying a cluster. The maximum timeout is 24 hours. The maximum duration of cluster operations is 1 hour.&lt;/p&gt;\n&lt;p&gt;YARN subcluster resources are decommissioned when:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Changing the host class.&lt;/li&gt;\n&lt;li&gt;Increasing the disk size.&lt;/li&gt;\n&lt;li&gt;Reducing the number of hosts in data processing subclusters.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;HDFS subcluster resources are decommissioned if the number of hosts in data storage subclusters is reduced.&lt;/p&gt;\n&lt;p&gt;If the hosts must be rebooted for a cluster to update:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;The hosts to update or delete are added to YARN's &lt;code&gt;excluded&lt;/code&gt; list.&lt;/li&gt;\n&lt;li&gt;No new jobs are run on the hosts from the &lt;code&gt;excluded&lt;/code&gt; list. As the running jobs are completed, the hosts are updated and restarted.&lt;/li&gt;\n&lt;li&gt;If jobs are not completed before the decommissioning timeout, they are aborted and the host is updated and restarted.&lt;/li&gt;\n&lt;li&gt;After restarting, the hosts are removed from the &lt;code&gt;excluded&lt;/code&gt; list.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;p&gt;When all hosts change their status to &lt;code&gt;Alive&lt;/code&gt;, decommissioning is considered complete.&lt;/p&gt;\n&lt;p&gt;For more information about YARN subcluster decommissioning, see the &lt;a href=\"http://hadoop.apache.org/docs/current/hadoop-yarn/hadoop-yarn-site/GracefulDecommission.html\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Apache Hadoop documentation&lt;/a&gt;.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[],"title":"Decommissioning Yandex Data Processing subclusters and hosts"},"router":{"pathname":"en/data-proc/concepts/decommission","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/data-proc/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

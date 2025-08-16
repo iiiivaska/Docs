@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Common errors when working with the Document API in Yandex Managed Service for YDB | Yandex Managed Service for YDB</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="This page describes the list of errors that are common to all Document API methods.">
+        <meta name="sourcePath" content="overlay/docapi/api-ref/common-errors.md">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Errors that are common to all Document API methods:&lt;/p&gt;\n&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th&gt;Error code&lt;/th&gt;\n&lt;th&gt;Error description&lt;/th&gt;\n&lt;th&gt;HTTP status code&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;AccessDeniedException&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;No permission to perform the requested operation.&lt;/td&gt;\n&lt;td&gt;400&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;IncompleteSignature&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;The request signature does not conform to the standards.&lt;/td&gt;\n&lt;td&gt;400&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;InternalFailure&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Unknown internal error.&lt;/td&gt;\n&lt;td&gt;500&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;InvalidAction&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Invalid method. Check if the method name is written correctly.&lt;/td&gt;\n&lt;td&gt;400&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;InvalidClientTokenId&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;X.509 certificate or access key not found.&lt;/td&gt;\n&lt;td&gt;403&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;InvalidParameterCombination&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Parameters that can't be used simultaneously are specified.&lt;/td&gt;\n&lt;td&gt;400&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;InvalidParameterValue&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Invalid parameter value.&lt;/td&gt;\n&lt;td&gt;400&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;InvalidQueryParameter&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Invalid query string format.&lt;/td&gt;\n&lt;td&gt;400&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;MalformedQueryString&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Syntax error in a query string.&lt;/td&gt;\n&lt;td&gt;404&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;MissingAction&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Missing query method or required parameter.&lt;/td&gt;\n&lt;td&gt;400&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;MissingAuthenticationToken&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;The query must contain a valid access key ID or an X certificate. 509.&lt;/td&gt;\n&lt;td&gt;403&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;MissingParameter&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Required parameter missing.&lt;/td&gt;\n&lt;td&gt;400&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;NotAuthorized&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;No permission to perform this action.&lt;/td&gt;\n&lt;td&gt;400&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;OptInRequired&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;The specified access key is not subscribed to this service.&lt;/td&gt;\n&lt;td&gt;403&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;RequestExpired&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;The request was received more than 15 minutes after the date specified in it, or more than 15 minutes after the request expired, or the specified date is 15 or more minutes ahead.&lt;/td&gt;\n&lt;td&gt;400&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;ServiceUnavailable&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Temporary failure on the server side.&lt;/td&gt;\n&lt;td&gt;503&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;ThrottlingException&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;The request was denied due to request throttling.&lt;/td&gt;\n&lt;td&gt;400&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;ValidationError&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Input data doesn't meet the restrictions.&lt;/td&gt;\n&lt;td&gt;400&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"This page describes the list of errors that are common to all Document API methods."}],"title":"Common errors when working with the Document API in Yandex Managed Service for YDB","description":"This page describes the list of errors that are common to all Document API methods.","sourcePath":"overlay/docapi/api-ref/common-errors.md"},"headings":[],"title":"Common errors when working with the Document API"},"router":{"pathname":"en/ydb/docapi/common-errors","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/ydb/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

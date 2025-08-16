@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Конфигурация CLI | Интерфейс командной строки</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Вы можете &lt;a href=\"ru/cli/operations/profile/manage-properties.html\"&gt;задать конфигурационные параметры&lt;/a&gt; в профиле, чтобы быстро переключать контекст выполнения команд. Для разового запуска команды с определенным значением параметра используйте глобальные параметры.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-warning\" note-type=\"warning\"&gt;&lt;p class=\"yfm-note-title\"&gt;Важно&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Обратите внимание, что некоторые параметры не могут использоваться одновременно. Значение одного из параметров обнуляется после установки другого.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th&gt;Глобальный параметр&lt;/th&gt;\n&lt;th&gt;Параметр профиля&lt;/th&gt;\n&lt;th&gt;Описание&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;--debug&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;—&lt;/td&gt;\n&lt;td&gt;Вывести журнал отладки при выполнении команды.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;--debug-grpc&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;—&lt;/td&gt;\n&lt;td&gt;Вывести журнал отладки gRPC при выполнении команды. Очень подробный, полезен для отладки проблем с подключением.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;--cloud-id&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;&lt;code&gt;cloud-id&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;&lt;a href=\"ru/resource-manager/operations/cloud/get-id.html\"&gt;Идентификатор облака&lt;/a&gt;, который будет использован при выполнении команды. Применяется только в команде &lt;a href=\"ru/cli/cli-ref/resource-manager/cli-ref/folder/list.html\"&gt;yc resource-manager folder list&lt;/a&gt; или совместно с &lt;code&gt;folder-name&lt;/code&gt;. В остальных случаях параметр игнорируется.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;--folder-id&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;&lt;code&gt;folder-id&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Идентификатор каталога, который будет использован при выполнении команды. При установке данного параметра профиля обнуляется параметр &lt;code&gt;folder-name&lt;/code&gt;.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;--folder-name&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;&lt;code&gt;folder-name&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Имя каталога, который будет использован при выполнении команды. При установке данного параметра профиля обнуляется параметр &lt;code&gt;folder-id&lt;/code&gt;.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;--format&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;&lt;code&gt;format&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Формат, в котором будет представлен вывод: &lt;code&gt;text&lt;/code&gt; (по умолчанию), &lt;code&gt;yaml&lt;/code&gt;, &lt;code&gt;json&lt;/code&gt;, &lt;code&gt;json-rest&lt;/code&gt;.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;-h&lt;/code&gt;, &lt;code&gt;--help&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;—&lt;/td&gt;\n&lt;td&gt;Вывести справку о команде.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;--no-user-output&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;—&lt;/td&gt;\n&lt;td&gt;Исключить вывод, предназначенный пользователю, из потока вывода ошибок &lt;code&gt;stderr&lt;/code&gt;.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;--profile&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;—&lt;/td&gt;\n&lt;td&gt;Имя профиля, параметры которого будут использованы при выполнении команды.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;—&lt;/td&gt;\n&lt;td&gt;&lt;code&gt;service-account-key&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Авторизованный ключ &lt;a href=\"ru/iam/concepts/users/service-accounts.html\"&gt;сервисного аккаунта&lt;/a&gt; в Yandex Cloud. Устанавливается из файла, в котором хранится ключ. При установке данного параметра профиля обнуляется параметр &lt;code&gt;token&lt;/code&gt;.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;--token&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;&lt;code&gt;token&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;OAuth-токен, который используется для аутентификации в Yandex Cloud. При установке данного параметра профиля обнуляется параметр &lt;code&gt;service-account-key&lt;/code&gt;.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[],"title":"Конфигурация CLI"},"router":{"pathname":"ru/cli/concepts/core-properties","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/cli/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

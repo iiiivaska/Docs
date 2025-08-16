@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>HTML format of Yandex Search API's response to a text query | Yandex Search API</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="This article describes the HTML format of Yandex Search API's response to a text search query.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;In response to a text search query, Yandex Search API can return an HTML file with search results. The returned HTML file is identical to the HTML page with the same search results you get on the &lt;a href=\"https://yandex.com\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Yandex Search&lt;/a&gt; home page in &lt;a href=\"https://en.wikipedia.org/wiki/Private_browsing\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;incognito mode&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;A query result in HTML format contains more data than the result of a similar query in &lt;a href=\"en/search-api/concepts/response.html\"&gt;XML format&lt;/a&gt;: the HTML result includes ads, quick responses, and other elements which may appear in search results. The HTML response format is regularly updated together with the format of Yandex Search results.&lt;/p&gt;\n&lt;p&gt;The service returns an HTML response for text queries processed both via &lt;a href=\"en/search-api/concepts/index.html#api-v2\"&gt;API v2&lt;/a&gt; and API v1.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-warning\" note-type=\"warning\"&gt;&lt;p class=\"yfm-note-title\"&gt;Важно&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;API v1 is now obsolete and will be discontinued on September 30, 2025. Make sure to migrate your projects to API v2 before this date and use it in your new projects.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;See the &lt;a href=\"https://storage.yandexcloud.net/doc-files/search-api-html-result-example.html\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;example&lt;/a&gt; of HTML search results.&lt;/p&gt;\n&lt;p&gt;You can get a maximum of 1,000 search results per search query. You can specify the number of search results per page in the &lt;a href=\"en/search-api/concepts/web-search#parameters\"&gt;groupsOnPage&lt;/a&gt; field. For example, if the &lt;code&gt;groupsOnPage&lt;/code&gt; field is set to &lt;code&gt;10&lt;/code&gt;, no more than 100 search result pages can be generated, and if the field is set to &lt;code&gt;50&lt;/code&gt;, no more than 20 pages can be generated. You can set the number of search results per page only in the &lt;a href=\"en/search-api/concepts/index.html#api-v2\"&gt;API v2&lt;/a&gt; interface.&lt;/p&gt;\n&lt;h4 id=\"see-also\"&gt;&lt;a href=\"en/search-api/concepts/html-response.html#see-also\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;See also&lt;/span&gt;&lt;/a&gt;See also&lt;/h4&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/search-api/operations/web-search-sync.html\"&gt;Performing text search queries via API v2 in synchronous mode&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/search-api/operations/web-search.html\"&gt;Performing text search queries in deferred mode via API v2&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/search-api/concepts/web-search.html\"&gt;Text search&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"This article describes the HTML format of Yandex Search API's response to a text search query."}],"title":"HTML format of Yandex Search API's response to a text query","description":"This article describes the HTML format of Yandex Search API's response to a text search query."},"headings":[],"title":"HTML format of response to a text search query"},"router":{"pathname":"en/search-api/concepts/html-response","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/search-api/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

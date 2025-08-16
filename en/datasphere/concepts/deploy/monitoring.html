@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Health checks and monitoring | Yandex DataSphere</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;You can enable health checks for your &lt;a href=\"en/datasphere/concepts/deploy/index.html#node\"&gt;node instances&lt;/a&gt;: the &lt;a href=\"en/application-load-balancer/concepts/application-load-balancer.html\"&gt;balancer&lt;/a&gt; will send check requests to endpoints at certain intervals and wait for a response for a certain period of time.&lt;/p&gt;\n&lt;p&gt;Checks can be implemented using HTTP or gRPC. The protocol must match the check implementation inside the node container.&lt;/p&gt;\n&lt;p&gt;The following health check settings are supported:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Timeout: Response waiting time.&lt;/li&gt;\n&lt;li&gt;Interval: Time interval between health check requests.&lt;/li&gt;\n&lt;li&gt;Resource health indicators: Successful or failed result thresholds. If a threshold is exceeded, the check passed or failed, respectively.&lt;/li&gt;\n&lt;li&gt;HTTP health check settings:\n&lt;ul&gt;\n&lt;li&gt;Path in the URI of request to the endpoint.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;li&gt;Settings of gRPC health checks:\n&lt;ul&gt;\n&lt;li&gt;Name of the service checked.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"monitoring\"&gt;&lt;a href=\"en/datasphere/concepts/deploy/monitoring.html#monitoring\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Monitoring&lt;/span&gt;&lt;/a&gt;Monitoring&lt;/h2&gt;\n&lt;p&gt;Nodes supply monitoring metrics to the &lt;a href=\"en/monitoring/\"&gt;Yandex Monitoring&lt;/a&gt; service directory specified in the node settings. By default, the platform collects the following metrics:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;For nodes:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;code&gt;node_requests&lt;/code&gt;: Frequency of requests to node, requests per second.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;node_grpc_codes&lt;/code&gt;: Frequency of response codes for gRPC endpoints, codes per second for each code.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;node_http_codes&lt;/code&gt;: Frequency of response codes for HTTP endpoints, codes per second for each code.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;node_requests_durations&lt;/code&gt;: Request execution time histogram, in milliseconds.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;For &lt;a href=\"en/datasphere/concepts/deploy/index.html#alias\"&gt;aliases&lt;/a&gt;:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;code&gt;alias_requests&lt;/code&gt;: Frequency of requests to an alias, requests per second.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;alias_grpc_codes&lt;/code&gt;: Frequency of response codes for gRPC endpoints, codes per second for each code.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;alias_http_codes&lt;/code&gt;: Frequency of response codes for HTTP endpoints, codes per second for each code.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;alias_requests_durations&lt;/code&gt;: Request execution time histogram, in milliseconds.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Node and alias metrics contain additional labels:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;code&gt;node_id&lt;/code&gt;: Node ID&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;node_path&lt;/code&gt;: Path in the URI of request to the endpoint&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;alias_name&lt;/code&gt;: Alias name&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;You can get standard metrics using requests in Monitoring or from the DataSphere service dashboards on the node and alias pages.&lt;/p&gt;\n&lt;p&gt;Additionally, for nodes, you can enable export of any metrics to Monitoring. The platform will poll all node instances over HTTP and collect custom metrics every now and then. The charts will also be available in the Monitoring directory specified in the node settings.&lt;/p&gt;\n&lt;p&gt;The following settings are supported for collecting monitoring metrics:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Format: &lt;a href=\"https://prometheus.io/docs/instrumenting/exposition_formats/#text-based-format\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Prometheus&lt;/a&gt; text format or Monitoring format&lt;/li&gt;\n&lt;li&gt;HTTP path: GET request path&lt;/li&gt;\n&lt;li&gt;Port: Container port for HTTP requests&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;The following labels are automatically added to all metrics:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;code&gt;node_id&lt;/code&gt;: Node ID&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;instance_id&lt;/code&gt;: Node instance ID&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Monitoring","href":"en/datasphere/concepts/deploy/monitoring.html#monitoring","level":2}],"title":"Health checks and monitoring"},"router":{"pathname":"en/datasphere/concepts/deploy/monitoring","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/datasphere/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

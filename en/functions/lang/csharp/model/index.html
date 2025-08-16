@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../../" />
+        <title>C# programming model | Yandex Cloud Functions</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Cloud Functions provides two models for programming in C#: using the &lt;a href=\"en/functions/lang/csharp/model/yc-function.html\"&gt;YcFunction&lt;/a&gt; interface and an &lt;a href=\"en/functions/lang/csharp/model/independent-function.html\"&gt;independent class&lt;/a&gt; with a compatible method. Both models involve writing their own interface implementations and let you provide a function with one argument and one return value of any type.&lt;/p&gt;\n&lt;p&gt;The difference between these models lies in the presence of the &lt;a href=\"en/functions/lang/csharp/context.html\"&gt;invocation context&lt;/a&gt;. For example, if you need to interact with Yandex Cloud services using the &lt;a href=\"en/functions/lang/csharp/sdk.html\"&gt;SDK&lt;/a&gt;, we recommend choosing &lt;a href=\"en/functions/lang/csharp/model/yc-function.html\"&gt;YcFunction&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Regardless of the selected model, a project is uploaded in one of the following ways: as a &lt;a href=\"https://docs.microsoft.com/en-us/dotnet/core/tools/dotnet-publish\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;published&lt;/a&gt; &lt;code&gt;csproj&lt;/code&gt; project or as a set of &lt;code&gt;*cs&lt;/code&gt; files with source code. The second option is suitable for handlers that have no external dependencies. In addition, the following requirements apply to a class that contains a handler function:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;It must be public.&lt;/li&gt;\n&lt;li&gt;It must have a public constructor with no arguments.&lt;br /&gt;\nBy default, it is present. But if you created your own constructor that accepts arguments, you should also create a constructor that does not accept any arguments.&lt;/li&gt;\n&lt;li&gt;It should not be &lt;a href=\"https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/generics/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;generic&lt;/a&gt;.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;p&gt;Regardless of the selected model, the handler can be an &lt;a href=\"https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/async/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;async method&lt;/a&gt; that returns a &lt;code&gt;Task&lt;/code&gt; or &lt;code&gt;Task&amp;lt;T&amp;gt;&lt;/code&gt;. For the option with the independent class, the &lt;code&gt;async void&lt;/code&gt; value can be returned.&lt;/p&gt;\n&lt;p&gt;In this case, there are two separate types: &lt;code&gt;byte[]&lt;/code&gt; and &lt;code&gt;String&lt;/code&gt;. Using them is slightly different from using other types. If you use them as the handler function argument type, the runtime will not convert an incoming request to a &lt;code&gt;JSON&lt;/code&gt; interpretation for these types and will deliver it directly to the user handler function. The exception is when the parameter &lt;a href=\"en/functions/concepts/function-invoke.html#http\"&gt;?integration=raw&lt;/a&gt;.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[],"title":"C# programming model"},"router":{"pathname":"en/functions/lang/csharp/model/index","depth":6,"base":"../../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/functions/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

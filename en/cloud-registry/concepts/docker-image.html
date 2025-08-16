@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Docker image in Yandex Cloud Registry | Yandex Cloud Registry</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="A Docker image is a template for creating Docker containers. It is an executable package that contains everything you need to run an application: code, runtime environment, libraries, environment variables, and configuration files. A Docker image consists of layers. Each change is written to a new layer. When pushing or pulling a Docker image, operations are performed only on the layers that were changed.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;A &lt;em&gt;Docker image&lt;/em&gt; is a template for creating Docker containers. It is an executable package that contains everything you need to run an application: code, runtime environment, libraries, environment variables, and configuration files.&lt;/p&gt;\n&lt;p&gt;A Docker image consists of layers. Each change is written to a new layer.&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;When pushing or pulling a Docker image, operations are performed only on the layers that were changed.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;The layers of the source Docker image are shared by all its versions and are not duplicated.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"version\"&gt;&lt;a href=\"en/cloud-registry/concepts/docker-image.html#version\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Version control&lt;/span&gt;&lt;/a&gt;Version control&lt;/h2&gt;\n&lt;p&gt;Docker image version control is carried out using tags and digests.&lt;/p&gt;\n&lt;p&gt;A &lt;em&gt;tag&lt;/em&gt; is assigned by the user. A tag must be unique within one &lt;a href=\"en/cloud-registry/concepts/registry.html\"&gt;registry&lt;/a&gt; and can be edited. If no tag is specified, Docker CLI assigns the &lt;strong&gt;latest tag by default while pushing a Docker image&lt;/strong&gt; to the registry.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-warning\" note-type=\"warning\"&gt;&lt;p class=\"yfm-note-title\"&gt;Важно&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;The tag &lt;code&gt;latest&lt;/code&gt; &lt;strong&gt;doesn't mean&lt;/strong&gt; that the Docker image was the latest one pushed.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;We don't recommend overwriting tags. Use a unique tag for each Docker image version. This way you can use the same Docker image version on all your VMs with identical specifications and more easily identify causes of problems.&lt;/p&gt;\n&lt;p&gt;A Docker image can have multiple tags. If you push a new version of the Docker image with an existing tag, it is going to be reused by being deleted from the old Docker image version and written to the new one.&lt;/p&gt;\n&lt;p&gt;A &lt;em&gt;digest&lt;/em&gt; is generated automatically, is unique, and identifies the exact Docker image version.&lt;/p&gt;\n&lt;p&gt;You can access a specific Docker image version in one of the following ways:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;code&gt;&amp;lt;registry&amp;gt;/&amp;lt;image_name&amp;gt;:&amp;lt;tag&amp;gt;&lt;/code&gt;&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;&amp;lt;registry&amp;gt;/&amp;lt;image_name&amp;gt;@&amp;lt;digest&amp;gt;&lt;/code&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;The Docker image and all its versions are stored in a registry.&lt;/p&gt;\n&lt;h4 id=\"see-also\"&gt;&lt;a href=\"en/cloud-registry/concepts/docker-image.html#see-also\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;See also&lt;/span&gt;&lt;/a&gt;See also&lt;/h4&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/cloud-registry/concepts/art-java.html\"&gt;Java artifact&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/cloud-registry/concepts/art-nodejs.html\"&gt;Node.js artifact&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/cloud-registry/concepts/art-nuget.html\"&gt;NuGet artifact&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"A Docker image is a template for creating Docker containers. It is an executable package that contains everything you need to run an application: code, runtime environment, libraries, environment variables, and configuration files. A Docker image consists of layers. Each change is written to a new layer. When pushing or pulling a Docker image, operations are performed only on the layers that were changed."}],"title":"Docker image in Yandex Cloud Registry","description":"A Docker image is a template for creating Docker containers. It is an executable package that contains everything you need to run an application: code, runtime environment, libraries, environment variables, and configuration files. A Docker image consists of layers. Each change is written to a new layer. When pushing or pulling a Docker image, operations are performed only on the layers that were changed."},"headings":[{"title":"Version control","href":"en/cloud-registry/concepts/docker-image.html#version","level":2}],"title":"Docker image in Yandex Cloud Registry"},"router":{"pathname":"en/cloud-registry/concepts/docker-image","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/cloud-registry/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

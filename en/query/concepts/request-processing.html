@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Query processing | Yandex Query</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Yandex Query is a &lt;a href=\"https://en.wikipedia.org/wiki/Massively_parallel\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;massively parallel system&lt;/a&gt; that consists of two modules: batch processing and streaming analysis. Both modules store data in a single query metabase. A query can be analytical or streaming. The query runtime is selected depending on its type.&lt;/p&gt;\n&lt;p&gt;&lt;img src=\"en/_assets/query/query-processing.png\" alt=\"query-processing\" /&gt;&lt;/p&gt;\n&lt;p&gt;The runtime module divides a query into stages, each performing its own function. The more complicated a query is, the more stages its execution involves.&lt;/p&gt;\n&lt;p&gt;&lt;img src=\"en/_assets/query/yq-stages.png\" alt=\"yq-stages\" /&gt;&lt;/p&gt;\n&lt;h2 id=\"batch-processing-module\"&gt;&lt;a href=\"en/query/concepts/request-processing.html#batch-processing-module\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Batch processing module&lt;/span&gt;&lt;/a&gt;Batch processing module&lt;/h2&gt;\n&lt;p&gt;Once an analytical query is received, it's split into a number of independent stages distributed across a large number of servers to be executed. Yandex Query selects the number of stages automatically after analyzing the data volume. Any computation during processing is performed in-memory with no data saved to disk.&lt;/p&gt;\n&lt;p&gt;Currently, the batch processing module can get data from:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Yandex Object Storage.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Queries being executed in-memory, there are limitations on the maximum volume of data in queries with aggregated (&lt;code&gt;GROUP BY&lt;/code&gt;) or combined (&lt;code&gt;JOIN&lt;/code&gt;) data.&lt;/p&gt;\n&lt;p&gt;Cluster-wide capacity is used to execute analytical queries. This capacity is used while processing the query, and is then released. If multiple analytical queries are run concurrently with large amounts of data being processed, new queries may receive errors due to insufficient resources during their execution. This doesn't happen often, and usually all you have to do is rerun a query so it starts.&lt;/p&gt;\n&lt;h2 id=\"streaming-processing-module\"&gt;&lt;a href=\"en/query/concepts/request-processing.html#streaming-processing-module\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Streaming processing module&lt;/span&gt;&lt;/a&gt;Streaming processing module&lt;/h2&gt;\n&lt;p&gt;To perform streaming processing, data is read from a data stream bus and, like in the batch processing module, is split into independent stages distributed across servers. The number of stages is selected based on the analysis of the data stream capacity. Any computation during processing is performed in-memory with no data saved to disk.&lt;/p&gt;\n&lt;p&gt;Often, only a set of changes from the source system is transferred in data streams. This set of changes might be insufficient for processing a query and making a decision. Therefore, references are used to extend the semantics of processed data. A reference is a statical set of information that lets you enrich streaming data.&lt;/p&gt;\n&lt;p&gt;Currently, the streaming processing module can get data from:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/data-streams/concepts/index.html\"&gt;Yandex Data Streams&lt;/a&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;References can be stored in:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/storage/concepts/index.html\"&gt;Yandex Object Storage&lt;/a&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;To protect the system from overloading, computations are scaled automatically and insufficient memory is handled. To safeguard the system from failures, the current state of computations is saved to an external storage system on a regular basis.&lt;/p&gt;\n&lt;h2 id=\"examples\"&gt;&lt;a href=\"en/query/concepts/request-processing.html#examples\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Use cases&lt;/span&gt;&lt;/a&gt;Use cases&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/query/tutorials/audit-trails.html\"&gt;Processing {{ at-full-name }} events&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/query/tutorials/cloud-logging.html\"&gt;Processing {{ cloud-logging-full-name }} logs&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/query/tutorials/debezium.html\"&gt;Processing Debezium CDC streams&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/query/tutorials/billing.html\"&gt;Processing files with usage details in Yandex Cloud Billing&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Batch processing module","href":"en/query/concepts/request-processing.html#batch-processing-module","level":2},{"title":"Streaming processing module","href":"en/query/concepts/request-processing.html#streaming-processing-module","level":2},{"title":"Use cases","href":"en/query/concepts/request-processing.html#examples","level":2}],"title":"Query processing"},"router":{"pathname":"en/query/concepts/request-processing","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/query/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

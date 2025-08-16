@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Controlled organizations | Yandex Identity Hub</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Create an additional organization in another region linked to the main organization.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;This feature is in the &lt;a href=\"en/organization/overview/concepts/launch-stages.html\"&gt;Preview&lt;/a&gt; stage. To get access, contact &lt;a href=\"https://center.yandex.cloud/support\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;tech support&lt;/a&gt; or your account manager.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;h2 id=\"overview\"&gt;&lt;a href=\"en/organization/concepts/controlled-org.html#overview\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Overview&lt;/span&gt;&lt;/a&gt;Overview&lt;/h2&gt;\n&lt;p&gt;In Yandex Cloud, there are two &lt;a href=\"en/overview/concepts/region.html\"&gt;regions&lt;/a&gt; isolated from each other on all levels. To put your resources in another region, you need to register a separate organization and link your billing account to it. Once you do that, the management console will only show to you the services and resources of the region you select; you will not be able to transfer accounts or synchronize the settings between your organizations.&lt;/p&gt;\n&lt;p&gt;You can create a &lt;em&gt;controlled organization&lt;/em&gt; to create resources in different regions and manage them from a single interface. Use it to put your resources in another region without registering a separate organization for the purpose. A controlled organization will allow &lt;a href=\"en/organization/operations/add-region.html\"&gt;linking&lt;/a&gt; a region to your main organization.&lt;/p&gt;\n&lt;p&gt;A controlled organization is subject to several limitations:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Users cannot navigate to a controlled organization via the Yandex Identity Hub UI.&lt;/li&gt;\n&lt;li&gt;You cannot invite new users to a controlled organization.&lt;/li&gt;\n&lt;li&gt;You cannot create user groups or federations or add new users to them in a controlled organization.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;div class=\"yfm-note yfm-accent-warning\" note-type=\"warning\"&gt;&lt;p class=\"yfm-note-title\"&gt;Важно&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;You cannot cancel creating a controlled organization or linking a region.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;When you create a controlled organization, the resources in different regions remain isolated from each other. Your data is kept and available only within each individual region.&lt;/p&gt;\n&lt;h2 id=\"syncing\"&gt;&lt;a href=\"en/organization/concepts/controlled-org.html#syncing\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Syncing&lt;/span&gt;&lt;/a&gt;Syncing&lt;/h2&gt;\n&lt;p&gt;A controlled organization automatically syncs the following entities with the main organization at the organization level:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/iam/concepts/users/accounts.html#passport\"&gt;Yandex accounts&lt;/a&gt; and &lt;a href=\"en/iam/concepts/users/accounts.html#saml-federation\"&gt;federated accounts&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/organization/concepts/groups.html\"&gt;User groups&lt;/a&gt; and group membership&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/organization/concepts/add-federation.html\"&gt;Federations&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/iam/concepts/access-control/roles.html\"&gt;Roles&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;The quotas for the listed entities get synced when you create a controlled organization. They will not be synced from then on.&lt;/p&gt;\n&lt;p&gt;The roles assigned for clouds, folders, or separate resources are not synced. The OS Login setting are not synced either.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Create an additional organization in another region linked to the main organization."}],"title":"Controlled organizations","description":"Create an additional organization in another region linked to the main organization."},"headings":[{"title":"Overview","href":"en/organization/concepts/controlled-org.html#overview","level":2},{"title":"Syncing","href":"en/organization/concepts/controlled-org.html#syncing","level":2}],"title":"Controlled organizations"},"router":{"pathname":"en/organization/concepts/controlled-org","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/organization/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

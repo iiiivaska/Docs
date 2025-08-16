@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Обзор YandexART | Yandex Foundation Models</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;YandexART — это генеративная нейросеть, которая создает изображения по текстовому запросу. YandexART работает по методу каскадной диффузии, итеративно детализируя изображения из шума.&lt;/p&gt;\n&lt;p&gt;Кроме текстового описания, для генерации необходимо указать специальный параметр &lt;em&gt;зерно генерации (seed)&lt;/em&gt;. Зерно — это любое число от 0 до 2&lt;sup&gt;63&lt;/sup&gt;-1. Оно служит начальной точкой для генерации изображения из шума и позволяет повторять результат. Так, при одном и том же промте и зерне результат генерации будет одинаковым. Чтобы изменить сгенерированное изображение, измените значение зерна или описание.&lt;/p&gt;\n&lt;p&gt;Также можно указать формат итогового изображения в параметре &lt;code&gt;mime_type&lt;/code&gt;. На данный момент поддерживается значение &lt;code&gt;image/jpeg&lt;/code&gt;.&lt;/p&gt;\n&lt;p&gt;По умолчанию YandexART генерирует изображение размером 1024 х 1024 пикселя. Этот размер может увеличиваться или уменьшаться в зависимости от заданного соотношения сторон, но не более чем на 10%.&lt;/p&gt;\n&lt;p&gt;Чтобы использовать модели генерации изображений YandexART, необходима &lt;a href=\"ru/foundation-models/security/index.html#imageGeneration-user\"&gt;роль&lt;/a&gt; &lt;code&gt;ai.imageGeneration.user&lt;/code&gt; или выше на &lt;a href=\"ru/resource-manager/concepts/resources-hierarchy.html#folder\"&gt;каталог&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Примеры инструкций и запросов собраны в &lt;a href=\"ru/foundation-models/prompts/yandexart/index.html\"&gt;библиотеке промтов YandexART&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"tips\"&gt;&lt;a href=\"ru/foundation-models/concepts/yandexart/index.html#tips\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Советы для создания промтов для YandexART&lt;/span&gt;&lt;/a&gt;Советы для создания промтов для YandexART&lt;/h2&gt;\n&lt;p&gt;Чтобы получить подходящее изображение, воспользуйтесь советами:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;Используйте яркие образы, например:\n&lt;ul&gt;\n&lt;li&gt;зимний лес;&lt;/li&gt;\n&lt;li&gt;закат на море;&lt;/li&gt;\n&lt;li&gt;средневековый замок;&lt;/li&gt;\n&lt;li&gt;футуристичный автомобиль;&lt;/li&gt;\n&lt;li&gt;осеннее дерево.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;li&gt;Указывайте больше деталей для объектов, такие как цвет, форма, расположение и другие.&lt;/li&gt;\n&lt;li&gt;Указывайте стили, если хотите получить изображение определенного вида. Например:\n&lt;ul&gt;\n&lt;li&gt;эстетично, красиво, реалистично, крупным планом;&lt;/li&gt;\n&lt;li&gt;профессиональное фото, 4k, высокое разрешение, высокая детализация;&lt;/li&gt;\n&lt;li&gt;в стиле Дали, в стиле Моне, в стиле Репина;&lt;/li&gt;\n&lt;li&gt;пиксельная графика, в стиле майнкрафта, в стиле аниме;&lt;/li&gt;\n&lt;li&gt;яркое освещение, приглушенное освещение, мягкое освещение, неоновое освещение.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;li&gt;Заменяйте редкие и сложные концепты на их описание. Например, вместо малоизвестного названия праздника можно написать, что люди едят конфеты, гуляют на площади.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;h2 id=\"examples\"&gt;&lt;a href=\"ru/foundation-models/concepts/yandexart/index.html#examples\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Примеры использования&lt;/span&gt;&lt;/a&gt;Примеры использования&lt;/h2&gt;\n&lt;p&gt;&lt;a href=\"ru/foundation-models/operations/yandexart/request.html\"&gt;Сгенерировать изображение с помощью YandexART&lt;/a&gt;&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Советы для создания промтов для YandexART","href":"ru/foundation-models/concepts/yandexart/index.html#tips","level":2},{"title":"Примеры использования","href":"ru/foundation-models/concepts/yandexart/index.html#examples","level":2}],"title":"Обзор YandexART"},"router":{"pathname":"ru/foundation-models/concepts/yandexart/index","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/foundation-models/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

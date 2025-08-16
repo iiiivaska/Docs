@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Просмотр метрик Cloud DNS | Yandex Cloud DNS</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Следуя данной инструкции, вы сможете посмотреть метрики зон и запросов.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+        <link type="text/css" rel="stylesheet" href="_assets/tabs-extension.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Cloud DNS автоматически отправляет метрики зон и запросов в сервис &lt;a href=\"ru/monitoring\"&gt;Yandex Monitoring&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Вы можете посмотреть общую статистику работы на &lt;a href=\"ru/dns/operations/monitoring.html#storage-ui\"&gt;странице зоны&lt;/a&gt; или подробную в &lt;a href=\"ru/dns/operations/monitoring.html#monitoring\"&gt;интерфейсе Monitoring&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Полный список метрик представлен в &lt;a href=\"ru/dns/metrics.html\"&gt;справочнике&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"zone-ui\"&gt;&lt;a href=\"ru/dns/operations/monitoring.html#zone-ui\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Посмотреть статистику запросов к зоне на странице зоны&lt;/span&gt;&lt;/a&gt;Посмотреть статистику запросов к зоне на странице зоны&lt;/h2&gt;\n&lt;div class=\"yfm-tabs\" data-diplodoc-group=\"instructions\" data-diplodoc-variant=\"regular\"&gt;\n&lt;div class=\"yfm-tab-list\" role=\"tablist\"&gt;\n&lt;div data-diplodoc-id=\"console\" data-diplodoc-key=\"console\" class=\"yfm-tab yfm-tab-group active\" role=\"tab\" tabindex=\"0\" data-diplodoc-is-active=\"true\"&gt;Консоль управления&lt;/div&gt;\n&lt;/div&gt;\n&lt;div id=\"x4fa0ra3\" class=\"yfm-tab-panel active\" role=\"tabpanel\" data-title=\"Консоль управления\"&gt;\n&lt;ol&gt;\n&lt;li&gt;\n&lt;p&gt;В &lt;a href=\"https://console.yandex.cloud\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;консоли управления&lt;/a&gt; выберите каталог, в котором находится нужная зона.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;В списке сервисов выберите &lt;strong&gt;Cloud DNS&lt;/strong&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Выберите зону, статистику которой вы хотите посмотреть.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Перейдите на вкладку &lt;strong&gt;Мониторинг&lt;/strong&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Выберите временной промежуток, за который хотите посмотреть статистику: 1 час, 3 часа, 1 день, 1 неделя или 1 месяц.&lt;/p&gt;\n&lt;p&gt;На вкладке отобразится дашборд &lt;strong&gt;Zone requests&lt;/strong&gt; — количество запросов, пришедших в выбранную зону, за выбранный промежуток времени.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ol&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;h2 id=\"monitoring\"&gt;&lt;a href=\"ru/dns/operations/monitoring.html#monitoring\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Посмотреть подробную статистику в Monitoring&lt;/span&gt;&lt;/a&gt;Посмотреть подробную статистику в Monitoring&lt;/h2&gt;\n&lt;div class=\"yfm-tabs\" data-diplodoc-group=\"instructions\" data-diplodoc-variant=\"regular\"&gt;\n&lt;div class=\"yfm-tab-list\" role=\"tablist\"&gt;\n&lt;div data-diplodoc-id=\"console-1\" data-diplodoc-key=\"console\" class=\"yfm-tab yfm-tab-group active\" role=\"tab\" tabindex=\"0\" data-diplodoc-is-active=\"true\"&gt;Консоль управления&lt;/div&gt;\n&lt;/div&gt;\n&lt;div id=\"kshzw0e2\" class=\"yfm-tab-panel active\" role=\"tabpanel\" data-title=\"Консоль управления\"&gt;\n&lt;ol&gt;\n&lt;li&gt;В &lt;a href=\"https://console.yandex.cloud\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;консоли управления&lt;/a&gt; выберите каталог, в котором создана зона.&lt;/li&gt;\n&lt;li&gt;В списке сервисов выберите &lt;strong&gt;Monitoring&lt;/strong&gt;.&lt;/li&gt;\n&lt;li&gt;На панели слева выберите &lt;svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" fill=\"currentColor\" aria-hidden=\"true\" class=\"yc-icon\"&gt;&lt;svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" viewBox=\"0 0 16 16\"&gt;&lt;path fill=\"currentColor\" fill-rule=\"evenodd\" d=\"M13.5 8a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0ZM15 8A7 7 0 1 1 1 8a7 7 0 0 1 14 0Zm-6.09 2.303-2.899.805a.909.909 0 0 1-1.12-1.119l.806-2.9A2 2 0 0 1 7.09 5.697l2.9-.805a.909.909 0 0 1 1.12 1.119l-.806 2.9a2 2 0 0 1-1.392 1.392ZM9 8a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z\" clip-rule=\"evenodd\"&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/svg&gt; &lt;strong&gt;Метрики&lt;/strong&gt;.&lt;/li&gt;\n&lt;li&gt;В строке запроса выберите параметры:\n&lt;ol&gt;\n&lt;li&gt;Сервис &lt;strong&gt;Cloud DNS&lt;/strong&gt;.&lt;/li&gt;\n&lt;li&gt;Метрику, значения которой вы хотите визуализировать.&lt;/li&gt;\n&lt;li&gt;Метку для метрики.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;/li&gt;\n&lt;/ol&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Следуя данной инструкции, вы сможете посмотреть метрики зон и запросов."}],"style":["_assets/tabs-extension.css"],"script":["_assets/tabs-extension.js"],"title":"Просмотр метрик Cloud DNS","description":"Следуя данной инструкции, вы сможете посмотреть метрики зон и запросов."},"headings":[{"title":"Посмотреть статистику запросов к зоне на странице зоны","href":"ru/dns/operations/monitoring.html#zone-ui","level":2},{"title":"Посмотреть подробную статистику в Monitoring","href":"ru/dns/operations/monitoring.html#monitoring","level":2}],"title":"Просмотр метрик зон"},"router":{"pathname":"ru/dns/operations/monitoring","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/dns/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        <script type="application/javascript" defer src="_assets/tabs-extension.js"></script>
+        
+    </body>
+</html>

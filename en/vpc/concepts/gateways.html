@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Gateways in Yandex Virtual Private Cloud | Yandex Virtual Private Cloud</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="In this tutorial, you will learn about gateways used in Yandex Virtual Private Cloud.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"nat-gateway\"&gt;&lt;a href=\"en/vpc/concepts/gateways.html#nat-gateway\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;NAT gateway&lt;/span&gt;&lt;/a&gt;NAT gateway&lt;/h2&gt;\n&lt;p&gt;A &lt;em&gt;NAT gateway&lt;/em&gt; allows you to grant internet access permissions to cloud resources without assigning public IP addresses to them. Instead, they will access the internet via the NAT gateway that will be assigned an IP address from a separate range of public IPs. A gateway is a regional resource one can find in all availability zones. You can &lt;a href=\"en/vpc/operations/create-nat-gateway.html\"&gt;manage gateways&lt;/a&gt; using the management console, CLI, Terraform, or API.&lt;/p&gt;\n&lt;p&gt;To route traffic through a gateway, specify it as the next hop in a &lt;a href=\"en/vpc/concepts/routing.html\"&gt;route table&lt;/a&gt;. Currently, you can only use a route with the &lt;code&gt;0.0.0.0/0&lt;/code&gt; destination prefix with a NAT gateway: all traffic bound outside the network will pass through the gateway.&lt;/p&gt;\n&lt;p&gt;If a VM network interface has a &lt;a href=\"en/vpc/concepts/address.html#public-addresses\"&gt;public IP address&lt;/a&gt; assigned, and the subnet this interface is connected to has a route table with a configured gateway, the VM will access the internet through the public IP address rather than the gateway. Currently, you cannot use reserved public IP addresses for gateways.&lt;/p&gt;\n&lt;h2 id=\"examples\"&gt;&lt;a href=\"en/vpc/concepts/gateways.html#examples\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Use cases&lt;/span&gt;&lt;/a&gt;Use cases&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/vpc/tutorials/nat-instance/index.html\"&gt;Routing through a NAT instance&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/vpc/tutorials/route-switcher.html\"&gt;Implementing fault-tolerant scenarios for NAT VMs&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/vpc/tutorials/data-processing-nat-instance.html\"&gt;Configuring a network for {{ dataproc-name }}&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/vpc/tutorials/storage-vpc-access.html\"&gt;Connecting to {{ objstorage-name }} from {{ vpc-name }}&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/vpc/tutorials/airflow-auto-tasks.html\"&gt;Automating {{ yq-full-name }} tasks using {{ maf-full-name }}&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"In this tutorial, you will learn about gateways used in Yandex Virtual Private Cloud."}],"title":"Gateways in Yandex Virtual Private Cloud","description":"In this tutorial, you will learn about gateways used in Yandex Virtual Private Cloud."},"headings":[{"title":"NAT gateway","href":"en/vpc/concepts/gateways.html#nat-gateway","level":2},{"title":"Use cases","href":"en/vpc/concepts/gateways.html#examples","level":2}],"title":"Gateways"},"router":{"pathname":"en/vpc/concepts/gateways","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/vpc/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

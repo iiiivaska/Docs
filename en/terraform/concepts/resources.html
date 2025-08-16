@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Resources | Terraform in Yandex Cloud</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;&lt;em&gt;Resources&lt;/em&gt; in Terraform are the fundamental building blocks for creating, modifying, and managing infrastructure. In Terraform configurations, the resources represent various cloud entities, such as virtual machines, networks, data storages, and other infrastructure components.&lt;/p&gt;\n&lt;p&gt;In Terraform, resources are described in configuration files using the HCL syntax. These files specify attributes of each resource, such as its type, properties, and dependencies on other resources.&lt;/p&gt;\n&lt;p&gt;Terraform follows a declarative approach to infrastructure management. This means the user describes the desired end state of the infrastructure, and Terraform automatically takes the necessary steps to achieve that state. The declarative approach simplifies infrastructure management and helps to prevent errors.&lt;/p&gt;\n&lt;p&gt;Each resource type in Terraform has its own attributes you can set when creating the infrastructure. For example, for the &lt;code&gt;yandex_compute_instance&lt;/code&gt; resource, you can specify the platform, disk size, number of cores, and other parameters.&lt;/p&gt;\n&lt;p&gt;Resources can reference each other, defining their creation and deletion order. For example, the &lt;code&gt;yandex_vpc_subnet&lt;/code&gt; resource may depend on the &lt;code&gt;yandex_vpc_network&lt;/code&gt; resource. This enables Terraform to automatically create and delete resources in the correct order.&lt;/p&gt;\n&lt;p&gt;When you update the configuration, Terraform compares the current infrastructure state with the target state and only takes the actions required to achieve the target state. This ensures infrastructure consistency and simplifies its updates.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[],"title":"Resources"},"router":{"pathname":"en/terraform/concepts/resources","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/terraform/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

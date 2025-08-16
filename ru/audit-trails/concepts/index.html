@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Yandex Audit Trails. Обзор сервиса | Yandex Audit Trails</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Yandex Audit Trails позволяет собирать аудитные логи о происходящих с ресурсами Yandex Cloud событиях и выгружать эти логи для дальнейшего анализа или экспорта.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Yandex Audit Trails позволяет собирать &lt;a href=\"ru/audit-trails/concepts/events.html\"&gt;аудитные логи уровня конфигурации&lt;/a&gt; и &lt;a href=\"ru/audit-trails/concepts/events-data-plane.html\"&gt;аудитные логи уровня сервисов&lt;/a&gt; ресурсов Yandex Cloud и загружать их в бакет Object Storage, в поток данных Data Streams или в лог-группу Cloud Logging:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/audit-trails/operations/index.html#bucket\"&gt;Загрузка аудитных логов в бакет&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/audit-trails/operations/index.html#logging\"&gt;Загрузка аудитных логов в Cloud Logging&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/audit-trails/operations/index.html#data-streams\"&gt;Загрузка аудитных логов в поток данных&lt;/a&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Сбор аудитных логов позволяет применять инструменты анализа и оперативного реагирования на события Yandex Cloud:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/audit-trails/tutorials/search-events-audit-logs/index.html\"&gt;Поиск событий в аудитных логах&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/audit-trails/concepts/export-siem.html\"&gt;Загрузка аудитных логов в SIEM&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/audit-trails/tutorials/alerts-monitoring.html\"&gt;Настройка алертов в Yandex Monitoring&lt;/a&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Логируются следующие &lt;a href=\"ru/audit-trails/concepts/events.html\"&gt;события уровня конфигурации&lt;/a&gt;:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Входы федеративных пользователей.&lt;/li&gt;\n&lt;li&gt;Создание/удаление сервисных аккаунтов.&lt;/li&gt;\n&lt;li&gt;Создание/удаление ключей сервисных аккаунтов.&lt;/li&gt;\n&lt;li&gt;Изменение ролей пользователей и сервисных аккаунтов.&lt;/li&gt;\n&lt;li&gt;Создание/удаление ресурсов.&lt;/li&gt;\n&lt;li&gt;Изменение настроек ресурсов.&lt;/li&gt;\n&lt;li&gt;Остановка/перезагрузка ресурса.&lt;/li&gt;\n&lt;li&gt;Изменение политик доступа.&lt;/li&gt;\n&lt;li&gt;Создание/изменение групп безопасности.&lt;/li&gt;\n&lt;li&gt;Действия с ключами шифрования и секретами.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"known-restrictions\"&gt;&lt;a href=\"ru/audit-trails/concepts/index.html#known-restrictions\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Существующие ограничения сервиса&lt;/span&gt;&lt;/a&gt;Существующие ограничения сервиса&lt;/h2&gt;\n&lt;p&gt;В аудитный лог не попадают ошибки аутентификации. Например, если пользователь отправит к &lt;a href=\"ru/glossary/rest-api.html\"&gt;API&lt;/a&gt; запрос без IAM-токена, информации об этом не будет в аудитных логах.&lt;/p&gt;\n&lt;p&gt;Ошибки авторизации в аудитный лог попадают. Например, в логе будет сообщение об ошибке, если пользователь попытался создать ресурс, но у него не хватило разрешений.&lt;/p&gt;\n&lt;p&gt;В сервисе действуют &lt;a href=\"ru/audit-trails/concepts/limits.html\"&gt;квоты и лимиты&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Если вы загружаете аудитные логи в лог-группу или поток данных, то их размер не должен превышать как лимиты Audit Trails, так и лимиты сервисов &lt;a href=\"ru/logging/concepts/limits.html\"&gt;Yandex Cloud Logging&lt;/a&gt; и &lt;a href=\"ru/data-streams/concepts/limits.html\"&gt;Yandex Data Streams&lt;/a&gt;. При превышении лимитов информация в аудитных логах событий большого размера будет неполной.&lt;/p&gt;\n&lt;p&gt;При загрузке в Cloud Logging события в &lt;a href=\"ru/logging/concepts/log-group.html\"&gt;лог-группе&lt;/a&gt; могут дублироваться. Чтобы найти дубли, ориентируйтесь на уникальный идентификатор записи &lt;code&gt;json_payload.event_id&lt;/code&gt;.&lt;/p&gt;\n&lt;p&gt;Рекомендуем также загружать аудитные логи в бакет Object Storage.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Срок хранения аудитных логов в трейле со статусом &lt;code&gt;Error&lt;/code&gt; ограничен. Доставка логов старше 28 дней при возвращении трейла в статус &lt;code&gt;Active&lt;/code&gt; не гарантируется.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Yandex Audit Trails позволяет собирать аудитные логи о происходящих с ресурсами Yandex Cloud событиях и выгружать эти логи для дальнейшего анализа или экспорта."}],"title":"Yandex Audit Trails. Обзор сервиса","description":"Yandex Audit Trails позволяет собирать аудитные логи о происходящих с ресурсами Yandex Cloud событиях и выгружать эти логи для дальнейшего анализа или экспорта."},"headings":[{"title":"Существующие ограничения сервиса","href":"ru/audit-trails/concepts/index.html#known-restrictions","level":2}],"title":"Обзор сервиса Yandex Audit Trails"},"router":{"pathname":"ru/audit-trails/concepts/index","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/audit-trails/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

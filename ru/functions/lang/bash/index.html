@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Разработка на Bash в Yandex Cloud Functions. Обзор | Yandex Cloud Functions</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="С помощью сервиса Cloud Functions вы можете запускать приложения, написанные на Bash. В среду выполнения Bash по умолчанию установлены утилиты jq, Yandex Cloud CLI, AWS CLI version 2.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;С помощью сервиса Cloud Functions вы можете запускать приложения, написанные на &lt;a href=\"https://www.gnu.org/software/bash/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Bash&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;В &lt;a href=\"ru/functions/concepts/runtime/index.html#runtimes\"&gt;среду выполнения Bash&lt;/a&gt; по умолчанию установлены утилиты:&lt;/p&gt;\n&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th&gt;Название&lt;/th&gt;\n&lt;th&gt;Назначение&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;a href=\"https://stedolan.github.io/jq/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;jq&lt;/a&gt;&lt;/td&gt;\n&lt;td&gt;Для работы с JSON.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;a href=\"ru/cli\"&gt;Yandex Cloud CLI&lt;/a&gt;&lt;/td&gt;\n&lt;td&gt;Для работы с API Yandex Cloud.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;a href=\"https://docs.aws.amazon.com/cli/index.html\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;AWS CLI version 2&lt;/a&gt;&lt;/td&gt;\n&lt;td&gt;Для работы с совместимыми сервисами.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n&lt;p&gt;Подробнее о способах использования SDK читайте в разделе &lt;a href=\"ru/functions/lang/bash/sdk.html\"&gt;Использование SDK&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Среда выполнения автоматически загружает и вызывает указанный вами &lt;a href=\"ru/functions/lang/bash/handler.html\"&gt;скрипт-обработчик запросов&lt;/a&gt; для каждого запроса. Содержимое запроса передается в скрипт через поток стандартного ввода &lt;code&gt;stdin&lt;/code&gt;.&lt;/p&gt;\n&lt;p&gt;В процессе создания новой &lt;a href=\"ru/functions/concepts/function.html#version\"&gt;версии функции&lt;/a&gt; &lt;a href=\"ru/functions/concepts/builder.html\"&gt;сборщик&lt;/a&gt; автоматически установит все объявленные зависимости, необходимые для работы функции. Ознакомьтесь подробнее с требованиями и ограничениями в разделе &lt;a href=\"ru/functions/lang/bash/dependencies.html\"&gt;Сборка и управление зависимостями функции на Bash&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Сервис Cloud Functions автоматически захватывает поток стандартного вывода &lt;code&gt;stdout&lt;/code&gt; скрипта и интерпретирует его как ответ на запрос. Поток стандартного вывода ошибок &lt;code&gt;stderr&lt;/code&gt; отправляется в централизованную систему журналирования, доступную в Yandex Cloud. Туда же сохраняются служебные записи о начале и окончании выполнения функции и обо всех ошибках, которые произошли во время выполнения. Подробнее о формате журналов читайте в разделе &lt;a href=\"ru/functions/lang/bash/logging.html\"&gt;Журналирование выполнения функции на Bash&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Если вы хотите больше узнать о том, как писать &lt;code&gt;Bash&lt;/code&gt;-скрипты, ознакомьтесь с &lt;a href=\"https://www.opennet.ru/docs/RUS/bash_scripting_guide/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Искусством программирования на языке сценариев командной оболочки&lt;/a&gt;.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"С помощью сервиса Cloud Functions вы можете запускать приложения, написанные на Bash. В среду выполнения Bash по умолчанию установлены утилиты jq, Yandex Cloud CLI, AWS CLI version 2."}],"title":"Разработка на Bash в Yandex Cloud Functions. Обзор","description":"С помощью сервиса Cloud Functions вы можете запускать приложения, написанные на Bash. В среду выполнения Bash по умолчанию установлены утилиты jq, Yandex Cloud CLI, AWS CLI version 2."},"headings":[],"title":"Разработка на Bash. Обзор"},"router":{"pathname":"ru/functions/lang/bash/index","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/functions/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

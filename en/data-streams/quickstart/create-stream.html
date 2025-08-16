@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>How to create a data stream in Data Streams | Yandex Data Streams</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="In this tutorial, you will learn how to create a data stream in Data Streams.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;div class=\"yfm-tabs\" data-diplodoc-group=\"instructions\" data-diplodoc-variant=\"regular\"&gt;\n&lt;div class=\"yfm-tab-list\" role=\"tablist\"&gt;\n&lt;div data-diplodoc-id=\"console\" data-diplodoc-key=\"console\" class=\"yfm-tab yfm-tab-group active\" role=\"tab\" tabindex=\"0\" data-diplodoc-is-active=\"true\"&gt;Management console&lt;/div&gt;\n&lt;/div&gt;\n&lt;div id=\"f3k2nzjk\" class=\"yfm-tab-panel active\" role=\"tabpanel\" data-title=\"Management console\"&gt;\n&lt;ol&gt;\n&lt;li&gt;\n&lt;p&gt;In the &lt;a href=\"https://console.yandex.cloud\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;management console&lt;/a&gt;, select the &lt;a href=\"en/resource-manager/concepts/resources-hierarchy.html#folder\"&gt;folder&lt;/a&gt; where you want to create a &lt;a href=\"en/data-streams/concepts/glossary.html#stream-concepts\"&gt;data stream&lt;/a&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Select &lt;strong&gt;Data Streams&lt;/strong&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Click &lt;strong&gt;Create stream&lt;/strong&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Specify the Yandex Managed Service for YDB database or &lt;a href=\"en/ydb/quickstart.html#create-db\"&gt;create&lt;/a&gt; a new one. If you chose to create a new database, click &lt;svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" fill=\"none\" viewBox=\"0 0 16 16\"&gt;&lt;path fill=\"currentColor\" fill-rule=\"evenodd\" d=\"M8 1.5a6.5 6.5 0 1 0 6.445 7.348.75.75 0 1 0-1.487-.194A5.001 5.001 0 1 1 11.57 4.5h-1.32a.75.75 0 0 0 0 1.5h3a.75.75 0 0 0 .75-.75v-3a.75.75 0 0 0-1.5 0v1.06A6.48 6.48 0 0 0 8 1.5\" clip-rule=\"evenodd\"&gt;&lt;/path&gt;&lt;/svg&gt; after creating it to refresh the list of databases.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Name the data stream. The naming requirements are as follows:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;It must be from 2 to 63 characters long.&lt;/li&gt;\n&lt;li&gt;It can only contain lowercase Latin letters, numbers, and hyphens.&lt;/li&gt;\n&lt;li&gt;It must start with a letter and cannot end with a hyphen.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Specify the number of &lt;a href=\"en/data-streams/concepts/glossary.html#shard\"&gt;data shards&lt;/a&gt;.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-warning\" note-type=\"warning\"&gt;&lt;p class=\"yfm-note-title\"&gt;Важно&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;You cannot reduce the number of shards for the created stream.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Set the maximum &lt;a href=\"en/data-streams/concepts/glossary.html#shard-thoughput\"&gt;shard throughput&lt;/a&gt;. A stream's throughput is equal to the product of the number of shards by the throughput of each of them.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Select a &lt;a href=\"en/data-streams/pricing.html\"&gt;pricing plan&lt;/a&gt; (for &lt;a href=\"en/ydb/concepts/serverless-and-dedicated.html#serverless\"&gt;serverless databases&lt;/a&gt;).&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Select data storage settings:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;code&gt;Size Limit&lt;/code&gt;: Specify the maximum data storage size.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;Time Limit&lt;/code&gt;: Specify the maximum &lt;a href=\"en/data-streams/concepts/glossary.html#retention-time\"&gt;data retention period&lt;/a&gt; for the stream.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Click &lt;strong&gt;Create&lt;/strong&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ol&gt;\n&lt;p&gt;Wait for the stream to start. Once the stream is ready for use, its status will change from &lt;code&gt;CREATING&lt;/code&gt; to &lt;code&gt;ACTIVE&lt;/code&gt;.&lt;/p&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"In this tutorial, you will learn how to create a data stream in Data Streams."}],"title":"How to create a data stream in Data Streams","description":"In this tutorial, you will learn how to create a data stream in Data Streams."},"headings":[],"title":"Creating a data stream in Data Streams"},"router":{"pathname":"en/data-streams/quickstart/create-stream","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/data-streams/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

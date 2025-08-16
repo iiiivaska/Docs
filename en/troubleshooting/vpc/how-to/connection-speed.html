@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>How to determine the speed of communication channels | All solutions</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"issue-description\"&gt;&lt;a href=\"en/troubleshooting/vpc/how-to/connection-speed.html#issue-description\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Issue description&lt;/span&gt;&lt;/a&gt;Issue description&lt;/h2&gt;\n&lt;p&gt;You need to find out the speed of communication channels in Yandex Cloud.&lt;/p&gt;\n&lt;h2 id=\"case-resolution\"&gt;&lt;a href=\"en/troubleshooting/vpc/how-to/connection-speed.html#case-resolution\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Solution&lt;/span&gt;&lt;/a&gt;Solution&lt;/h2&gt;\n&lt;p&gt;Connection speeds vary between different parts of the Yandex Cloud infrastructure. The ultimate speed depends on the network load profile, the capacity of the transmission endpoints, the quality of the connecting channels, and the traffic processing rules at intermediate nodes.&lt;/p&gt;\n&lt;p&gt;The speed is several gigabits between VMs belonging to the same availability zone, hundreds of megabits between VMs residing in different availability zones. For connections from a VM instance to a remote web endpoint, the speed depends on the route. We do not limit the speed on our side, so it can reach hundreds of megabits.&lt;/p&gt;\n&lt;p&gt;You can run tests independently, for example, using &lt;code&gt;iperf&lt;/code&gt;. We do not provide specific figures as they heavily depend on your resource configuration. This is particularly relevant for accessing external IPs, as some traffic is routed externally via the internet where we cannot guarantee speed.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Issue description","href":"en/troubleshooting/vpc/how-to/connection-speed.html#issue-description","level":2},{"title":"Solution","href":"en/troubleshooting/vpc/how-to/connection-speed.html#case-resolution","level":2}],"title":"How to determine the speed of communication channels"},"router":{"pathname":"en/troubleshooting/vpc/how-to/connection-speed","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/troubleshooting/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

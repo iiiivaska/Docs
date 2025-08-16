@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>State | Terraform in Yandex Cloud</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;A state describes the configuration of infrastructure that was created or modified using Terraform. Stored in a &lt;code&gt;.tfstate&lt;/code&gt; file, a state contains information about resources, their attributes, and dependencies between them.&lt;/p&gt;\n&lt;p&gt;States are used to track changes in infrastructure and ensure consistency between Terraform code and the actual infrastructure. They also enable resource management operations such as updates, deletions, and imports.&lt;/p&gt;\n&lt;h2 id=\"key-functions-of-states\"&gt;&lt;a href=\"en/terraform/concepts/states.html#key-functions-of-states\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Key functions of states&lt;/span&gt;&lt;/a&gt;Key functions of states&lt;/h2&gt;\n&lt;ol&gt;\n&lt;li&gt;Change tracking. States allow you to track infrastructure changes introduced with the help of Terraform code. This ensures alignment between your code and real-world resources and helps prevent conflicts when performing resource management operations.&lt;/li&gt;\n&lt;li&gt;Consistency. States maintain consistency between Terraform code and actual infrastructure, preventing errors and conflicts during operations.&lt;/li&gt;\n&lt;li&gt;Optimization. States can be used to optimize resource management operations, e.g., by defining dependencies between resources and determining the order in which to create or update them.&lt;/li&gt;\n&lt;li&gt;Security. States contribute to infrastructure security by providing information as to what resources were created or modified using Terraform code and by allowing to control access to this information.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;p&gt;It should be emphasized that states are an important component of using Terraform and as such must be protected from unauthorized access. We recommend you to store your state file in a secure location with proper authentication and authorization mechanisms in place.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Key functions of states","href":"en/terraform/concepts/states.html#key-functions-of-states","level":2}],"title":"State"},"router":{"pathname":"en/terraform/concepts/states","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/terraform/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

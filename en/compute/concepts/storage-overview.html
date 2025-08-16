@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Disks and file storages in Yandex Compute Cloud | Yandex Compute Cloud</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="In this tutorial, you will learn what disks and file storage are.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;To work with data, you can attach the following Compute Cloud resources to &lt;a href=\"en/compute/concepts/vm.html\"&gt;VMs&lt;/a&gt;:&lt;/p&gt;\n&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th&gt;Resource&lt;/th&gt;\n&lt;th&gt;Description&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;a href=\"en/compute/concepts/disk.html\"&gt;Disk&lt;/a&gt;&lt;/td&gt;\n&lt;td&gt;Virtual counterpart of a physical drive attached to a VM as a &lt;a href=\"https://en.wikipedia.org/wiki/Network_block_device\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;network block device&lt;/a&gt;. You cannot attach a single disk to two or more different VMs at the same time. You can make a copy of the disk file system by creating a &lt;a href=\"en/compute/concepts/snapshot.html\"&gt;&lt;em&gt;disk snapshot&lt;/em&gt;&lt;/a&gt;.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;a href=\"en/compute/concepts/filesystem.html\"&gt;File storage&lt;/a&gt;&lt;/td&gt;\n&lt;td&gt;Virtual file system attached to a VM through the &lt;a href=\"https://en.wikipedia.org/wiki/Filesystem_in_Userspace\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Filesystem in Userspace&lt;/a&gt; (FUSE) interface as a &lt;a href=\"https://www.kernel.org/doc/html/latest/filesystems/virtiofs.html\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;virtiofs&lt;/a&gt; device. You can attach a single file storage to multiple VMs.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n&lt;p&gt;You can attach multiple disks (in addition to the required boot disk) and multiple file stores to each VM.&lt;/p&gt;\n&lt;p&gt;There are some technical restrictions on &lt;a href=\"en/compute/concepts/storage-read-write.html\"&gt;reads and writes&lt;/a&gt; that apply to disks and file storages.&lt;/p&gt;\n&lt;h2 id=\"examples\"&gt;&lt;a href=\"en/compute/concepts/storage-overview.html#examples\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Use cases&lt;/span&gt;&lt;/a&gt;Use cases&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/compute/tutorials/ha-regional-glusterfs.html\"&gt;Deploying GlusterFS in high availability mode&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/compute/tutorials/ha-regional-glusterfs-high-performance.html\"&gt;Deploying GlusterFS in high performance mode&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"In this tutorial, you will learn what disks and file storage are."}],"title":"Disks and file storages in Yandex Compute Cloud","description":"In this tutorial, you will learn what disks and file storage are."},"headings":[{"title":"Use cases","href":"en/compute/concepts/storage-overview.html#examples","level":2}],"title":"Disks and file storages"},"router":{"pathname":"en/compute/concepts/storage-overview","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/compute/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

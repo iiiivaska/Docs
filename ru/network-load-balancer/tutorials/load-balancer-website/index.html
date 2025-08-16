@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Отказоустойчивый сайт с балансировкой нагрузки через Yandex Network Load Balancer | Yandex Network Load Balancer</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="canonical" content="https://yandex.cloud/ru/docs/tutorials/web/load-balancer-website">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Из этого руководства вы узнаете, как создать отказоустойчивый сайт с балансировкой нагрузки. Вы создадите облачную сеть &lt;a href=\"ru/network-load-balancer/vpc/\"&gt;Yandex Virtual Private Cloud&lt;/a&gt;, развернете группу ВМ &lt;a href=\"ru/network-load-balancer/compute/\"&gt;Yandex Compute Cloud&lt;/a&gt; и настроите балансировку между двумя &lt;a href=\"ru/network-load-balancer/overview/concepts/geo-scope.html\"&gt;зонами доступности&lt;/a&gt; для защиты сайта от сбоев с помощью &lt;a href=\"ru/network-load-balancer/network-load-balancer/\"&gt;Network Load Balancer&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Для создания сайта используется стек &lt;a href=\"https://ru.wikipedia.org/wiki/LAMP\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;LAMP&lt;/a&gt; (&lt;a href=\"https://www.linux.org/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Linux&lt;/a&gt;, &lt;a href=\"https://httpd.apache.org/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Apache HTTP Server&lt;/a&gt;, &lt;a href=\"https://www.mysql.com/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;MySQL®&lt;/a&gt;, &lt;a href=\"https://www.php.net/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;PHP&lt;/a&gt;) или LEMP (веб-сервер Apache заменяется на &lt;a href=\"https://www.nginx.com/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Nginx&lt;/a&gt;).&lt;/p&gt;\n&lt;p&gt;Вы можете создать инфраструктуру для сайта с помощью одного из инструментов:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/network-load-balancer/tutorials/load-balancer-website/console.html\"&gt;Консоль управления&lt;/a&gt; — используйте этот способ, чтобы пошагово создать инфраструктуру в консоли управления Yandex Cloud.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/network-load-balancer/tutorials/load-balancer-website/terraform.html\"&gt;Terraform&lt;/a&gt; — используйте этот способ, чтобы упростить создание ресурсов и управление ими, используя подход «инфраструктура как код» (IaC). Скачайте пример конфигурации Terraform, а затем разверните инфраструктуру с помощью &lt;a href=\"https://terraform-provider.yandexcloud.net\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Terraform-провайдера Yandex Cloud&lt;/a&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}],"canonical":"https://yandex.cloud/ru/docs/tutorials/web/load-balancer-website"},"headings":[],"title":"Отказоустойчивый сайт с балансировкой нагрузки через Yandex Network Load Balancer"},"router":{"pathname":"ru/network-load-balancer/tutorials/load-balancer-website/index","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/network-load-balancer/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

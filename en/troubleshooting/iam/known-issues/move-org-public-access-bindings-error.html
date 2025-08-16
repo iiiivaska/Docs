@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Resolving Issues when transferring a cloud between organizations | All solutions</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"issue-description\"&gt;&lt;a href=\"en/troubleshooting/iam/known-issues/move-org-public-access-bindings-error.html#issue-description\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Issue description&lt;/span&gt;&lt;/a&gt;Issue description&lt;/h2&gt;\n&lt;p&gt;When transferring a cloud between different organizations, you see this error message: &lt;code&gt;publicAccessBindings&lt;/code&gt;.&lt;/p&gt;\n&lt;h2 id=\"issue-resolution\"&gt;&lt;a href=\"en/troubleshooting/iam/known-issues/move-org-public-access-bindings-error.html#issue-resolution\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Solution&lt;/span&gt;&lt;/a&gt;Solution&lt;/h2&gt;\n&lt;p&gt;This error arises due to a mismatch in the user list between the source and new organizations.&lt;br /&gt;\nDuring the transfer, the system tries to maintain existing rights for the cloud, but fails to do this because users from the old organization do not have membership or proper rights for the new one.&lt;/p&gt;\n&lt;p&gt;You can choose one of the options:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;Remove these users' rights to the ump-group cloud and transfer the cloud to the new organization&lt;/li&gt;\n&lt;li&gt;Add the users to the new organization and then move the cloud.&lt;/li&gt;\n&lt;/ol&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Issue description","href":"en/troubleshooting/iam/known-issues/move-org-public-access-bindings-error.html#issue-description","level":2},{"title":"Solution","href":"en/troubleshooting/iam/known-issues/move-org-public-access-bindings-error.html#issue-resolution","level":2}],"title":"Resolving Issues when transferring a cloud between organizations"},"router":{"pathname":"en/troubleshooting/iam/known-issues/move-org-public-access-bindings-error","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/troubleshooting/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

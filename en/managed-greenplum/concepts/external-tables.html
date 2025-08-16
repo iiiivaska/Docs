@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>External tables | Yandex Managed Service for Greenplum®</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Greenplum® allows you to work with data from sources that are external to a Managed Service for Greenplum® cluster. This functionality uses &lt;em&gt;external tables&lt;/em&gt;, which are special objects in a Greenplum® database that reference external source tables, buckets, or files. External DBMS data is accessed via the &lt;a href=\"en/managed-greenplum/operations/external-tables.html\"&gt;Greenplum® Platform Extension Framework&lt;/a&gt; (PXF) protocol; files on external file servers are accessed via the &lt;a href=\"en/managed-greenplum/operations/gpfdist/connect.html\"&gt;Greenplum® Parallel File Server&lt;/a&gt; (&lt;code&gt;gpfdist&lt;/code&gt;) utility.&lt;/p&gt;\n&lt;p&gt;With external tables, you can:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Query external data sources.&lt;/li&gt;\n&lt;li&gt;Load datasets from external sources into a Greenplum® database.&lt;/li&gt;\n&lt;li&gt;Join local and external tables in queries.&lt;/li&gt;\n&lt;li&gt;Write data to external tables or files.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;For security reasons, Managed Service for Greenplum® does not support the creation of external web tables that use shell scripts.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;h2 id=\"pxf-data-sources\"&gt;&lt;a href=\"en/managed-greenplum/concepts/external-tables.html#pxf-data-sources\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;External data sources for PXF operations&lt;/span&gt;&lt;/a&gt;External data sources for PXF operations&lt;/h2&gt;\n&lt;p&gt;Managed Service for Greenplum® uses &lt;em&gt;external data sources&lt;/em&gt; to create external tables. Each source is similar to a web server configuration used to access data in external DBMS's. This is why sources are only used for PXF operations.&lt;/p&gt;\n&lt;p&gt;Sources enable you to do the following:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;In the configuration, specify the parameters that cannot be included in an &lt;a href=\"en/managed-greenplum/operations/pxf/create-table.html\"&gt;SQL query for creating a PXF external table&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;Avoid explicitly specifying the user password in an SQL query for creating an external table.&lt;/li&gt;\n&lt;li&gt;Simplify your SQL query for creating a table: with a dedicated source properly configured, there is no need to list configuration parameters in your query.&lt;/li&gt;\n&lt;li&gt;Simplify your configuration update: it is enough to redefine the parameters at the source only once without changing them for each table separately.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"examples\"&gt;&lt;a href=\"en/managed-greenplum/concepts/external-tables.html#examples\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Use cases&lt;/span&gt;&lt;/a&gt;Use cases&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/managed-greenplum/tutorials/config-server-for-s3.html\"&gt;Creating an external table from a {{ objstorage-full-name }} bucket table using a configuration file&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;em&gt;Greenplum® and Greenplum Database® are registered trademarks or trademarks of Broadcom Inc. in the United States and/or other countries.&lt;/em&gt;&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"External data sources for PXF operations","href":"en/managed-greenplum/concepts/external-tables.html#pxf-data-sources","level":2},{"title":"Use cases","href":"en/managed-greenplum/concepts/external-tables.html#examples","level":2}],"title":"External tables"},"router":{"pathname":"en/managed-greenplum/concepts/external-tables","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/managed-greenplum/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

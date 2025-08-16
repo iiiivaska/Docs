@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Fixing connection issues with Kosmos VM | All solutions</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"issue-description\"&gt;&lt;a href=\"en/troubleshooting/compute/known-issues/kosmos-vm-connection-issues.html#issue-description\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Issue description&lt;/span&gt;&lt;/a&gt;Issue description&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;You cannot connect to a VM created based on a Kosmos VM image.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"issue-resolution\"&gt;&lt;a href=\"en/troubleshooting/compute/known-issues/kosmos-vm-connection-issues.html#issue-resolution\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Solution&lt;/span&gt;&lt;/a&gt;Solution&lt;/h2&gt;\n&lt;ol&gt;\n&lt;li&gt;Check if the Kosmos VM is pingable from other VM instances within the same cloud network.&lt;/li&gt;\n&lt;li&gt;Try to connect to the SAC console and check the statuses of services.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;p&gt;If the SAC console on the problematic VM is unavailable (when trying to connect to it, you see the message: &lt;code&gt;Unable to launch a Command Prompt. The service responsible for launching is not available&lt;/code&gt;), perform the following actions:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;Create an image of the disk of the problematic VM.&lt;/li&gt;\n&lt;li&gt;Attach this image as a secondary disk to another VM based on the Kosmos image.&lt;/li&gt;\n&lt;li&gt;Run these commands in the &lt;code&gt;command prompt&lt;/code&gt;:&lt;/li&gt;\n&lt;/ol&gt;\n\n    &lt;div class=\"yfm-clipboard\"&gt;\n        &lt;pre&gt;&lt;code class=\"hljs\"&gt;        bcdedit /store &amp;lt;mountedvolume&amp;gt;\\boot\\bcd /ems {default} on\n        bcdedit /store &amp;lt;mountedvolume&amp;gt;\\boot\\bcd /emssettings EMSPORT:1 EMSBAUDRATE:115200\n&lt;/code&gt;&lt;/pre&gt;\n\n        &lt;button class=\"yfm-clipboard-button\"&gt;\n            &lt;svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" class=\"yfm-clipboard-icon\" data-animation=\"45\"&gt;\n                &lt;path fill=\"currentColor\" d=\"M19,21H8V7H19M19,5H8A2,2 0 0,0 6,7V21A2,2 0 0,0 8,23H19A2,2 0 0,0 21,21V7A2,2 0 0,0 19,5M16,1H4A2,2 0 0,0 2,3V17H4V3H16V1Z\"&gt;&lt;/path&gt;\n                &lt;path stroke=\"currentColor\" fill=\"transparent\" stroke-width=\"1.5\" d=\"M9.5 13l3 3l5 -5\" visibility=\"hidden\"&gt;\n                    &lt;animate id=\"visibileAnimation-45\" attributeName=\"visibility\" from=\"hidden\" to=\"visible\" dur=\"0.2s\" fill=\"freeze\" begin&gt;&lt;/animate&gt;\n                    &lt;animate id=\"hideAnimation-45\" attributeName=\"visibility\" from=\"visible\" to=\"hidden\" dur=\"1s\" begin=\"visibileAnimation-45.end+1\" fill=\"freeze\"&gt;&lt;/animate&gt;\n                &lt;/path&gt;\n            &lt;/svg&gt;\n        &lt;/button&gt;\n    &lt;/div&gt;\n&lt;pre&gt;&lt;code&gt;Where `&amp;lt;mountedvolume&amp;gt;` is the letter of the additional disk mounted to another VM based on the Kosmos image.\n&lt;/code&gt;&lt;/pre&gt;\n&lt;ol&gt;\n&lt;li&gt;Detach the secondary disk from the VM.&lt;/li&gt;\n&lt;li&gt;Create a VM using the modified image as a boot disk.&lt;/li&gt;\n&lt;li&gt;Connect to the newly created VM.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;h2 id=\"if-issue-still-persists\"&gt;&lt;a href=\"en/troubleshooting/compute/known-issues/kosmos-vm-connection-issues.html#if-issue-still-persists\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;If the issue persists&lt;/span&gt;&lt;/a&gt;If the issue persists&lt;/h2&gt;\n&lt;p&gt;If the above actions did not help solve the problem, create a &lt;a href=\"https://center.yandex.cloud/support\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;request for technical support&lt;/a&gt;.&lt;br /&gt;\nWhen creating the request, provide the following information:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;ID of the VM.&lt;/li&gt;\n&lt;li&gt;The time range during which you tried to connect to the VM.&lt;/li&gt;\n&lt;/ol&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Issue description","href":"en/troubleshooting/compute/known-issues/kosmos-vm-connection-issues.html#issue-description","level":2},{"title":"Solution","href":"en/troubleshooting/compute/known-issues/kosmos-vm-connection-issues.html#issue-resolution","level":2},{"title":"If the issue persists","href":"en/troubleshooting/compute/known-issues/kosmos-vm-connection-issues.html#if-issue-still-persists","level":2}],"title":"Fixing connection issues with Kosmos VM"},"router":{"pathname":"en/troubleshooting/compute/known-issues/kosmos-vm-connection-issues","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/troubleshooting/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

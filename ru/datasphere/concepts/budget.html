@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Как управлять расходами на вычисления в Yandex DataSphere | Yandex DataSphere</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Из статьи вы узнаете, какие способы контроля расходов и пороги потребления есть в сервисе DataSphere.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Существует несколько способов контролировать расходы на вычисления:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;В сервисе Yandex Cloud Billing вы можете &lt;a href=\"ru/billing/operations/budgets.html\"&gt;настроить уведомления&lt;/a&gt; о превышении установленного бюджета для сервиса DataSphere. Бюджет не влияет на потребление: DataSphere продолжит работу, даже если бюджет будет превышен.&lt;/li&gt;\n&lt;li&gt;В DataSphere вы можете &lt;a href=\"ru/datasphere/operations/projects/restrictions.html\"&gt;настроить пороги потребления&lt;/a&gt; для проекта. После превышения порога потребления все вычисления в проекте останавливаются. Пороги потребления для проекта задаются в &lt;a href=\"ru/datasphere/pricing.html#unit\"&gt;тарифицирующих юнитах&lt;/a&gt;.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;p&gt;В качестве порогов потребления вы можете задать:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;Баланс проекта — общее количество юнитов, доступных для проекта. Каждое исполнение ячейки будет уменьшать баланс на то количество юнитов, которое необходимо для выполнения одной секунды вычислений выбранной &lt;a href=\"ru/datasphere/concepts/configurations.html\"&gt;конфигурации&lt;/a&gt;. Ячейки можно запускать до тех пор, пока баланс положительный. Если во время вычислений в одной из ячеек баланс станет меньше или равен нулю, все запущенные вычисления будут остановлены с предупреждением, что баланса проекта недостаточно.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Ограничение на количество юнитов в час, которое может использовать проект. Если &lt;a href=\"ru/datasphere/pricing.html\"&gt;цена за час&lt;/a&gt; для выбранной конфигурации при запуске вычислений превышает это значение, ячейка не запустится. Если в процессе вычислений в ячейке текущее потребление проекта за час превысит установленное ограничение, все ячейки с вычислениями будут остановлены.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Ограничение на количество юнитов, доступных для одного вычисления. Если в процессе вычислений ячейка превысит это ограничение, она будет остановлена.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Для управления расходами потребуются следующие роли:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;code&gt;datasphere.community-projects.editor&lt;/code&gt; — для просмотра ограничений проекта;&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;datasphere.community-projects.admin&lt;/code&gt; — для установки ограничений проекта.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Подробнее о ролях и управлении доступом в DataSphere читайте в разделе &lt;a href=\"ru/datasphere/security/index.html\"&gt;Управление доступом в DataSphere&lt;/a&gt;.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Из статьи вы узнаете, какие способы контроля расходов и пороги потребления есть в сервисе DataSphere."}],"title":"Как управлять расходами на вычисления в Yandex DataSphere","description":"Из статьи вы узнаете, какие способы контроля расходов и пороги потребления есть в сервисе DataSphere."},"headings":[],"title":"Управление расходами"},"router":{"pathname":"ru/datasphere/concepts/budget","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/datasphere/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Uploading audio data via the interface | Yandex SpeechSense</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Follow this guide to upload audio data directly via the SpeechSense interface.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;This guide will help you upload audio data to SpeechSense via its interface. Use this option to quickly upload data and get started with SpeechSense. Use the &lt;a href=\"en/speechsense/operations/data/upload-data.html\"&gt;API&lt;/a&gt; to fully upload your data.&lt;/p&gt;\n&lt;p&gt;If you want to upload the chat text instead of voice call audio, follow &lt;a href=\"en/speechsense/operations/data/upload-chat-text.html\"&gt;this guide&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"before-you-begin\"&gt;&lt;a href=\"en/speechsense/operations/data/upload-audio-console.html#before-you-begin\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Getting started&lt;/span&gt;&lt;/a&gt;Getting started&lt;/h2&gt;\n&lt;ol&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;a href=\"en/speechsense/operations/connection/create.html\"&gt;Create a connection&lt;/a&gt; of the &lt;strong&gt;Two-channel audio&lt;/strong&gt; or &lt;strong&gt;Single-channel audio&lt;/strong&gt; type. You do not need to use advanced settings for splitting dialogs.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;a href=\"en/speechsense/operations/project/create.html\"&gt;Create a project&lt;/a&gt; with the new connection.&lt;/p&gt;\n&lt;p&gt;Voice call recordings will be uploaded to the project and connection you created.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ol&gt;\n&lt;h2 id=\"upload-data\"&gt;&lt;a href=\"en/speechsense/operations/data/upload-audio-console.html#upload-data\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Uploading data&lt;/span&gt;&lt;/a&gt;Uploading data&lt;/h2&gt;\n&lt;ol&gt;\n&lt;li&gt;\n&lt;p&gt;Open the SpeechSense &lt;a href=\"https://speechsense.yandex.cloud/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;home page&lt;/a&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Go to the space you need and select a project.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;In the top-right corner, click &lt;strong&gt;Adding dialogs&lt;/strong&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;In the window that opens, select files to upload by doing one of the following:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Select one or more files in the file manager and drag them to the SpeechSense area marked by the dotted line.&lt;/li&gt;\n&lt;li&gt;Click &lt;strong&gt;Select files&lt;/strong&gt; and select one or more files.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Via the interface, you can only upload &lt;a href=\"en/speechsense/concepts/formats.html\"&gt;MP3&lt;/a&gt; audio files. Use the API to upload audio files in other formats supported by SpeechSense.&lt;/p&gt;\n&lt;p&gt;Maximum audio duration is 4 hours.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;Once you select the files, their upload into the intermediate buffer will begin. Wait for this operation to complete.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Fill in the metadata for each file:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;strong&gt;Start date&lt;/strong&gt;: Specify the dialog start date.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;strong&gt;Direction&lt;/strong&gt;:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Select &lt;strong&gt;Outgoing&lt;/strong&gt; if the dialog was initiated by the agent.&lt;/li&gt;\n&lt;li&gt;Select &lt;strong&gt;Incoming&lt;/strong&gt; if the dialog was initiated by the customer.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;strong&gt;Language&lt;/strong&gt;: Specify language.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;strong&gt;Agent&lt;/strong&gt;: Enter the agent's name.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;strong&gt;operator_id&lt;/strong&gt;: The agent ID is generated automatically and can be corrected as needed.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;strong&gt;Client&lt;/strong&gt;: Enter the customer name.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;strong&gt;client_id&lt;/strong&gt;: The customer ID is generated automatically and can be corrected as needed.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Click &lt;strong&gt;Add \\ &amp;lt;N&amp;gt; dialogs&lt;/strong&gt;. This will start uploading dialogs into the project followed by speech recognition and analysis. This may take some time.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ol&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Follow this guide to upload audio data directly via the SpeechSense interface."}],"title":"Uploading audio data via the interface","description":"Follow this guide to upload audio data directly via the SpeechSense interface."},"headings":[{"title":"Getting started","href":"en/speechsense/operations/data/upload-audio-console.html#before-you-begin","level":2},{"title":"Uploading data","href":"en/speechsense/operations/data/upload-audio-console.html#upload-data","level":2}],"title":"Uploading audio data via the SpeechSense interface"},"router":{"pathname":"en/speechsense/operations/data/upload-audio-console","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/speechsense/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

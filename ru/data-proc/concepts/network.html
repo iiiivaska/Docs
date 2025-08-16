@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Сеть в Yandex Data Processing | Yandex Data Processing</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Все подкластеры кластера находятся в одной &lt;a href=\"ru/vpc/concepts/network.html\"&gt;облачной сети&lt;/a&gt;, все хосты каждого подкластера — в определенной подсети этой сети.&lt;/p&gt;\n&lt;p&gt;Для любого подкластера при создании кластера может быть включен публичный доступ, чтобы подключаться к его хостам через интернет. Подключение к хостам подкластеров без публичного доступа производится только с виртуальных машин Yandex Cloud, расположенных в той же облачной сети, что и кластер.&lt;/p&gt;\n&lt;h2 id=\"hostname\"&gt;&lt;a href=\"ru/data-proc/concepts/network.html#hostname\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Адреса хостов в кластере&lt;/span&gt;&lt;/a&gt;Адреса хостов в кластере&lt;/h2&gt;\n&lt;p&gt;При создании хоста в подкластере Yandex Data Processing генерирует для него &lt;a href=\"ru/glossary/fqdn.html\"&gt;FQDN&lt;/a&gt; и IP-адрес. Их можно использовать для доступа к хосту в рамках одной облачной сети.&lt;/p&gt;\n&lt;p&gt;IP-адрес хоста может меняться в ходе эксплуатации, но FQDN хоста не меняется.&lt;/p&gt;\n&lt;p&gt;О том, как получить FQDN хоста, см. &lt;a href=\"ru/data-proc/operations/connect.html#fqdn\"&gt;инструкцию&lt;/a&gt;.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-warning\" note-type=\"warning\"&gt;&lt;p class=\"yfm-note-title\"&gt;Важно&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Когда вы уменьшаете количество хостов в подкластере, сервис самостоятельно выбирает хосты, которые будут удалены. FQDN удаленных хостов перестают работать.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;h3 id=\"fqdn-reconnect\"&gt;&lt;a href=\"ru/data-proc/concepts/network.html#fqdn-reconnect\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Назначение сетевых псевдонимов хостов&lt;/span&gt;&lt;/a&gt;Назначение сетевых псевдонимов хостов&lt;/h3&gt;\n&lt;p&gt;Чтобы поддерживать внешний сетевой доступ к сервисам Yandex Data Processing, создайте сетевой псевдоним (запись CNAME) в сервисе Yandex Cloud DNS, указывающий на актуальное имя хоста-мастера кластера Yandex Data Processing.&lt;/p&gt;\n&lt;p&gt;Для перенастройки внешних подключений при повторном создании кластера или переключении рабочей нагрузки на другой кластер достаточно изменить созданную CNAME-запись.&lt;/p&gt;\n&lt;p&gt;Пример настройки см. в разделе &lt;a href=\"ru/data-proc/tutorials/reconnect-network.html\"&gt;Переключение сетевого соединения при пересоздании кластера&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"security-groups\"&gt;&lt;a href=\"ru/data-proc/concepts/network.html#security-groups\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Группы безопасности&lt;/span&gt;&lt;/a&gt;Группы безопасности&lt;/h2&gt;\n&lt;p&gt;Для групп безопасности действует принцип «весь трафик, который не разрешен, запрещен». Если в настройках групп безопасности нет необходимых правил, то подключиться к кластеру будет невозможно. Также не будет работать обмен данными между подкластерами, кластером и промежуточной виртуальной машиной, используемой для &lt;a href=\"ru/data-proc/concepts/interfaces.html\"&gt;перенаправления портов&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Например, пусть для подключения к кластеру используется ВМ, находящаяся в подсети 10.128.0.0/16. Если в правилах группы безопасности указана только подсеть 10.133.0.0/24, подключиться к кластеру не удастся. Также не получится подключиться к кластеру с ВМ, находящейся в подсети 10.128.0.0/16, для которой не указаны разрешения для нужных портов.&lt;/p&gt;\n&lt;p&gt;Перед созданием кластера необходимо создать и настроить группы безопасности таким образом, чтобы был разрешен служебный трафик между хостами кластера. Подробнее см. в разделе &lt;a href=\"ru/data-proc/operations/cluster-create.html\"&gt;Создание кластера&lt;/a&gt;.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Адреса хостов в кластере","href":"ru/data-proc/concepts/network.html#hostname","level":2,"items":[{"title":"Назначение сетевых псевдонимов хостов","href":"ru/data-proc/concepts/network.html#fqdn-reconnect","level":3}]},{"title":"Группы безопасности","href":"ru/data-proc/concepts/network.html#security-groups","level":2}],"title":"Сеть в Yandex Data Processing"},"router":{"pathname":"ru/data-proc/concepts/network","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/data-proc/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

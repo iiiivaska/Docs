@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Добавить расширение Yandex Workflows | Yandex API Gateway</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Следуя данной инструкции, вы сможете добавить расширение Yandex Workflows с помощью конструктора спецификации.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+        <link type="text/css" rel="stylesheet" href="_assets/tabs-extension.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;div class=\"yfm-tabs\" data-diplodoc-group=\"defaultTabsGroup-cfrx3hc1\" data-diplodoc-variant=\"regular\"&gt;\n&lt;div class=\"yfm-tab-list\" role=\"tablist\"&gt;\n&lt;div data-diplodoc-id=\"консоль-управления\" data-diplodoc-key=\"%d0%9a%d0%be%d0%bd%d1%81%d0%be%d0%bb%d1%8c%20%d1%83%d0%bf%d1%80%d0%b0%d0%b2%d0%bb%d0%b5%d0%bd%d0%b8%d1%8f\" class=\"yfm-tab yfm-tab-group active\" role=\"tab\" tabindex=\"0\" data-diplodoc-is-active=\"true\"&gt;Консоль управления&lt;/div&gt;\n&lt;/div&gt;\n&lt;div id=\"ff0hci8w\" class=\"yfm-tab-panel active\" role=\"tabpanel\" data-title=\"Консоль управления\"&gt;\n&lt;ol&gt;\n&lt;li&gt;\n&lt;p&gt;В &lt;a href=\"https://console.yandex.cloud\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;консоли управления&lt;/a&gt; выберите &lt;a href=\"ru/resource-manager/concepts/resources-hierarchy.html#folder\"&gt;каталог&lt;/a&gt;, в котором создали или хотите создать &lt;a href=\"ru/api-gateway/concepts/index.html\"&gt;API-шлюз&lt;/a&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;В списке сервисов выберите &lt;strong&gt;API Gateway&lt;/strong&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Выберите API-шлюз или нажмите кнопку &lt;strong&gt;Создать API-шлюз&lt;/strong&gt;, чтобы &lt;a href=\"ru/api-gateway/operations/api-gw-create.html\"&gt;создать&lt;/a&gt; новый.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;В поле &lt;strong&gt;Спецификация&lt;/strong&gt; нажмите значок &lt;svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" fill=\"none\" viewBox=\"0 0 16 16\"&gt;&lt;path d=\"M5.75 2.5h4.5a1.5 1.5 0 0 1 1.269.7 2.5 2.5 0 0 0 .231 4.686V12a1.5 1.5 0 0 1-1.5 1.5h-4.5c-.534 0-1.003-.28-1.269-.7a2.5 2.5 0 0 0-.231-4.686v-.228A2.501 2.501 0 0 0 4.481 3.2c.266-.42.735-.7 1.269-.7m-3 5.614v-.228a2.501 2.501 0 0 1 .146-4.812A3 3 0 0 1 5.75 1h4.5a3 3 0 0 1 2.854 2.074 2.501 2.501 0 0 1 .146 4.812V12a3 3 0 0 1-3 3h-4.5a3 3 0 0 1-2.854-2.073 2.501 2.501 0 0 1-.146-4.813M3.5 11.5a1 1 0 1 0 0-2 1 1 0 0 0 0 2m-1-6a1 1 0 1 1 2 0 1 1 0 0 1-2 0m10-1a1 1 0 1 0 0 2 1 1 0 0 0 0-2\"&gt;&lt;/path&gt;&lt;/svg&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Укажите в поле:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;strong&gt;Путь&lt;/strong&gt; — относительный путь к интеграции, который будет добавлен к URL-адресу API Gateway. Переменные указывайте в фигурных скобках, например &lt;code&gt;/static/{function_id}&lt;/code&gt;. Подробнее см. спецификацию &lt;a href=\"https://github.com/OAI/OpenAPI-Specification\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;OpenAPI 3.0&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;HTTP-метод&lt;/strong&gt; — метод, который будет использоваться для взаимодействия с интеграцией.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;strong&gt;Сервисный аккаунт&lt;/strong&gt; — сервисный аккаунт с ролью &lt;code&gt;serverless.workflows.executor&lt;/code&gt; для &lt;a href=\"ru/serverless-integrations/concepts/workflows/execution.html\"&gt;запуска рабочего процесса&lt;/a&gt;. Если у вас нет сервисного аккаунта, &lt;a href=\"ru/iam/operations/sa/create.html\"&gt;создайте&lt;/a&gt; его.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Рабочий процесс&lt;/strong&gt; — имя &lt;a href=\"ru/serverless-integrations/concepts/workflows/workflow.html\"&gt;рабочего процесса&lt;/a&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Нажмите кнопку &lt;strong&gt;Добавить&lt;/strong&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ol&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;p&gt;В поле &lt;strong&gt;Спецификация&lt;/strong&gt; отобразится OpenAPI-спецификация с указанными значениями параметров.&lt;/p&gt;\n&lt;h2 id=\"requirements\"&gt;&lt;a href=\"ru/api-gateway/operations/spec-constructor/workflows.html#requirements\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Требования к структуре входящего запроса&lt;/span&gt;&lt;/a&gt;Требования к структуре входящего запроса&lt;/h2&gt;\n&lt;p&gt;Чтобы API-шлюз корректно обрабатывал входящие запросы, для них должно быть задано значение заголовка &lt;code&gt;Content-Type: application/json&lt;/code&gt;.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Следуя данной инструкции, вы сможете добавить расширение Yandex Workflows с помощью конструктора спецификации."}],"style":["_assets/tabs-extension.css"],"script":["_assets/tabs-extension.js"],"title":"Добавить расширение Yandex Workflows","description":"Следуя данной инструкции, вы сможете добавить расширение Yandex Workflows с помощью конструктора спецификации."},"headings":[{"title":"Требования к структуре входящего запроса","href":"ru/api-gateway/operations/spec-constructor/workflows.html#requirements","level":2}],"title":"Добавить расширение x-yc-apigateway-integration:http для интеграции с Yandex Workflows"},"router":{"pathname":"ru/api-gateway/operations/spec-constructor/workflows","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/api-gateway/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        <script type="application/javascript" defer src="_assets/tabs-extension.js"></script>
+        
+    </body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Как заблокировать IP-адрес | Все решения</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"case-description\"&gt;&lt;a href=\"ru/troubleshooting/vpc/how-to/block-ip-address.html#case-description\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Описание сценария&lt;/span&gt;&lt;/a&gt;Описание сценария&lt;/h2&gt;\n&lt;p&gt;Необходимо заблокировать внешние IP-адреса или подсети таким образом, чтобы они не могли получать доступ к конкретному ресурсу Yandex Cloud: кластеру MDB или одиночной ВМ.&lt;/p&gt;\n&lt;h2 id=\"case-resolution\"&gt;&lt;a href=\"ru/troubleshooting/vpc/how-to/block-ip-address.html#case-resolution\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Решение&lt;/span&gt;&lt;/a&gt;Решение&lt;/h2&gt;\n&lt;p&gt;Запретить один конкретный IP-адрес со стороны Yandex Cloud не получится. Cервис групп безопасности использует политику «запрещено все, что не разрешено явно». Это происходит потому, что в конце списка правил группы безопасности всегда неявно присутствует правило «запретить все».&lt;/p&gt;\n&lt;p&gt;Вы можете разрешить доверенные IP-адреса, остальные будут считаться не доверенными. Подробнее со структурой групп безопасности можно ознакомиться &lt;a href=\"ru/vpc/concepts/security-groups.html#security-groups-structure\"&gt;здесь&lt;/a&gt;.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-tip\" note-type=\"tip\"&gt;&lt;p class=\"yfm-note-title\"&gt;Совет&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Альтернативным вариантом может стать блокировка IP-адреса при помощи межсетевого экрана UFW или iptables внутри ВМ.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Описание сценария","href":"ru/troubleshooting/vpc/how-to/block-ip-address.html#case-description","level":2},{"title":"Решение","href":"ru/troubleshooting/vpc/how-to/block-ip-address.html#case-resolution","level":2}],"title":"Как заблокировать IP-адрес"},"router":{"pathname":"ru/troubleshooting/vpc/how-to/block-ip-address","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/troubleshooting/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

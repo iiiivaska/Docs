@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Квоты и лимиты в Yandex DataLens | Yandex DataLens</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Из статьи вы узнаете, какие квоты и лимиты действуют в DataLens.">
+        <meta name="editable" content="false">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;В Yandex Cloud для сервисов действуют следующие виды ограничений:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"https://console.yandex.cloud/cloud?section=quotas\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;&lt;em&gt;Квоты&lt;/em&gt;&lt;/a&gt; — организационные ограничения, которые можно изменить по запросу в техническую поддержку.&lt;/li&gt;\n&lt;li&gt;&lt;em&gt;Лимиты&lt;/em&gt; — технические ограничения, обусловленные особенностями архитектуры Yandex Cloud. Изменить лимиты невозможно.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h4 id=\"datalens-quotas\"&gt;&lt;a href=\"ru/datalens/concepts/limits.html#datalens-quotas\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Квоты&lt;/span&gt;&lt;/a&gt;Квоты&lt;/h4&gt;\n&lt;p&gt;Квоты для сервиса DataLens не определены.&lt;/p&gt;\n&lt;h4 id=\"datalens-common-limits\"&gt;&lt;a href=\"ru/datalens/concepts/limits.html#datalens-common-limits\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Общие лимиты&lt;/span&gt;&lt;/a&gt;Общие лимиты&lt;/h4&gt;\n&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;В DataLens нет ограничения на объем данных в источнике, к которому выполняется подключение.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th&gt;Вид ограничения&lt;/th&gt;\n&lt;th&gt;Значение&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;Максимальное количество экземпляров DataLens в одной организации&lt;/td&gt;\n&lt;td&gt;1&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Максимальный размер импортируемого CSV-файла&lt;/td&gt;\n&lt;td&gt;200 МБ&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Максимальное количество таблиц в одном датасете&lt;/td&gt;\n&lt;td&gt;32&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Максимальное количество полей в одном датасете&lt;/td&gt;\n&lt;td&gt;1200&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Максимальный размер выгрузки из чарта&lt;/td&gt;\n&lt;td&gt;50 МБ&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n&lt;h4 id=\"datalens-chart-data-limits\"&gt;&lt;a href=\"ru/datalens/concepts/limits.html#datalens-chart-data-limits\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Лимиты данных в чартах&lt;/span&gt;&lt;/a&gt;Лимиты данных в чартах&lt;/h4&gt;\n&lt;p&gt;Чарты в DataLens могут отображать лишь ограниченное количество данных. Если количество строк (столбцов и ячеек для сводных таблиц) в датасете превышает установленный лимит, чарт не будет построен. Поэтому, чтобы построить чарт по данным из объемного датасета, с помощью &lt;a href=\"ru/datalens/dataset/settings.html#default-setting\"&gt;фильтров&lt;/a&gt; выберите для отображения часть данных в соответствии с лимитами:&lt;/p&gt;\n&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th&gt;Тип чарта&lt;/th&gt;\n&lt;th&gt;Ограничение&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;strong&gt;Диаграммы&lt;/strong&gt;&lt;/td&gt;\n&lt;td&gt;&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Линейная диаграмма&lt;/td&gt;\n&lt;td&gt;75 000 строк&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Диаграмма с областями&lt;br /&gt;Нормированная диаграмма с областями&lt;/td&gt;\n&lt;td&gt;75 000 строк&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Столбчатая диаграмма&lt;br /&gt;Нормированная столбчатая диаграмма&lt;/td&gt;\n&lt;td&gt;75 000 строк&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Линейчатая диаграмма&lt;br /&gt;Нормированная линейчатая диаграмма&lt;/td&gt;\n&lt;td&gt;75 000 строк&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Точечная диаграмма&lt;/td&gt;\n&lt;td&gt;75 000 строк&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Круговая диаграмма&lt;/td&gt;\n&lt;td&gt;1000 строк&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Древовидная диаграмма&lt;/td&gt;\n&lt;td&gt;1000 строк&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;strong&gt;Таблицы&lt;/strong&gt;&lt;/td&gt;\n&lt;td&gt;&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Таблица&lt;/td&gt;\n&lt;td&gt;100 000 строк&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Сводная таблица&lt;/td&gt;\n&lt;td&gt;100 000 ячеек&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Сводная таблица&lt;/td&gt;\n&lt;td&gt;800 столбцов&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;strong&gt;Геокарты&lt;/strong&gt;&lt;/td&gt;\n&lt;td&gt;&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Точечная карта&lt;/td&gt;\n&lt;td&gt;40 000 строк&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Точечная карта с кластеризацией&lt;/td&gt;\n&lt;td&gt;40 000 точек&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Фоновая карта&lt;/td&gt;\n&lt;td&gt;40 000 строк&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Тепловая карта&lt;/td&gt;\n&lt;td&gt;40 000 строк&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Полилинейная карта&lt;/td&gt;\n&lt;td&gt;40 000 строк&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Из статьи вы узнаете, какие квоты и лимиты действуют в DataLens."}],"title":"Квоты и лимиты в Yandex DataLens","description":"Из статьи вы узнаете, какие квоты и лимиты действуют в DataLens.","editable":false},"headings":[],"title":"Квоты и лимиты в DataLens"},"router":{"pathname":"ru/datalens/concepts/limits","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/datalens/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

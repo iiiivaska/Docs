@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Как перенести внешний статический IP-адрес в другое облако | Все решения</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"issue-description\"&gt;&lt;a href=\"ru/troubleshooting/vpc/how-to/move-external-ip-between-cloud.html#issue-description\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Описание проблемы&lt;/span&gt;&lt;/a&gt;Описание проблемы&lt;/h2&gt;\n&lt;p&gt;Необходимо перенести внешний IP адрес в другое облако.&lt;/p&gt;\n&lt;h2 id=\"case-resolution\"&gt;&lt;a href=\"ru/troubleshooting/vpc/how-to/move-external-ip-between-cloud.html#case-resolution\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Решение&lt;/span&gt;&lt;/a&gt;Решение&lt;/h2&gt;\n&lt;p&gt;Перед тем, как перенести внешний IP адрес в другое облако, нужно предварительно выполнить следующие действия:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;&lt;a href=\"ru/vpc/operations/set-static-ip.html\"&gt;Сделать нужный IP-адрес статическим&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;Если адрес используется на виртуальной машине, следует &lt;a href=\"ru/compute/operations/vm-control/vm-detach-public-ip.html\"&gt;отвязать его&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;Проверить наличие квоты на внешние IP-адреса и статические IP-ареса в облаке, куда будет переноситься адрес.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;p&gt;Для того, чтобы выполнить непосредственно перенос адреса, понадобится &lt;a href=\"https://center.yandex.cloud/support\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;создать два запроса в техническую поддержку&lt;/a&gt;: один из облака-источника, откуда будет переноситься адрес, второй из облака-приемника — куда будет переноситься адрес.&lt;/p&gt;\n&lt;p&gt;В каждом из запросов мы просим вас указать:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;Внешний IP-адрес, который вы хотите перенести в другое облако либо идентификатор этого IP-адреса.&lt;/li&gt;\n&lt;li&gt;Подтверждение готовности проведения операции переноса IP-адреса от владельцев обоих облаков.&lt;/li&gt;\n&lt;li&gt;Ссылку на обращение в поддержку, созданное в другом облаке, либо номер обращения в другом облаке. Они будут доступны после создания обращений, вы можете указать их новым ответом уже после создания самих обращений.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;p&gt;Эти данные позволят нам максимально быстро выполнить перенос адреса в другое облако.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Описание проблемы","href":"ru/troubleshooting/vpc/how-to/move-external-ip-between-cloud.html#issue-description","level":2},{"title":"Решение","href":"ru/troubleshooting/vpc/how-to/move-external-ip-between-cloud.html#case-resolution","level":2}],"title":"Как перенести внешний статический IP-адрес в другое облако"},"router":{"pathname":"ru/troubleshooting/vpc/how-to/move-external-ip-between-cloud","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/troubleshooting/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

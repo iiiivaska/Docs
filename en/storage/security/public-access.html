@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Public access to the bucket. | Yandex Object Storage</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="noIndex" content="true">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Object Storage incorporates several access management mechanisms. To learn how these mechanisms interact, see &lt;a href=\"storage/security/overview.html\"&gt;Access management methods in Object Storage: Overview&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;By default, bucket access is restricted, as specified in the &lt;a href=\"iam/concepts/index.html\"&gt;IAM&lt;/a&gt; settings. You can &lt;a href=\"storage/operations/buckets/bucket-availability.html\"&gt;enable public access&lt;/a&gt;:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/storage/s3/api-ref/object/get.html\"&gt;To read objects&lt;/a&gt; in a bucket.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/storage/s3/api-ref/bucket/listobjects.html\"&gt;To view the list of objects&lt;/a&gt; in a bucket.&lt;/li&gt;\n&lt;li&gt;To read settings:\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/storage/s3/api-ref/cors/get.html\"&gt;CORS&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/storage/s3/api-ref/hosting/get.html\"&gt;Static website hosting&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/storage/s3/api-ref/lifecycles/get.html\"&gt;Object lifecycles&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Public access to each operation is granted separately. This means, if you have granted only read access to your objects, anonymous users cannot get the list of objects and bucket settings.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-warning\" note-type=\"warning\"&gt;&lt;p class=\"yfm-note-title\"&gt;Важно&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Public access is granted to an unlimited number of anonymous users. Use it only when other access grant mechanisms are not available.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;If required, you can configure permissions to the buckets and objects they contain using &lt;a href=\"storage/concepts/acl.html\"&gt;ACLs&lt;/a&gt; or the &lt;a href=\"storage/concepts/policy.html\"&gt;access policy&lt;/a&gt;.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}],"noIndex":true},"headings":[],"title":"Public access to the bucket."},"router":{"pathname":"en/storage/security/public-access","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/storage/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

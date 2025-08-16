@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Elasticsearch disk types | Yandex Managed Service for Elasticsearch</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Elasticsearch allows you to use network and local storage drives for clusters. Network drives are based on network blocks, which are virtual disks in the Yandex Cloud infrastructure.">
+        <meta name="keywords" content="Elasticsearch storage,Elasticsearch storage types,Elasticsearch">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;div class=\"yfm-note yfm-accent-warning\" note-type=\"warning\"&gt;&lt;p class=\"yfm-note-title\"&gt;Важно&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Yandex Managed Service for Elasticsearch is unavailable as of April 11, 2024.&lt;/p&gt;\n&lt;p&gt;You can &lt;a href=\"managed-opensearch/operations/cluster-create.html\"&gt;create an OpenSearch cluster&lt;/a&gt; in Yandex Cloud as an alternative to Elasticsearch.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;Managed Service for Elasticsearch allows you to use network and local storage drives for database clusters. Network drives are based on network blocks, which are virtual disks in the Yandex Cloud infrastructure. Local disks are physically located on the cluster servers.&lt;/p&gt;\n&lt;p&gt;When creating a cluster, you can select the following disk types for data storage:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;strong&gt;Network HDDs&lt;/strong&gt; (&lt;code&gt;network-hdd&lt;/code&gt;): Most cost-effective option for clusters that do not require high read/write performance.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;strong&gt;Network SSDs&lt;/strong&gt; (&lt;code&gt;network-ssd&lt;/code&gt;): Balanced solution. Such disks are slower than local SSD storage, but, unlike local disks, they ensure data integrity if Yandex Cloud hardware fails.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;strong&gt;Non-replicated SSDs&lt;/strong&gt; (&lt;code&gt;network-ssd-nonreplicated&lt;/code&gt;): Network SSDs with enhanced performance achieved by eliminating redundancy.&lt;/p&gt;\n&lt;p&gt;The storage size can only be increased in 93 GB increments.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;strong&gt;Local SSDs&lt;/strong&gt; (&lt;code&gt;local-ssd&lt;/code&gt;): Disks with the best performance.&lt;/p&gt;\n&lt;p&gt;The size of such a storage can be increased:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;For &lt;strong&gt;Intel Cascade Lake&lt;/strong&gt;: Only in 100 GB increments.&lt;/li&gt;\n&lt;li&gt;For &lt;strong&gt;Intel Ice Lake&lt;/strong&gt;: In 368 GB increments only.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;For clusters with hosts residing in the &lt;code&gt;ru-central1-d&lt;/code&gt; &lt;a href=\"en/overview/concepts/geo-scope.html\"&gt;availability zone&lt;/a&gt;, local SSD storage is not available if using Intel Cascade Lake.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"storage-type-selection\"&gt;&lt;a href=\"en/managed-elasticsearch/concepts/storage.html#storage-type-selection\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Selecting disk type when creating a cluster&lt;/span&gt;&lt;/a&gt;Selecting disk type when creating a cluster&lt;/h2&gt;\n&lt;p&gt;The number of hosts with the &lt;em&gt;Data node&lt;/em&gt; role that can be created along with an Elasticsearch cluster depends on the selected disk type:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;With local SSDs (&lt;code&gt;local-ssd&lt;/code&gt;) or non-replicated SSDs (&lt;code&gt;network-ssd-nonreplicated&lt;/code&gt;), you can create a cluster with three or more hosts.&lt;/p&gt;\n&lt;p&gt;This cluster will be fault-tolerant. To ensure fault tolerance, you can also set up index &lt;a href=\"en/managed-elasticsearch/concepts/scalability-and-resilience.html\"&gt;sharding and replication&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Local SSD storage has an effect on how much a cluster will cost: you pay for it even if it is stopped. For more information, see &lt;a href=\"en/managed-elasticsearch/pricing.html\"&gt;Pricing policy&lt;/a&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;With network HDD (&lt;code&gt;network-hdd&lt;/code&gt;) or network SSD (&lt;code&gt;network-ssd&lt;/code&gt;) storage, you can add any number of hosts within the current quota.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;For more information about limits on the number of hosts per cluster, see &lt;a href=\"en/managed-elasticsearch/concepts/limits.html\"&gt;Quotas and limits&lt;/a&gt;.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Elasticsearch allows you to use network and local storage drives for clusters. Network drives are based on network blocks, which are virtual disks in the Yandex Cloud infrastructure."}],"title":"Elasticsearch disk types","description":"Elasticsearch allows you to use network and local storage drives for clusters. Network drives are based on network blocks, which are virtual disks in the Yandex Cloud infrastructure.","keywords":["Elasticsearch storage","Elasticsearch storage types","Elasticsearch"]},"headings":[{"title":"Selecting disk type when creating a cluster","href":"en/managed-elasticsearch/concepts/storage.html#storage-type-selection","level":2}],"title":"Elasticsearch disk types"},"router":{"pathname":"en/managed-elasticsearch/concepts/storage","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/managed-elasticsearch/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

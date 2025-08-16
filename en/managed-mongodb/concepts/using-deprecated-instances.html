@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Using deprecated host classes in Managed Service for MongoDB | Yandex Managed Service for MongoDB</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Starting January 1, 2024, the &lt;code&gt;b1.nano&lt;/code&gt;, &lt;code&gt;b1.micro&lt;/code&gt;, &lt;code&gt;b1.small&lt;/code&gt;, &lt;code&gt;b2.nano&lt;/code&gt;, &lt;code&gt;b2.micro&lt;/code&gt;, and &lt;code&gt;b2.small&lt;/code&gt; host classes are deprecated for Managed Service for MongoDB.&lt;/p&gt;\n&lt;p&gt;What this means for you as a user:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;You will no longer be able to run your cluster if it uses the &lt;code&gt;b1.nano&lt;/code&gt;, &lt;code&gt;b1.micro&lt;/code&gt;, &lt;code&gt;b1.small&lt;/code&gt;, &lt;code&gt;b2.nano&lt;/code&gt;, &lt;code&gt;b2.micro&lt;/code&gt;, or &lt;code&gt;b2.small&lt;/code&gt; host classes.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;If your cluster uses hosts of these classes, you will not be able &lt;a href=\"en/managed-mongodb/operations/hosts.html\"&gt;to add new hosts of any class to your cluster&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;To add hosts to your cluster, first &lt;a href=\"en/managed-mongodb/operations/update.html#change-resource-preset\"&gt;change the host class&lt;/a&gt; to a &lt;a href=\"en/managed-mongodb/concepts/instance-types.html\"&gt;supported one&lt;/a&gt;, for example, &lt;code&gt;b1.medium&lt;/code&gt; or &lt;code&gt;b2.medium&lt;/code&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;You can &lt;a href=\"en/managed-mongodb/operations/cluster-backups.html\"&gt;restore a cluster from a backup&lt;/a&gt; only to &lt;a href=\"en/managed-mongodb/concepts/instance-types.html\"&gt;existing host classes&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;You cannot restore a cluster from a backup to &lt;code&gt;b1.nano&lt;/code&gt;, &lt;code&gt;b1.micro&lt;/code&gt;, &lt;code&gt;b1.small&lt;/code&gt;, &lt;code&gt;b2.nano&lt;/code&gt;, &lt;code&gt;b2.micro&lt;/code&gt;, or &lt;code&gt;b2.small&lt;/code&gt; hosts even if the backup was created from a cluster consisting of such hosts.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[],"title":"Using deprecated host classes in Managed Service for MongoDB"},"router":{"pathname":"en/managed-mongodb/concepts/using-deprecated-instances","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/managed-mongodb/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

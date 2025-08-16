@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Организации в Yandex DataLens | Yandex DataLens</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Организация — сервис Yandex Cloud, который позволяет управлять списком сотрудников, обеспечивает единую авторизацию в сервисах Yandex Cloud и предоставляет возможность назначения ролей. Теперь Yandex DataLens создается на уровне организации, что облегчает взаимодействие с другими сервисами Yandex Cloud.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;&lt;a href=\"/services/organization\"&gt;Yandex Identity Hub&lt;/a&gt; — это сервис Yandex Cloud, который позволяет управлять списком сотрудников, обеспечивает единую авторизацию в сервисах Yandex Cloud и предоставляет возможность назначения ролей. Подробнее о сервисе Identity Hub читайте в &lt;a href=\"ru/organization/\"&gt;документации&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Как правило, хотя бы одна организация есть у каждого пользователя Yandex Cloud. Если вы не зарегистрированы в Yandex Cloud и впервые открываете DataLens, организация для вас будет создана автоматически. На уровне организации для всех пользователей доступны по умолчанию сервисы: &lt;a href=\"https://datalens.yandex.cloud\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Yandex DataLens&lt;/a&gt;, &lt;a href=\"https://tracker.yandex.ru/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Yandex Tracker&lt;/a&gt;, &lt;a href=\"https://wiki.yandex.ru/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Yandex Wiki&lt;/a&gt; и &lt;a href=\"https://forms.yandex.ru/cloud/admin\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Yandex Forms&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Если вы не пользуетесь никакими другими сервисами платформы Yandex Cloud, кроме DataLens, достаточно иметь только организацию, а в ней активировать DataLens. Вы можете создать облако, если у вас возникнет такая необходимость, например, когда вам понадобятся управляемые БД. При этом DataLens будет иметь доступ к управляемым БД, расположенным в каталогах облака, подключенного к организации.&lt;/p&gt;\n&lt;h2 id=\"restrictions\"&gt;&lt;a href=\"ru/datalens/concepts/organizations.html#restrictions\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Ограничения&lt;/span&gt;&lt;/a&gt;Ограничения&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;Для работы с DataLens в организации у пользователя должна быть роль &lt;code&gt;datalens.visitor&lt;/code&gt; в ней. Подробнее о ролях читайте в разделе &lt;a href=\"ru/iam/concepts/access-control/roles.html\"&gt;Роли&lt;/a&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Создание новых экземпляров DataLens допускается только на уровне организации. Создание экземпляра DataLens в существующем облаке без организации теперь не поддерживается. Необходимо сначала создать организацию, а уже в ней создать DataLens.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;В организации может быть только один экземпляр DataLens.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Для создания DataLens в организации необходима роль &lt;code&gt;admin&lt;/code&gt; или &lt;code&gt;owner&lt;/code&gt; в ней.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;В настоящее время обращения в службу поддержки не поддерживают работу с организациями, поэтому:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Для создания обращения в службу поддержки необходимо иметь облако. Если у вас есть только организация, облако будет создано автоматически при создании обращения. Позже будет добавлена возможность обращения в службу поддержки из организации без необходимости создания облака.&lt;/li&gt;\n&lt;li&gt;Пока тарифы технической поддержки не могут быть привязаны к организации, а только к облаку. Если у вас к организации привязано более одного облака и в каждом из них действуют разные тарифы технической поддержки, при создании обращения выберите облако с максимальным тарифом. Это позволит получить наиболее полную техническую поддержку, доступную вам.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h4 id=\"see-also\"&gt;&lt;a href=\"ru/datalens/concepts/organizations.html#see-also\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;См. также&lt;/span&gt;&lt;/a&gt;См. также&lt;/h4&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/datalens/operations/organizations/change-organization.html\"&gt;Переключение между экземплярами DataLens&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Организация — сервис Yandex Cloud, который позволяет управлять списком сотрудников, обеспечивает единую авторизацию в сервисах Yandex Cloud и предоставляет возможность назначения ролей. Теперь Yandex DataLens создается на уровне организации, что облегчает взаимодействие с другими сервисами Yandex Cloud."}],"title":"Организации в Yandex DataLens","description":"Организация — сервис Yandex Cloud, который позволяет управлять списком сотрудников, обеспечивает единую авторизацию в сервисах Yandex Cloud и предоставляет возможность назначения ролей. Теперь Yandex DataLens создается на уровне организации, что облегчает взаимодействие с другими сервисами Yandex Cloud."},"headings":[{"title":"Ограничения","href":"ru/datalens/concepts/organizations.html#restrictions","level":2}],"title":"Организации в Yandex DataLens"},"router":{"pathname":"ru/datalens/concepts/organizations","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/datalens/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

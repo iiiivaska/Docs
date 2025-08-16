@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../../" />
+        <title>Possible errors when using Yandex Unified Agent | Yandex Monitoring</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="In this tutorial, you will learn about the potential errors when using Unified Agent.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;This section describes typical problems occurring when using Unified Agent and their solutions.&lt;/p&gt;\n&lt;p&gt;In case of an error, make sure you have the latest Unified Agent version installed. To install the latest agent version, follow &lt;a href=\"en/monitoring/monitoring/concepts/data-collection/unified-agent/installation.html#setup\"&gt;this guide&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Unified Agent data retrieval and transmission errors fall under two categories:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;code&gt;ERROR agent/[plugin_id]...&lt;/code&gt;: Errors that occur when retrieving metrics from the data source app. &lt;code&gt;plugin_id&lt;/code&gt;: ID of the agent’s data retrieval &lt;a href=\"en/monitoring/monitoring/concepts/data-collection/unified-agent/inputs.html\"&gt;plugin&lt;/a&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;code&gt;ERROR agent/output-yc_metrics...&lt;/code&gt;: Errors that occur when sending metrics to Monitoring.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h4 id=\"message-size-error\"&gt;&lt;a href=\"en/monitoring/concepts/data-collection/unified-agent/errors.html#message-size-error\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Message size [value] is greater than inflight limit [value], message dropped&lt;/span&gt;&lt;/a&gt;Message size [value] is greater than inflight limit [value], message dropped&lt;/h4&gt;\n&lt;p&gt;The incoming message size exceeds the &lt;code&gt;inflight.limit&lt;/code&gt; configured in the &lt;code&gt;flow_control&lt;/code&gt; session buffer &lt;a href=\"en/monitoring/monitoring/concepts/data-collection/unified-agent/services.html#flow_control\"&gt;settings&lt;/a&gt;. This error often occurs in &lt;code&gt;gRPC input&lt;/code&gt;.&lt;/p&gt;\n&lt;p&gt;Try increasing the &lt;code&gt;flow_control.inflight.limit&lt;/code&gt; value.&lt;/p&gt;\n&lt;p&gt;If the error persists, contact &lt;a href=\"https://center.yandex.cloud/support\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;support&lt;/a&gt;.&lt;/p&gt;\n&lt;h4 id=\"time-out-error\"&gt;&lt;a href=\"en/monitoring/concepts/data-collection/unified-agent/errors.html#time-out-error\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Timed out while bytes receiving&lt;/span&gt;&lt;/a&gt;Timed out while bytes receiving&lt;/h4&gt;\n&lt;p&gt;The data transfer has timed out.&lt;/p&gt;\n&lt;p&gt;Make sure your network connection is stable and try again.&lt;/p&gt;\n&lt;p&gt;If the error persists, contact &lt;a href=\"https://center.yandex.cloud/support\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;support&lt;/a&gt;.&lt;/p&gt;\n&lt;h4 id=\"internal-error\"&gt;&lt;a href=\"en/monitoring/concepts/data-collection/unified-agent/errors.html#internal-error\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;500 Internal server error&lt;/span&gt;&lt;/a&gt;500 Internal server error&lt;/h4&gt;\n&lt;p&gt;An internal server error occured, preventing request processing. Try again.&lt;/p&gt;\n&lt;p&gt;If the error persists, contact &lt;a href=\"https://center.yandex.cloud/support\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;support&lt;/a&gt;.&lt;/p&gt;\n&lt;h4 id=\"ssl-error\"&gt;&lt;a href=\"en/monitoring/concepts/data-collection/unified-agent/errors.html#ssl-error\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;SSL library returned error&lt;/span&gt;&lt;/a&gt;SSL library returned error&lt;/h4&gt;\n&lt;p&gt;Wrong &lt;a href=\"en/monitoring/certificate-manager/concepts/index.html\"&gt;TLS certificate&lt;/a&gt; or error when establishing a secure connection. Try again.&lt;/p&gt;\n&lt;p&gt;If the error persists, contact &lt;a href=\"https://center.yandex.cloud/support\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;support&lt;/a&gt;.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"In this tutorial, you will learn about the potential errors when using Unified Agent."}],"title":"Possible errors when using Yandex Unified Agent","description":"In this tutorial, you will learn about the potential errors when using Unified Agent."},"headings":[],"title":"Possible errors Yandex Unified Agent"},"router":{"pathname":"en/monitoring/concepts/data-collection/unified-agent/errors","depth":6,"base":"../../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/monitoring/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Yandex EventRouter bus | Yandex Serverless Integrations</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="A EventRouter bus is a logical entity that groups events and links connectors to rules.">
+        <meta name="keywords" content="eventrouter,event router,bus,Bus,Event Bus,event bus,connector,rule">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;A &lt;em&gt;bus&lt;/em&gt; is a logical entity that groups events and links &lt;a href=\"en/serverless-integrations/concepts/eventrouter/connector.html\"&gt;connectors&lt;/a&gt;, which send events to the bus from external sources, with &lt;a href=\"en/serverless-integrations/concepts/eventrouter/rule.html\"&gt;rules&lt;/a&gt; that process events and deliver them to &lt;a href=\"en/serverless-integrations/concepts/eventrouter/rule.html#target\"&gt;targets&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;An event is a JSON object delivered to the bus in one of these ways:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Via a connector.&lt;/li&gt;\n&lt;li&gt;Via the &lt;a href=\"en/serverless-integrations/eventrouter/api-ref/grpc/Event/put.html\"&gt;EventService/Put&lt;/a&gt; gRPC API call. You can use the API to deliver user events.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;For more information about sending events to a bus, see &lt;a href=\"en/serverless-integrations/concepts/eventrouter/sending-events.html\"&gt;Sending events to the bus&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;An event is considered processed when all targets of all triggered rules return a successful response, or when the event is moved to a dead-letter queue.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"A EventRouter bus is a logical entity that groups events and links connectors to rules."}],"title":"Yandex EventRouter bus","description":"A EventRouter bus is a logical entity that groups events and links connectors to rules.","keywords":["eventrouter","event router","bus","Bus","Event Bus","event bus","connector","rule"]},"headings":[],"title":"Bus"},"router":{"pathname":"en/serverless-integrations/concepts/eventrouter/bus","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/serverless-integrations/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Диски и файловые хранилища в Yandex Compute Cloud | Yandex Compute Cloud</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Из статьи вы узнаете, что такое диски и файловые хранилища.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Для работы с данными к &lt;a href=\"ru/compute/concepts/vm.html\"&gt;виртуальным машинам&lt;/a&gt; можно подключать следующие ресурсы Compute Cloud:&lt;/p&gt;\n&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th&gt;Ресурс&lt;/th&gt;\n&lt;th&gt;Описание&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;a href=\"ru/compute/concepts/disk.html\"&gt;Диск&lt;/a&gt;&lt;/td&gt;\n&lt;td&gt;Виртуальный аналог физического накопителя, подключаемый к ВМ как &lt;a href=\"https://en.wikipedia.org/wiki/Network_block_device\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;сетевое блочное устройство&lt;/a&gt;. Один диск может быть подключен только к одной ВМ. С файловой системы диска можно снять копию — &lt;a href=\"ru/compute/concepts/snapshot.html\"&gt;&lt;em&gt;снимок диска&lt;/em&gt;&lt;/a&gt;.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;a href=\"ru/compute/concepts/filesystem.html\"&gt;Файловое хранилище&lt;/a&gt;&lt;/td&gt;\n&lt;td&gt;Виртуальная файловая система, подключаемая к ВМ через интерфейс &lt;a href=\"https://ru.wikipedia.org/wiki/FUSE_(%D0%BC%D0%BE%D0%B4%D1%83%D0%BB%D1%8C_%D1%8F%D0%B4%D1%80%D0%B0)\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Filesystem in Userspace&lt;/a&gt; (FUSE) как устройство &lt;a href=\"https://www.kernel.org/doc/html/latest/filesystems/virtiofs.html\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;virtiofs&lt;/a&gt;. Одно файловое хранилище может быть подключено к нескольким ВМ одновременно.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n&lt;p&gt;К каждой ВМ можно подключить несколько дисков (помимо обязательного загрузочного) и несколько файловых хранилищ.&lt;/p&gt;\n&lt;p&gt;Для дисков и файловых хранилищ действуют технические ограничения на &lt;a href=\"ru/compute/concepts/storage-read-write.html\"&gt;операции чтения и записи&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"examples\"&gt;&lt;a href=\"ru/compute/concepts/storage-overview.html#examples\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Примеры использования&lt;/span&gt;&lt;/a&gt;Примеры использования&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/compute/tutorials/ha-regional-glusterfs.html\"&gt;Развертывание параллельной файловой системы GlusterFS в высокодоступном режиме&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/compute/tutorials/ha-regional-glusterfs-high-performance.html\"&gt;Развертывание параллельной файловой системы GlusterFS в высокопроизводительном режиме&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Из статьи вы узнаете, что такое диски и файловые хранилища."}],"title":"Диски и файловые хранилища в Yandex Compute Cloud","description":"Из статьи вы узнаете, что такое диски и файловые хранилища."},"headings":[{"title":"Примеры использования","href":"ru/compute/concepts/storage-overview.html#examples","level":2}],"title":"Диски и файловые хранилища"},"router":{"pathname":"ru/compute/concepts/storage-overview","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/compute/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Как использовать ISO-образ для развертывания виртуальных машин | Все решения</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"case-description\"&gt;&lt;a href=\"ru/troubleshooting/compute/how-to/using-iso-to-deploy-vm-is-not-supported.html#case-description\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Описание задачи&lt;/span&gt;&lt;/a&gt;Описание задачи&lt;/h2&gt;\n&lt;p&gt;Необходимо развернуть виртуальную машину в Compute Cloud из ISO-образа&lt;/p&gt;\n&lt;h2 id=\"case-resolution\"&gt;&lt;a href=\"ru/troubleshooting/compute/how-to/using-iso-to-deploy-vm-is-not-supported.html#case-resolution\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Решение&lt;/span&gt;&lt;/a&gt;Решение&lt;/h2&gt;\n&lt;p&gt;Из-за особенностей инфраструктуры Yandex Cloud развернуть виртуальную машину с образа ISO не получится — поддерживаются только следующие форматы образов жестких дисков:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;code&gt;Qcow2&lt;/code&gt;;&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;VMDK&lt;/code&gt;;&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;VHD&lt;/code&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Подробнее пишем в руководстве о том, &lt;a href=\"ru/compute/operations/image-create/custom-image.html#create-image-file\"&gt;как подготовить свой образ диска&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Если вам нужно загрузить собственный образ для виртуальной машины, следует выполнить эти действия:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;Установить нужную ОС на локальном гипервизоре. Для этого можно использовать &lt;a href=\"https://www.virtualbox.org/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;VirtualBox&lt;/a&gt; или &lt;a href=\"https://www.qemu.org/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;QEMU&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;Подготовить свой образ диска, следуя &lt;a href=\"ru/compute/operations/image-create/custom-image.html\"&gt;инструкциям из документации&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/compute/operations/image-create/upload.html\"&gt;Загрузить&lt;/a&gt; свой образ в Object Storage.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/compute/operations/image-create/upload.html#create-image\"&gt;Создать&lt;/a&gt; новый образ по ссылке, полученной в Object Storage.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/compute/operations/vm-create/create-from-user-image.html\"&gt;Развернуть&lt;/a&gt; из полученного образа облачную ВМ.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;div class=\"yfm-note yfm-accent-alert\" note-type=\"alert\"&gt;&lt;p class=\"yfm-note-title\"&gt;Внимание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Указанные выше рекомендации применимы для образов дисков виртуальных машин, использующих ядро Linux в качестве гостевой операционной системы.&lt;/p&gt;\n&lt;p&gt;Если вам нужно развернуть образ продукта на базе Microsoft Windows®, это руководство вам не подойдет.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Описание задачи","href":"ru/troubleshooting/compute/how-to/using-iso-to-deploy-vm-is-not-supported.html#case-description","level":2},{"title":"Решение","href":"ru/troubleshooting/compute/how-to/using-iso-to-deploy-vm-is-not-supported.html#case-resolution","level":2}],"title":"Как использовать ISO-образ для развертывания виртуальных машин"},"router":{"pathname":"ru/troubleshooting/compute/how-to/using-iso-to-deploy-vm-is-not-supported","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/troubleshooting/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

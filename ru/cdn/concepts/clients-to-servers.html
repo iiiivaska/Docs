@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Настройки обмена данными между клиентами и CDN | Yandex Cloud CDN</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Когда клиент запрашивает через ваш сервис файл, опубликованный через Cloud CDN, между клиентом и CDN-балансировщиком устанавливается HTTP- или HTTPS-соединение, в зависимости от схемы в URI: &lt;code&gt;http://cdn.example.com/styles/common.css&lt;/code&gt; или &lt;code&gt;https://cdn.example.com/styles/common.css&lt;/code&gt;.&lt;/p&gt;\n&lt;p&gt;Только CDN-ресурс со статусом &lt;code&gt;Active&lt;/code&gt; может распространять контент, доступный пользователям. Подробнее см. в разделе &lt;a href=\"ru/cdn/concepts/resource.html#status\"&gt;Статусы ресурса&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Для соединений между клиентами и CDN вы можете настроить:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;переадресацию клиентов с HTTP на HTTPS или наоборот (см. &lt;a href=\"ru/cdn/operations/resources/configure-basics.html\"&gt;инструкцию&lt;/a&gt;);&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/cdn/concepts/clients-to-servers-tls.html\"&gt;использование сертификата&lt;/a&gt; для HTTPS-соединений;&lt;/li&gt;\n&lt;li&gt;HTTP-заголовки в ответах CDN-серверов клиентам (см. &lt;a href=\"ru/cdn/operations/resources/configure-headers.html\"&gt;инструкцию&lt;/a&gt;);&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/cdn/concepts/cors.html\"&gt;обработку кросс-доменных запросов&lt;/a&gt; по механизму CORS;&lt;/li&gt;\n&lt;li&gt;HTTP-методы, которые разрешено использовать клиентам в запросах к CDN (см. &lt;a href=\"ru/cdn/operations/resources/configure-http.html\"&gt;инструкцию&lt;/a&gt;);&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/cdn/concepts/compression.html\"&gt;отправку контента в сжатом виде&lt;/a&gt; с использованием HTTP-заголовка &lt;code&gt;Content-Encoding: gzip&lt;/code&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Для CDN-ресурса с провайдером EdgeCDN можно задать дополнительные настройки. Полная функциональность описана в &lt;a href=\"https://apidocs.edgecenter.ru/cdn\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;документации API&lt;/a&gt; CDN-провайдера. Чтобы включить дополнительные опции, &lt;a href=\"https://center.yandex.cloud/support\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;запросите&lt;/a&gt; доступ к ним в технической поддержке.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[],"title":"Настройки обмена данными между клиентами и CDN"},"router":{"pathname":"ru/cdn/concepts/clients-to-servers","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/cdn/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

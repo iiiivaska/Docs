@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Техническое обслуживание в Managed Service for Elasticsearch | Yandex Managed Service for Elasticsearch</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Под техническим обслуживанием понимается автоматическая установка обновлений и исправлений Elasticsearch для хостов (в т. ч. для выключенных кластеров), изменение класса хостов и объема хранилища, а также другие сервисные работы.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;div class=\"yfm-note yfm-accent-warning\" note-type=\"warning\"&gt;&lt;p class=\"yfm-note-title\"&gt;Важно&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Сервис Yandex Managed Service for Elasticsearch недоступен с 11 апреля 2024 года.&lt;/p&gt;\n&lt;p&gt;Вы можете &lt;a href=\"managed-opensearch/operations/cluster-create.html\"&gt;создать кластер OpenSearch&lt;/a&gt; в Yandex Cloud в качестве альтернативы Elasticsearch.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;Под техническим обслуживанием понимается:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;автоматическая установка обновлений и исправлений Elasticsearch для хостов (в т. ч. для выключенных кластеров);&lt;/li&gt;\n&lt;li&gt;другие сервисные работы.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Техническое обслуживание включает изменения в рамках одной мажорной версии Elasticsearch. О том, как происходит переход между мажорными версиями, см. в разделе &lt;a href=\"ru/managed-elasticsearch/operations/cluster-version-update.html\"&gt;Изменение версии и редакции Elasticsearch&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"maintenance-window\"&gt;&lt;a href=\"ru/managed-elasticsearch/concepts/maintenance.html#maintenance-window\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Окно обслуживания&lt;/span&gt;&lt;/a&gt;Окно обслуживания&lt;/h2&gt;\n&lt;p&gt;Предпочтительное время технического обслуживания можно задать при &lt;a href=\"ru/managed-elasticsearch/operations/cluster-create.html\"&gt;создании кластера&lt;/a&gt; или &lt;a href=\"ru/managed-elasticsearch/operations/cluster-update.html\"&gt;изменении его настроек&lt;/a&gt;:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Вариант &lt;strong&gt;произвольное&lt;/strong&gt; (по умолчанию) разрешает проводить техническое обслуживание в любое время.&lt;/li&gt;\n&lt;li&gt;Вариант &lt;strong&gt;по расписанию&lt;/strong&gt; позволяет указать предпочтительное время начала обслуживания: нужные день недели и час дня по UTC. Например, можно выбрать время, когда кластер наименее загружен.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"maintenance-order\"&gt;&lt;a href=\"ru/managed-elasticsearch/concepts/maintenance.html#maintenance-order\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Порядок обслуживания&lt;/span&gt;&lt;/a&gt;Порядок обслуживания&lt;/h2&gt;\n&lt;p&gt;В однохостовых кластерах Managed Service for Elasticsearch техническое обслуживание проходит единственный хост &lt;a href=\"ru/managed-elasticsearch/concepts/hosts-roles.html#data-node\"&gt;с ролью &lt;em&gt;Data node&lt;/em&gt;&lt;/a&gt;. Поэтому если во время технического обслуживания потребуется его перезагрузка, такой кластер станет недоступным.&lt;/p&gt;\n&lt;p&gt;В многохостовых кластерах хосты с ролью &lt;em&gt;Data node&lt;/em&gt; последовательно проходят техническое обслуживание. Порядок хостов в очереди определяется случайным образом. Если во время технического обслуживания потребуется перезагрузка хоста, он станет недоступным на это время. Если вы используете для доступа к кластеру &lt;a href=\"ru/managed-elasticsearch/operations/cluster-connect.html#fqdn\"&gt;FQDN хоста Elasticsearch&lt;/a&gt;, такой кластер может стать недоступным. Чтобы обеспечить бесперебойную работу приложения, подключайтесь к кластеру через &lt;a href=\"ru/managed-elasticsearch/operations/cluster-connect.html#automatic-host-selection\"&gt;специальный FQDN&lt;/a&gt;, всегда указывающий на доступный хост.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Под техническим обслуживанием понимается автоматическая установка обновлений и исправлений Elasticsearch для хостов (в т. ч. для выключенных кластеров), изменение класса хостов и объема хранилища, а также другие сервисные работы."}],"title":"Техническое обслуживание в Managed Service for Elasticsearch","description":"Под техническим обслуживанием понимается автоматическая установка обновлений и исправлений Elasticsearch для хостов (в т. ч. для выключенных кластеров), изменение класса хостов и объема хранилища, а также другие сервисные работы."},"headings":[{"title":"Окно обслуживания","href":"ru/managed-elasticsearch/concepts/maintenance.html#maintenance-window","level":2},{"title":"Порядок обслуживания","href":"ru/managed-elasticsearch/concepts/maintenance.html#maintenance-order","level":2}],"title":"Техническое обслуживание в Managed Service for Elasticsearch"},"router":{"pathname":"ru/managed-elasticsearch/concepts/maintenance","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/managed-elasticsearch/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

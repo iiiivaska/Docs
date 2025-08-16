@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Добавление селектора JS на дашборд | Yandex DataLens</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Из статьи вы узнаете, как добавить селектор JS на дашборд.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+        <link type="text/css" rel="stylesheet" href="_assets/tabs-extension.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Функциональность доступна только в рамках &lt;a href=\"ru/datalens/datalens/pricing.html#service-plans\"&gt;тарифного плана&lt;/a&gt; Business.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;Перед добавлением селектора убедитесь, что у вас есть право доступа &lt;code&gt;Редактирование&lt;/code&gt; или &lt;code&gt;Администрирование&lt;/code&gt; на дашборд. Подробнее в разделе &lt;a href=\"ru/datalens/security/manage-access.html\"&gt;Права доступа к объектам&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Чтобы добавить &lt;a href=\"ru/datalens/charts/editor/widgets/controls.html\"&gt;селектор&lt;/a&gt; на дашборд:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;\n&lt;p&gt;На панели слева нажмите &lt;svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" fill=\"none\" viewBox=\"0 0 16 16\"&gt;&lt;path fill=\"currentColor\" fill-rule=\"evenodd\" d=\"M12 3.5H8.75v3.75h4.75V5A1.5 1.5 0 0 0 12 3.5m1.5 5.25H8.75v3.75H12a1.5 1.5 0 0 0 1.5-1.5zm-6.25-1.5V3.5H4A1.5 1.5 0 0 0 2.5 5v2.25zM2.5 8.75h4.75v3.75H4A1.5 1.5 0 0 1 2.5 11zM4 2a3 3 0 0 0-3 3v6a3 3 0 0 0 3 3h8a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3z\" clip-rule=\"evenodd\"&gt;&lt;/path&gt;&lt;/svg&gt; &lt;strong&gt;Дашборды&lt;/strong&gt; и выберите нужный дашборд.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;В верхней части страницы нажмите &lt;strong&gt;Редактировать&lt;/strong&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;На панели в нижней части страницы выберите виджет &lt;strong&gt;Селектор (JS)&lt;/strong&gt;.&lt;/p&gt;\n&lt;p&gt;&lt;img src=\"ru/_assets/datalens/editor/widget-select-js.png\" alt=\"image\" /&gt;&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Укажите параметры селектора:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;strong&gt;Заголовок&lt;/strong&gt; — используется для выбора селектора при установлении связи с другими виджетами.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;strong&gt;Источник&lt;/strong&gt; — задает селектор, созданный в Editor. Выберите селектор:&lt;/p&gt;\n&lt;div class=\"yfm-tabs\" data-diplodoc-group=\"defaultTabsGroup-6ax7m87b\" data-diplodoc-variant=\"regular\"&gt;\n&lt;div class=\"yfm-tab-list\" role=\"tablist\"&gt;\n&lt;div data-diplodoc-id=\"из-списка-объектов\" data-diplodoc-key=\"%d0%98%d0%b7%20%d1%81%d0%bf%d0%b8%d1%81%d0%ba%d0%b0%20%d0%be%d0%b1%d1%8a%d0%b5%d0%ba%d1%82%d0%be%d0%b2\" class=\"yfm-tab yfm-tab-group active\" role=\"tab\" tabindex=\"0\" data-diplodoc-is-active=\"true\"&gt;Из списка объектов&lt;/div&gt;\n&lt;div data-diplodoc-id=\"по-ссылке\" data-diplodoc-key=\"%d0%9f%d0%be%20%d1%81%d1%81%d1%8b%d0%bb%d0%ba%d0%b5\" class=\"yfm-tab yfm-tab-group\" role=\"tab\" tabindex=\"-1\" data-diplodoc-is-active=\"false\"&gt;По ссылке&lt;/div&gt;\n&lt;/div&gt;\n&lt;div id=\"ce5mlw7b\" class=\"yfm-tab-panel active\" role=\"tabpanel\" data-title=\"Из списка объектов\"&gt;\n&lt;p&gt;Нажмите &lt;strong&gt;Выбрать&lt;/strong&gt; и выберите селектор из списка объектов. Если селектор уже выбран, вы можете перейти к его редактированию. Для этого нажмите &lt;strong&gt;Открыть&lt;/strong&gt; справа от селектора.&lt;/p&gt;\n&lt;/div&gt;\n&lt;div id=\"trc4qfwk\" class=\"yfm-tab-panel\" role=\"tabpanel\" data-title=\"По ссылке\"&gt;\n&lt;p&gt;Нажмите &lt;strong&gt;Указать ссылку&lt;/strong&gt;. В поле ввода вставьте ссылку на нужный селектор и ниже нажмите &lt;strong&gt;OK&lt;/strong&gt;.&lt;/p&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;strong&gt;Автовысота&lt;/strong&gt; — включает автоматическую высоту для виджета на дашборде.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;strong&gt;Параметры&lt;/strong&gt; — устанавливает список параметров селектора и их значения по умолчанию. Для корректной работы виджета укажите здесь параметры селектора, перечисленные на вкладке &lt;a href=\"ru/datalens/charts/editor/tabs.html#params\"&gt;Params&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;&lt;img src=\"ru/_assets/datalens/editor/selector-js-params.png\" alt=\"selector-js\" /&gt;&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Нажмите &lt;strong&gt;Добавить&lt;/strong&gt;. Виджет отобразится на дашборде.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ol&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Из статьи вы узнаете, как добавить селектор JS на дашборд."}],"style":["_assets/tabs-extension.css"],"script":["_assets/tabs-extension.js"],"title":"Добавление селектора JS на дашборд","description":"Из статьи вы узнаете, как добавить селектор JS на дашборд."},"headings":[],"title":"Добавление селектора JS на дашборд"},"router":{"pathname":"ru/datalens/charts/editor/add-js-selector","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/datalens/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        <script type="application/javascript" defer src="_assets/tabs-extension.js"></script>
+        
+    </body>
+</html>

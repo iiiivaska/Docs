@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../../" />
+        <title>Возможные ошибки при использовании Yandex Unified Agent | Yandex Monitoring</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Из статьи вы узнаете, какие ошибки  могут возникнуть при использовании Unified Agent.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;В этом разделе описаны типичные проблемы, которые могут возникнуть при работе Unified Agent, и методы их решения.&lt;/p&gt;\n&lt;p&gt;При возникновении любой ошибки убедитесь, что у вас установлена актуальная версия Unified Agent. Чтобы установить последнюю версию агента, воспользуйтесь &lt;a href=\"ru/monitoring/monitoring/concepts/data-collection/unified-agent/installation.html#setup\"&gt;инструкцией&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Ошибки Unified Agent, связанные с получением и передачей данных, делятся на две категории:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;code&gt;ERROR agent/[plugin_id]...&lt;/code&gt; — ошибки при получении метрик от приложения, поставляющего данные. &lt;code&gt;plugin_id&lt;/code&gt; — идентификатор &lt;a href=\"ru/monitoring/monitoring/concepts/data-collection/unified-agent/inputs.html\"&gt;плагина&lt;/a&gt;, с помощью которого агент получает данные.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;code&gt;ERROR agent/output-yc_metrics...&lt;/code&gt; — ошибки при отправке метрик в Monitoring.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h4 id=\"message-size-error\"&gt;&lt;a href=\"ru/monitoring/concepts/data-collection/unified-agent/errors.html#message-size-error\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Message size [value] is greater than inflight limit [value], message dropped&lt;/span&gt;&lt;/a&gt;Message size [value] is greater than inflight limit [value], message dropped&lt;/h4&gt;\n&lt;p&gt;Размер входящего сообщения превышает установленный предельный размер сообщения (&lt;code&gt;inflight.limit&lt;/code&gt;), заданный в &lt;a href=\"ru/monitoring/monitoring/concepts/data-collection/unified-agent/services.html#flow_control\"&gt;настройках&lt;/a&gt; буфера сессии &lt;code&gt;flow_control&lt;/code&gt;. Часто ошибка возникает в &lt;code&gt;gRPC input&lt;/code&gt;.&lt;/p&gt;\n&lt;p&gt;Попробуйте увеличить заданное значение &lt;code&gt;flow_control.inflight.limit&lt;/code&gt;.&lt;/p&gt;\n&lt;p&gt;Если ошибка повторяется, обратитесь в &lt;a href=\"https://center.yandex.cloud/support\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;техническую поддержку&lt;/a&gt;.&lt;/p&gt;\n&lt;h4 id=\"time-out-error\"&gt;&lt;a href=\"ru/monitoring/concepts/data-collection/unified-agent/errors.html#time-out-error\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Timed out while bytes receiving&lt;/span&gt;&lt;/a&gt;Timed out while bytes receiving&lt;/h4&gt;\n&lt;p&gt;Превышение лимита времени, отведенного на передачу данных.&lt;/p&gt;\n&lt;p&gt;Проверьте стабильность сетевого соединения и попробуйте еще раз.&lt;/p&gt;\n&lt;p&gt;Если ошибка повторяется, обратитесь в &lt;a href=\"https://center.yandex.cloud/support\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;техническую поддержку&lt;/a&gt;.&lt;/p&gt;\n&lt;h4 id=\"internal-error\"&gt;&lt;a href=\"ru/monitoring/concepts/data-collection/unified-agent/errors.html#internal-error\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;500 Internal server error&lt;/span&gt;&lt;/a&gt;500 Internal server error&lt;/h4&gt;\n&lt;p&gt;На сервере возникла внутренняя ошибка, не позволяющая нормально обработать запрос. Попробуйте еще раз.&lt;/p&gt;\n&lt;p&gt;Если ошибка повторяется, обратитесь в &lt;a href=\"https://center.yandex.cloud/support\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;техническую поддержку&lt;/a&gt;.&lt;/p&gt;\n&lt;h4 id=\"ssl-error\"&gt;&lt;a href=\"ru/monitoring/concepts/data-collection/unified-agent/errors.html#ssl-error\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;SSL library returned error&lt;/span&gt;&lt;/a&gt;SSL library returned error&lt;/h4&gt;\n&lt;p&gt;Неверный &lt;a href=\"ru/monitoring/certificate-manager/concepts/index.html\"&gt;TLS-сертификат&lt;/a&gt; или ошибка при установке защищенного соединения. Попробуйте еще раз.&lt;/p&gt;\n&lt;p&gt;Если ошибка повторяется, обратитесь в &lt;a href=\"https://center.yandex.cloud/support\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;техническую поддержку&lt;/a&gt;.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Из статьи вы узнаете, какие ошибки  могут возникнуть при использовании Unified Agent."}],"title":"Возможные ошибки при использовании Yandex Unified Agent","description":"Из статьи вы узнаете, какие ошибки  могут возникнуть при использовании Unified Agent."},"headings":[],"title":"Возможные ошибки Yandex Unified Agent"},"router":{"pathname":"ru/monitoring/concepts/data-collection/unified-agent/errors","depth":6,"base":"../../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/monitoring/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

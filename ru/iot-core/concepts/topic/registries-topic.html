@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Топики реестра в Yandex IoT Core | Yandex IoT Core</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="На странице представлены все доступные топики реестра в сервисе Yandex IoT Core.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Топики реестра, доступные в сервисе:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;code&gt;$registries/&amp;lt;идентификатор_реестра&amp;gt;/events&lt;/code&gt; — топик для получения телеметрических данных.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;code&gt;$registries/&amp;lt;идентификатор_реестра&amp;gt;/state&lt;/code&gt; — перманентный топик для получения телеметрических данных.&lt;/p&gt;\n&lt;p&gt;Устройство может писать в эти топики, а реестр — читать из них. Реестр, подписанный на эти топики, не будет знать, какое именно устройство отправило данные, так как в топике отсутствует уникальный идентификатор устройства.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;code&gt;$registries/&amp;lt;идентификатор_реестра&amp;gt;/commands&lt;/code&gt; — топик для отправки команд.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;code&gt;$registries/&amp;lt;идентификатор_реестра&amp;gt;/config&lt;/code&gt; — перманентный топик для отправки команд.&lt;/p&gt;\n&lt;p&gt;Реестр может писать в эти топики, а устройство — читать из них. В эти топики реестр отправляет команды, предназначенные всем устройствам в реестре.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;div class=\"yfm-note yfm-accent-warning\" note-type=\"warning\"&gt;&lt;p class=\"yfm-note-title\"&gt;Важно&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Топик реестра и топик устройства не связаны между собой. Если устройство отправляет данные в топик устройства для телеметрических данных, получить их можно только подписавшись на этот топик. Аналогично для топика реестра.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;h2 id=\"examples\"&gt;&lt;a href=\"ru/iot-core/concepts/topic/registries-topic.html#examples\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Примеры использования&lt;/span&gt;&lt;/a&gt;Примеры использования&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/iot-core/tutorials/mosquitto/mosquitto-publish.html\"&gt;Отправить сообщение с использованием Mosquitto&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"На странице представлены все доступные топики реестра в сервисе Yandex IoT Core."}],"title":"Топики реестра в Yandex IoT Core","description":"На странице представлены все доступные топики реестра в сервисе Yandex IoT Core."},"headings":[{"title":"Примеры использования","href":"ru/iot-core/concepts/topic/registries-topic.html#examples","level":2}],"title":"Топики реестра"},"router":{"pathname":"ru/iot-core/concepts/topic/registries-topic","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/iot-core/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

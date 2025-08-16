@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Удалить организацию в Yandex Identity Hub | Yandex Identity Hub</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Из этой статьи вы узнаете, как удалить организацию в Identity Hub.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+        <link type="text/css" rel="stylesheet" href="_assets/tabs-extension.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Удалить организацию может пользователь с ролью &lt;code&gt;organization-manager.organizations.owner&lt;/code&gt;. Как назначить роль пользователю, читайте в разделе &lt;a href=\"ru/organization/security/index.html#add-role\"&gt;Роли&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Перед удалением организации:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;&lt;a href=\"ru/resource-manager/operations/cloud/delete.html\"&gt;Удалите&lt;/a&gt; из организации все облака.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/billing/operations/delete-account.html\"&gt;Удалите&lt;/a&gt; привязанный к организации платежный аккаунт.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;Чтобы удалить организацию:&lt;/p&gt;\n&lt;div class=\"yfm-tabs\" data-diplodoc-group=\"instructions\" data-diplodoc-variant=\"regular\"&gt;\n&lt;div class=\"yfm-tab-list\" role=\"tablist\"&gt;\n&lt;div data-diplodoc-id=\"cloud-center\" data-diplodoc-key=\"cloud-center\" class=\"yfm-tab yfm-tab-group active\" role=\"tab\" tabindex=\"0\" data-diplodoc-is-active=\"true\"&gt;Интерфейс Cloud Center&lt;/div&gt;\n&lt;/div&gt;\n&lt;div id=\"kpjct766\" class=\"yfm-tab-panel active\" role=\"tabpanel\" data-title=\"Интерфейс Cloud Center\"&gt;\n&lt;ol&gt;\n&lt;li&gt;\n&lt;p&gt;Войдите в сервис &lt;a href=\"https://center.yandex.cloud\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Cloud Center&lt;/a&gt; с учетной записью администратора или владельца организации.&lt;/p&gt;\n&lt;p&gt;На открывшейся главной странице сервиса Cloud Center приведены основные сведения о вашей организации.&lt;/p&gt;\n&lt;p&gt;Если у вас несколько организаций, вы можете &lt;a href=\"ru/organization/operations/manage-organizations.html#switch-to-another-org\"&gt;переключиться&lt;/a&gt; на нужную. Для этого в левом верхнем углу экрана рядом с названием текущей организации нажмите значок &lt;svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" fill=\"none\" viewBox=\"0 0 16 16\"&gt;&lt;path fill=\"currentColor\" fill-rule=\"evenodd\" d=\"M2.97 5.47a.75.75 0 0 1 1.06 0L8 9.44l3.97-3.97a.75.75 0 1 1 1.06 1.06l-4.5 4.5a.75.75 0 0 1-1.06 0l-4.5-4.5a.75.75 0 0 1 0-1.06\" clip-rule=\"evenodd\"&gt;&lt;/path&gt;&lt;/svg&gt; и выберите нужную организацию.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Чтобы удалить текущую организацию, нажмите &lt;svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" fill=\"none\" viewBox=\"0 0 16 16\"&gt;&lt;path fill=\"currentColor\" fill-rule=\"evenodd\" d=\"M9 2H7a.5.5 0 0 0-.5.5V3h3v-.5A.5.5 0 0 0 9 2m2 1v-.5a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2V3H2.251a.75.75 0 0 0 0 1.5h.312l.317 7.625A3 3 0 0 0 5.878 15h4.245a3 3 0 0 0 2.997-2.875l.318-7.625h.312a.75.75 0 0 0 0-1.5zm.936 1.5H4.064l.315 7.562A1.5 1.5 0 0 0 5.878 13.5h4.245a1.5 1.5 0 0 0 1.498-1.438zm-6.186 2v5a.75.75 0 0 0 1.5 0v-5a.75.75 0 0 0-1.5 0m3.75-.75a.75.75 0 0 1 .75.75v5a.75.75 0 0 1-1.5 0v-5a.75.75 0 0 1 .75-.75\" clip-rule=\"evenodd\"&gt;&lt;/path&gt;&lt;/svg&gt; &lt;strong&gt;Удалить&lt;/strong&gt; в блоке с названием организации в центральной части экрана.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;В открывшемся окне укажите, когда следует удалить организацию. Задайте один из возможных периодов или выберите &lt;code&gt;Удалить сейчас&lt;/code&gt;. Срок удаления организации по умолчанию — 7 дней.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Нажмите кнопку &lt;strong&gt;Удалить&lt;/strong&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ol&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;p&gt;После удаления организации вы больше не сможете использовать ресурсы Yandex Cloud, которые были созданы в этой организации.&lt;/p&gt;\n&lt;p&gt;При возникновении проблем обратитесь в &lt;a href=\"https://center.yandex.cloud/support\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;службу поддержки&lt;/a&gt;.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Из этой статьи вы узнаете, как удалить организацию в Identity Hub."}],"style":["_assets/tabs-extension.css"],"script":["_assets/tabs-extension.js"],"title":"Удалить организацию в Yandex Identity Hub","description":"Из этой статьи вы узнаете, как удалить организацию в Identity Hub."},"headings":[],"title":"Удалить организацию"},"router":{"pathname":"ru/organization/operations/delete-org","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/organization/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        <script type="application/javascript" defer src="_assets/tabs-extension.js"></script>
+        
+    </body>
+</html>

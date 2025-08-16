@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Типы дисков Elasticsearch | Yandex Managed Service for Elasticsearch</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Сервис Elasticsearch позволяет использовать для кластеров сетевые и локальные диски. Сетевые диски реализованы на базе сетевых блоков — виртуальных дисков в инфраструктуре Yandex Cloud.">
+        <meta name="keywords" content="хранилище Elasticsearch,хранилища Elasticsearch,Elasticsearch">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;div class=\"yfm-note yfm-accent-warning\" note-type=\"warning\"&gt;&lt;p class=\"yfm-note-title\"&gt;Важно&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Сервис Yandex Managed Service for Elasticsearch недоступен с 11 апреля 2024 года.&lt;/p&gt;\n&lt;p&gt;Вы можете &lt;a href=\"managed-opensearch/operations/cluster-create.html\"&gt;создать кластер OpenSearch&lt;/a&gt; в Yandex Cloud в качестве альтернативы Elasticsearch.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;Managed Service for Elasticsearch позволяет использовать сетевые и локальные диски для организации хранилища кластеров баз данных. Сетевые диски реализованы на базе сетевых блоков — виртуальных дисков в инфраструктуре Yandex Cloud. Локальные диски физически размещаются в серверах кластера.&lt;/p&gt;\n&lt;p&gt;При создании кластера вы можете выбрать для хранилища следующие типы дисков:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;strong&gt;Сетевые HDD-диски&lt;/strong&gt; (&lt;code&gt;network-hdd&lt;/code&gt;) — самый экономичный вариант для кластеров, не требовательных к скорости записи и чтения.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;strong&gt;Сетевые SSD-диски&lt;/strong&gt; (&lt;code&gt;network-ssd&lt;/code&gt;) — компромиссный вариант: медленнее, чем локальные SSD-диски, но, в отличие от них, обеспечивают сохранность данных при выходе из строя оборудования Yandex Cloud.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;strong&gt;Нереплицируемые SSD-диски&lt;/strong&gt; (&lt;code&gt;network-ssd-nonreplicated&lt;/code&gt;) — сетевые SSD-диски с повышенной производительностью, реализованной за счет устранения избыточности.&lt;/p&gt;\n&lt;p&gt;Объем такого хранилища можно увеличивать только с шагом 93 ГБ.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;strong&gt;Локальные SSD-диски&lt;/strong&gt; (&lt;code&gt;local-ssd&lt;/code&gt;) — самые быстрые диски.&lt;/p&gt;\n&lt;p&gt;Объем такого хранилища можно увеличивать:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;для платформы &lt;strong&gt;Intel Cascade Lake&lt;/strong&gt; — только с шагом 100 ГБ;&lt;/li&gt;\n&lt;li&gt;для платформы &lt;strong&gt;Intel Ice Lake&lt;/strong&gt; — только с шагом 368 ГБ.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Для кластеров, хосты которых располагаются в &lt;a href=\"ru/overview/concepts/geo-scope.html\"&gt;зоне доступности&lt;/a&gt; &lt;code&gt;ru-central1-d&lt;/code&gt;, недоступно хранилище на локальных SSD-дисках при использовании платформы Intel Cascade Lake.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"storage-type-selection\"&gt;&lt;a href=\"ru/managed-elasticsearch/concepts/storage.html#storage-type-selection\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Выбор типа диска при создании кластера&lt;/span&gt;&lt;/a&gt;Выбор типа диска при создании кластера&lt;/h2&gt;\n&lt;p&gt;Количество хостов с ролью &lt;em&gt;Data node&lt;/em&gt;, которые можно создать вместе с кластером Elasticsearch, зависит от выбранного типа диска:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;При использовании локальных SSD-дисков (&lt;code&gt;local-ssd&lt;/code&gt;) или нереплицируемых SSD-дисков (&lt;code&gt;network-ssd-nonreplicated&lt;/code&gt;) вы можете создать кластер из трех или более хостов.&lt;/p&gt;\n&lt;p&gt;Такой кластер будет отказоустойчивым. Кроме того, для отказоустойчивости вы можете настроить &lt;a href=\"ru/managed-elasticsearch/concepts/scalability-and-resilience.html\"&gt;шардирование и репликацию&lt;/a&gt; индексов.&lt;/p&gt;\n&lt;p&gt;Хранилище на локальных SSD-дисках влияет на тарификацию кластера: он тарифицируется, даже если остановлен. Подробнее см. в разделе &lt;a href=\"ru/managed-elasticsearch/pricing.html\"&gt;Правила тарификации&lt;/a&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;При использовании сетевых HDD-дисков (&lt;code&gt;network-hdd&lt;/code&gt;) или сетевых SSD-дисков (&lt;code&gt;network-ssd&lt;/code&gt;) вы можете добавить любое количество хостов в пределах текущей квоты.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Подробнее об ограничениях на количество хостов в кластере см. в разделе &lt;a href=\"ru/managed-elasticsearch/concepts/limits.html\"&gt;Квоты и лимиты&lt;/a&gt;.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Сервис Elasticsearch позволяет использовать для кластеров сетевые и локальные диски. Сетевые диски реализованы на базе сетевых блоков — виртуальных дисков в инфраструктуре Yandex Cloud."}],"title":"Типы дисков Elasticsearch","description":"Сервис Elasticsearch позволяет использовать для кластеров сетевые и локальные диски. Сетевые диски реализованы на базе сетевых блоков — виртуальных дисков в инфраструктуре Yandex Cloud.","keywords":["хранилище Elasticsearch","хранилища Elasticsearch","Elasticsearch"]},"headings":[{"title":"Выбор типа диска при создании кластера","href":"ru/managed-elasticsearch/concepts/storage.html#storage-type-selection","level":2}],"title":"Типы дисков Elasticsearch"},"router":{"pathname":"ru/managed-elasticsearch/concepts/storage","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/managed-elasticsearch/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Создание и запуск триггера в Yandex Serverless Containers | Yandex Serverless Containers</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Из статьи вы узнаете, как создать и запустить триггер в Yandex Serverless Containers.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Триггеры позволяют вызывать контейнер Serverless Containers при наступлении определенных событий. Например, &lt;a href=\"ru/serverless-containers/concepts/trigger/timer.html\"&gt;таймер&lt;/a&gt; вызывает &lt;a href=\"ru/serverless-containers/concepts/container.html\"&gt;контейнер&lt;/a&gt; по заданному пользователем расписанию. &lt;a href=\"ru/serverless-containers/quickstart/timer.html\"&gt;Пример создания таймера, который вызывает контейнер Serverless Containers каждую минуту&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Кроме таймера, в Serverless Containers доступны следующие триггеры:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;Триггер для Message Queue&lt;/p&gt;\n&lt;p&gt;Создайте &lt;a href=\"ru/serverless-containers/concepts/trigger/ymq-trigger.html\"&gt;триггер&lt;/a&gt; для &lt;a href=\"ru/message-queue/concepts/queue.html\"&gt;очереди сообщений&lt;/a&gt; сервиса Message Queue и обрабатывайте их с помощью контейнера.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Триггер для Object Storage&lt;/p&gt;\n&lt;p&gt;Создайте &lt;a href=\"ru/serverless-containers/concepts/trigger/os-trigger.html\"&gt;триггер для Object Storage&lt;/a&gt;, который будет вызывать контейнер при создании, перемещении или удалении &lt;a href=\"ru/storage/concepts/object.html\"&gt;объекта&lt;/a&gt; в бакете.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Триггер для Container Registry&lt;/p&gt;\n&lt;p&gt;Создайте &lt;a href=\"ru/serverless-containers/concepts/trigger/cr-trigger.html\"&gt;триггер для Container Registry&lt;/a&gt;, который будет вызывать контейнер при создании и удалении &lt;a href=\"ru/container-registry/concepts/docker-image.html\"&gt;Docker-образов&lt;/a&gt; Container Registry или их &lt;a href=\"ru/container-registry/concepts/docker-image.html#version\"&gt;тегов&lt;/a&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Триггер для Cloud Logging&lt;/p&gt;\n&lt;p&gt;Создайте &lt;a href=\"ru/serverless-containers/concepts/trigger/cloud-logging-trigger.html\"&gt;триггер для Cloud Logging&lt;/a&gt;, который будет вызывать контейнер при добавлении записей в &lt;a href=\"ru/logging/concepts/log-group.html\"&gt;лог-группу&lt;/a&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Триггер для Yandex IoT Core&lt;/p&gt;\n&lt;p&gt;Создайте &lt;a href=\"ru/serverless-containers/concepts/trigger/iot-core-trigger.html\"&gt;триггер&lt;/a&gt; для топика &lt;a href=\"ru/iot-core/concepts/index.html#device\"&gt;устройства&lt;/a&gt;, &lt;a href=\"ru/iot-core/concepts/index.html#registry\"&gt;реестра&lt;/a&gt; или &lt;a href=\"ru/iot-core/concepts/index.html#broker\"&gt;брокера&lt;/a&gt; Yandex IoT Core и обрабатывайте копии сообщений с помощью контейнера.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Триггер для бюджетов&lt;/p&gt;\n&lt;p&gt;Создайте &lt;a href=\"ru/serverless-containers/concepts/trigger/budget-trigger.html\"&gt;триггер для бюджетов&lt;/a&gt;, который будет вызывать контейнер при превышении пороговых значений.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Триггер для Data Streams&lt;/p&gt;\n&lt;p&gt;Создайте &lt;a href=\"ru/serverless-containers/concepts/trigger/data-streams-trigger.html\"&gt;триггер для Data Streams&lt;/a&gt;, который будет вызывать контейнер при отправке данных в &lt;a href=\"ru/data-streams/concepts/glossary.html#stream-concepts\"&gt;поток&lt;/a&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Триггер для почты&lt;/p&gt;\n&lt;p&gt;Создайте &lt;a href=\"ru/serverless-containers/concepts/trigger/mail-trigger.html\"&gt;триггер для почты&lt;/a&gt;, который будет вызывать контейнер, когда на электронную почту приходит письмо.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"sm-takzhe\"&gt;&lt;a href=\"ru/serverless-containers/quickstart/create-trigger/index.html#sm-takzhe\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;См. также&lt;/span&gt;&lt;/a&gt;См. также&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/serverless-containers/operations/index.html#trigger-create\"&gt;Пошаговые инструкции по созданию триггеров&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/serverless-containers/concepts/trigger/index.html\"&gt;Обзор триггеров в Yandex Serverless Containers&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Из статьи вы узнаете, как создать и запустить триггер в Yandex Serverless Containers."}],"title":"Создание и запуск триггера в Yandex Serverless Containers","description":"Из статьи вы узнаете, как создать и запустить триггер в Yandex Serverless Containers."},"headings":[{"title":"См. также","href":"ru/serverless-containers/quickstart/create-trigger/index.html#sm-takzhe","level":2}],"title":"Создание и запуск триггера в Serverless Containers"},"router":{"pathname":"ru/serverless-containers/quickstart/create-trigger/index","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/serverless-containers/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Backups in Managed Service for Greenplum® | Yandex Managed Service for Greenplum®</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h4 id=\"backup-window\"&gt;&lt;a href=\"en/managed-greenplum/qa/backup.html#backup-window\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;When are backups performed? Is a DB cluster available during backup?&lt;/span&gt;&lt;/a&gt;When are backups performed? Is a DB cluster available during backup?&lt;/h4&gt;\n&lt;p&gt;The backup window is an interval during which a full daily backup of the DB cluster is performed. You can configure a backup window when &lt;a href=\"en/managed-greenplum/operations/cluster-create.html\"&gt;creating&lt;/a&gt; or &lt;a href=\"en/managed-greenplum/operations/update.html\"&gt;editing&lt;/a&gt; a cluster.&lt;/p&gt;\n&lt;p&gt;Clusters remain fully accessible during backups.&lt;/p&gt;\n&lt;h4 id=\"default-backup\"&gt;&lt;a href=\"en/managed-greenplum/qa/backup.html#default-backup\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Is DB host backup enabled by default?&lt;/span&gt;&lt;/a&gt;Is DB host backup enabled by default?&lt;/h4&gt;\n&lt;p&gt;Yes, backup is enabled by default. For Greenplum®, a full backup is performed every day, saving all DB cluster transaction logs. The first and every second automatic backups are full backups of all databases. Other backups are incremental and store only the data that has changed since the previous backup to save space.&lt;/p&gt;\n&lt;p&gt;Automatically created backups of an existing cluster are kept for seven days, whereas those created manually are stored indefinitely. Once the cluster is deleted, all its backups are kept for seven days.&lt;/p&gt;\n&lt;h4 id=\"manual-backup\"&gt;&lt;a href=\"en/managed-greenplum/qa/backup.html#manual-backup\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Can I run Managed Service for Greenplum® cluster backups manually?&lt;/span&gt;&lt;/a&gt;Can I run Managed Service for Greenplum® cluster backups manually?&lt;/h4&gt;\n&lt;p&gt;Yes, Managed Service for Greenplum® supports &lt;a href=\"en/managed-greenplum/operations/cluster-backups.html#create-backup\"&gt;manually running&lt;/a&gt; a cluster backup.&lt;/p&gt;\n&lt;h4 id=\"resource-restore\"&gt;&lt;a href=\"en/managed-greenplum/qa/backup.html#resource-restore\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Can I select other resources when restoring a cluster from a backup?&lt;/span&gt;&lt;/a&gt;Can I select other resources when restoring a cluster from a backup?&lt;/h4&gt;\n&lt;p&gt;Yes, with the following restrictions:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;The total number of segments must be the same as in the source cluster.&lt;/li&gt;\n&lt;li&gt;The disk size per segment in the new cluster must be at least as large as in the source cluster.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;details class=\"yfm-cut\"&gt;&lt;summary class=\"yfm-cut-title\"&gt;Example&lt;/summary&gt;&lt;div class=\"yfm-cut-content\"&gt;&lt;blockquote&gt;\n&lt;p&gt;The source cluster has four segment hosts, each containing four segments. The total number of segments is 16. When restoring the cluster, you can choose two segment hosts with eight segments per host, so that the total number of segments remains 16.&lt;/p&gt;\n&lt;p&gt;To ensure that the disk size per segment does not decrease, the disk size in each segment host must at least double.&lt;/p&gt;\n&lt;/blockquote&gt;\n&lt;/div&gt;&lt;/details&gt;&lt;p&gt;&lt;em&gt;Greenplum® and Greenplum Database® are registered trademarks or trademarks of Broadcom Inc. in the United States and/or other countries.&lt;/em&gt;&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[],"title":"Backups in Managed Service for Greenplum®"},"router":{"pathname":"en/managed-greenplum/qa/backup","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/managed-greenplum/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

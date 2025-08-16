@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Концепции Yandex Container Registry | Yandex Container Registry</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Container Registry — сервис для хранения и распространения &lt;a href=\"/blog/posts/2022/03/docker-containers\"&gt;Docker-образов&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Container Registry предоставляет надежное и независимое от внешних блокировок хранилище. Docker-образы в Container Registry размещаются в тех же &lt;a href=\"ru/overview/concepts/geo-scope.html\"&gt;дата-центрах&lt;/a&gt; Yandex Cloud, в которых размещена остальная облачная инфраструктура, что обеспечивает высокую скорость работы с образами и отсутствие затрат на внешний трафик.&lt;/p&gt;\n&lt;p&gt;В целях безопасности Docker-образы в Container Registry передаются по протоколу &lt;a href=\"ru/glossary/ssl-certificate.html\"&gt;HTTPS&lt;/a&gt; с использованием SSL-сертификатов, управляемых из Yandex Cloud. Кроме того, Container Registry предоставляет встроенный &lt;a href=\"ru/container-registry/concepts/vulnerability-scanner.html\"&gt;сканер уязвимостей&lt;/a&gt;, с помощью которого можно сканировать Docker-образы как в момент их загрузки в реестр, так и позднее по расписанию, а также гибко управлять результатами сканирования.&lt;/p&gt;\n&lt;p&gt;Сервис позволяет управлять следующими объектами:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/container-registry/concepts/docker-image.html\"&gt;Docker-образ&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/container-registry/concepts/docker-volume.html\"&gt;Том Docker&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/container-registry/concepts/registry.html\"&gt;Реестр&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/container-registry/concepts/repository.html\"&gt;Репозиторий&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Для работы с Container Registry требуется доступ в интернет.&lt;/p&gt;\n&lt;p&gt;Предоставить доступ в интернет можно следующими способами:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Назначить виртуальной машине &lt;a href=\"ru/vpc/concepts/address.html#public-addresses\"&gt;публичный IP-адрес&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/tutorials/routing/nat-instance/index.html\"&gt;Настроить виртуальную машину в качестве NAT-инстанса&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/vpc/operations/create-nat-gateway.html\"&gt;Настроить NAT-шлюз&lt;/a&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Сервис поддерживает &lt;a href=\"https://docs.docker.com/registry/spec/api/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Docker Registry HTTP API V2&lt;/a&gt;, поэтому доступны команды, предусмотренные Docker CLI.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[],"title":"Концепции Yandex Container Registry"},"router":{"pathname":"ru/container-registry/concepts/index","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/container-registry/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

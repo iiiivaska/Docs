@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Устранение проблем с производительностью дискового и сетевого ввода-вывода на виртуальной машине | Все решения</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"issue-description\"&gt;&lt;a href=\"ru/troubleshooting/compute/known-issues/throttling-and-vm-perfomance-issues.html#issue-description\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Описание проблемы&lt;/span&gt;&lt;/a&gt;Описание проблемы&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Сервисы на виртуальной машине работают крайне медленно, несмотря на низкие значения &lt;code&gt;Load Average&lt;/code&gt; и низкий уровень загрузки CPU;&lt;/li&gt;\n&lt;li&gt;На графиках мониторинга виртуальной машины наблюдается рост количества отложенных дисковых операций.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"issue-resolution\"&gt;&lt;a href=\"ru/troubleshooting/compute/known-issues/throttling-and-vm-perfomance-issues.html#issue-resolution\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Решение&lt;/span&gt;&lt;/a&gt;Решение&lt;/h2&gt;\n&lt;p&gt;Если в заданный промежуток времени работа дисковой подсистемы ВМ не укладывается в лимиты сервиса, срабатывает &lt;a href=\"ru/compute/concepts/storage-read-write.html#throttling\"&gt;троттлинг&lt;/a&gt;, в результате которого и происходит снижение производительности сервисов внутри виртуальной машины.&lt;/p&gt;\n&lt;p&gt;Проверьте данные мониторинга внутри ВМ на предмет большого числа отложенных дисковых операций и достижения &lt;a href=\"ru/compute/concepts/limits.html#limits-disks\"&gt;лимитов на запись&lt;/a&gt;. Для анализа показателей дисковой подсистемы вы можете воспользоваться утилитой iotop для виртуальных машин с Linux или Sysinternals DiskMon для виртуальных машин с Microsoft Windows®.&lt;/p&gt;\n&lt;p&gt;В Yandex Cloud производительность диска ВМ напрямую зависит от его объема:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Если значения IOWait достигают десятков процентов под нагрузкой на протяжении длительного времени, увеличьте объем диска до следующего порога &lt;a href=\"ru/compute/concepts/storage-read-write.html\"&gt;блока размещения&lt;/a&gt;;&lt;/li&gt;\n&lt;li&gt;Если это не поможет, измените тип накопителя на SSD. С каждым шагом 32 ГБ увеличивается количество блоков размещения и повышается быстродействие дисковой подсистемы.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;div class=\"yfm-note yfm-accent-warning\" note-type=\"warning\"&gt;&lt;p class=\"yfm-note-title\"&gt;Важно&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Выбрать тип накопителя возможно только при создании ВМ.&lt;/p&gt;\n&lt;p&gt;Вы можете &lt;a href=\"ru/compute/operations/disk-control/create-snapshot.html\"&gt;сделать снимок диска&lt;/a&gt;, после чего &lt;a href=\"ru/compute/operations/vm-create/create-from-snapshots.html\"&gt;создать новую ВМ из данного снимка&lt;/a&gt; с &lt;code&gt;network-ssd&lt;/code&gt;.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Описание проблемы","href":"ru/troubleshooting/compute/known-issues/throttling-and-vm-perfomance-issues.html#issue-description","level":2},{"title":"Решение","href":"ru/troubleshooting/compute/known-issues/throttling-and-vm-perfomance-issues.html#issue-resolution","level":2}],"title":"Устранение проблем с производительностью дискового и сетевого ввода-вывода на виртуальной машине"},"router":{"pathname":"ru/troubleshooting/compute/known-issues/throttling-and-vm-perfomance-issues","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/troubleshooting/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

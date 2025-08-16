@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Как узнать скорость каналов связи | Все решения</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"case-description\"&gt;&lt;a href=\"ru/troubleshooting/vpc/how-to/connection-speed.html#case-description\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Описание проблемы&lt;/span&gt;&lt;/a&gt;Описание проблемы&lt;/h2&gt;\n&lt;p&gt;Возникла необходимость узнать скорость каналов связи в Yandex Cloud.&lt;/p&gt;\n&lt;h2 id=\"case-resolution\"&gt;&lt;a href=\"ru/troubleshooting/vpc/how-to/connection-speed.html#case-resolution\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Решение&lt;/span&gt;&lt;/a&gt;Решение&lt;/h2&gt;\n&lt;p&gt;Скорости между различными частями инфраструктуры Yandex Cloud различаются. Итоговая скорость зависит от профиля сетевой нагрузки, мощности конечных точек передачи, качества связывающих каналов, правил обработки трафика на промежуточных узлах.&lt;/p&gt;\n&lt;p&gt;Скорость между ВМ в одной зоне доступности — в пределах единиц гигабит, между ВМ в разных зонах доступности — сотни мегабит, от ВМ до удаленной точки в глобальной сети — зависит от маршрута. Со своей стороны мы ее не ограничиваем, так что она может достигать сотен мегабит.&lt;/p&gt;\n&lt;p&gt;Тесты можно провести самостоятельно, например, при помощи &lt;code&gt;iperf&lt;/code&gt;. Мы не приводим конкретных цифр, ведь они сильно зависят от конфигурации ваших ресурсов. Это особенно актуально в случае обращения на внешние IP, когда часть трафика идет через маршруты во внешнем интернете, где мы не можем гарантировать какую-либо скорость, поскольку это вне зоны нашей ответственности.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Описание проблемы","href":"ru/troubleshooting/vpc/how-to/connection-speed.html#case-description","level":2},{"title":"Решение","href":"ru/troubleshooting/vpc/how-to/connection-speed.html#case-resolution","level":2}],"title":"Как узнать скорость каналов связи"},"router":{"pathname":"ru/troubleshooting/vpc/how-to/connection-speed","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/troubleshooting/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

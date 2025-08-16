@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Воркбуки и коллекции | Yandex DataLens</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="В данном разделе собраны ответы на частые вопросы о воркбуках и коллекциях.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h3 id=\"switch-to-workbooks\"&gt;&lt;a href=\"ru/datalens/qa/workbooks-collections.html#switch-to-workbooks\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Нужно ли переходить на воркбуки?&lt;/span&gt;&lt;/a&gt;Нужно ли переходить на воркбуки?&lt;/h3&gt;\n&lt;p&gt;Да, постепенно вся навигация внутри DataLens перейдет с папок на &lt;a href=\"ru/datalens/workbooks-collections/index.html\"&gt;воркбуки&lt;/a&gt;, поэтому рекомендуем:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;новые объекты создавать в воркбуках;&lt;/li&gt;\n&lt;li&gt;существующие объекты &lt;a href=\"ru/datalens/workbooks-collections/migrations.html\"&gt;перенести&lt;/a&gt; в воркбуки.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h3 id=\"permissions-transfer\"&gt;&lt;a href=\"ru/datalens/qa/workbooks-collections.html#permissions-transfer\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Как будут перенесены права доступа?&lt;/span&gt;&lt;/a&gt;Как будут перенесены права доступа?&lt;/h3&gt;\n&lt;p&gt;Сразу после переноса вы станете единственным администратором &lt;a href=\"ru/datalens/workbooks-collections/index.html\"&gt;воркбука&lt;/a&gt; и сможете назначить &lt;a href=\"ru/datalens/workbooks-collections/security.html\"&gt;права доступа&lt;/a&gt; для других пользователей и групп пользователей.&lt;/p&gt;\n&lt;h3 id=\"related-objects-migration\"&gt;&lt;a href=\"ru/datalens/qa/workbooks-collections.html#related-objects-migration\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Как DataLens находит связанные объекты при миграции?&lt;/span&gt;&lt;/a&gt;Как DataLens находит связанные объекты при миграции?&lt;/h3&gt;\n&lt;p&gt;Поиск связей зависит от выбранного типа &lt;a href=\"ru/datalens/workbooks-collections/migrations.html\"&gt;миграции&lt;/a&gt;:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;При миграции &lt;a href=\"ru/datalens/workbooks-collections/migrations.html#migration-transfer\"&gt;переносом&lt;/a&gt; DataLens находит связанные объекты рекурсивно по всем связям. Поэтому миграцию можно начать с любого объекта. Например, с дашборда. DataLens найдет все связанные чарты, датасеты и подключения. Затем для найденных объектов также выполнит поиск связей. В итоге все найденные объекты предложит сложить в один &lt;a href=\"ru/datalens/workbooks-collections/index.html\"&gt;воркбук&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;При миграции &lt;a href=\"ru/datalens/workbooks-collections/migrations.html#migration-copy\"&gt;копированием&lt;/a&gt; DataLens выполняет поиск связанных объектов вниз по &lt;a href=\"ru/datalens/concepts/index.html#component-interrelation\"&gt;иерархии&lt;/a&gt;. Копирование можно начать с любого объекта. Оригинал объекта сохраняется в папке, а его копию и копии всех найденных объектов DataLens предложит сложить в один воркбук.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h3 id=\"workbook-for-dashboard\"&gt;&lt;a href=\"ru/datalens/qa/workbooks-collections.html#workbook-for-dashboard\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;На одном подключении было построено несколько дашбордов, DataLens предлагает сложить все в один воркбук. Как мне получить по воркбуку на каждый дашборд?&lt;/span&gt;&lt;/a&gt;На одном подключении было построено несколько дашбордов, DataLens предлагает сложить все в один воркбук. Как мне получить по воркбуку на каждый дашборд?&lt;/h3&gt;\n&lt;p&gt;Разносить объекты по разным &lt;a href=\"ru/datalens/workbooks-collections/index.html\"&gt;воркбукам&lt;/a&gt; целесообразно в том случае, когда к ним различаются &lt;a href=\"ru/datalens/workbooks-collections/security.html\"&gt;права доступа&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Чтобы получить по воркбуку на каждый дашборд, воспользуйтесь одним из способов:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Сначала &lt;a href=\"ru/datalens/workbooks-collections/migrations.html#migration-copy\"&gt;скопируйте&lt;/a&gt; все дашборды по разным воркбукам. Затем удалите исходные объекты в папочной структуре.&lt;/li&gt;\n&lt;li&gt;Сначала перенесите все объекты в один большой воркбук. Затем сделайте &lt;a href=\"ru/datalens/workbooks-collections/migrations.html#copy-workbook\"&gt;копии воркбука&lt;/a&gt; и в каждой копии удалите все лишнее, оставив только необходимое для соответствующего дашборда.&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"В данном разделе собраны ответы на частые вопросы о воркбуках и коллекциях."}],"title":"Воркбуки и коллекции","description":"В данном разделе собраны ответы на частые вопросы о воркбуках и коллекциях."},"headings":[],"title":"Воркбуки и коллекции"},"router":{"pathname":"ru/datalens/qa/workbooks-collections","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/datalens/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

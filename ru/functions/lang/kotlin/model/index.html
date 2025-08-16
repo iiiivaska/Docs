@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../../" />
+        <title>Модель программирования на языке Kotlin | Yandex Cloud Functions</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Сервис Cloud Functions предоставляет две модели программирования на языке Kotlin — с помощью &lt;a href=\"ru/functions/lang/kotlin/model/top-level-function.html\"&gt;функций верхнего уровня&lt;/a&gt; и интерфейса &lt;a href=\"ru/functions/lang/kotlin/model/yc-function.html\"&gt;YcFunction&lt;/a&gt;. Интерфейс &lt;code&gt;YcFunction&lt;/code&gt; в отличие от функций верхнего уровня дает доступ к &lt;a href=\"ru/functions/lang/kotlin/context.html\"&gt;контексту вызова&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Обе модели программирования позволяют взаимодействовать с сервисами Yandex Cloud при помощи &lt;a href=\"ru/functions/lang/kotlin/sdk.html\"&gt;SDK&lt;/a&gt;. Для этого добавьте SDK в &lt;a href=\"ru/functions/lang/kotlin/dependencies.html#gradle\"&gt;зависимости Gradle&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"separate-types\"&gt;&lt;a href=\"ru/functions/lang/kotlin/model/index.html#separate-types\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Обособленные типы данных&lt;/span&gt;&lt;/a&gt;Обособленные типы данных&lt;/h2&gt;\n&lt;p&gt;Для моделей программирования на языке Kotlin есть несколько обособленных типов: &lt;code&gt;InputStream&lt;/code&gt;, &lt;code&gt;String&lt;/code&gt; и &lt;code&gt;ByteArray&lt;/code&gt;. Работа с ними отличается от работы с другими типами. Если аргумент в функции-обработчике принимает обособленный тип, среда выполнения не преобразовывает &lt;a href=\"ru/functions/concepts/function-invoke.html#http\"&gt;входящий HTTPS-запрос&lt;/a&gt; в JSON-интерпретацию. Вместо этого среда выполнения передает запрос напрямую в пользовательский обработчик.&lt;/p&gt;\n&lt;p&gt;Работа с обособленными типами отличается, когда они становятся &lt;code&gt;Nullable&lt;/code&gt;. Допустим, тело входного запроса — &lt;code&gt;null&lt;/code&gt;, и пользователь вызвал функцию с параметром &lt;a href=\"ru/functions/concepts/function-invoke.html#http\"&gt;?integration=raw&lt;/a&gt;. Результат, который получает обработчик, зависит от типа агрумента:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Если аргумент принимает тип &lt;code&gt;String?&lt;/code&gt;, обработчику передается значение &lt;code&gt;null&lt;/code&gt;.&lt;/li&gt;\n&lt;li&gt;Если аргумент принимает тип &lt;code&gt;String&lt;/code&gt;, обработчику передается строка, которая содержит текст &lt;code&gt;null&lt;/code&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;В качестве библиотеки для сериализации и десериализации из JSON используется &lt;a href=\"https://github.com/square/moshi\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Moshi&lt;/a&gt;.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;h2 id=\"requirements\"&gt;&lt;a href=\"ru/functions/lang/kotlin/model/index.html#requirements\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Требования к обработчику&lt;/span&gt;&lt;/a&gt;Требования к обработчику&lt;/h2&gt;\n&lt;p&gt;Вне зависимости от выбранной модели загрузка проекта осуществляется одним из способов: в виде исходного кода, JAR-архива или Gradle-проекта. Также к классам с обработчиками применяются требования, которые различаются в зависимости от модели программирования:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;Для функции верхнего уровня:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Функция должна быть публичной.&lt;/li&gt;\n&lt;li&gt;Она не должна быть &lt;a href=\"https://kotlinlang.org/docs/java-interop.html#java-generics-in-kotlin\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;обобщенной&lt;/a&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Для интерфейса &lt;code&gt;YcFunction&lt;/code&gt;:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;Класс, содержащий функцию-обработчик, должен быть публичным.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;У класса должен быть публичный конструктор без аргументов.&lt;/p&gt;\n&lt;p&gt;По умолчанию он есть. Но если вы создали свой конструктор, принимающий аргументы, создайте также конструктор, не принимающий никаких аргументов.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Класс не должен быть обобщенным.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Обособленные типы данных","href":"ru/functions/lang/kotlin/model/index.html#separate-types","level":2},{"title":"Требования к обработчику","href":"ru/functions/lang/kotlin/model/index.html#requirements","level":2}],"title":"Модель программирования на языке Kotlin"},"router":{"pathname":"ru/functions/lang/kotlin/model/index","depth":6,"base":"../../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/functions/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

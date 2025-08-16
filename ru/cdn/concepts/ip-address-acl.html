@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Политика доступа по IP-адресам | Yandex Cloud CDN</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;С помощью &lt;em&gt;политики доступа по IP-адресам&lt;/em&gt; можно ограничить доступ к контенту, распространяемому через CDN, задавая для &lt;a href=\"ru/cdn/concepts/resource.html\"&gt;CDN-ресурсов&lt;/a&gt; &lt;em&gt;разрешающую&lt;/em&gt; или &lt;em&gt;блокирующую&lt;/em&gt; политику.&lt;/p&gt;\n&lt;p&gt;Вы можете настроить политику доступа при &lt;a href=\"ru/cdn/operations/resources/create-resource.html\"&gt;создании&lt;/a&gt; или &lt;a href=\"ru/cdn/operations/resources/configure-basics.html\"&gt;изменении&lt;/a&gt; CDN-ресурса с помощью &lt;a href=\"https://console.yandex.cloud\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;консоли управления&lt;/a&gt;, &lt;a href=\"ru/cli/quickstart.html\"&gt;CLI&lt;/a&gt;, &lt;a href=\"https://terraform-provider.yandexcloud.net/resources/cdn_resource\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Terraform&lt;/a&gt; и &lt;a href=\"ru/api-design-guide/concepts/general.html\"&gt;API&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Политика доступа по IP-адресам определяется &lt;a href=\"ru/cdn/concepts/ip-address-acl.html#policy-type\"&gt;типом политики&lt;/a&gt; и &lt;a href=\"ru/cdn/concepts/ip-address-acl.html#ip-list\"&gt;списком IP-адресов&lt;/a&gt;, которые будут исключены из политики.&lt;/p&gt;\n&lt;p&gt;Подробнее о политике доступа по IP-адресам см. в &lt;a href=\"https://support.edgecenter.ru/knowledge_base/item/257918?sid=57227\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;документации CDN-провайдера&lt;/a&gt; EdgeЦентр.&lt;/p&gt;\n&lt;h2 id=\"policy-type\"&gt;&lt;a href=\"ru/cdn/concepts/ip-address-acl.html#policy-type\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Тип политики&lt;/span&gt;&lt;/a&gt;Тип политики&lt;/h2&gt;\n&lt;p&gt;Для ресурса можно задать разрешающую или блокирующую политику.&lt;/p&gt;\n&lt;p&gt;Разрешающая политика открывает доступ к контенту CDN-ресурса для любых IP-адресов, кроме заданных пользователем в списке исключений. Политика задается значением &lt;code&gt;allow&lt;/code&gt;.&lt;/p&gt;\n&lt;p&gt;Блокирующая политика запрещает доступ к контенту CDN-ресурса для любых IP-адресов, кроме заданных пользователем в списке исключений. Политика задается значением &lt;code&gt;deny&lt;/code&gt;.&lt;/p&gt;\n&lt;p&gt;Для CDN-ресурса можно активировать либо одну разрешающую, либо одну блокирующую политику доступа. Настроить для одного CDN-ресурса одновременно более одной политики доступа по IP-адресам нельзя.&lt;/p&gt;\n&lt;h2 id=\"ip-list\"&gt;&lt;a href=\"ru/cdn/concepts/ip-address-acl.html#ip-list\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Список исключенных IP-адресов&lt;/span&gt;&lt;/a&gt;Список исключенных IP-адресов&lt;/h2&gt;\n&lt;p&gt;Исключаемые из политики доступа IP-адреса должны быть указаны с префиксом подсети в &lt;a href=\"https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D1%81%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%BE%D0%B2%D0%B0%D1%8F_%D0%B0%D0%B4%D1%80%D0%B5%D1%81%D0%B0%D1%86%D0%B8%D1%8F\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;нотации CIDR&lt;/a&gt;, например: &lt;code&gt;192.168.3.2/32&lt;/code&gt; или &lt;code&gt;2a03:d000:2980:7::8/128&lt;/code&gt;. Для каждого заданного пользователем адреса сервис вычисляет диапазон IP-адресов сети, к которой относится этот адрес, и добавляет в список исключений все адреса из этого диапазона.&lt;/p&gt;\n&lt;p&gt;Например, если пользователь укажет адрес &lt;code&gt;1.2.3.4/24&lt;/code&gt;, то сервис добавит в список исключений весь диапазон IP-адресов от &lt;code&gt;1.2.3.1&lt;/code&gt; до &lt;code&gt;1.2.3.254&lt;/code&gt;, потому что все они принадлежат сети &lt;code&gt;1.2.3.0/24&lt;/code&gt;, в которую входит заданный пользователем адрес.&lt;/p&gt;\n&lt;p&gt;В список исключенных IP-адресов можно добавить &lt;a href=\"ru/cdn/concepts/limits.html#cdn-limits\"&gt;несколько&lt;/a&gt; IP-адресов (префиксов подсети).&lt;/p&gt;\n&lt;p&gt;При изменении списка исключенных IP-адресов существующий список исключений будет полностью перезаписан. Чтобы добавить новые IP-адреса в список исключений или удалить из него ненужные адреса, заново задайте полный, содержащий все необходимые изменения, актуальный список исключенных IP-адресов.&lt;/p&gt;\n&lt;h4 id=\"see-also\"&gt;&lt;a href=\"ru/cdn/concepts/ip-address-acl.html#see-also\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;См. также&lt;/span&gt;&lt;/a&gt;См. также&lt;/h4&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/cdn/operations/resources/create-resource.html\"&gt;Создание ресурса&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/cdn/operations/resources/configure-basics.html\"&gt;Изменение основных настроек ресурса&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Тип политики","href":"ru/cdn/concepts/ip-address-acl.html#policy-type","level":2},{"title":"Список исключенных IP-адресов","href":"ru/cdn/concepts/ip-address-acl.html#ip-list","level":2}],"title":"Политика доступа по IP-адресам"},"router":{"pathname":"ru/cdn/concepts/ip-address-acl","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/cdn/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

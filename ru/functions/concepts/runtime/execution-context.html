@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Контекст выполнения | Yandex Cloud Functions</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;&lt;em&gt;Контекст выполнения&lt;/em&gt; — это временная среда выполнения, которая инициализирует любые внешние зависимости кода функции, такие как подключения к базе данных или эндпоинты HTTP.&lt;/p&gt;\n&lt;p&gt;При вызове каждой функции Cloud Functions запускает контекст выполнения на основе параметров конфигурации, заданных пользователем при создании этой функции. Ресурсы, необходимые для вызова функции, и управление ими обеспечивает сервис.&lt;/p&gt;\n&lt;p&gt;При первом вызове функции или после ее обновления может наблюдаться некоторая задержка, так как происходит инициализация — настройка контекста выполнения и необходимая начальная загрузка. При последующих вызовах функции сервис пытается повторно использовать контекст выполнения. Это обеспечивает более высокую производительность последующих вызовов, поскольку нет необходимости проходить заново весь процесс запуска или повторной установки зависимостей.&lt;/p&gt;\n&lt;p&gt;Инициализация происходит только при создании нового экземпляра функции. Cloud Functions создает новый экземпляр функции при ее вызове, если экземпляров функции нет или их недостаточно для обработки вызовов. Если несколько вызовов функции обрабатываются одним экземпляром, инициализация происходит только при первом из них.&lt;/p&gt;\n&lt;h2 id=\"reuse-context\"&gt;&lt;a href=\"ru/functions/concepts/runtime/execution-context.html#reuse-context\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Повторное использование контекста выполнения&lt;/span&gt;&lt;/a&gt;Повторное использование контекста выполнения&lt;/h2&gt;\n&lt;p&gt;После выполнения функции контекст некоторое время поддерживается в ожидании повторного вызова функции. Это значит, что:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;Любые объявления в коде функции (вне кода &lt;a href=\"ru/functions/concepts/function.html#model-desc\"&gt;обработчика&lt;/a&gt;) остаются инициализированными, обеспечивая дополнительную оптимизацию при повторном вызове функции.&lt;/p&gt;\n&lt;p&gt;Например, если функция устанавливает соединение с базой данных, вместо восстановления соединения в последующих вызовах используется исходное соединение. Вы можете добавить в код логику, которая проверяет существование соединения перед его созданием.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Каждый контекст выполнения предоставляет 512 МБ дополнительного дискового пространства в каталоге &lt;code&gt;/tmp&lt;/code&gt;. Содержимое каталога остается в контексте выполнения, предоставляя временный кеш, который можно использовать для нескольких вызовов. Вы можете добавить дополнительный код, чтобы проверить, есть ли в кеше данные, которые вы сохранили.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Для файловой системы, смонтированной в каталоге &lt;code&gt;/tmp&lt;/code&gt;, установлен флаг &lt;code&gt;NOEXEC&lt;/code&gt;, который не позволяет выполнение двоичных файлов, записанных в этот каталог.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Фоновые процессы или обратные вызовы, инициированные вашей функцией, которые не завершились до завершения функции, возобновляются, если контекст выполнения будет использован повторно.&lt;/p&gt;\n&lt;p&gt;Могут возникнуть ситуации, когда сервису необходимо создать новый контекст выполнения, что может привести к неожиданным результатам, например, к сбоям подключения к базе данных. Убедитесь, что любые фоновые процессы или обратные вызовы в вашем коде завершились до того, как завершится выполнение функции.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Повторное использование контекста выполнения","href":"ru/functions/concepts/runtime/execution-context.html#reuse-context","level":2}],"title":"Контекст выполнения"},"router":{"pathname":"ru/functions/concepts/runtime/execution-context","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/functions/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Fixing errors at cloud network deletion | All solutions</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"issue-description\"&gt;&lt;a href=\"en/troubleshooting/vpc/known-issues/unable-to-delete-cloud-network.html#issue-description\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Issue description&lt;/span&gt;&lt;/a&gt;Issue description&lt;/h2&gt;\n&lt;p&gt;When you try to delete a cloud network, you see this error message:&lt;/p&gt;\n\n    &lt;div class=\"yfm-clipboard\"&gt;\n        &lt;pre&gt;&lt;code class=\"hljs\"&gt;text message: Network is not empty;\nstatus: 400;\ndescription: Network is not empty; code: GATEWAY_REQUEST_ERROR;\n&lt;/code&gt;&lt;/pre&gt;\n\n        &lt;button class=\"yfm-clipboard-button\"&gt;\n            &lt;svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" class=\"yfm-clipboard-icon\" data-animation=\"6\"&gt;\n                &lt;path fill=\"currentColor\" d=\"M19,21H8V7H19M19,5H8A2,2 0 0,0 6,7V21A2,2 0 0,0 8,23H19A2,2 0 0,0 21,21V7A2,2 0 0,0 19,5M16,1H4A2,2 0 0,0 2,3V17H4V3H16V1Z\"&gt;&lt;/path&gt;\n                &lt;path stroke=\"currentColor\" fill=\"transparent\" stroke-width=\"1.5\" d=\"M9.5 13l3 3l5 -5\" visibility=\"hidden\"&gt;\n                    &lt;animate id=\"visibileAnimation-6\" attributeName=\"visibility\" from=\"hidden\" to=\"visible\" dur=\"0.2s\" fill=\"freeze\" begin&gt;&lt;/animate&gt;\n                    &lt;animate id=\"hideAnimation-6\" attributeName=\"visibility\" from=\"visible\" to=\"hidden\" dur=\"1s\" begin=\"visibileAnimation-6.end+1\" fill=\"freeze\"&gt;&lt;/animate&gt;\n                &lt;/path&gt;\n            &lt;/svg&gt;\n        &lt;/button&gt;\n    &lt;/div&gt;\n&lt;h2 id=\"case-resolution\"&gt;&lt;a href=\"en/troubleshooting/vpc/known-issues/unable-to-delete-cloud-network.html#case-resolution\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Solution&lt;/span&gt;&lt;/a&gt;Solution&lt;/h2&gt;\n&lt;p&gt;Before deleting a cloud network, check that it doesn't include:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/vpc/operations/subnet-delete.html\"&gt;Subnets&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/vpc/operations/security-group-delete.html\"&gt;Security groups&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/vpc/concepts/routing.html\"&gt;Routing tables&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;To check for the remaining resources that may prevent deletion of your cloud network, you can use the &lt;a href=\"https://console.cloud.yandex.com/cloud?section=quotas\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;quota list page&lt;/a&gt; for the cloud.&lt;/p&gt;\n&lt;h2 id=\"if-issue-still-persists\"&gt;&lt;a href=\"en/troubleshooting/vpc/known-issues/unable-to-delete-cloud-network.html#if-issue-still-persists\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;If the issue persists&lt;/span&gt;&lt;/a&gt;If the issue persists&lt;/h2&gt;\n&lt;p&gt;If the above actions didn't help, &lt;a href=\"https://console.cloud.yandex.ru/support?section=contact\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;create a request for support&lt;/a&gt;.&lt;br /&gt;\nIn the request, specify the following information:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;Problem cloud network ID.&lt;/li&gt;\n&lt;li&gt;Problem description.&lt;/li&gt;\n&lt;/ol&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Issue description","href":"en/troubleshooting/vpc/known-issues/unable-to-delete-cloud-network.html#issue-description","level":2},{"title":"Solution","href":"en/troubleshooting/vpc/known-issues/unable-to-delete-cloud-network.html#case-resolution","level":2},{"title":"If the issue persists","href":"en/troubleshooting/vpc/known-issues/unable-to-delete-cloud-network.html#if-issue-still-persists","level":2}],"title":"Fixing errors at cloud network deletion"},"router":{"pathname":"en/troubleshooting/vpc/known-issues/unable-to-delete-cloud-network","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/troubleshooting/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

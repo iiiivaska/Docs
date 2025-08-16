@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Ресурсы | Terraform в Yandex Cloud</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;&lt;em&gt;Ресурсы&lt;/em&gt; в Terraform — это основные строительные блоки для создания, изменения и управления инфраструктурой. В конфигурациях Terraform ресурсы представляют собой различные облачные ресурсы: виртуальные машины, сети, хранилища данных и другие элементы инфраструктуры.&lt;/p&gt;\n&lt;p&gt;В Terraform ресурсы описываются с помощью конфигурационных файлов на языке HCL. В этих файлах указываются атрибуты каждого ресурса, такие как тип ресурса, его свойства и зависимости от других ресурсов.&lt;/p&gt;\n&lt;p&gt;Terraform использует декларативный подход к управлению инфраструктурой. Это означает, что пользователь описывает целевое состояние инфраструктуры, а Terraform автоматически выполняет необходимые действия для достижения этого состояния. Декларативный подход позволяет упростить процесс управления инфраструктурой и снизить вероятность ошибок.&lt;/p&gt;\n&lt;p&gt;Для каждого типа ресурса в Terraform есть свой набор атрибутов, которые можно задать при создании инфраструктуры. Например, для ресурса &lt;code&gt;yandex_compute_instance&lt;/code&gt; можно указать платформу, размер диска, количество ядер и другие параметры.&lt;/p&gt;\n&lt;p&gt;Ресурсы могут ссылаться друг на друга, определяя порядок их взаимного создания и удаления. Например, ресурс &lt;code&gt;yandex_vpc_subnet&lt;/code&gt; может зависеть от ресурса &lt;code&gt;yandex_vpc_network&lt;/code&gt;. Это позволяет Terraform автоматически создавать и удалять ресурсы в правильном порядке.&lt;/p&gt;\n&lt;p&gt;При изменении конфигурации Terraform сравнивает текущее состояние инфраструктуры с целевым состоянием и выполняет только те действия, которые необходимы для приведения инфраструктуры в целевое состояние. Это обеспечивает согласованность инфраструктуры и упрощает процесс ее обновления.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[],"title":"Ресурсы"},"router":{"pathname":"ru/terraform/concepts/resources","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/terraform/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

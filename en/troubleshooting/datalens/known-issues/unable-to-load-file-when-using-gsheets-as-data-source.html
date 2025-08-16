@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Error when creating a connection to a Google Sheets table from DataLens | All solutions</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"issue-description\"&gt;&lt;a href=\"en/troubleshooting/datalens/known-issues/unable-to-load-file-when-using-gsheets-as-data-source.html#issue-description\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Issue description&lt;/span&gt;&lt;/a&gt;Issue description&lt;/h2&gt;\n&lt;p&gt;You are unable to create a connection to Google Sheets: when you enter a document link and wait for a while, you see this error message:&lt;/p&gt;\n\n    &lt;div class=\"yfm-clipboard\"&gt;\n        &lt;pre&gt;&lt;code class=\"hljs\"&gt;Couldn't upload the file\nRequest ID: XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXX\n&lt;/code&gt;&lt;/pre&gt;\n\n        &lt;button class=\"yfm-clipboard-button\"&gt;\n            &lt;svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" class=\"yfm-clipboard-icon\" data-animation=\"6\"&gt;\n                &lt;path fill=\"currentColor\" d=\"M19,21H8V7H19M19,5H8A2,2 0 0,0 6,7V21A2,2 0 0,0 8,23H19A2,2 0 0,0 21,21V7A2,2 0 0,0 19,5M16,1H4A2,2 0 0,0 2,3V17H4V3H16V1Z\"&gt;&lt;/path&gt;\n                &lt;path stroke=\"currentColor\" fill=\"transparent\" stroke-width=\"1.5\" d=\"M9.5 13l3 3l5 -5\" visibility=\"hidden\"&gt;\n                    &lt;animate id=\"visibileAnimation-6\" attributeName=\"visibility\" from=\"hidden\" to=\"visible\" dur=\"0.2s\" fill=\"freeze\" begin&gt;&lt;/animate&gt;\n                    &lt;animate id=\"hideAnimation-6\" attributeName=\"visibility\" from=\"visible\" to=\"hidden\" dur=\"1s\" begin=\"visibileAnimation-6.end+1\" fill=\"freeze\"&gt;&lt;/animate&gt;\n                &lt;/path&gt;\n            &lt;/svg&gt;\n        &lt;/button&gt;\n    &lt;/div&gt;\n&lt;h1&gt;Solution&lt;/h1&gt;\n&lt;p&gt;Check whether your Google Sheets table meets one or more of these criteria:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Exceeded the limit of 200 MB of resulting data per sheet in a Google Sheets table.&lt;/li&gt;\n&lt;li&gt;Exceeded the limit of 300 columns per sheet in a Google Sheets table.&lt;/li&gt;\n&lt;li&gt;At least one sheet in the table has a single populated row. You need at least two data rows because the first row includes column names which are used as headers for dataset fields.&lt;/li&gt;\n&lt;li&gt;Name of the Google Sheets table includes &lt;code&gt;+&lt;/code&gt; or &lt;code&gt;/&lt;/code&gt; characters.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;If the Google Sheets table you are trying to set up a connection to meets one or more of these criteria, create a copy of this table and edit it to comply with the DataLens limits and mechanics.&lt;/p&gt;\n&lt;h2 id=\"if-issue-still-persists\"&gt;&lt;a href=\"en/troubleshooting/datalens/known-issues/unable-to-load-file-when-using-gsheets-as-data-source.html#if-issue-still-persists\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;If the issue persists&lt;/span&gt;&lt;/a&gt;If the issue persists&lt;/h2&gt;\n&lt;p&gt;If the above actions didn't help, &lt;a href=\"https://console.cloud.yandex.ru/support?section=contact\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;create a request for support&lt;/a&gt;.&lt;br /&gt;\nIn the request, specify the following information:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;Full text of the error message with Request ID.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/support/create-har.html\"&gt;HAR file&lt;/a&gt; with the recorded results of browser interaction with DataLens servers.&lt;/li&gt;\n&lt;/ol&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Issue description","href":"en/troubleshooting/datalens/known-issues/unable-to-load-file-when-using-gsheets-as-data-source.html#issue-description","level":2},{"title":"If the issue persists","href":"en/troubleshooting/datalens/known-issues/unable-to-load-file-when-using-gsheets-as-data-source.html#if-issue-still-persists","level":2}],"title":"Error when creating a connection to a Google Sheets table from DataLens"},"router":{"pathname":"en/troubleshooting/datalens/known-issues/unable-to-load-file-when-using-gsheets-as-data-source","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/troubleshooting/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

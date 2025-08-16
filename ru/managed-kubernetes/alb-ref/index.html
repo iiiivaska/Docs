@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Справочник инструментов Yandex Application Load Balancer для Yandex Managed Service for Kubernetes | Yandex Managed Service for Kubernetes</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="На странице представлен справочник инструментов Application Load Balancer для Managed Service for Kubernetes.">
+        <meta name="noIndex" content="true">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Application Load Balancer предоставляет инструменты, которые позволяют разворачивать L7-балансировщики нагрузки в кластерах Yandex Managed Service for Kubernetes: &lt;a href=\"ru/application-load-balancer/tools/k8s-ingress-controller/index.html\"&gt;Ingress-контроллер&lt;/a&gt; и &lt;a href=\"ru/application-load-balancer/tools/k8s-gateway-api/index.html\"&gt;Gateway API&lt;/a&gt;. В справочнике описаны конфигурации ресурсов Kubernetes, по которым Ingress-контроллер и Gateway API разворачивают инфраструктуру.&lt;/p&gt;\n&lt;h2 id=\"ingress\"&gt;&lt;a href=\"ru/managed-kubernetes/alb-ref/index.html#ingress\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Ресурсы Ingress-контроллера&lt;/span&gt;&lt;/a&gt;Ресурсы Ingress-контроллера&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/managed-kubernetes/alb-ref/ingress.html\"&gt;Ingress&lt;/a&gt; — правила распределения трафика между бэкендами.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/managed-kubernetes/alb-ref/http-backend-group.html\"&gt;HttpBackendGroup&lt;/a&gt;, &lt;a href=\"ru/managed-kubernetes/alb-ref/grpc-backend-group.html\"&gt;GrpcBackendGroup&lt;/a&gt; — объединение бэкендов в группы.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/managed-kubernetes/alb-ref/ingress-class.html\"&gt;IngressClass&lt;/a&gt; — управление несколькими Ingress-контроллерами в кластере Kubernetes.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/managed-kubernetes/alb-ref/service-for-ingress.html\"&gt;Service&lt;/a&gt; — описание &lt;a href=\"ru/managed-kubernetes/concepts/index.html#service\"&gt;сервисов Kubernetes&lt;/a&gt;, используемых в качестве бэкендов. Отличается от ресурса &lt;code&gt;Service&lt;/code&gt; для Gateway API тем, что для сервисов Ingress-контроллера поддержаны аннотации.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"gateway-api\"&gt;&lt;a href=\"ru/managed-kubernetes/alb-ref/index.html#gateway-api\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Ресурсы Gateway API&lt;/span&gt;&lt;/a&gt;Ресурсы Gateway API&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/managed-kubernetes/alb-ref/gateway.html\"&gt;Gateway&lt;/a&gt; — правила приема входящего трафика и выбора маршрутов (&lt;code&gt;HTTPRoute&lt;/code&gt; и &lt;code&gt;TLSRoute&lt;/code&gt;) для этого трафика.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/managed-kubernetes/alb-ref/gateway-policy.html\"&gt;GatewayPolicy&lt;/a&gt; — политика применения правил ресурса &lt;code&gt;Gateway&lt;/code&gt;, конфигурация обработки входящего трафика.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/managed-kubernetes/alb-ref/yc-certificate.html\"&gt;YCCertificate&lt;/a&gt; — параметры сертификата Certificate Manager для настройки TLS-соединений в ресурсе &lt;code&gt;Gateway&lt;/code&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/managed-kubernetes/alb-ref/http-route.html\"&gt;HTTPRoute&lt;/a&gt; — правила для перенаправления или маршрутизации HTTP- и HTTPS-трафика по бэкендам.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/managed-kubernetes/alb-ref/route-policy.html\"&gt;RoutePolicy&lt;/a&gt; — политика применения правил ресурса &lt;code&gt;HTTPRoute&lt;/code&gt; и настройка правил доступа к бэкендам.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/managed-kubernetes/alb-ref/grpc-route.html\"&gt;GRPCRoute&lt;/a&gt; — правила для перенаправления или маршрутизации gRPC-трафика по бэкендам.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/managed-kubernetes/alb-ref/yc-storage-bucket.html\"&gt;YCStorageBucket&lt;/a&gt; — параметры бакета Object Storage для настроек бэкенда в ресурсе &lt;code&gt;HTTPRoute&lt;/code&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/managed-kubernetes/alb-ref/tls-route.html\"&gt;TLSRoute&lt;/a&gt; — правила для маршрутизации TLS-трафика по бэкендам.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/managed-kubernetes/alb-ref/service-for-gateway.html\"&gt;Service&lt;/a&gt; — описание сервисов Kubernetes, используемых в качестве бэкендов.&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"На странице представлен справочник инструментов Application Load Balancer для Managed Service for Kubernetes."}],"title":"Справочник инструментов Yandex Application Load Balancer для Yandex Managed Service for Kubernetes","description":"На странице представлен справочник инструментов Application Load Balancer для Managed Service for Kubernetes.","noIndex":true},"headings":[{"title":"Ресурсы Ingress-контроллера","href":"ru/managed-kubernetes/alb-ref/index.html#ingress","level":2},{"title":"Ресурсы Gateway API","href":"ru/managed-kubernetes/alb-ref/index.html#gateway-api","level":2}],"title":"Справочник инструментов Application Load Balancer для Managed Service for Kubernetes"},"router":{"pathname":"ru/managed-kubernetes/alb-ref/index","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/managed-kubernetes/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

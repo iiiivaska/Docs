@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Динамическая миграция | Yandex Compute Cloud</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;В Compute Cloud используется механизм динамической миграции, который позволяет перемещать запущенные &lt;a href=\"ru/compute/concepts/vm.html\"&gt;виртуальные машины&lt;/a&gt; между физическими серверами без остановки и перезагрузки. Пауза при этом обычно не превышает 10 секунд.&lt;/p&gt;\n&lt;p&gt;Динамическая миграция не изменяет никаких параметров ВМ. Процесс миграции в реальном времени переносит работающую ВМ с одного сервера на другой в той же &lt;a href=\"ru/overview/concepts/geo-scope.html\"&gt;зоне доступности&lt;/a&gt;. Все свойства ВМ, в том числе &lt;a href=\"ru/vpc/concepts/address.html\"&gt;внутренние и внешние IP-адреса&lt;/a&gt;, &lt;a href=\"ru/compute/concepts/vm-metadata.html\"&gt;метаданные&lt;/a&gt;, память, состояние &lt;a href=\"ru/vpc/concepts/network.html#network\"&gt;сетей&lt;/a&gt;, операционных систем и приложений остаются неизменными.&lt;/p&gt;\n&lt;p&gt;Compute Cloud запускает динамическую миграцию в следующих случаях:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Плановое техническое обслуживание и обновление оборудования.&lt;/li&gt;\n&lt;li&gt;Внеплановое техническое обслуживание при возникновении неисправностей оборудования, в том числе CPU, сетевых карт, источников питания и т. д.&lt;/li&gt;\n&lt;li&gt;Обновление ОС, BIOS и встроенного программного обеспечения.&lt;/li&gt;\n&lt;li&gt;Изменение конфигурации ОС.&lt;/li&gt;\n&lt;li&gt;Обновления безопасности.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"limitations\"&gt;&lt;a href=\"ru/compute/concepts/live-migration.html#limitations\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Ограничения&lt;/span&gt;&lt;/a&gt;Ограничения&lt;/h2&gt;\n&lt;p&gt;Динамическая миграция не поддерживается для:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;ВМ с &lt;a href=\"ru/compute/concepts/gpus.html\"&gt;GPU&lt;/a&gt; &lt;sup&gt;1&lt;/sup&gt;.&lt;/li&gt;\n&lt;li&gt;ВМ с &lt;a href=\"ru/compute/concepts/vm-policies.html\"&gt;политикой обслуживания&lt;/a&gt; &lt;code&gt;RESTART&lt;/code&gt; &lt;sup&gt;1&lt;/sup&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/compute/concepts/preemptible-vm.html\"&gt;Прерываемых&lt;/a&gt; ВМ &lt;sup&gt;2&lt;/sup&gt;.&lt;/li&gt;\n&lt;li&gt;ВМ управляемых СУБД с локальными SSD-дисками.&lt;/li&gt;\n&lt;li&gt;ВМ на выделенных хостах с &lt;a href=\"ru/compute/concepts/dedicated-host.html#resource-disks\"&gt;локальными SSD-дисками&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;ВМ на выделенных хостах с &lt;a href=\"ru/compute/concepts/dedicated-host.html#bind-vm\"&gt;привязкой к конкретному хосту&lt;/a&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;sup&gt;1&lt;/sup&gt; При обслуживании останавливаются и запускаются на новом сервере.&lt;br /&gt;\n&lt;sup&gt;2&lt;/sup&gt; При обслуживании останавливаются.&lt;/p&gt;\n&lt;h2 id=\"see-also\"&gt;&lt;a href=\"ru/compute/concepts/live-migration.html#see-also\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Смотрите также&lt;/span&gt;&lt;/a&gt;Смотрите также&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/compute/concepts/vm-policies.html\"&gt;Политики обслуживания виртуальных машин&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/compute/operations/vm-control/vm-change-zone.html\"&gt;Как перенести виртуальную машину в другую зону доступности&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/compute/operations/vm-control/vm-change-folder.html\"&gt;Как перенести виртуальную машину в другой каталог&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/compute/operations/vm-control/vm-change-cloud.html\"&gt;Как перенести виртуальную машину в другое облако&lt;/a&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Ограничения","href":"ru/compute/concepts/live-migration.html#limitations","level":2},{"title":"Смотрите также","href":"ru/compute/concepts/live-migration.html#see-also","level":2}],"title":"Динамическая миграция"},"router":{"pathname":"ru/compute/concepts/live-migration","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/compute/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

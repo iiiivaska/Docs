@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Метрики и единицы измерения | Yandex Monitoring</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h4 id=\"comma\"&gt;&lt;a href=\"ru/monitoring/qa/metrics-measure.html#comma\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Что означает запятая?&lt;/span&gt;&lt;/a&gt;Что означает запятая?&lt;/h4&gt;\n&lt;p&gt;Запятая отделяет целую часть числа от дробной. Например, значение &lt;code&gt;123,456&lt;/code&gt; следует трактовать как 123 целых 456 тысячных.&lt;/p&gt;\n&lt;h4 id=\"cpu-usage\"&gt;&lt;a href=\"ru/monitoring/qa/metrics-measure.html#cpu-usage\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Почему cpu_usage более 100%?&lt;/span&gt;&lt;/a&gt;Почему cpu_usage более 100%?&lt;/h4&gt;\n&lt;p&gt;Вы используете виртуальную машину с &lt;a href=\"ru/compute/concepts/performance-levels.html\"&gt;гарантированной долей&lt;/a&gt; ниже 100% vCPU. Например, гарантировано 20% производительности vCPU. Для системы мониторинга эта доля принимается за 100% ожидаемой нагрузки. Если на физическом ядре не окажется «соседей», вашей ВМ может быть выдано до 100% мощности vCPU, что в 5 раз больше гарантированной доли. На графике может отобразиться до 500%.&lt;/p&gt;\n&lt;p&gt;Если вы видите превышение верхней границы 100% на графиках длительное время, рекомендуем увеличить гарантированную долю vCPU. В любой момент на физическом ядре могут появиться «соседи», и реальное потребление vCPU может упасть до гарантированных 20% (около 400 МГц для платформы Intel Cascade Lake).&lt;/p&gt;\n&lt;h4 id=\"metrics-description\"&gt;&lt;a href=\"ru/monitoring/qa/metrics-measure.html#metrics-description\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Где посмотреть описание метрик баз данных?&lt;/span&gt;&lt;/a&gt;Где посмотреть описание метрик баз данных?&lt;/h4&gt;\n&lt;p&gt;Описания метрик приведены в документации к сервисам, например:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/managed-postgresql/operations/monitoring.html\"&gt;Yandex Managed Service for PostgreSQL&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/managed-mysql/operations/monitoring.html\"&gt;Yandex Managed Service for MySQL®&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/managed-redis/operations/monitoring.html\"&gt;Yandex Managed Service for Valkey™&lt;/a&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Важные метрики выведены на сервисные дашборды каждого сервиса. Полный список метрик для каждого сервиса доступен в разделе &lt;strong&gt;Метрики&lt;/strong&gt;. Выгрузить полный список метрик можно по &lt;a href=\"ru/monitoring/operations/metric/list.html\"&gt;инструкции&lt;/a&gt;.&lt;/p&gt;\n&lt;h4 id=\"graph-units\"&gt;&lt;a href=\"ru/monitoring/qa/metrics-measure.html#graph-units\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Как настроить единицы измерения на графике?&lt;/span&gt;&lt;/a&gt;Как настроить единицы измерения на графике?&lt;/h4&gt;\n&lt;p&gt;Единицы измерения настраиваются во вкладке &lt;strong&gt;Оси&lt;/strong&gt; при редактировании графика. Можно выбрать тип единицы измерения, задать формат чисел, масштаб (линейный или логарифмический), максимальное и минимальное значения.&lt;/p&gt;\n&lt;h4 id=\"graph-peaks\"&gt;&lt;a href=\"ru/monitoring/qa/metrics-measure.html#graph-peaks\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Как отображаются максимумы/пики на графиках?&lt;/span&gt;&lt;/a&gt;Как отображаются максимумы/пики на графиках?&lt;/h4&gt;\n&lt;p&gt;Monitoring получает метрики за определенный период времени группами и при создании точки усредняет значения. При уменьшении масштаба временного отрезка количество значений в выборке увеличивается, и пиковые значения на графике могут расти.&lt;/p&gt;\n&lt;p&gt;Это работает и в обратную сторону — при выборе большего интервала времени точечные пиковые значения сглаживаются и могут не быть видны на графике.&lt;/p&gt;\n&lt;h4 id=\"graph-lost\"&gt;&lt;a href=\"ru/monitoring/qa/metrics-measure.html#graph-lost\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Почему график пропал или выглядит обрезанным?&lt;/span&gt;&lt;/a&gt;Почему график пропал или выглядит обрезанным?&lt;/h4&gt;\n&lt;p&gt;Данные могли попасть за пределы установленных границ графика. Проверьте настройки масштаба, а также максимального и минимального значений на вкладке &lt;strong&gt;Оси&lt;/strong&gt;.&lt;/p&gt;\n&lt;h4 id=\"function-description\"&gt;&lt;a href=\"ru/monitoring/qa/metrics-measure.html#function-description\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Есть ли описание функций в языке запросов?&lt;/span&gt;&lt;/a&gt;Есть ли описание функций в языке запросов?&lt;/h4&gt;\n&lt;p&gt;Описание функций приведено в &lt;a href=\"ru/monitoring/concepts/querying.html#functions\"&gt;Справочнике&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Вы можете протестировать функции в разделе &lt;strong&gt;Метрики&lt;/strong&gt;.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[],"title":"Метрики и единицы измерения"},"router":{"pathname":"ru/monitoring/qa/metrics-measure","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/monitoring/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

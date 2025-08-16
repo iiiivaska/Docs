@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Jobs in Yandex Data Processing | Yandex Data Processing</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;In a Yandex Data Processing cluster, you can create and run jobs. This allows you to regularly upload datasets from &lt;a href=\"en/storage/concepts/bucket.html\"&gt;Object Storage buckets&lt;/a&gt;, use them in calculations, and generate analytics.&lt;/p&gt;\n&lt;p&gt;The following job types are supported:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"https://cwiki.apache.org/confluence/display/HIVE#Home-HiveDocumentation\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Hive&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"https://hadoop.apache.org/docs/stable/hadoop-mapreduce-client/hadoop-mapreduce-client-core/MapReduceTutorial.html\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;MapReduce&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"https://spark.apache.org/docs/latest/api/python/index.html\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;PySpark&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"https://spark.apache.org/docs/latest/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Spark&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;When creating a job, specify:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;em&gt;Arguments&lt;/em&gt;: Values used by the job's main executable file.&lt;/li&gt;\n&lt;li&gt;&lt;em&gt;Properties&lt;/em&gt;: The &lt;q&gt;key:value&lt;/q&gt; pairs that configure &lt;a href=\"en/data-proc/concepts/environment.html\"&gt;image components&lt;/a&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;To create and &lt;a href=\"en/data-proc/operations/running-jobs.html\"&gt;start jobs&lt;/a&gt;, you can:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;Use the Yandex Cloud interfaces. For more information, see &lt;a href=\"en/data-proc/tutorials/job-overview.html#jobs-basic-tutorials\"&gt;basic examples&lt;/a&gt; for working with jobs.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Connect directly to the cluster node. For more information, see the example in the &lt;a href=\"en/data-proc/tutorials/remote-run-job.html\"&gt;Running jobs from remote hosts that are not part of the cluster&lt;/a&gt; section.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;To successfully run a job:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;Grant access to the required Object Storage buckets for the cluster service account.&lt;/p&gt;\n&lt;p&gt;We recommend using at least two buckets:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;One with read-only permissions for storing the source data and files required to run the job.&lt;/li&gt;\n&lt;li&gt;Another one with read and write permissions for storing job run results. Specify it when creating a cluster.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;When creating a job, provide all files required for it.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;If there are enough computing resources in the cluster, the jobs you created will be running concurrently; otherwise, a job queue will be formed.&lt;/p&gt;\n&lt;h2 id=\"logs\"&gt;&lt;a href=\"en/data-proc/concepts/jobs.html#logs\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Job logs&lt;/span&gt;&lt;/a&gt;Job logs&lt;/h2&gt;\n&lt;p&gt;Job logs are saved in Yandex Cloud Logging. For more information, see &lt;a href=\"en/data-proc/operations/logging.html\"&gt;Working with logs&lt;/a&gt;.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Job logs","href":"en/data-proc/concepts/jobs.html#logs","level":2}],"title":"Jobs in Yandex Data Processing"},"router":{"pathname":"en/data-proc/concepts/jobs","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/data-proc/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

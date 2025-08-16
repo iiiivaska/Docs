@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Реестр в Yandex Cloud Registry | Yandex Cloud Registry</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Реестр — централизованное хранилище и инструмент управления различными файлами, которые используются при разработке и развертывании приложений.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;&lt;em&gt;Реестр&lt;/em&gt; — это централизованное хранилище и инструмент управления различными файлами, которые используются при разработке и развертывании приложений.&lt;/p&gt;\n&lt;p&gt;В каждом реестре может храниться набор версий пакетов, связанных с определенными ресурсами. Для получения и публикации пакетов воспользуйтесь инструментами &lt;a href=\"https://maven.apache.org/ref/3-LATEST/maven-embedder/cli.html\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Maven CLI&lt;/a&gt;, &lt;a href=\"ru/cloud-registry/concepts/art-nodejs.html#npm-inf\"&gt;NPM&lt;/a&gt; или &lt;a href=\"https://learn.microsoft.com/ru-ru/nuget/reference/nuget-exe-cli-reference\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;NuGet CLI&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;С помощью реестра можно быстро получить доступ к необходимым &lt;a href=\"ru/cloud-registry/concepts/artifacts.html\"&gt;артефактам&lt;/a&gt; и управлять их версиями. Использование реестра упрощает процесс управления зависимостями между компонентами проекта. Эта функция полезна для команд разработчиков, работающих над крупными и сложными проектами.&lt;/p&gt;\n&lt;p&gt;Реестры размещены в одних дата-центрах с вашей инфраструктурой, что обеспечивает быструю работу без лишних затрат на трафик.&lt;/p&gt;\n&lt;h2 id=\"registry-types\"&gt;&lt;a href=\"ru/cloud-registry/concepts/registry.html#registry-types\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Типы реестров в Cloud Registry&lt;/span&gt;&lt;/a&gt;Типы реестров в Cloud Registry&lt;/h2&gt;\n&lt;p&gt;В зависимости от места хранения артефактов реестры Cloud Registry могут быть локальными, удаленными или виртуальными.&lt;/p&gt;\n&lt;h3 id=\"local-registry\"&gt;&lt;a href=\"ru/cloud-registry/concepts/registry.html#local-registry\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Локальные реестры&lt;/span&gt;&lt;/a&gt;Локальные реестры&lt;/h3&gt;\n&lt;p&gt;&lt;em&gt;Локальные реестры&lt;/em&gt; позволяют хранить и безопасно распространять артефакты (&lt;a href=\"ru/cloud-registry/concepts/docker-image.html\"&gt;Docker-образы&lt;/a&gt;, Helm-чарты, бинарные файлы и т.д.), созданные внутри вашей &lt;a href=\"ru/organization/concepts/organization.html\"&gt;организации&lt;/a&gt;, а также управлять ими. Локальные реестры служат централизованным и защищенным хранилищем для внутренних бинарных данных.&lt;/p&gt;\n&lt;h3 id=\"remote-registry\"&gt;&lt;a href=\"ru/cloud-registry/concepts/registry.html#remote-registry\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Удаленные реестры&lt;/span&gt;&lt;/a&gt;Удаленные реестры&lt;/h3&gt;\n&lt;p&gt;&lt;em&gt;Удаленные реестры&lt;/em&gt; действуют как прокси для удаленных хранилищ, таких как &lt;a href=\"https://hub.docker.com/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Docker Hub&lt;/a&gt; или других сторонних репозиториев. Удаленные реестры позволяют кешировать артефакты локально после первого обращения, что ускоряет доступ к часто используемым данным и снижает нагрузку на исходные удаленные ресурсы.&lt;/p&gt;\n&lt;p&gt;С помощью сервиса Cloud Registry разработчики могут загружать библиотеки кода, пакеты программного обеспечения и другие артефакты разработки в удаленные реестры и хранить их там.&lt;/p&gt;\n&lt;h3 id=\"virtual-registry\"&gt;&lt;a href=\"ru/cloud-registry/concepts/registry.html#virtual-registry\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Виртуальные реестры&lt;/span&gt;&lt;/a&gt;Виртуальные реестры&lt;/h3&gt;\n&lt;p&gt;Объединить под одним именем несколько локальных и/или удаленных реестров можно с помощью &lt;em&gt;виртуальных реестров&lt;/em&gt;, которые предоставляют единый вход для поиска и скачивания необходимых артефактов. Использование виртуальных реестров упрощает управление и организацию доступа, поскольку единая точка входа позволяет пользователям не задумываться о физическом местоположении реестров.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Реестр — централизованное хранилище и инструмент управления различными файлами, которые используются при разработке и развертывании приложений."}],"title":"Реестр в Yandex Cloud Registry","description":"Реестр — централизованное хранилище и инструмент управления различными файлами, которые используются при разработке и развертывании приложений."},"headings":[{"title":"Типы реестров в Cloud Registry","href":"ru/cloud-registry/concepts/registry.html#registry-types","level":2,"items":[{"title":"Локальные реестры","href":"ru/cloud-registry/concepts/registry.html#local-registry","level":3},{"title":"Удаленные реестры","href":"ru/cloud-registry/concepts/registry.html#remote-registry","level":3},{"title":"Виртуальные реестры","href":"ru/cloud-registry/concepts/registry.html#virtual-registry","level":3}]}],"title":"Реестр в Yandex Cloud Registry"},"router":{"pathname":"ru/cloud-registry/concepts/registry","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/cloud-registry/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

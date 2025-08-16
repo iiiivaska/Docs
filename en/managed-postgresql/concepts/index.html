@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Resource relationships in Yandex Managed Service for PostgreSQL | Yandex Managed Service for PostgreSQL</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="The main entity used in Managed Service for PostgreSQL is a database cluster. Each cluster consists of one or more database hosts, which are virtual machines with DBMS servers deployed on them. Cluster hosts may reside in different availability zones. A cluster with multiple hosts features automatic failover: one of the replica hosts becomes master if the current master host is down.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;The main entity used in the Managed Service for PostgreSQL service is a &lt;em&gt;database cluster&lt;/em&gt;.&lt;/p&gt;\n&lt;p&gt;Each cluster consists of one or more &lt;em&gt;database hosts&lt;/em&gt;, which are virtual machines with DBMS servers deployed on them. Cluster hosts may reside in different availability zones. You can learn more about Yandex Cloud availability zones &lt;a href=\"en/overview/concepts/geo-scope.html\"&gt;here&lt;/a&gt;.&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;A cluster with multiple hosts features automatic failover: one of the replica hosts becomes master if the current master host is down.&lt;/p&gt;\n&lt;p&gt;A replica that has an explicitly specified replication thread source cannot take the master role. To learn more, see &lt;a href=\"en/managed-postgresql/concepts/replication.html\"&gt;Replication&lt;/a&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;The cost of a single-host cluster is lower, but it does not guarantee fault tolerance.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;The minimum number of hosts in a cluster depends on the selected &lt;a href=\"en/managed-postgresql/concepts/storage.html\"&gt;disk type&lt;/a&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;A cluster's computing capacity depends on its &lt;em&gt;host class&lt;/em&gt;, which is the virtual machine template used to deploy the cluster's hosts. For a list of available host classes and their specs, see &lt;a href=\"en/managed-postgresql/concepts/instance-types.html\"&gt;Host classes&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;To manage connections and balance the cluster load, the service architecture features the &lt;em&gt;Odyssey connection pooler&lt;/em&gt;. For more information, see &lt;a href=\"en/managed-postgresql/concepts/pooling.html\"&gt;Managing connections&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;A cluster created in a folder can be accessed by all VMs connected to the same cloud network. For more information about networking, see the &lt;a href=\"en/vpc/\"&gt;Virtual Private Cloud documentation&lt;/a&gt;.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-alert\" note-type=\"alert\"&gt;&lt;p class=\"yfm-note-title\"&gt;Внимание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;The service can automatically access the system and diagnostic information of your databases to build monitoring charts and maintain your cluster health. The service never queries or uses the data you saved to the database.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"The main entity used in Managed Service for PostgreSQL is a database cluster. Each cluster consists of one or more database hosts, which are virtual machines with DBMS servers deployed on them. Cluster hosts may reside in different availability zones. A cluster with multiple hosts features automatic failover: one of the replica hosts becomes master if the current master host is down."}],"title":"Resource relationships in Yandex Managed Service for PostgreSQL","description":"The main entity used in Managed Service for PostgreSQL is a database cluster. Each cluster consists of one or more database hosts, which are virtual machines with DBMS servers deployed on them. Cluster hosts may reside in different availability zones. A cluster with multiple hosts features automatic failover: one of the replica hosts becomes master if the current master host is down."},"headings":[],"title":"Resource relationships in Managed Service for PostgreSQL"},"router":{"pathname":"en/managed-postgresql/concepts/index","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/managed-postgresql/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Partner subscription | Yandex Cloud Marketplace</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="In this article, you will learn about the terms of partner subscriptions.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Subscriptions are prepaid pricing models. A subscription is valid for only one product instance. For a single product, you can create multiple subscriptions with different costs for different periods. There are two ways to create a subscription: with and without integration with the &lt;a href=\"en/marketplace/license-manager/api-ref/quickstart.html\"&gt;License Manager API&lt;/a&gt; or &lt;a href=\"en/marketplace/license-manager/saas/api-ref/quickstart.html\"&gt;License Manager SaaS API&lt;/a&gt;.&lt;/p&gt;\n&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th&gt;&lt;/th&gt;\n&lt;th&gt;&lt;strong&gt;Without integration&lt;/strong&gt;&lt;/th&gt;\n&lt;th&gt;&lt;strong&gt;With integration&lt;/strong&gt;&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;strong&gt;Additional settings&lt;/strong&gt;&lt;/td&gt;\n&lt;td&gt;Not required&lt;/td&gt;\n&lt;td&gt;You need to &lt;a href=\"en/marketplace/operations/license-manager-integration.html\"&gt;set up integration&lt;/a&gt; with the License Manager API or License Manager SaaS API by yourself and update your app code to enable subscription status and type checks and implement relevant business logic.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;strong&gt;Supported services&lt;/strong&gt;&lt;/td&gt;\n&lt;td&gt;Compute Cloud&lt;/td&gt;\n&lt;td&gt;Compute Cloud, Managed Service for Kubernetes, SaaS; support for other services to be added later.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;strong&gt;Pricing plan requirements&lt;/strong&gt;&lt;/td&gt;\n&lt;td&gt;Combined plan &lt;code&gt;PAYG&lt;/code&gt; + &lt;code&gt;Subscription&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;&lt;code&gt;Subscription&lt;/code&gt; only&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;strong&gt;Subscription options&lt;/strong&gt;&lt;/td&gt;\n&lt;td&gt;Only for a specified period, e.g., a month, a year.&lt;/td&gt;\n&lt;td&gt;In addition to periodic subscriptions, we offer custom subscriptions, e.g., for a number of users per month, etc.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;strong&gt;Features&lt;/strong&gt;&lt;/td&gt;\n&lt;td&gt;&lt;li&gt;If the subscription expires, the user automatically switches to the &lt;code&gt;PAYG&lt;/code&gt; plan.&lt;/li&gt;&lt;li&gt;The user can switch from a subscription to the &lt;code&gt;PAYG&lt;/code&gt; plan any time.&lt;/li&gt;&lt;li&gt;Users can choose not to subscribe and use products only under the &lt;code&gt;PAYG&lt;/code&gt; plan instead.&lt;/li&gt;&lt;/td&gt;\n&lt;td&gt;&lt;li&gt;If the subscription expires, the product will cease to operate.&lt;/li&gt;&lt;li&gt;It is up to the partner to monitor consumption and user restrictions if limits are exceeded.&lt;/li&gt;&lt;li&gt;When starting a product, the user must link a &lt;a href=\"en/iam/concepts/users/service-accounts.html\"&gt;service account&lt;/a&gt; with the &lt;code&gt;license-manager.user&lt;/code&gt; and &lt;code&gt;license-manager.subscriptionAgent&lt;/code&gt; roles, otherwise the product will not work.&lt;/li&gt;&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n&lt;p&gt;The subscription starts as soon as it is purchased. If you change the subscription plan, the user will continue using their active subscription and will later purchase a new one based on the new plan. Subscription can be purchased by users with the &lt;code&gt;license-manager.user&lt;/code&gt; &lt;a href=\"en/iam/concepts/access-control/roles.html\"&gt;role&lt;/a&gt; for a folder.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Subscriptions cannot be combined with the PAYG plan, where the user pays for the application metrics set by the publisher.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"In this article, you will learn about the terms of partner subscriptions."}],"title":"Partner subscription","description":"In this article, you will learn about the terms of partner subscriptions."},"headings":[],"title":"Subscription"},"router":{"pathname":"en/marketplace/concepts/subscription","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/marketplace/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Function logs | Yandex Cloud Functions</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;A function writes logs to Yandex Cloud Logging, to the &lt;a href=\"en/logging/concepts/log-group.html\"&gt;default log group&lt;/a&gt; for the folder where the function is located.&lt;/p&gt;\n&lt;p&gt;There are two types of logs:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Automatic: Logs of requests to functions.&lt;/li&gt;\n&lt;li&gt;Custom: Logs that custom code writes to the standard output (&lt;code&gt;stdout&lt;/code&gt;) and standard error output (&lt;code&gt;stderr&lt;/code&gt;). The minimum logging level of custom logs is &lt;code&gt;UNSPECIFIED&lt;/code&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Learn more about working with logs in the &lt;a href=\"en/logging/\"&gt;Yandex Cloud Logging documentation&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"structured-logs\"&gt;&lt;a href=\"en/functions/concepts/logs.html#structured-logs\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Structured logs&lt;/span&gt;&lt;/a&gt;Structured logs&lt;/h2&gt;\n&lt;p&gt;Apart from text, structured logs in the following JSON format can be written to the &lt;code&gt;stdout&lt;/code&gt; and &lt;code&gt;stderr&lt;/code&gt; standard output streams:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;code&gt;message/msg&lt;/code&gt;: Entry text.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;level&lt;/code&gt;: Logging level. Possible logging levels: &lt;code&gt;TRACE&lt;/code&gt;, &lt;code&gt;DEBUG&lt;/code&gt;, &lt;code&gt;INFO&lt;/code&gt;, &lt;code&gt;WARN&lt;/code&gt;, &lt;code&gt;ERROR&lt;/code&gt;, and &lt;code&gt;FATAL&lt;/code&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;stream_name&lt;/code&gt;: Log stream name. Length: 1 to 63 characters.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;All other JSON fields are automatically written to &lt;code&gt;json-payload&lt;/code&gt;.&lt;/p&gt;\n&lt;p&gt;A log must be single-line. Any entry that contains the &lt;code&gt;message/msg&lt;/code&gt; field and is up to 64 KB is considered to be a structured log. If the entry size is larger, it is split into multiple records and treated as text.&lt;/p&gt;\n&lt;p&gt;You can disable structured logs by setting the &lt;code&gt;STRUCTURED_LOGGING = false&lt;/code&gt; environment variable. In this case, any JSON log will be considered plain text.&lt;/p&gt;\n&lt;h2 id=\"see-also\"&gt;&lt;a href=\"en/functions/concepts/logs.html#see-also\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;See also&lt;/span&gt;&lt;/a&gt;See also&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/functions/operations/function/logs-write.html\"&gt;Writing data to the execution log. Function examples.&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/functions/concepts/builder.html\"&gt;Builder. Logging.&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Structured logs","href":"en/functions/concepts/logs.html#structured-logs","level":2},{"title":"See also","href":"en/functions/concepts/logs.html#see-also","level":2}],"title":"Function logs"},"router":{"pathname":"en/functions/concepts/logs","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/functions/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

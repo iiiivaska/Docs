@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Setting up network connectivity between cloud and remote resources with IPsec gateways | Yandex Virtual Private Cloud</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="In this tutorial, you will learn how to use IPsec gateways to establish network connectivity between cloud resources and remote resources.">
+        <meta name="canonical" content="https://yandex.cloud/en/docs/tutorials/routing/ipsec">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Network connectivity between your corporate data center and cloud resources must be properly protected. For this purpose, you can use secure connections.&lt;/p&gt;\n&lt;p&gt;One of the technologies used for that is an internet connection through IPsec gateways over the IPsec protocol. &lt;a href=\"https://www.ietf.org/rfc/rfc2401.txt\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;IPsec&lt;/a&gt; is widely used on a variety of network devices, both physical and virtual.&lt;/p&gt;\n&lt;p&gt;Cloud site:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Network named &lt;code&gt;cloud-net&lt;/code&gt; with the following subnets: &lt;code&gt;subnet-a&lt;/code&gt; (&lt;code&gt;172.16.1.0/24&lt;/code&gt;), &lt;code&gt;subnet-b&lt;/code&gt; (&lt;code&gt;172.16.2.0/24&lt;/code&gt;), and &lt;code&gt;ipsec-subnet&lt;/code&gt; (&lt;code&gt;172.16.0.0/24&lt;/code&gt;).&lt;/li&gt;\n&lt;li&gt;Main IPsec gateway named &lt;code&gt;cloud-gw&lt;/code&gt; as a VM based on the open-source &lt;a href=\"https://github.com/strongswan/strongswan\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;strongSwan&lt;/a&gt; solution. Connect this IPsec gateway to &lt;code&gt;ipsec-subnet&lt;/code&gt;. The main goal of the gateway is to set up an IPsec connection to a remote gateway and provide network connectivity between test VMs.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;cloud-net-sg&lt;/code&gt; security group is used for the VM network interface of the main gateway and allows IPsec traffic between the gateways.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;cloud-net-rt&lt;/code&gt; route table with static routes ensures traffic towards &lt;code&gt;subnet-1&lt;/code&gt; of the remote site through the main IPsec gateway.&lt;/li&gt;\n&lt;li&gt;Ubuntu Linux-based test VMs, &lt;code&gt;vm-a&lt;/code&gt; and &lt;code&gt;vm-b&lt;/code&gt;, get connected to &lt;code&gt;subnet-a&lt;/code&gt; and &lt;code&gt;subnet-b&lt;/code&gt;, respectively. These VMs are used to check IP connectivity via an IPsec connection.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Remote site:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;code&gt;remote-net&lt;/code&gt; network with &lt;code&gt;subnet-1&lt;/code&gt; (&lt;code&gt;10.10.0.0/16&lt;/code&gt;).&lt;/li&gt;\n&lt;li&gt;Remote IPsec gateway named &lt;code&gt;remote-gw&lt;/code&gt; as a VM based on the open-source &lt;a href=\"https://github.com/strongswan/strongswan\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;strongSwan&lt;/a&gt; solution. Connect this IPsec gateway to &lt;code&gt;subnet-1&lt;/code&gt;. The main goal of the gateway is to set up an IPsec connection to the main gateway and provide network connectivity between test VMs.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;remote-net-sg&lt;/code&gt; security group is used for the VM network interface of the remote gateway and allows IPsec traffic between the gateways.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;remote-net-rt&lt;/code&gt; route table with static routes ensures traffic towards &lt;code&gt;subnet-a&lt;/code&gt; and &lt;code&gt;subnet-b&lt;/code&gt; of the cloud site through the remote IPsec gateway.&lt;/li&gt;\n&lt;li&gt;Ubuntu Linux-based test VM, &lt;code&gt;vm-1&lt;/code&gt;, gets connected to &lt;code&gt;subnet-1&lt;/code&gt;. This VM is used to check IP connectivity via an IPsec connection.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;The IPsec connection is established between the public IP addresses of the main gateway (&lt;code&gt;x1.x1.x1.x1&lt;/code&gt;) and those of the remote one (&lt;code&gt;x2.x2.x2.x2&lt;/code&gt;).&lt;/p&gt;\n&lt;p&gt;To set up network connectivity with IPsec gateways, use one of the following methods:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/vpc/tutorials/ipsec/sgw.html\"&gt;Security GateWay solution by the Yandex Cloud architect team&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/vpc/tutorials/ipsec/ipsec-vpn.html\"&gt;Setting up network connectivity with IPsec gateways on your own using Yandex Cloud&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"In this tutorial, you will learn how to use IPsec gateways to establish network connectivity between cloud resources and remote resources."}],"title":"Setting up network connectivity between cloud and remote resources with IPsec gateways","description":"In this tutorial, you will learn how to use IPsec gateways to establish network connectivity between cloud resources and remote resources.","canonical":"https://yandex.cloud/en/docs/tutorials/routing/ipsec"},"headings":[],"title":"Setting up network connectivity between cloud and remote resources with IPsec gateways"},"router":{"pathname":"en/vpc/tutorials/ipsec/index","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/vpc/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

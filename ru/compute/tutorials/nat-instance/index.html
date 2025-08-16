@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Маршрутизация через NAT-инстанс | Yandex Compute Cloud</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="canonical" content="https://yandex.cloud/ru/docs/tutorials/routing/nat-instance">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;&lt;em&gt;NAT-инстанс&lt;/em&gt; — специальная &lt;a href=\"ru/compute/compute/concepts/vm.html\"&gt;виртуальная машина&lt;/a&gt; с преднастроенными правилами маршрутизации и трансляции &lt;a href=\"ru/compute/vpc/concepts/address.html\"&gt;IP-адресов&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;В Yandex Cloud можно настроить связь нескольких ВМ с интернетом через NAT-инстанс с помощью &lt;a href=\"ru/compute/vpc/concepts/routing.html\"&gt;статической маршрутизации&lt;/a&gt;. При этом будет использован только один публичный IP-адрес — тот, который присвоен NAT-инстансу.&lt;/p&gt;\n&lt;p&gt;В этом руководстве вы создадите тестовую ВМ и NAT-инстанс с помощью сервиса &lt;a href=\"ru/compute/compute/\"&gt;Yandex Compute Cloud&lt;/a&gt; и настроите маршрутизацию с помощью &lt;a href=\"ru/compute/vpc/\"&gt;Yandex Virtual Private Cloud&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Вы можете настроить маршрутизацию через NAT-инстанс с помощью одного из инструментов:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/compute/tutorials/nat-instance/console.html\"&gt;Консоль управления&lt;/a&gt; — используйте этот способ, чтобы пошагово создать инфраструктуру в консоли управления Yandex Cloud.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/compute/tutorials/nat-instance/terraform.html\"&gt;Terraform&lt;/a&gt; — используйте этот способ, чтобы упростить создание ресурсов и управление ими, используя подход «инфраструктура как код» (IaC). Скачайте пример конфигурации Terraform, а затем разверните инфраструктуру с помощью &lt;a href=\"https://terraform-provider.yandexcloud.net\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Terraform-провайдера Yandex Cloud&lt;/a&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}],"canonical":"https://yandex.cloud/ru/docs/tutorials/routing/nat-instance"},"headings":[],"title":"Маршрутизация через NAT-инстанс"},"router":{"pathname":"ru/compute/tutorials/nat-instance/index","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/compute/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

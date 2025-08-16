@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Пользовательский сертификат в Yandex Certificate Manager | Yandex Certificate Manager</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Из статьи вы узнаете, что такое пользовательский сертификат.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Certificate Manager позволяет импортировать сертификаты, полученные в сторонних центрах сертификации, или самоподписанные сертификаты. Для импорта:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Самоподписанного сертификата — укажите сертификат и его приватный ключ.&lt;/li&gt;\n&lt;li&gt;Сертификата, выпущенного в стороннем центре сертификации — укажите сертификат, его приватный ключ и цепочку промежуточных сертификатов.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Поддерживаемые криптографические алгоритмы для приватного ключа:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;RSA-2048&lt;/li&gt;\n&lt;li&gt;RSA-4096&lt;/li&gt;\n&lt;/ul&gt;\n&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Сертификаты ГОСТ не поддерживаются.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;h2 id=\"requirements\"&gt;&lt;a href=\"ru/certificate-manager/concepts/imported-certificate.html#requirements\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Требования к сертификату&lt;/span&gt;&lt;/a&gt;Требования к сертификату&lt;/h2&gt;\n&lt;p&gt;Требования к пользовательскому сертификату:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;Сертификат должен соответствовать стандарту X.509 ver.3.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Сертификат должен содержать публичный ключ, доменное имя сайта и информацию об издателе.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Сертификат должен быть актуален на момент импорта.&lt;/p&gt;\n&lt;p&gt;Нельзя импортировать сертификат до начала и после окончания срока его действия.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Приватный ключ сертификата должен быть расшифрован.&lt;/p&gt;\n&lt;p&gt;Нельзя импортировать приватный ключ, который защищен паролем.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Сертификат, цепочка промежуточных сертификатов и приватный ключ должны импортироваться в &lt;a href=\"https://en.wikipedia.org/wiki/Privacy-Enhanced_Mail\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;PEM&lt;/a&gt;-encoded формате.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"renew\"&gt;&lt;a href=\"ru/certificate-manager/concepts/imported-certificate.html#renew\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Обновление сертификата&lt;/span&gt;&lt;/a&gt;Обновление сертификата&lt;/h2&gt;\n&lt;p&gt;Certificate Manager не управляет пользовательскими сертификатами. Чтобы обеспечить бесперебойную работу ресурсов с сертификатом, своевременно обновляйте его.&lt;/p&gt;\n&lt;p&gt;Чтобы обновить сертификат:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;\n&lt;p&gt;Получите новый TLS-сертификат в стороннем центре сертификации.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;a href=\"ru/certificate-manager/operations/import/cert-update.html\"&gt;Обновите сертификат&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Все ресурсы, использующие сертификат, получат его новую версию.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ol&gt;\n&lt;h2 id=\"examples\"&gt;&lt;a href=\"ru/certificate-manager/concepts/imported-certificate.html#examples\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Примеры использования&lt;/span&gt;&lt;/a&gt;Примеры использования&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/certificate-manager/tutorials/nginx-ingress-certificate-manager.html\"&gt;Установка Ingress-контроллера NGINX с сертификатом из Certificate Manager&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/certificate-manager/tutorials/gatsby-static-website.html\"&gt;Хостинг статического сайта на фреймворке Gatsby в {{ objstorage-full-name }}&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/certificate-manager/tutorials/virtual-hosting.html\"&gt;Организация виртуального хостинга&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/certificate-manager/tutorials/tls-termination/index.html\"&gt;Терминирование TLS-соединений&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h4 id=\"see-also\"&gt;&lt;a href=\"ru/certificate-manager/concepts/imported-certificate.html#see-also\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;См. также&lt;/span&gt;&lt;/a&gt;См. также&lt;/h4&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/certificate-manager/concepts/services.html\"&gt;Интеграция с сервисами Yandex Cloud&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Из статьи вы узнаете, что такое пользовательский сертификат."}],"title":"Пользовательский сертификат в Yandex Certificate Manager","description":"Из статьи вы узнаете, что такое пользовательский сертификат."},"headings":[{"title":"Требования к сертификату","href":"ru/certificate-manager/concepts/imported-certificate.html#requirements","level":2},{"title":"Обновление сертификата","href":"ru/certificate-manager/concepts/imported-certificate.html#renew","level":2},{"title":"Примеры использования","href":"ru/certificate-manager/concepts/imported-certificate.html#examples","level":2}],"title":"Пользовательский сертификат"},"router":{"pathname":"ru/certificate-manager/concepts/imported-certificate","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/certificate-manager/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

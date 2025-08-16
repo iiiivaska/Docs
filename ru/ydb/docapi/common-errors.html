@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Общие ошибки при работе с Document API в Yandex Managed Service for YDB | Yandex Managed Service for YDB</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="На странице представлен список ошибок, которые являются общими для всех методов Document API.">
+        <meta name="sourcePath" content="overlay/docapi/api-ref/common-errors.md">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Ошибки, которые являются общими для всех методов Document API:&lt;/p&gt;\n&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th&gt;Код ошибки&lt;/th&gt;\n&lt;th&gt;Описание ошибки&lt;/th&gt;\n&lt;th&gt;Код состояния HTTP&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;AccessDeniedException&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Нет доступа для выполнения этого действия.&lt;/td&gt;\n&lt;td&gt;400&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;IncompleteSignature&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Подпись запроса не соответствует стандартам.&lt;/td&gt;\n&lt;td&gt;400&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;InternalFailure&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Неизвестная внутренняя ошибка.&lt;/td&gt;\n&lt;td&gt;500&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;InvalidAction&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Метод недействителен. Убедитесь, что правильно написали его имя.&lt;/td&gt;\n&lt;td&gt;400&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;InvalidClientTokenId&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Не найден X.509-сертификат или ключ доступа.&lt;/td&gt;\n&lt;td&gt;403&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;InvalidParameterCombination&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Указаны параметры, которые нельзя использовать одновременно.&lt;/td&gt;\n&lt;td&gt;400&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;InvalidParameterValue&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Для параметра указано недопустимое значение.&lt;/td&gt;\n&lt;td&gt;400&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;InvalidQueryParameter&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Строка запроса имеет неправильный формат.&lt;/td&gt;\n&lt;td&gt;400&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;MalformedQueryString&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Строка запроса содержит синтаксическую ошибку.&lt;/td&gt;\n&lt;td&gt;404&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;MissingAction&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;В запросе отсутствует метод или обязательный параметр.&lt;/td&gt;\n&lt;td&gt;400&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;MissingAuthenticationToken&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Запрос должен содержать действительный идентификатор ключа доступа, либо сертификат X. 509.&lt;/td&gt;\n&lt;td&gt;403&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;MissingParameter&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Не указан обязательный параметр.&lt;/td&gt;\n&lt;td&gt;400&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;NotAuthorized&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Нет разрешения на выполнение этого действия.&lt;/td&gt;\n&lt;td&gt;400&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;OptInRequired&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;У указанного ключа доступа нет подписки на этот сервис.&lt;/td&gt;\n&lt;td&gt;403&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;RequestExpired&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Запрос поступил более чем через 15 минут после указанной в запросе даты, или более чем через 15 минут после даты истечения срока действия запроса, или указанная дата находится на 15 и более минут в будущем.&lt;/td&gt;\n&lt;td&gt;400&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;ServiceUnavailable&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Временный сбой на стороне сервера.&lt;/td&gt;\n&lt;td&gt;503&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;ThrottlingException&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Запрос был отклонен из-за троттлинга запроса.&lt;/td&gt;\n&lt;td&gt;400&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;ValidationError&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Входные данные не удовлетворяют ограничениям.&lt;/td&gt;\n&lt;td&gt;400&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"На странице представлен список ошибок, которые являются общими для всех методов Document API."}],"title":"Общие ошибки при работе с Document API в Yandex Managed Service for YDB","description":"На странице представлен список ошибок, которые являются общими для всех методов Document API.","sourcePath":"overlay/docapi/api-ref/common-errors.md"},"headings":[],"title":"Общие ошибки при работе с Document API"},"router":{"pathname":"ru/ydb/docapi/common-errors","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/ydb/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Управление памятью в Yandex Managed Service for Valkey™ | Yandex Managed Service for Valkey™</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Для пользовательских данных на хостах кластера Yandex Managed Service for Valkey™ выделяется 75% от общего объема оперативной памяти. Оставшаяся память резервируется для служебных нужд процесса Valkey™. Объем памяти, доступной для пользовательских данных, можно понизить с помощью параметра &lt;a href=\"ru/managed-redis/concepts/settings-list.html#settings-maxmemory-percent\"&gt;Maxmemory percent&lt;/a&gt; — это может быть полезно, если в кластере возникают ошибки Out of Memory.&lt;/p&gt;\n&lt;p&gt;Резервирование памяти на хосте позволяет:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/managed-redis/concepts/memory-management.html#valkey-performance\"&gt;повысить производительность и стабильность процесса Valkey™&lt;/a&gt;;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/managed-redis/concepts/memory-management.html#backup-create\"&gt;организовать стабильное создание резервных копий&lt;/a&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"valkey-performance\"&gt;&lt;a href=\"ru/managed-redis/concepts/memory-management.html#valkey-performance\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Повышение производительности и стабильности процесса Valkey™&lt;/span&gt;&lt;/a&gt;Повышение производительности и стабильности процесса Valkey™&lt;/h2&gt;\n&lt;p&gt;На хостах кластера Yandex Managed Service for Valkey™ используется &lt;a href=\"https://www.kernel.org/doc/Documentation/vm/overcommit-accounting\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;настройка ядра Linux&lt;/a&gt; &lt;code&gt;vm.overcommit_memory = 0&lt;/code&gt;. С помощью нее процесс Valkey™ минимизирует количество обращений к файлу подкачки. Это повышает производительность и обеспечивает стабильную работу процесса Valkey™, в т. ч. при &lt;a href=\"ru/managed-redis/concepts/replication.html\"&gt;репликации&lt;/a&gt; и создании &lt;a href=\"ru/managed-redis/concepts/memory-management.html#backup-create\"&gt;резервных копий&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"backup-create\"&gt;&lt;a href=\"ru/managed-redis/concepts/memory-management.html#backup-create\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Стабильное создание резервных копий&lt;/span&gt;&lt;/a&gt;Стабильное создание резервных копий&lt;/h2&gt;\n&lt;p&gt;&lt;a href=\"ru/managed-redis/concepts/backup.html\"&gt;Резервные копии&lt;/a&gt; в Yandex Managed Service for Valkey™ создаются на основе консистентного снимка памяти процесса. Снимок создается в результате копирования исходного процесса Valkey™ с помощью системного вызова &lt;code&gt;fork()&lt;/code&gt;.&lt;/p&gt;\n&lt;p&gt;Использование &lt;code&gt;fork()&lt;/code&gt; снижает потребление RAM, т. к. исходный процесс Valkey™ и его копия совместно используют одинаковые страницы памяти. Наличие резерва RAM и настройка &lt;code&gt;vm.overcommit_memory = 0&lt;/code&gt; делает использование &lt;code&gt;fork()&lt;/code&gt; более безопасным — создание копий не влияет на производительность основного процесса Valkey™.&lt;/p&gt;\n&lt;p&gt;При работе &lt;code&gt;fork()&lt;/code&gt; используется механизм &lt;a href=\"https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BF%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_%D0%BF%D1%80%D0%B8_%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B8\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Copy-on-Write&lt;/a&gt;: если совместно используемая страница памяти изменяется, то создается ее копия, куда записываются изменения. Поэтому, если во время создания резервной копии ведется запись в кластер, обновленные и новые данные занимают дополнительное место в памяти. Таким образом, при интенсивной записи память хостов может быть исчерпана даже при наличии резерва RAM. В этом случае операционная система хоста завершит процессы Valkey™ по причине нехватки памяти (Out of Memory). Valkey™ станет недоступен на этом хосте, а операции репликации и резервного копирования будут прерваны. Чтобы избежать этого:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/managed-redis/operations/update.html#change-additional-settings\"&gt;выберите&lt;/a&gt; такое время начала резервного копирования, когда кластер наименее нагружен;&lt;/li&gt;\n&lt;li&gt;увеличьте объем оперативной памяти, &lt;a href=\"ru/managed-redis/operations/update.html#change-resource-preset\"&gt;повысив класс хостов&lt;/a&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Повышение производительности и стабильности процесса Valkey™","href":"ru/managed-redis/concepts/memory-management.html#valkey-performance","level":2},{"title":"Стабильное создание резервных копий","href":"ru/managed-redis/concepts/memory-management.html#backup-create","level":2}],"title":"Управление памятью в Yandex Managed Service for Valkey™"},"router":{"pathname":"ru/managed-redis/concepts/memory-management","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/managed-redis/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

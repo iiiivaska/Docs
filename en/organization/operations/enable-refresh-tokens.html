@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>How to enable the use of refresh tokens in the Yandex Cloud CLI | Yandex Identity Hub</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Follow this guide to enable the use of refresh tokens by Identity Hub federated users in the Yandex Cloud CLI.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;A &lt;a href=\"en/iam/concepts/authorization/refresh-token.html\"&gt;refresh token&lt;/a&gt; is a type of credential that allows an OAuth application to automatically obtain a new IAM token after the user's &lt;a href=\"en/iam/concepts/authorization/iam-token.html\"&gt;IAM token&lt;/a&gt; expires.&lt;/p&gt;\n&lt;p&gt;To allow &lt;a href=\"en/organization/concepts/add-federation.html\"&gt;federated users&lt;/a&gt; to use refresh tokens in the &lt;a href=\"en/cli/index.html\"&gt;Yandex Cloud CLI&lt;/a&gt;, enable this feature at the Identity Hub organization level.&lt;/p&gt;\n&lt;div class=\"yfm-tabs\" data-diplodoc-group=\"instructions\" data-diplodoc-variant=\"regular\"&gt;\n&lt;div class=\"yfm-tab-list\" role=\"tablist\"&gt;\n&lt;div data-diplodoc-id=\"cloud-center\" data-diplodoc-key=\"cloud-center\" class=\"yfm-tab yfm-tab-group active\" role=\"tab\" tabindex=\"0\" data-diplodoc-is-active=\"true\"&gt;Cloud Center interface&lt;/div&gt;\n&lt;/div&gt;\n&lt;div id=\"90uo5q2l\" class=\"yfm-tab-panel active\" role=\"tabpanel\" data-title=\"Cloud Center interface\"&gt;\n&lt;ol&gt;\n&lt;li&gt;\n&lt;p&gt;Log in to &lt;a href=\"https://center.yandex.cloud/organization\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Yandex Identity Hub&lt;/a&gt; with an administrator or organization owner account.&lt;/p&gt;\n&lt;p&gt;&lt;a href=\"en/organization/operations/manage-organizations.html#switch-to-another-org\"&gt;Switch&lt;/a&gt; to an organization of your choice as required.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;In the left-hand panel, select &lt;svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" fill=\"none\" viewBox=\"0 0 16 16\"&gt;&lt;path fill=\"currentColor\" fill-rule=\"evenodd\" d=\"m3.003 4.702 4.22-2.025a1.8 1.8 0 0 1 1.554 0l4.22 2.025a.89.89 0 0 1 .503.8V6a8.55 8.55 0 0 1-3.941 7.201l-.986.631a1.06 1.06 0 0 1-1.146 0l-.986-.63A8.55 8.55 0 0 1 2.5 6v-.498c0-.341.196-.652.503-.8m3.57-3.377L2.354 3.35A2.39 2.39 0 0 0 1 5.502V6a10.05 10.05 0 0 0 4.632 8.465l.986.63a2.56 2.56 0 0 0 2.764 0l.986-.63A10.05 10.05 0 0 0 15 6v-.498c0-.918-.526-1.755-1.354-2.152l-4.22-2.025a3.3 3.3 0 0 0-2.852 0M8.47 9.97a.75.75 0 1 0 1.06 1.06c.575-.574 1.118-1.398 1.516-2.195.386-.772.704-1.653.704-2.335a.75.75 0 0 0-1.5 0c0 .318-.182.937-.546 1.665-.352.703-.809 1.379-1.234 1.805\" clip-rule=\"evenodd\"&gt;&lt;/path&gt;&lt;/svg&gt; &lt;strong&gt;Security settings&lt;/strong&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Under &lt;strong&gt;Authentication settings&lt;/strong&gt;, check &lt;strong&gt;Enable refresh tokens&lt;/strong&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Optionally, to use enhanced refresh token &lt;a href=\"en/iam/concepts/authorization/refresh-token.html#dpop-verification\"&gt;security&lt;/a&gt; using DPoP keys with their obligatory storage on a &lt;a href=\"https://developers.yubico.com/Passkeys/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;YubiKey&lt;/a&gt;, enable &lt;strong&gt;Allow DPoP key storage only on YubiKeys&lt;/strong&gt;.&lt;/p&gt;\n&lt;p&gt;With this option disabled, you can use DPoP keys saved both on a YubiKey and the user's local file system to ensure refresh token security.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ol&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;p&gt;To allow federated users to use refresh tokens in the Yandex Cloud CLI, each user must &lt;a href=\"en/iam/concepts/authorization/refresh-token.html#enabling-dpop\"&gt;initialize DPoP&lt;/a&gt; after you enable this option at the organization level.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Follow this guide to enable the use of refresh tokens by Identity Hub federated users in the Yandex Cloud CLI."}],"title":"How to enable the use of refresh tokens in the Yandex Cloud CLI","description":"Follow this guide to enable the use of refresh tokens by Identity Hub federated users in the Yandex Cloud CLI."},"headings":[],"title":"Enabling the use of refresh tokens in the Yandex Cloud CLI"},"router":{"pathname":"en/organization/operations/enable-refresh-tokens","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/organization/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

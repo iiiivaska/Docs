@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Топик | Yandex IoT Core</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;&lt;em&gt;Топик&lt;/em&gt; — канал отправки и получения сообщений между устройствами, реестрами и клиентами брокера.&lt;/p&gt;\n&lt;p&gt;Используя брокер, можно отправлять и принимать сообщения в любых топиках, которые разрешены спецификацией MQTT, кроме топиков, начинающихся с символа &lt;code&gt;$&lt;/code&gt;.&lt;/p&gt;\n&lt;p&gt;При использовании реестров устройств сервис предоставляет &lt;a href=\"ru/iot-core/concepts/topic/devices-topic.html\"&gt;топики устройства&lt;/a&gt; и &lt;a href=\"ru/iot-core/concepts/topic/registries-topic.html\"&gt;топики реестра&lt;/a&gt;. Топиками устройства подписываются сообщения, которые предназначены для определенного устройства, а топиками реестра — сообщения, которые предназначены для всех устройств этого реестра.&lt;br /&gt;\nОба типа топиков поддерживают использование &lt;a href=\"ru/iot-core/concepts/topic/subtopic.html\"&gt;сабтопиков&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Если у вас есть устройства, на показания датчиков которых нужно оперативно реагировать, а в вашей сети возможны перебои со связью и разрыв соединения между устройствами и &lt;a href=\"ru/glossary/mqtt-server.html\"&gt;MQTT-сервером&lt;/a&gt;, вы можете подписать устройства и реестры на перманентные топики.&lt;br /&gt;\nНапример, используйте перманентные топики для датчиков температуры на устройствах, которые нужно оперативно отключить при нагревании до определенной температуры.&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;Перманентный топик&lt;/em&gt; — это топик, в котором сохраняется последнее сообщение, отправленное в этот топик, чтобы при возобновлении подключения устройства или реестра к MQTT-серверу вы видели текущее состояние топика.&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/iot-core/concepts/topic/devices-topic.html\"&gt;Топики устройства&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/iot-core/concepts/topic/registries-topic.html\"&gt;Топики реестра&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/iot-core/concepts/topic/subtopic.html\"&gt;Сабтопик&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/iot-core/concepts/topic/usage.html\"&gt;Использование топиков&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"examples\"&gt;&lt;a href=\"ru/iot-core/concepts/topic/index.html#examples\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Примеры использования&lt;/span&gt;&lt;/a&gt;Примеры использования&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/iot-core/tutorials/data-recording.html\"&gt;Запись данных с устройства в базу данных&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/iot-core/tutorials/datalens.html\"&gt;Мониторинг состояния географически распределенных устройств&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/iot-core/tutorials/message-delivery-check.html\"&gt;Тестирование доставки сообщения&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/iot-core/tutorials/monitoring.html\"&gt;Мониторинг показаний датчиков и уведомления о событиях&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/iot-core/tutorials/mosquitto/mosquitto-publish.html\"&gt;Отправить сообщение с использованием Mosquitto&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Примеры использования","href":"ru/iot-core/concepts/topic/index.html#examples","level":2}],"title":"Топик"},"router":{"pathname":"ru/iot-core/concepts/topic/index","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/iot-core/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

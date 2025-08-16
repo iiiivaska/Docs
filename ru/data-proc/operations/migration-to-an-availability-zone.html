@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Миграция легковесного кластера Yandex Data Processing в другую зону доступности | Yandex Data Processing</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Следуя данной инструкции, вы сможете выполнить миграцию легковесного кластера Yandex Data Processing в другую зону доступности.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Подкластеры каждого кластера Yandex Data Processing находятся в одной &lt;a href=\"ru/vpc/concepts/network.html#network\"&gt;облачной сети&lt;/a&gt; и одной &lt;a href=\"ru/overview/concepts/geo-scope.html\"&gt;зоне доступности&lt;/a&gt;. Вы можете перенести кластер в другую зону доступности. Процесс переноса зависит от типа кластера:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Ниже описано, как перенести &lt;a href=\"ru/data-proc/concepts/index.html#light-weight-clusters\"&gt;легковесные кластеры&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;О миграции кластеров с файловой системой HDFS читайте в &lt;a href=\"ru/data-proc/tutorials/hdfs-cluster-migration.html\"&gt;руководстве&lt;/a&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Чтобы перенести легковесный кластер в другую зону доступности:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;Убедитесь, что в вашей сети &lt;a href=\"ru/data-proc/operations/cluster-create.html#change-security-groups\"&gt;настроены группы безопасности&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/vpc/operations/subnet-create.html\"&gt;Создайте подсеть&lt;/a&gt; в зоне доступности, в которую вы переносите кластер.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/vpc/operations/create-nat-gateway.html\"&gt;Настройте NAT-шлюз и привяжите таблицу маршрутизации&lt;/a&gt; к новой подсети.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/data-proc/operations/cluster-create.html#create\"&gt;Создайте кластер&lt;/a&gt; в нужной зоне доступности.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/data-proc/operations/cluster-delete.html\"&gt;Удалите кластер&lt;/a&gt; в первоначальной зоне.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Для кластеров, хосты которых располагаются в &lt;a href=\"ru/overview/concepts/geo-scope.html\"&gt;зоне доступности&lt;/a&gt; &lt;code&gt;ru-central1-d&lt;/code&gt;, недоступно использование платформы Intel Broadwell.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Следуя данной инструкции, вы сможете выполнить миграцию легковесного кластера Yandex Data Processing в другую зону доступности."}],"title":"Миграция легковесного кластера Yandex Data Processing в другую зону доступности","description":"Следуя данной инструкции, вы сможете выполнить миграцию легковесного кластера Yandex Data Processing в другую зону доступности."},"headings":[],"title":"Миграция легковесного кластера Yandex Data Processing в другую зону доступности"},"router":{"pathname":"ru/data-proc/operations/migration-to-an-availability-zone","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/data-proc/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

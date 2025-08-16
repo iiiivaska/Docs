@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Developing in .NET Core in Yandex Cloud Functions. Overview | Yandex Cloud Functions</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="With Cloud Functions, you can run applications written in C# (CSharp) for .NET Core. The service provides the .NET Core 3.1.417 runtime environment with C# 8.0 and Ubuntu 18.04.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;With Cloud Functions, you can run applications written in &lt;a href=\"https://docs.microsoft.com/en-us/dotnet/csharp/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;C#&lt;/a&gt; for &lt;a href=\"https://docs.microsoft.com/en-us/dotnet/core/about\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;.NET Core&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;The service provides several &lt;a href=\"en/functions/functions/concepts/runtime/index.html\"&gt;runtime environments&lt;/a&gt; with different versions. We do not recommend using obsolete versions of runtime environments.&lt;/p&gt;\n&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th&gt;Name&lt;/th&gt;\n&lt;th&gt;.NET Core version&lt;/th&gt;\n&lt;th&gt;C# version&lt;/th&gt;\n&lt;th&gt;Operating &lt;br /&gt;system&lt;/th&gt;\n&lt;th&gt;Preloaded&lt;/th&gt;\n&lt;th&gt;Supported by&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;dotnetcore31&lt;/td&gt;\n&lt;td&gt;3.1.417&lt;/td&gt;\n&lt;td&gt;8.0&lt;/td&gt;\n&lt;td&gt;Ubuntu 18.04&lt;/td&gt;\n&lt;td&gt;No&lt;/td&gt;\n&lt;td&gt;No&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;dotnet6&lt;/td&gt;\n&lt;td&gt;6.0.400&lt;/td&gt;\n&lt;td&gt;8.0&lt;/td&gt;\n&lt;td&gt;Ubuntu 18.04&lt;/td&gt;\n&lt;td&gt;No&lt;/td&gt;\n&lt;td&gt;Yes&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;dotnet8&lt;/td&gt;\n&lt;td&gt;8.0.100-rc.2&lt;/td&gt;\n&lt;td&gt;12.0&lt;/td&gt;\n&lt;td&gt;Ubuntu 22.04 LTS&lt;/td&gt;\n&lt;td&gt;No&lt;/td&gt;\n&lt;td&gt;Yes&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n&lt;p&gt;You can connect the &lt;a href=\"https://github.com/yandex-cloud/dotnet-sdk\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;SDK library&lt;/a&gt; to the runtime to work with the Yandex Cloud API. For more information about how to use the SDK, see &lt;a href=\"en/functions/lang/csharp/sdk.html\"&gt;Using the SDK&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;When creating a new &lt;a href=\"en/functions/concepts/function.html#version\"&gt;function version&lt;/a&gt;, the &lt;a href=\"en/functions/concepts/builder.html\"&gt;builder&lt;/a&gt; will automatically install all declared dependencies required for the function to run. For more information about requirements and restrictions, see &lt;a href=\"en/functions/lang/csharp/dependencies.html\"&gt;Building and managing .NET Core function dependencies&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;The runtime environment automatically loads your code and invokes the &lt;a href=\"en/functions/lang/csharp/handler.html\"&gt;request handler&lt;/a&gt; you specified. It receives an incoming request and the &lt;a href=\"en/functions/lang/csharp/context.html\"&gt;invocation context&lt;/a&gt; as arguments. The context contains additional information about the function parameters.&lt;/p&gt;\n&lt;p&gt;Cloud Functions automatically captures an application's standard output streams and sends them to the centralized logging system available in Yandex Cloud. This system also logs service records about the start and end of each function and any errors that occur during its execution. For more information about the log format, see &lt;a href=\"en/functions/lang/csharp/logging.html\"&gt;.NET Core function runtime logging&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;If you want to learn more about how to write in C# or how certain statements work, we recommend taking a basic &lt;a href=\"https://stepik.org/course/4143/promo\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;course on Stepik&lt;/a&gt;.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"With Cloud Functions, you can run applications written in C# (CSharp) for .NET Core. The service provides the .NET Core 3.1.417 runtime environment with C# 8.0 and Ubuntu 18.04."}],"title":"Developing in .NET Core in Yandex Cloud Functions. Overview","description":"With Cloud Functions, you can run applications written in C# (CSharp) for .NET Core. The service provides the .NET Core 3.1.417 runtime environment with C# 8.0 and Ubuntu 18.04."},"headings":[],"title":"Developing in .NET Core. Overview"},"router":{"pathname":"en/functions/lang/csharp/index","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/functions/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>MTU and TCP MSS | Yandex Virtual Private Cloud</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="The maximum transmission unit (MTU) is the maximum size of a data packet, in bytes, that you can transmit over a network segment. Generally, the MTU is 1500 bytes; however, MTUs may vary in different networks the packets are transmitted through.">
+        <meta name="keywords" content="mtu,what is mtu">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;&lt;a href=\"https://en.wikipedia.org/wiki/Maximum_transmission_unit\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Maximum Transmission Unit&lt;/a&gt; (MTU) is the maximum data packet size, in bytes, transmittable over a &lt;a href=\"en/vpc/concepts/network.html#network\"&gt;network&lt;/a&gt; segment.&lt;/p&gt;\n&lt;p&gt;Generally, the MTU is 1500 bytes; however, MTUs may vary in different networks the packets are transmitted through. For example, when using &lt;a href=\"en/vpc/ddos-protection/index.html\"&gt;Yandex DDoS Protection&lt;/a&gt; or VPN tunnels, the MTU value should be lower to avoid losing packets. Packet loss due to MTU issues may look like an unresponsive TCP session, such as during a TLS handshake or SSH access.&lt;/p&gt;\n&lt;p&gt;There are two ways to impact the size of transmitted packets:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;Set the MTU through your &lt;a href=\"en/compute/concepts/vm.html\"&gt;VM&lt;/a&gt; interface: this will affect all types of transmitted packets.&lt;/li&gt;\n&lt;li&gt;Set the TCP &lt;a href=\"https://en.wikipedia.org/wiki/Maximum_segment_size\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;MSS&lt;/a&gt;. The TCP MSS can only be set for certain packets, for example, those transmitted through the default route.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;div class=\"yfm-note yfm-accent-alert\" note-type=\"alert\"&gt;&lt;p class=\"yfm-note-title\"&gt;Внимание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;When you enable DDoS Protection, you should set the MTU to 1450 bytes if you need to limit the size of all packets, and the TCP MSS to 1410 if you only need to limit the size of TCP packets.&lt;/p&gt;\n&lt;p&gt;You can learn how to configure the MTU for various platforms in Yandex Cloud &lt;a href=\"en/vpc/operations/adjust-mtu-ddos-protection.html\"&gt;here&lt;/a&gt;.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;If you use VPN tunnels, reduce the MTU and TCP MSS values to the size of the tunnel headers and TCP headers, respectively.&lt;/p&gt;\n&lt;h2 id=\"examples\"&gt;&lt;a href=\"en/vpc/concepts/mtu-mss.html#examples\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Use cases&lt;/span&gt;&lt;/a&gt;Use cases&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/vpc/tutorials/remote-wireguard-vpn.html\"&gt;Secure user access to cloud resources based on WireGuard VPN&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"The maximum transmission unit (MTU) is the maximum size of a data packet, in bytes, that you can transmit over a network segment. Generally, the MTU is 1500 bytes; however, MTUs may vary in different networks the packets are transmitted through."}],"description":"The maximum transmission unit (MTU) is the maximum size of a data packet, in bytes, that you can transmit over a network segment. Generally, the MTU is 1500 bytes; however, MTUs may vary in different networks the packets are transmitted through.","keywords":["mtu","what is mtu"]},"headings":[{"title":"Use cases","href":"en/vpc/concepts/mtu-mss.html#examples","level":2}],"title":"MTU and TCP MSS"},"router":{"pathname":"en/vpc/concepts/mtu-mss","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/vpc/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

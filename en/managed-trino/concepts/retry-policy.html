@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Fault-tolerant query execution in a Managed Service for Trino cluster | Yandex Managed Service for Trino</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Managed Service for Trino clusters support the &lt;a href=\"https://trino.io/docs/current/admin/fault-tolerant-execution.html\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;fault-tolerant execution&lt;/a&gt; mechanism. By default, when resources are insufficient or a query fails with an error, the &lt;a href=\"en/managed-trino/concepts/index.html#workers\"&gt;worker&lt;/a&gt; will stop processing the query and you will need to run it again manually. With fault-tolerant execution enabled, the query or its component task will be retried in the event of failure.&lt;/p&gt;\n&lt;p&gt;To ensure fault-tolerant execution of queries, Exchange Manager regularly exports intermediate results to an Object Storage service bucket. If a query fails, the &lt;a href=\"en/managed-trino/concepts/index.html#coordinator\"&gt;coordinator&lt;/a&gt; will assign the retry to another worker, which can use the previously processed data.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Fault-tolerant execution does not apply to incorrect or misspelled queries.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;Fault-tolerant execution is only supported for the following &lt;a href=\"en/managed-trino/concepts/index.html#connector\"&gt;connectors&lt;/a&gt;:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Delta Lake&lt;/li&gt;\n&lt;li&gt;Hive&lt;/li&gt;\n&lt;li&gt;Iceberg&lt;/li&gt;\n&lt;li&gt;Oracle &lt;code&gt;&lt;b&gt;&lt;small&gt;Preview&lt;/small&gt;&lt;/b&gt;&lt;/code&gt;&lt;/li&gt;\n&lt;li&gt;PostgreSQL&lt;/li&gt;\n&lt;li&gt;MS SQL Server &lt;code&gt;&lt;b&gt;&lt;small&gt;Preview&lt;/small&gt;&lt;/b&gt;&lt;/code&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;To enable fault-tolerant execution, select the &lt;strong&gt;Retry object type&lt;/strong&gt; parameter under &lt;strong&gt;Retry policy&lt;/strong&gt; when &lt;a href=\"en/managed-trino/operations/cluster-create.html\"&gt;creating&lt;/a&gt; or &lt;a href=\"en/managed-trino/operations/cluster-update.html\"&gt;updating&lt;/a&gt; a cluster:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;strong&gt;Task&lt;/strong&gt;: Retries an intermediate task within the query which caused worker failure.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-warning\" note-type=\"warning\"&gt;&lt;p class=\"yfm-note-title\"&gt;Важно&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;For high volumes of simple queries, retrying tasks may lead to longer delay in complex batch queries. We recommend creating a dedicated Managed Service for Trino cluster with task retry settings for complex batch queries.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;strong&gt;Query&lt;/strong&gt;: Retries the &lt;a href=\"en/managed-trino/concepts/index.html#query-execution\"&gt;entire query&lt;/a&gt; which caused worker failure.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;For more information about fault-tolerant query execution, see the &lt;a href=\"https://trino.io/docs/current/admin/fault-tolerant-execution.html\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;official documentation&lt;/a&gt;.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[],"title":"Fault-tolerant query execution in a Managed Service for Trino cluster"},"router":{"pathname":"en/managed-trino/concepts/retry-policy","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/managed-trino/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Network load balancer types | Yandex Network Load Balancer</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="You can deploy the following network load balancer configurations in Yandex Cloud: EXTERNAL to handle internet traffic and INTERNAL to handle internal Virtual Private Cloud traffic.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;You can only set the load balancer type (internal or external) when creating it and cannot change it later.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;Here are the options for deploying a network load balancer in Yandex Cloud:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;External load balancer (&lt;code&gt;EXTERNAL&lt;/code&gt;), which is created by default. It is used to handle Internet traffic.&lt;/li&gt;\n&lt;li&gt;Internal load balancer (&lt;code&gt;INTERNAL&lt;/code&gt;), which is used to handle internal Virtual Private Cloud traffic.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;These load balancers operate similarly, but you should keep the following distinctions in mind:&lt;/p&gt;\n&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th&gt;&lt;strong&gt;Load balancer property&lt;/strong&gt;&lt;/th&gt;\n&lt;th&gt;&lt;strong&gt;External&lt;/strong&gt;&lt;/th&gt;\n&lt;th&gt;&lt;strong&gt;Internal&lt;/strong&gt;&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;Listener IP address&lt;/td&gt;\n&lt;td&gt;&lt;a href=\"en/vpc/concepts/ips.html\"&gt;Public&lt;/a&gt; IP addresses only&lt;/td&gt;\n&lt;td&gt;IP addresses from &lt;a href=\"https://www.ietf.org/rfc/rfc1918.txt\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;RFC-1918&lt;/a&gt; only&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Blocking the listener target port for traffic on target VMs&lt;/td&gt;\n&lt;td&gt;Active (*)&lt;/td&gt;\n&lt;td&gt;Blocked&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Blocking the listener target port for health checks on target VMs&lt;/td&gt;\n&lt;td&gt;Active&lt;/td&gt;\n&lt;td&gt;Blocked&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Locality in traffic processing&lt;/td&gt;\n&lt;td&gt;-&lt;/td&gt;\n&lt;td&gt;&lt;a href=\"en/network-load-balancer/concepts/specifics.html#nlb-int-locality\"&gt;Considerations apply&lt;/a&gt;&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Use of static routes&lt;/td&gt;\n&lt;td&gt;-&lt;/td&gt;\n&lt;td&gt;&lt;a href=\"en/network-load-balancer/concepts/specifics.html#nlb-int-routing\"&gt;Considerations apply&lt;/a&gt;&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n&lt;p&gt;Explanation of the table:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;The VM ports (Target-Port) used to receive traffic from the internal load balancer and health checks become unavailable for connecting.&lt;br /&gt;\nThe VMs will only receive traffic from the internal load balancer. The same restriction will not allow a VM from the load balancer's target group to access it through the port being used.&lt;/li&gt;\n&lt;li&gt;(*) A VM from the load balancer's target group cannot access itself through the target port.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"examples\"&gt;&lt;a href=\"en/network-load-balancer/concepts/nlb-types.html#examples\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Use cases&lt;/span&gt;&lt;/a&gt;Use cases&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/network-load-balancer/tutorials/mssql-alwayson-lb.html\"&gt;Deploying an Always On availability group with an internal network load balancer&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/network-load-balancer/tutorials/vpc-cr-access.html\"&gt;Connecting to {{ container-registry-name }} from {{ vpc-name }}&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/network-load-balancer/tutorials/storage-vpc-access.html\"&gt;Connecting to {{ objstorage-name }} from {{ vpc-name }}&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/network-load-balancer/tutorials/route-switcher.html\"&gt;Implementing fault-tolerant scenarios for NAT VMs&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/network-load-balancer/tutorials/dns-integration.html\"&gt;Integrating Cloud DNS and a corporate DNS service&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/network-load-balancer/tutorials/migration-from-nlb-to-alb/index.html\"&gt;Migrating services from an NLB to L7 ALB for DDoS protection using Yandex Smart Web Security&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"You can deploy the following network load balancer configurations in Yandex Cloud: EXTERNAL to handle internet traffic and INTERNAL to handle internal Virtual Private Cloud traffic."}],"title":"Network load balancer types","description":"You can deploy the following network load balancer configurations in Yandex Cloud: EXTERNAL to handle internet traffic and INTERNAL to handle internal Virtual Private Cloud traffic."},"headings":[{"title":"Use cases","href":"en/network-load-balancer/concepts/nlb-types.html#examples","level":2}],"title":"Network load balancer types"},"router":{"pathname":"en/network-load-balancer/concepts/nlb-types","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/network-load-balancer/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

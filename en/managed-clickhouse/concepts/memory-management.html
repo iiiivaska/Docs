@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Memory management in Managed Service for ClickHouse® | Yandex Managed Service for ClickHouse®</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;The amount of RAM available for using ClickHouse® is specified in the &lt;a href=\"https://clickhouse.com/docs/en/operations/server-configuration-parameters/settings/#max_server_memory_usage\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Max server memory usage&lt;/a&gt; setting.&lt;/p&gt;\n&lt;p&gt;It also affects the maximum value of the &lt;a href=\"en/managed-clickhouse/concepts/settings-list.html#setting-max-memory-usage\"&gt;Max memory usage&lt;/a&gt; setting.&lt;/p&gt;\n&lt;p&gt;As opposed to other &lt;a href=\"en/managed-clickhouse/concepts/settings-list.html\"&gt;DBMS settings&lt;/a&gt;, you cannot change the &lt;strong&gt;Max server memory usage&lt;/strong&gt; setting value directly. Managed Service for ClickHouse® sets its value automatically depending on the amount of RAM available to ClickHouse® hosts:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;RAM less than 10 GB: Setting value is 1 GB less than the host's RAM.&lt;/li&gt;\n&lt;li&gt;RAM more or equal to 10 GB and less than 40 GB: Setting value is 90% of the host's RAM.&lt;/li&gt;\n&lt;li&gt;RAM more or equal to 40 GB: Setting value is 4 GB less than the host's RAM.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;The remaining RAM is committed to the OS and auxiliary services such as monitoring or backups.&lt;/p&gt;\n&lt;p&gt;You can only change the &lt;strong&gt;Max server memory usage&lt;/strong&gt; setting value along with the &lt;a href=\"en/managed-clickhouse/concepts/instance-types.html\"&gt;host class&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;ClickHouse® is a registered trademark of &lt;a href=\"https://clickhouse.com\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;ClickHouse, Inc&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[],"title":"Memory management in Managed Service for ClickHouse®"},"router":{"pathname":"en/managed-clickhouse/concepts/memory-management","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/managed-clickhouse/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

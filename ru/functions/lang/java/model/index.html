@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../../" />
+        <title>Модель программирования на языке Java | Yandex Cloud Functions</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Из статьи вы узнаете, какие модели программирования на языке Java предоставляет сервис Cloud Functions, а также ознакомитесь с требованиями к обработчику.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Сервис Cloud Functions предоставляет четыре модели программирования на языке Java — с помощью интерфейсов &lt;a href=\"ru/functions/lang/java/model/jdk-function.html\"&gt;Function&lt;/a&gt; и &lt;a href=\"ru/functions/lang/java/model/yc-function.html\"&gt;YcFunction&lt;/a&gt;, класса &lt;a href=\"ru/functions/lang/java/model/servlet-api.html\"&gt;HttpServlet&lt;/a&gt;, а также &lt;a href=\"ru/functions/lang/java/model/spring-boot.html\"&gt;Spring Boot&lt;/a&gt;. Первые три способа задания обработчика функций подразумевают написание своих реализаций данных интерфейсов или классов, а последний — загрузку приложения в исходном виде без каких-либо изменений.&lt;/p&gt;\n&lt;p&gt;Разница между моделями &lt;a href=\"ru/functions/lang/java/model/jdk-function.html\"&gt;Function&lt;/a&gt; и &lt;a href=\"ru/functions/lang/java/model/yc-function.html\"&gt;YcFunction&lt;/a&gt; состоит в наличии &lt;a href=\"ru/functions/lang/java/context.html\"&gt;контекста вызова&lt;/a&gt;. Если, например, нужно взаимодействовать с сервисами Yandex Cloud при помощи &lt;a href=\"ru/functions/lang/java/sdk.html\"&gt;SDK&lt;/a&gt;, то рекомендуем выбрать &lt;a href=\"ru/functions/lang/java/model/yc-function.html\"&gt;YcFunction&lt;/a&gt;. А модель использования класса &lt;a href=\"ru/functions/lang/java/model/servlet-api.html\"&gt;HttpServlet&lt;/a&gt; позволяет получить полный контроль над возвращаемым значением и &lt;code&gt;HTTP&lt;/code&gt;-методом, с помощью которого была вызвана функция, а также, как и модель &lt;code&gt;YcFunction&lt;/code&gt;, дает доступ к &lt;a href=\"ru/functions/lang/java/context.html\"&gt;контексту вызова&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Для моделей &lt;a href=\"ru/functions/lang/java/model/jdk-function.html\"&gt;Function&lt;/a&gt; и &lt;a href=\"ru/functions/lang/java/model/yc-function.html\"&gt;YcFunction&lt;/a&gt; есть два обособленных типа: &lt;code&gt;byte[]&lt;/code&gt; и &lt;code&gt;String&lt;/code&gt;. Работа с ними отличается от работы с другими типами. При их использовании в качестве типа аргумента функции-обработчика среда выполнения не будет преобразовывать входящий запрос в &lt;code&gt;JSON&lt;/code&gt;-интерпретацию для этих типов, а передаст его напрямую в пользовательскую функцию-обработчик. Исключением являются случаи, когда используется параметр &lt;a href=\"ru/functions/concepts/function-invoke.html#http\"&gt;?integration=raw&lt;/a&gt;.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;В качестве библиотеки для сериализации и десериализации из &lt;code&gt;JSON&lt;/code&gt; используется &lt;a href=\"http://jsoniter.com/java-features.html\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;jsoniter&lt;/a&gt;.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;h2 id=\"requirements\"&gt;&lt;a href=\"ru/functions/lang/java/model/index.html#requirements\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Требования к обработчику&lt;/span&gt;&lt;/a&gt;Требования к обработчику&lt;/h2&gt;\n&lt;p&gt;Вне зависимости от выбранной модели загрузка проекта осуществляется одним из способов: в виде исходного кода, JAR-архива или Maven-проекта. Также на класс, содержащий функцию-обработчик, применяются следующие требования:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;Он должен быть публичным.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;У класса должен быть публичный конструктор без аргументов.&lt;/p&gt;\n&lt;p&gt;По умолчанию он есть. Но если вы создали свой конструктор, принимающий аргументы, создайте также конструктор, не принимающий никаких аргументов.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Он не должен быть &lt;a href=\"https://docs.oracle.com/javase/8/docs/technotes/guides/language/generics.html\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;обобщенным&lt;/a&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Из статьи вы узнаете, какие модели программирования на языке Java предоставляет сервис Cloud Functions, а также ознакомитесь с требованиями к обработчику."}],"title":"Модель программирования на языке Java","description":"Из статьи вы узнаете, какие модели программирования на языке Java предоставляет сервис Cloud Functions, а также ознакомитесь с требованиями к обработчику."},"headings":[{"title":"Требования к обработчику","href":"ru/functions/lang/java/model/index.html#requirements","level":2}],"title":"Модель программирования на языке Java"},"router":{"pathname":"ru/functions/lang/java/model/index","depth":6,"base":"../../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/functions/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

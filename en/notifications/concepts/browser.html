@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>In-browser push notifications | Yandex Cloud Notification Service</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;&lt;em&gt;In-browser push notifications&lt;/em&gt; are messages popping up in your browser.&lt;/p&gt;\n&lt;p&gt;Push notifications may inform you about new content, special offers, and other key updates. Browser notifications work across different platforms: desktops, smartphones, and tablets with any OS. Users do not need to install additional software to receive notifications, a standard browser is enough.&lt;/p&gt;\n&lt;p&gt;Push notifications are also supported in progressive web apps (&lt;a href=\"https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B3%D1%80%D0%B5%D1%81%D1%81%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5_%D0%B2%D0%B5%D0%B1-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;PWA&lt;/a&gt;). A PWA is a web application that runs in a browser but also has mobile app features. For example, PWAs can work offline but do not require users to download updates; updates are deployed on the server side.&lt;/p&gt;\n&lt;p&gt;To send a notification to the browser over a secure channel, the user must subscribe to notifications through the notification server used by their browser. Then you need to create an endpoint for this user in the CNS notification channel.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;The service is subject to limitations. For more information, see &lt;a href=\"en/notifications/concepts/limits.html\"&gt;Yandex Cloud Notification Service quotas and limits&lt;/a&gt;.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;To set up push notifications:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;\n&lt;p&gt;In CNS, create the &lt;strong&gt;Push notifications in browser&lt;/strong&gt; channel.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;From the user browser, call the JavaScript &lt;a href=\"https://developer.mozilla.org/en-US/docs/Web/API/PushManager/subscribe#applications\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;subscribe&lt;/a&gt; method using a &lt;a href=\"https://developer.mozilla.org/ru/docs/Web/API/Service_Worker_API/Using_Service_Workers\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Service Worker&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;When the method is called, the browser sends a request to its notification delivery server. For example, Google Chrome sends a request to Firebase Cloud Messaging (FCM), and Safari, to Apple Push Notification service (APNs). The response will return a &lt;a href=\"https://developer.mozilla.org/en-US/docs/Web/API/PushSubscription\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;PushSubscription&lt;/a&gt; object.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Convert the object you got to JSON by calling the &lt;a href=\"https://developer.mozilla.org/en-US/docs/Web/API/PushSubscription/toJSON\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;toJSON&lt;/a&gt; method.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Use this JSON when creating the endpoint. Through this endpoint, you will send notifications to the user.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;To send a notification, create a message in CNS and specify the endpoint ID (ARN) as the recipient.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ol&gt;\n&lt;p&gt;To send notifications to different users, create a database of endpoints for all users.&lt;/p&gt;\n&lt;p&gt;This is how push notifications are delivered:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;Your web app initiates a notification through an in-browser push notification channel.&lt;/li&gt;\n&lt;li&gt;CNS receives the send command.&lt;/li&gt;\n&lt;li&gt;CNS sends notifications to the servers specified in the endpoints.&lt;/li&gt;\n&lt;li&gt;Notification servers (FCM, APNs) deliver notifications to user browsers.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;p&gt;Working with in-browser push notifications is similar to working with mobile ones.&lt;/p&gt;\n&lt;h4 id=\"see-also\"&gt;&lt;a href=\"en/notifications/concepts/browser.html#see-also\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;See also&lt;/span&gt;&lt;/a&gt;See also&lt;/h4&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/notifications/concepts/index.html\"&gt;Service overview&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/notifications/quickstart-push.html\"&gt;Getting started with push notifications&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/notifications/tools/aws-cli.html\"&gt;Getting started with the service via the AWS CLI&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/notifications/concepts/sms.html\"&gt;SMS&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[],"title":"In-browser push notifications"},"router":{"pathname":"en/notifications/concepts/browser","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/notifications/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

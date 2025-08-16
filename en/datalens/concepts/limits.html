@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Yandex DataLens quotas and limits | Yandex DataLens</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="In this article, you will learn about quotas and limits in DataLens.">
+        <meta name="editable" content="false">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;In Yandex Cloud, the following limits apply to services:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"https://console.yandex.cloud/cloud?section=quotas\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;&lt;em&gt;Quotas&lt;/em&gt;&lt;/a&gt; are organizational constraints that can be changed by support on request.&lt;/li&gt;\n&lt;li&gt;&lt;em&gt;Limits&lt;/em&gt; are technical constraints of the Yandex Cloud architecture. You cannot change the limits.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h4 id=\"datalens-quotas\"&gt;&lt;a href=\"en/datalens/concepts/limits.html#datalens-quotas\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Quotas&lt;/span&gt;&lt;/a&gt;Quotas&lt;/h4&gt;\n&lt;p&gt;There are no quotas for DataLens.&lt;/p&gt;\n&lt;h4 id=\"datalens-common-limits\"&gt;&lt;a href=\"en/datalens/concepts/limits.html#datalens-common-limits\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;General limits&lt;/span&gt;&lt;/a&gt;General limits&lt;/h4&gt;\n&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;DataLens has no limitation on the amount of data on the source you are connecting to.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th&gt;Type of limit&lt;/th&gt;\n&lt;th&gt;Value&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;Maximum number of DataLens instances per organization.&lt;/td&gt;\n&lt;td&gt;1&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Maximum size of imported CSV file&lt;/td&gt;\n&lt;td&gt;200 MB&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Maximum number of tables in a single dataset&lt;/td&gt;\n&lt;td&gt;32&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Maximum number of fields in a single dataset&lt;/td&gt;\n&lt;td&gt;1200&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Maximum chart export size&lt;/td&gt;\n&lt;td&gt;50 MB&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n&lt;h4 id=\"datalens-chart-data-limits\"&gt;&lt;a href=\"en/datalens/concepts/limits.html#datalens-chart-data-limits\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Chart data limits&lt;/span&gt;&lt;/a&gt;Chart data limits&lt;/h4&gt;\n&lt;p&gt;Charts in DataLens can only display a limited amount of data. If the number of rows (columns and cells for pivot tables) in a dataset exceeds the established limit, the chart will not be built. Therefore, to build a chart from data in a large dataset, select a part of the data to display based on the limits below using the &lt;a href=\"en/datalens/dataset/settings.html#default-setting\"&gt;filters&lt;/a&gt;:&lt;/p&gt;\n&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th&gt;Chart type&lt;/th&gt;\n&lt;th&gt;I/O&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;strong&gt;Charts&lt;/strong&gt;&lt;/td&gt;\n&lt;td&gt;&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Line chart&lt;/td&gt;\n&lt;td&gt;75,000 rows&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Area chart&lt;br /&gt;Normalized stacked area chart&lt;/td&gt;\n&lt;td&gt;75,000 rows&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Column chart&lt;br /&gt;Normalized column chart&lt;/td&gt;\n&lt;td&gt;75,000 rows&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Bar chart&lt;br /&gt;Normalized bar chart&lt;/td&gt;\n&lt;td&gt;75,000 rows&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Scatter chart&lt;/td&gt;\n&lt;td&gt;75,000 rows&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Pie chart&lt;/td&gt;\n&lt;td&gt;1,000 rows&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Tree chart&lt;/td&gt;\n&lt;td&gt;1,000 rows&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;strong&gt;Tables&lt;/strong&gt;&lt;/td&gt;\n&lt;td&gt;&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Table&lt;/td&gt;\n&lt;td&gt;100,000 rows&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Pivot table&lt;/td&gt;\n&lt;td&gt;100,000 cells&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Pivot table&lt;/td&gt;\n&lt;td&gt;800 columns&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;strong&gt;Geomaps&lt;/strong&gt;&lt;/td&gt;\n&lt;td&gt;&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Point map&lt;/td&gt;\n&lt;td&gt;40,000 rows&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Point map with clusters&lt;/td&gt;\n&lt;td&gt;40,000 points&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Choropleth map&lt;/td&gt;\n&lt;td&gt;40,000 rows&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Heat map&lt;/td&gt;\n&lt;td&gt;40,000 rows&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Polyline map&lt;/td&gt;\n&lt;td&gt;40,000 rows&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"In this article, you will learn about quotas and limits in DataLens."}],"title":"Yandex DataLens quotas and limits","description":"In this article, you will learn about quotas and limits in DataLens.","editable":false},"headings":[],"title":"Quotas and limits in DataLens"},"router":{"pathname":"en/datalens/concepts/limits","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/datalens/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

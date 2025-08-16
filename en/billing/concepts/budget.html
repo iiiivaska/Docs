@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Budget | Yandex Cloud Billing</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;A &lt;em&gt;budget&lt;/em&gt; is a way to control resource spending in Yandex Cloud.&lt;/p&gt;\n&lt;p&gt;You use a budget to configure who will get notifications and for which threshold. You can set multiple thresholds and define different notification recipients for each one.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Reaching a pre-set threshold does not affect subsequent resource utilization.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;h2 id=\"budget-type\"&gt;&lt;a href=\"en/billing/concepts/budget.html#budget-type\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Budget types&lt;/span&gt;&lt;/a&gt;Budget types&lt;/h2&gt;\n&lt;p&gt;You can use different budget types to track the use of funds by resources or your personal account balance.&lt;/p&gt;\n&lt;h3 id=\"consumption-budget\"&gt;&lt;a href=\"en/billing/concepts/budget.html#consumption-budget\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Usage budgets&lt;/span&gt;&lt;/a&gt;Usage budgets&lt;/h3&gt;\n&lt;p&gt;In usage budgets, you set a spending limit for given resources over the calculation period. Users get notified as soon as consumption exceeds the specified threshold.&lt;/p&gt;\n&lt;p&gt;The following types of usage budgets are available:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;em&gt;Cost&lt;/em&gt;: Keeps track of the cost of resources without applying any discounts.&lt;/li&gt;\n&lt;li&gt;&lt;em&gt;Due and payable&lt;/em&gt;: Keeps track of the cost of resources with discounts and active promo codes applied. This type is set by default when creating a billing account.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Budgets keep usage totals over the entire tracking period. For example, a budget created in the middle of the month will still keep track of all the monthly costs for the specified resources. You can set the tracking period to be a month, a quarter, or a year. As each subsequent tracking period begins, the budget will reset automatically. You can also set a custom tracking period by specifying the start and end dates. This type of budget will not reset after it ends.&lt;/p&gt;\n&lt;h3 id=\"balance-budget\"&gt;&lt;a href=\"en/billing/concepts/budget.html#balance-budget\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Balance budget&lt;/span&gt;&lt;/a&gt;Balance budget&lt;/h3&gt;\n&lt;p&gt;The &lt;em&gt;Balance&lt;/em&gt; budget type keeps track of your personal account balance and checks it against a specified threshold. Users get notified when a personal account balance falls below the threshold value.&lt;/p&gt;\n&lt;h2 id=\"examples\"&gt;&lt;a href=\"en/billing/concepts/budget.html#examples\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Use cases&lt;/span&gt;&lt;/a&gt;Use cases&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/billing/tutorials/serverless-trigger-budget-queue-vm-tg.html\"&gt;Creating triggers that invoke {{ sf-name }} functions to stop a VM and send Telegram notifications&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/billing/tutorials/serverless-trigger-budget-vm.html\"&gt;Creating a budget trigger that invokes a {{ sf-name }} function to stop VM instances&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h5 id=\"see-also\"&gt;&lt;a href=\"en/billing/concepts/budget.html#see-also\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;See also&lt;/span&gt;&lt;/a&gt;See also&lt;/h5&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/billing/operations/budgets.html\"&gt;Enabling notifications&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Budget types","href":"en/billing/concepts/budget.html#budget-type","level":2,"items":[{"title":"Usage budgets","href":"en/billing/concepts/budget.html#consumption-budget","level":3},{"title":"Balance budget","href":"en/billing/concepts/budget.html#balance-budget","level":3}]},{"title":"Use cases","href":"en/billing/concepts/budget.html#examples","level":2}],"title":"Budget"},"router":{"pathname":"en/billing/concepts/budget","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/billing/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

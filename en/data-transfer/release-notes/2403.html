@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Yandex Data Transfer release notes: March 2024 | Yandex Data Transfer</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="This section outlines the changes made to Data Transfer in March 2024.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"new-features\"&gt;&lt;a href=\"en/data-transfer/release-notes/2403.html#new-features\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;New features&lt;/span&gt;&lt;/a&gt;New features&lt;/h2&gt;\n&lt;ol&gt;\n&lt;li&gt;\n&lt;p&gt;Added the following parameters for working with transfers using &lt;a href=\"en/data-transfer/tf-ref.html\"&gt;Terraform&lt;/a&gt;:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;code&gt;yds_source&lt;/code&gt; and &lt;code&gt;yds_target&lt;/code&gt; in the &lt;code&gt;yandex_datatransfer_endpoint&lt;/code&gt; resource, for working with Data Streams endpoints.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;runtime&lt;/code&gt; and &lt;code&gt;transformation&lt;/code&gt; in the &lt;code&gt;yandex_datatransfer_transfer&lt;/code&gt; resource, for data transformation support.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;changefeed_custom_name&lt;/code&gt; in the &lt;code&gt;yandex_datatransfer_endpoint&lt;/code&gt; resource, for changefeed management in a Managed Service for YDB source.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;unescape_string_values&lt;/code&gt; in the &lt;code&gt;yandex_datatransfer_endpoint&lt;/code&gt; resource, for processing string values in JSON files.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Documented &lt;a href=\"en/data-transfer/troubleshooting/index.html#overview\"&gt;troubleshooting procedures&lt;/a&gt; for errors occurring in the service.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;For PostgreSQL endpoints in custom installations, added the option to specify &lt;a href=\"en/data-transfer/operations/endpoint/source/postgresql.html#on-premise\"&gt;multiple host values&lt;/a&gt; in &lt;code&gt;&amp;lt;host&amp;gt;:&amp;lt;port&amp;gt;&lt;/code&gt; format if cluster hosts are on different ports.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ol&gt;\n&lt;h2 id=\"problems-solved\"&gt;&lt;a href=\"en/data-transfer/release-notes/2403.html#problems-solved\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Fixed issues&lt;/span&gt;&lt;/a&gt;Fixed issues&lt;/h2&gt;\n&lt;ol&gt;\n&lt;li&gt;\n&lt;p&gt;Fixed the memory call error when transferring data from &lt;a href=\"en/data-transfer/operations/endpoint/source/elasticsearch.html\"&gt;Elasticsearch&lt;/a&gt; to &lt;a href=\"en/data-transfer/operations/endpoint/target/opensearch.html\"&gt;OpenSearch&lt;/a&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Restored performance of transfers from the &lt;a href=\"en/data-transfer/operations/endpoint/source/mssql.html\"&gt;Microsoft SQL Server (Airbyte®)&lt;/a&gt; source when a subnet is specified in the endpoint settings.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Fixed the error of loading data to &lt;a href=\"en/data-transfer/operations/endpoint/target/clickhouse.html\"&gt;ClickHouse®&lt;/a&gt; due to missing shard names.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Fixed the error of logging incorrect timezones in the cloud log.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ol&gt;\n&lt;p&gt;&lt;em&gt;ClickHouse® is a registered trademark of &lt;a href=\"https://clickhouse.com\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;ClickHouse, Inc&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"This section outlines the changes made to Data Transfer in March 2024."}],"title":"Yandex Data Transfer release notes: March 2024","description":"This section outlines the changes made to Data Transfer in March 2024."},"headings":[{"title":"New features","href":"en/data-transfer/release-notes/2403.html#new-features","level":2},{"title":"Fixed issues","href":"en/data-transfer/release-notes/2403.html#problems-solved","level":2}],"title":"Data Transfer release notes: March 2024"},"router":{"pathname":"en/data-transfer/release-notes/2403","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/data-transfer/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

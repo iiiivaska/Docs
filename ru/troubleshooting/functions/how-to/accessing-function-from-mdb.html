@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Как подключиться из функции к MDB | Все решения</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"case-description\"&gt;&lt;a href=\"ru/troubleshooting/functions/how-to/accessing-function-from-mdb.html#case-description\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Описание сценария&lt;/span&gt;&lt;/a&gt;Описание сценария&lt;/h2&gt;\n&lt;p&gt;Необходимо подключиться к управляемой базе данных из функции.&lt;/p&gt;\n&lt;h2 id=\"case-resolution\"&gt;&lt;a href=\"ru/troubleshooting/functions/how-to/accessing-function-from-mdb.html#case-resolution\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Решение&lt;/span&gt;&lt;/a&gt;Решение&lt;/h2&gt;\n&lt;p&gt;По умолчанию облачная функция запускается в изолированной IPv4-сети с включенным &lt;a href=\"ru/vpc/concepts/gateways.html\"&gt;NAT-шлюзом&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Для доступа к кластеру укажите в параметрах функции идентификатор вашей облачной сети, в которой находится целевой кластер. В этом случае функция будет иметь доступ не только в интернет, но и к пользовательским ресурсам, которые находятся в указанной сети, включая виртуальные машины. Подробнее пишем &lt;a href=\"ru/functions/concepts/networking.html\"&gt;в документации&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Также вы можете настроить доступ к базе данных из функции через внешние сети. Для этого понадобится включить публичный доступ на кластере базы данных. Нужно будет настроить шифрованное соединение: при подключении к базе данных из внешних сетей оно обязательно, таковы требования стандарта PCI DSS. Подробная инструкция для подключения к управляемому кластеру Managed Service for MySQL® есть в нашей &lt;a href=\"ru/managed-mysql/operations/connect.html\"&gt;документации&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"if-nothing-worked\"&gt;&lt;a href=\"ru/troubleshooting/functions/how-to/accessing-function-from-mdb.html#if-nothing-worked\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Если ничего не получилось&lt;/span&gt;&lt;/a&gt;Если ничего не получилось&lt;/h2&gt;\n&lt;p&gt;Если вышеописанные действия не помогли решить задачу, &lt;a href=\"https://center.yandex.cloud/support\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;создайте запрос в техническую поддержку&lt;/a&gt;. При создании запроса укажите следующую информацию:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;Идентификатор облачной функции.&lt;/li&gt;\n&lt;li&gt;Описание проблемы.&lt;/li&gt;\n&lt;/ol&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Описание сценария","href":"ru/troubleshooting/functions/how-to/accessing-function-from-mdb.html#case-description","level":2},{"title":"Решение","href":"ru/troubleshooting/functions/how-to/accessing-function-from-mdb.html#case-resolution","level":2},{"title":"Если ничего не получилось","href":"ru/troubleshooting/functions/how-to/accessing-function-from-mdb.html#if-nothing-worked","level":2}],"title":"Как подключиться из функции к MDB"},"router":{"pathname":"ru/troubleshooting/functions/how-to/accessing-function-from-mdb","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/troubleshooting/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

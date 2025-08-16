@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Что такое ID-токен | Yandex Identity and Access Management</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="ID-токен — специальный токен, выдаваемый сервисному аккаунту и необходимый для аутентификации от имени этого сервисного аккаунта в сторонней системе, поддерживающей аутентификацию по стандарту OIDC.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;&lt;a href=\"https://openid.net/specs/openid-connect-core-1_0.html#IDToken\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;ID-токен&lt;/a&gt; — специальный короткоживущий токен, выдаваемый &lt;a href=\"ru/iam/concepts/users/service-accounts.html\"&gt;сервисному аккаунту&lt;/a&gt; и необходимый для аутентификации от имени этого сервисного аккаунта в сторонней системе, поддерживающей аутентификацию по стандарту &lt;a href=\"https://openid.net/specs/openid-connect-core-1_0.html\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;OIDC&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;ID-токен создается на стороне Yandex Cloud и используется для обмена на токен доступа во внешней системе. Срок действия ID-токена составляет один час. Использовать ID-токен для аутентификации при обращении к &lt;a href=\"ru/api-design-guide/index.html\"&gt;API Yandex Cloud&lt;/a&gt; нельзя.&lt;/p&gt;\n&lt;h2 id=\"token-format\"&gt;&lt;a href=\"ru/iam/concepts/authorization/id-token.html#token-format\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Формат ID-токена&lt;/span&gt;&lt;/a&gt;Формат ID-токена&lt;/h2&gt;\n&lt;p&gt;ID-токен представляет собой  &lt;a href=\"https://ru.wikipedia.org/wiki/JSON_Web_Token\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;JSON Web Token&lt;/a&gt; (JWT) и состоит из трех частей, разделенных точкой: &lt;code&gt;&amp;lt;заголовок&amp;gt;.&amp;lt;тело&amp;gt;.&amp;lt;подпись&amp;gt;&lt;/code&gt;.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Заголовок&lt;/strong&gt; ID-токена содержит следующие атрибуты:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;code&gt;kid&lt;/code&gt; — идентификатор публичного ключа подписи, который необходимо использовать для проверки подписи токена.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;alg&lt;/code&gt; — алгоритм подписи.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Тело&lt;/strong&gt; ID-токена содержит следующие атрибуты:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;code&gt;iss&lt;/code&gt; — URL OIDC-провайдера Yandex Cloud: &lt;code&gt;https://auth.cloud.yandex.ru&lt;/code&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;sub&lt;/code&gt; — &lt;a href=\"ru/iam/operations/sa/get-id.html\"&gt;идентификатор&lt;/a&gt; сервисного аккаунта, передаваемый в параметре &lt;code&gt;subject-id&lt;/code&gt; при создании ID-токена.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;aud&lt;/code&gt; — ресурс, для которого будет предназначен токен. Передается в параметре &lt;code&gt;audience&lt;/code&gt; при создании ID-токена. Если при создании токена это значение не задано, по умолчанию подставляется значение идентификатора сервисного аккаунта, заданного в параметре &lt;code&gt;subject-id&lt;/code&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;exp&lt;/code&gt; — срок действия ID-токена в формате &lt;a href=\"https://ru.wikipedia.org/wiki/Unix-%D0%B2%D1%80%D0%B5%D0%BC%D1%8F\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Unix Time&lt;/a&gt;. Время жизни ID-токена с момента создания составляет один час.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;iat&lt;/code&gt; — время выпуска ID-токена в формате Unix Time.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;jti&lt;/code&gt; — уникальный идентификатор ID-токена, позволяющий не допустить его повторного использования.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Подпись ID-токена&lt;/strong&gt; позволяет убедиться, что токен не был изменен. Проверять подпись необходимо с помощью публичного ключа, &lt;a href=\"https://auth.yandex.cloud/oauth/jwks/keys\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;получив&lt;/a&gt; его в Yandex Cloud по идентификатору, указанному в поле &lt;code&gt;kid&lt;/code&gt; заголовка токена.&lt;/p&gt;\n&lt;p&gt;&lt;a href=\"ru/iam/operations/sa/get-id-token.html\"&gt;Выдать&lt;/a&gt; ID-токен сервисному аккаунту можно с помощью &lt;a href=\"ru/cli/index.html\"&gt;Yandex Cloud CLI&lt;/a&gt;.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"ID-токен — специальный токен, выдаваемый сервисному аккаунту и необходимый для аутентификации от имени этого сервисного аккаунта в сторонней системе, поддерживающей аутентификацию по стандарту OIDC."}],"title":"Что такое ID-токен","description":"ID-токен — специальный токен, выдаваемый сервисному аккаунту и необходимый для аутентификации от имени этого сервисного аккаунта в сторонней системе, поддерживающей аутентификацию по стандарту OIDC."},"headings":[{"title":"Формат ID-токена","href":"ru/iam/concepts/authorization/id-token.html#token-format","level":2}],"title":"ID-токен сервисного аккаунта"},"router":{"pathname":"ru/iam/concepts/authorization/id-token","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/iam/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>В чем различие между NAT-шлюзом и NAT-инстансом | Все решения</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"case-description\"&gt;&lt;a href=\"ru/troubleshooting/vpc/how-to/difference-nat-gateway-and-nat-instance.html#case-description\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Описание сценария&lt;/span&gt;&lt;/a&gt;Описание сценария&lt;/h2&gt;\n&lt;p&gt;Необходимо разобраться, в чем различие между NAT-шлюзом и NAT-инстансом.&lt;/p&gt;\n&lt;h2 id=\"case-resolution\"&gt;&lt;a href=\"ru/troubleshooting/vpc/how-to/difference-nat-gateway-and-nat-instance.html#case-resolution\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Решение&lt;/span&gt;&lt;/a&gt;Решение&lt;/h2&gt;\n&lt;p&gt;NAT-шлюз позволяет обеспечивать выход в интернет для всех ресурсов, расположенных в подсети, без создания дополнительных ВМ. Таким образом, это один из нетарифицируемых ресурсов Yandex Cloud. В то же время NAT-шлюз использует случайные публичные IP-адреса из &lt;a href=\"ru/vpc/concepts/ips.html\"&gt;определенных диапазонов&lt;/a&gt; – из-за этого не получится добавить адрес облачных ресурсов, находящихся за конкретным NAT-шлюзом, в белый список на стороне других сервисов.&lt;/p&gt;\n&lt;p&gt;NAT-инстанс позволяет решить эти недостатки, предоставляя возможность более гибко настроить NAT и управление трафиком. В обмен на эту возможность появляется необходимость &lt;a href=\"ru/vpc/tutorials/nat-instance/index.html#paid-resources\"&gt;оплаты его ресурсов&lt;/a&gt;: ВМ и публичного IP-адреса.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Описание сценария","href":"ru/troubleshooting/vpc/how-to/difference-nat-gateway-and-nat-instance.html#case-description","level":2},{"title":"Решение","href":"ru/troubleshooting/vpc/how-to/difference-nat-gateway-and-nat-instance.html#case-resolution","level":2}],"title":"В чем различие между NAT-шлюзом и NAT-инстансом"},"router":{"pathname":"ru/troubleshooting/vpc/how-to/difference-nat-gateway-and-nat-instance","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/troubleshooting/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

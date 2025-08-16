@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>How to configure test agent security groups | Yandex Load Testing</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Follow this guide to configure test agent security groups.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;div class=\"yfm-note yfm-accent-warning\" note-type=\"warning\"&gt;&lt;p class=\"yfm-note-title\"&gt;Важно&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Make sure to set up security groups before creating the &lt;a href=\"en/load-testing/concepts/agent.html\"&gt;agent&lt;/a&gt;. This way you can restrict the agent's access.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;ol&gt;\n&lt;li&gt;&lt;a href=\"en/vpc/operations/security-group-create.html\"&gt;Create&lt;/a&gt; an &lt;a href=\"en/load-testing/concepts/agent.html\"&gt;agent&lt;/a&gt; security group named &lt;code&gt;agent-sg&lt;/code&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/vpc/operations/security-group-add-rule.html\"&gt;Add rules&lt;/a&gt;:\n&lt;ol&gt;\n&lt;li&gt;\n&lt;p&gt;Rule for outbound HTTPS traffic to the Load Testing public API:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;strong&gt;Port range&lt;/strong&gt;: &lt;code&gt;443&lt;/code&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Protocol&lt;/strong&gt;: &lt;code&gt;TCP&lt;/code&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Destination name&lt;/strong&gt;: &lt;code&gt;CIDR&lt;/code&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;CIDR blocks&lt;/strong&gt;: &lt;code&gt;0.0.0.0/0&lt;/code&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;This will allow you to connect the agent to Load Testing to manage tests from the interface and get test results.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Inbound SSH traffic rule:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;strong&gt;Port range&lt;/strong&gt;: &lt;code&gt;22&lt;/code&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Protocol&lt;/strong&gt;: &lt;code&gt;TCP&lt;/code&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Destination name&lt;/strong&gt;: &lt;code&gt;CIDR&lt;/code&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;CIDR blocks&lt;/strong&gt;: &lt;code&gt;0.0.0.0/0&lt;/code&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;This will allow you to connect to the agent over SSH and manage tests from the console or collect debugging information.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Rule for outbound traffic when generating load to the test target:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;strong&gt;Port range&lt;/strong&gt;: &lt;code&gt;0-65535&lt;/code&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Protocol&lt;/strong&gt;: &lt;code&gt;Any&lt;/code&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Destination name&lt;/strong&gt;: &lt;code&gt;Security group&lt;/code&gt;.&lt;br /&gt;\nSelect &lt;code&gt;From list&lt;/code&gt;. Specify the &lt;a href=\"en/vpc/concepts/security-groups.html\"&gt;security group&lt;/a&gt; comprising the test target.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Create this rule for each test target with a unique security group.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ol&gt;\n&lt;/li&gt;\n&lt;/ol&gt;\n&lt;p&gt;If you plan to use multiple security groups for your agent, allow all traffic between them.&lt;br /&gt;\nTo assign another security group, &lt;a href=\"en/compute/operations/vm-control/vm-update.html\"&gt;update&lt;/a&gt; the VM network settings in Yandex Compute Cloud.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;You can specify more granular rules for your security groups, such as allowing traffic only within specific subnets.&lt;/p&gt;\n&lt;p&gt;Make sure security groups are properly configured for all subnets that will host traffic-generating agents.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Follow this guide to configure test agent security groups."}],"title":"How to configure test agent security groups","description":"Follow this guide to configure test agent security groups."},"headings":[],"title":"Configuring test agent security groups"},"router":{"pathname":"en/load-testing/operations/security-groups-agent","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/load-testing/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

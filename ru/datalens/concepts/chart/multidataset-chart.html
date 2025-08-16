@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Мультидатасетные чарты | Yandex DataLens</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Из статьи вы узнаете, что такое мультидатасетные чарты, и ознакомитесь с их особенностями.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Мультидатасетные чарты — чарты, которые отображают данные из разных датасетов.&lt;/p&gt;\n&lt;p&gt;Запросы для каждого датасета отрабатываются независимо друг от друга. Вы не можете создавать вычисляемые поля над полями из нескольких датасетов.&lt;br /&gt;\nПри добавлении второго датасета DataLens автоматически устанавливается связь по первому совпадению имени полей и типа данных полей.&lt;/p&gt;\n&lt;p&gt;При этом вы можете:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;изменять связи;&lt;/li&gt;\n&lt;li&gt;добавлять новые связи;&lt;/li&gt;\n&lt;li&gt;удалять связи.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Датасеты в чарте могут быть не связаны.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;Особенности работы со связанными датасетами в чарте, кроме случаев использования слоев в геочарте:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;в одном чарте могут быть использованы любые показатели из датасетов вне зависимости от связей;&lt;/li&gt;\n&lt;li&gt;в одном чарте можно использовать только связанные измерения;&lt;/li&gt;\n&lt;li&gt;фильтры по связанным измерениям применяются ко всем датасетам;&lt;/li&gt;\n&lt;li&gt;фильтры по несвязанным измерениям применяются только к своему датасету.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Особенности работы со связанными датасетами в геовизуализациях на разных слоях:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;в одном геослое могут быть использованы любые показатели из датасетов вне зависимости от связей;&lt;/li&gt;\n&lt;li&gt;в одном геослое можно использовать только связанные измерения;&lt;/li&gt;\n&lt;li&gt;фильтры в секции &lt;strong&gt;Общие фильтры&lt;/strong&gt; по связанным измерениям применяются ко всем датасетам во всех слоях;&lt;/li&gt;\n&lt;li&gt;фильтры в секции &lt;strong&gt;Общие фильтры&lt;/strong&gt; по несвязанным измерениям применяются только к своему датасету во всех слоях;&lt;/li&gt;\n&lt;li&gt;фильтры в секции &lt;strong&gt;Фильтры слоя&lt;/strong&gt; по связанным измерениям применяются ко всем датасетам в рамках текущего слоя;&lt;/li&gt;\n&lt;li&gt;фильтры в секции &lt;strong&gt;Фильтры слоя&lt;/strong&gt; по несвязанным измерениям применяются только к своему датасету в рамках текущего слоя;&lt;/li&gt;\n&lt;li&gt;ограничения на использование несвязанных измерений в разных слоях не предусмотрены.&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Из статьи вы узнаете, что такое мультидатасетные чарты, и ознакомитесь с их особенностями."}],"title":"Мультидатасетные чарты","description":"Из статьи вы узнаете, что такое мультидатасетные чарты, и ознакомитесь с их особенностями."},"headings":[],"title":"Мультидатасетные чарты"},"router":{"pathname":"ru/datalens/concepts/chart/multidataset-chart","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/datalens/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

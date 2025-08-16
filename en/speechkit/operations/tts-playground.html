@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>How to synthesize speech via the Yandex SpeechKit Playground interface | Yandex SpeechKit</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Follow this guide to convert text into human speech via the SpeechKit Playground interface.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;To convert text to speech via the SpeechKit Playground interface:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;\n&lt;p&gt;In the &lt;a href=\"https://console.yandex.cloud\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;management console&lt;/a&gt;, select the &lt;a href=\"en/resource-manager/concepts/resources-hierarchy.html#folder\"&gt;folder&lt;/a&gt; you are going to use to work with SpeechKit.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;In the list of services, select &lt;strong&gt;SpeechKit&lt;/strong&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Navigate to the &lt;strong&gt;Speech synthesis&lt;/strong&gt; tab.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Paste up to 5,000 characters of text into the central part of the window.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;In the settings section on the left side of the window:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;strong&gt;Pauses&lt;/strong&gt;: Set up fixed &lt;a href=\"en/speechkit/tts/markup/tts-markup.html#pause\"&gt;pauses&lt;/a&gt; between words using tags, e.g., &lt;code&gt;&amp;lt;[small]&amp;gt;&lt;/code&gt;, &lt;code&gt;&amp;lt;[large]&amp;gt;&lt;/code&gt;. For a pause of a particular length, use the &lt;code&gt;sil&amp;lt;[t]&amp;gt;&lt;/code&gt; tag, where &lt;code&gt;t&lt;/code&gt; is the the pause length in milliseconds. The maximum value is 7,000.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Emphasize word&lt;/strong&gt;: &lt;a href=\"en/speechkit/tts/markup/tts-markup.html#accent\"&gt;Accent&lt;/a&gt; a word using the &lt;code&gt;&amp;lt;[accented]&amp;gt;&lt;/code&gt; tag or by enclosing it in asterisks (&lt;code&gt;** **&lt;/code&gt;).&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Stress&lt;/strong&gt;: Mark the &lt;a href=\"en/speechkit/tts/markup/tts-markup.html#a\"&gt;stressed&lt;/a&gt; vowel in homographs by prefixing it with &lt;code&gt;+&lt;/code&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Phonemes&lt;/strong&gt;: Tag words with &lt;code&gt;[[]]&lt;/code&gt; to ensure proper pronunciation using &lt;a href=\"en/speechkit/tts/markup/tts-supported-phonemes.html\"&gt;phonemes&lt;/a&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Under &lt;strong&gt;Synthesis settings&lt;/strong&gt; on the right side of the window:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;strong&gt;Language&lt;/strong&gt;: Set the speaker's language.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Voice&lt;/strong&gt;: Select the speaker's voice.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Role&lt;/strong&gt;: Control tone and emotion by selecting the speaker's role.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Speech speed&lt;/strong&gt;: Set the speaker's speech rate in the range from &lt;code&gt;0.1&lt;/code&gt; to &lt;code&gt;3.0&lt;/code&gt;, where &lt;code&gt;1.0&lt;/code&gt; is the average human speech rate.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Voice pitch&lt;/strong&gt;: Adjust the speaker's voice pitch. The higher the value, the greater the intonation contour of the synthesized audio in Hz.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Audio format&lt;/strong&gt;: Select the audio format.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Click &lt;svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" fill=\"none\" viewBox=\"0 0 16 16\"&gt;&lt;path fill=\"currentColor\" fill-rule=\"evenodd\" d=\"M13.005 7.134 4.5 2.217a1 1 0 0 0-1.5.866v9.834a1 1 0 0 0 1.5.866l8.505-4.917a1 1 0 0 0 0-1.732m.751 3.03c1.665-.962 1.665-3.366 0-4.329L5.251.918C3.584-.045 1.5 1.158 1.5 3.083v9.834c0 1.925 2.084 3.128 3.751 2.164z\" clip-rule=\"evenodd\"&gt;&lt;/path&gt;&lt;/svg&gt; &lt;strong&gt;Synthesize and playback&lt;/strong&gt; to synthesize speech.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;To download the result, click &lt;svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" fill=\"none\" viewBox=\"0 0 16 16\"&gt;&lt;path fill=\"currentColor\" fill-rule=\"evenodd\" d=\"M8.53 11.78a.75.75 0 0 1-1.06 0l-2.5-2.5a.75.75 0 0 1 1.06-1.06l1.22 1.22V1.75a.75.75 0 0 1 1.5 0v7.69l1.22-1.22a.75.75 0 1 1 1.06 1.06zM1.75 13.5a.75.75 0 0 0 0 1.5h12.5a.75.75 0 0 0 0-1.5z\" clip-rule=\"evenodd\"&gt;&lt;/path&gt;&lt;/svg&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ol&gt;\n&lt;p&gt;SpeechKit Playground features basic speech synthesis options. For more flexible synthesis settings, use the &lt;a href=\"en/speechkit/quickstart/tts-quickstart-v3.html\"&gt;API&lt;/a&gt;.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Follow this guide to convert text into human speech via the SpeechKit Playground interface."}],"title":"How to synthesize speech via the Yandex SpeechKit Playground interface","description":"Follow this guide to convert text into human speech via the SpeechKit Playground interface."},"headings":[],"title":"Speech synthesis using Playground"},"router":{"pathname":"en/speechkit/operations/tts-playground","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/speechkit/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

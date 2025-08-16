@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Обработчик запросов функции на Kotlin | Yandex Cloud Functions</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;&lt;em&gt;Обработчик запросов&lt;/em&gt; — это метод, который используется для обработки каждого вызова функции на Kotlin. Пример скрипта, где метод &lt;code&gt;handle&lt;/code&gt; — обработчик:&lt;/p&gt;\n\n    &lt;div class=\"yfm-clipboard\"&gt;\n        &lt;pre&gt;&lt;code class=\"hljs kotlin\"&gt;&lt;span class=\"hljs-keyword\"&gt;data&lt;/span&gt; &lt;span class=\"hljs-keyword\"&gt;class&lt;/span&gt; &lt;span class=\"hljs-title class_\"&gt;Response&lt;/span&gt;(\n    &lt;span class=\"hljs-keyword\"&gt;val&lt;/span&gt; statusCode: &lt;span class=\"hljs-built_in\"&gt;Int&lt;/span&gt;,\n    &lt;span class=\"hljs-keyword\"&gt;val&lt;/span&gt; body: String\n)\n\n&lt;span class=\"hljs-function\"&gt;&lt;span class=\"hljs-keyword\"&gt;fun&lt;/span&gt; &lt;span class=\"hljs-title\"&gt;handle&lt;/span&gt;&lt;span class=\"hljs-params\"&gt;(request: &lt;span class=\"hljs-type\"&gt;String&lt;/span&gt;)&lt;/span&gt;&lt;/span&gt;: Response {\n    &lt;span class=\"hljs-keyword\"&gt;return&lt;/span&gt; Response(&lt;span class=\"hljs-number\"&gt;200&lt;/span&gt;, request)\n}\n&lt;/code&gt;&lt;/pre&gt;\n\n        &lt;button class=\"yfm-clipboard-button\"&gt;\n            &lt;svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" class=\"yfm-clipboard-icon\" data-animation=\"3\"&gt;\n                &lt;path fill=\"currentColor\" d=\"M19,21H8V7H19M19,5H8A2,2 0 0,0 6,7V21A2,2 0 0,0 8,23H19A2,2 0 0,0 21,21V7A2,2 0 0,0 19,5M16,1H4A2,2 0 0,0 2,3V17H4V3H16V1Z\"&gt;&lt;/path&gt;\n                &lt;path stroke=\"currentColor\" fill=\"transparent\" stroke-width=\"1.5\" d=\"M9.5 13l3 3l5 -5\" visibility=\"hidden\"&gt;\n                    &lt;animate id=\"visibileAnimation-3\" attributeName=\"visibility\" from=\"hidden\" to=\"visible\" dur=\"0.2s\" fill=\"freeze\" begin&gt;&lt;/animate&gt;\n                    &lt;animate id=\"hideAnimation-3\" attributeName=\"visibility\" from=\"visible\" to=\"hidden\" dur=\"1s\" begin=\"visibileAnimation-3.end+1\" fill=\"freeze\"&gt;&lt;/animate&gt;\n                &lt;/path&gt;\n            &lt;/svg&gt;\n        &lt;/button&gt;\n    &lt;/div&gt;\n&lt;p&gt;Скрипт обрабатывает &lt;a href=\"ru/functions/concepts/function-invoke.html#http\"&gt;входящий HTTP-запрос&lt;/a&gt; и выводит его структуру и код ответа HTTP. В скрипте используется функция верхнего уровня в качестве &lt;a href=\"ru/functions/lang/kotlin/model/index.html\"&gt;модели программирования на Kotlin&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;При &lt;a href=\"ru/functions/operations/function/version-manage.html\"&gt;создании версии функции&lt;/a&gt; вы задаете точку входа — функцию, которую вызывает &lt;a href=\"ru/functions/concepts/runtime/index.html\"&gt;среда выполнения&lt;/a&gt; в качестве обработчика. Название точки входа зависит от модели программирования:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;Для функции верхнего уровня — &lt;code&gt;&amp;lt;имя_пакета&amp;gt;.&amp;lt;имя_файла_с_обработчиком&amp;gt;::&amp;lt;имя_метода-обработчика&amp;gt;&lt;/code&gt;. Например, &lt;code&gt;somepackage.Handler::handle_http&lt;/code&gt;.&lt;/p&gt;\n&lt;p&gt;В названии точки входа указывайте имя файла без расширения.&lt;/p&gt;\n&lt;p&gt;Если название метода — &lt;code&gt;handle&lt;/code&gt;, его можно опустить.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Для интерфейса YcFunction — &lt;code&gt;&amp;lt;имя_пакета&amp;gt;.&amp;lt;имя_класса&amp;gt;&lt;/code&gt;. Например, &lt;code&gt;somepackage.Handler&lt;/code&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;В названии файла с обработчиком не должно быть символа &lt;code&gt;.&lt;/code&gt; до расширения, например &lt;code&gt;.Handler.kt&lt;/code&gt;.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;В каждый момент времени один экземпляр функции обрабатывает не больше вызовов, чем задано в параметре &lt;a href=\"ru/functions/concepts/function.html#concurrency\"&gt;concurrency&lt;/a&gt;. Это позволяет использовать глобальные переменные без необходимости обеспечивать контроль целостности данных.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[],"title":"Обработчик запросов функции на Kotlin"},"router":{"pathname":"ru/functions/lang/kotlin/handler","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/functions/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

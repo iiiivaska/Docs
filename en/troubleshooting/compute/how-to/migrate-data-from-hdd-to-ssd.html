@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Changing the boot disk for an instance to SSD | All solutions</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"case-description\"&gt;&lt;a href=\"en/troubleshooting/compute/how-to/migrate-data-from-hdd-to-ssd.html#case-description\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Issue description&lt;/span&gt;&lt;/a&gt;Issue description&lt;/h2&gt;\n&lt;p&gt;You need to change the boot disk type for an existing Compute Cloud instance from HDD to SSD.&lt;/p&gt;\n&lt;h2 id=\"case-description1\"&gt;&lt;a id=\"case-description\" href=\"en/troubleshooting/compute/how-to/migrate-data-from-hdd-to-ssd.html#case-description\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Solution&lt;/span&gt;&lt;/a&gt;Solution&lt;/h2&gt;\n&lt;p&gt;You can change the boot disk type from HDD to SSD by recreating your instance from a disk snapshot or image.&lt;/p&gt;\n&lt;p&gt;A &lt;a href=\"en/compute/concepts/snapshot\"&gt;disk snapshot&lt;/a&gt; only contains the data that had already been written to the disk when the snapshot was created. If the disk is attached to a running VM, the OS and app cache will not be included in the snapshot. Snapshots are better suited for regular backups inside instances.&lt;/p&gt;\n&lt;p&gt;For more information about preparing a VM for disk snapshot creation and maintaining the integrity of the snapshot data, see &lt;a href=\"en/compute/operations/disk-control/create-snapshot#prepare\"&gt;Creating a disk snapshot&lt;/a&gt; in the documentation.&lt;/p&gt;\n&lt;p&gt;&lt;a href=\"en/compute/concepts/image\"&gt;Images&lt;/a&gt; are better suited for quick resource deployment, for example, from bootable VM disks. This means that it takes less time to create disks and instances from images than from snapshots.&lt;/p&gt;\n&lt;p&gt;To change the disk type for your VM instance, follow these steps:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;\n&lt;p&gt;Using a snapshot:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/compute/operations/disk-control/create-snapshot.html\"&gt;Create a snapshot&lt;/a&gt; of the current disk.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/compute/operations/vm-create/create-from-snapshots.html\"&gt;Create a new VM from the snapshot&lt;/a&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Using an image:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/compute/operations/image-create/create-from-disk.html\"&gt;Create an image&lt;/a&gt; from the current disk.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/compute/operations/vm-create/create-from-user-image.html\"&gt;Create a new VM from the image&lt;/a&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;/ol&gt;\n&lt;p&gt;Make sure that the new VM boots and includes all the required data. After that, you can delete the old VM.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Issue description","href":"en/troubleshooting/compute/how-to/migrate-data-from-hdd-to-ssd.html#case-description","level":2},{"title":"Solution","href":"en/troubleshooting/compute/how-to/migrate-data-from-hdd-to-ssd.html#case-description1","level":2}],"title":"Changing the boot disk for an instance to SSD"},"router":{"pathname":"en/troubleshooting/compute/how-to/migrate-data-from-hdd-to-ssd","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/troubleshooting/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

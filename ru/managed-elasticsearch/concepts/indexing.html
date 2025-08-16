@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Индексы Elasticsearch | Yandex Managed Service for Elasticsearch</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Когда документ сохраняется в Elasticsearch, он индексируется и помещается в определенный индекс Elasticsearch по выбору пользователя, становясь доступным для поиска и анализа. Индекс можно рассматривать как аналог таблицы с данными в классических СУБД.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;div class=\"yfm-note yfm-accent-warning\" note-type=\"warning\"&gt;&lt;p class=\"yfm-note-title\"&gt;Важно&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Сервис Yandex Managed Service for Elasticsearch недоступен с 11 апреля 2024 года.&lt;/p&gt;\n&lt;p&gt;Вы можете &lt;a href=\"managed-opensearch/operations/cluster-create.html\"&gt;создать кластер OpenSearch&lt;/a&gt; в Yandex Cloud в качестве альтернативы Elasticsearch.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;Когда документ сохраняется в Elasticsearch, он индексируется и помещается в определенный &lt;em&gt;индекс&lt;/em&gt; по выбору пользователя, становясь доступным для поиска и анализа. Индекс можно рассматривать как аналог таблицы с данными в классических СУБД.&lt;/p&gt;\n&lt;p&gt;С точки зрения Elasticsearch, документ — это набор полей, где каждое поле — это пара &lt;code&gt;ключ: значение&lt;/code&gt;. Индекс хранит документ в оптимизированном виде, чтобы обеспечить возможность быстрого поиска по полям в документе. Оптимизация достигается за счет того, что каждое поле документа имеет определенный тип — это позволяет эффективно хранить данные этого поля в индексе.&lt;/p&gt;\n&lt;p&gt;В отличие от классических СУБД, Elasticsearch не требует явного задания схемы (взаимосвязей между полями документа и их типами), чтобы сохранить документ в индексе. Хотя это и рекомендуемый подход, можно сохранять документы в индекс без явного указания типа полей — Elasticsearch попытается определить тип автоматически для каждого поля документа. Это позволяет быстро наполнить хранилище Elasticsearch документами и начать работу с ними.&lt;/p&gt;\n&lt;p&gt;Подробнее об устройстве индексов см. в &lt;a href=\"https://www.elastic.co/guide/en/elasticsearch/reference/current/documents-indices.html\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;документации Elasticsearch&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;В многохостовых кластерах доступны &lt;a href=\"ru/managed-elasticsearch/concepts/scalability-and-resilience.html\"&gt;шардирование и репликация&lt;/a&gt; индексов. Это упрощает масштабирование кластера и повышает его отказоустойчивость.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Когда документ сохраняется в Elasticsearch, он индексируется и помещается в определенный индекс Elasticsearch по выбору пользователя, становясь доступным для поиска и анализа. Индекс можно рассматривать как аналог таблицы с данными в классических СУБД."}],"title":"Индексы Elasticsearch","description":"Когда документ сохраняется в Elasticsearch, он индексируется и помещается в определенный индекс Elasticsearch по выбору пользователя, становясь доступным для поиска и анализа. Индекс можно рассматривать как аналог таблицы с данными в классических СУБД."},"headings":[],"title":"Индексы"},"router":{"pathname":"ru/managed-elasticsearch/concepts/indexing","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/managed-elasticsearch/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

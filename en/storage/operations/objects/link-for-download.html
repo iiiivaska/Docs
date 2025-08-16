@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Getting a link to download an object from a bucket in Yandex Object Storage | Yandex Object Storage</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Follow this guide to get a link to download an object from a bucket in Object Storage.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+        <link type="text/css" rel="stylesheet" href="_assets/tabs-extension.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;If you have a public bucket, its objects are always available even if no &lt;a href=\"en/storage/concepts/hosting.html\"&gt;website hosting&lt;/a&gt; is configured for the bucket. You can get a link by following this guide or generate one yourself. &lt;a href=\"en/storage/concepts/object.html#object-url\"&gt;Read more about the link format&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;If you have a bucket with restricted access, Object Storage allows you to generate a pre-signed URL to an object. Anyone who receives this link can download the object even from a bucket with restricted access. You can read more about pre-signed URLs, their generation, and their use &lt;a href=\"en/storage/concepts/pre-signed-urls.html\"&gt;here&lt;/a&gt;.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;If the bucket has an &lt;a href=\"en/storage/operations/buckets/policy.html\"&gt;access policy&lt;/a&gt; in place which bans creating pre-signed URLs, you will not be able to create a link.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;div class=\"yfm-tabs\" data-diplodoc-group=\"instructions\" data-diplodoc-variant=\"regular\"&gt;\n&lt;div class=\"yfm-tab-list\" role=\"tablist\"&gt;\n&lt;div data-diplodoc-id=\"console\" data-diplodoc-key=\"console\" class=\"yfm-tab yfm-tab-group active\" role=\"tab\" tabindex=\"0\" data-diplodoc-is-active=\"true\"&gt;Management console&lt;/div&gt;\n&lt;/div&gt;\n&lt;div id=\"vqp2pe9w\" class=\"yfm-tab-panel active\" role=\"tabpanel\" data-title=\"Management console\"&gt;\n&lt;ol&gt;\n&lt;li&gt;In the &lt;a href=\"https://console.yandex.cloud\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;management console&lt;/a&gt;, select the folder.&lt;/li&gt;\n&lt;li&gt;Select &lt;strong&gt;Object Storage&lt;/strong&gt;.&lt;/li&gt;\n&lt;li&gt;Click the name of the bucket you need.&lt;/li&gt;\n&lt;li&gt;Click the object name.&lt;/li&gt;\n&lt;li&gt;Click &lt;svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" fill=\"currentColor\" aria-hidden=\"true\" class=\"g-icon\"&gt;&lt;svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 16 16\"&gt;&lt;path fill-rule=\"evenodd\" d=\"m13.035 4.17-1.222-1.223c-.728-.73-1.998-.73-2.727 0L7.864 4.171a1.93 1.93 0 0 0-.118 2.586l1.003-1.004a.53.53 0 0 1 .105-.59l1.222-1.224a.527.527 0 0 1 .747 0l1.222 1.223a.53.53 0 0 1 0 .75l-1.222 1.223a.54.54 0 0 1-.587.103L9.231 8.245a1.9 1.9 0 0 0 1.219.447c.515 0 .999-.2 1.363-.565l1.222-1.225a1.936 1.936 0 0 0 0-2.731m-3.01 2.783a.701.701 0 0 0-.989-.991l-.066.066-.99.991-.951.953-.99.991-.066.066a.701.701 0 0 0 .99.992l.066-.066.99-.992.951-.953.99-.991zm-2.88 3.866a.53.53 0 0 0 .105-.59l1.003-1.005a1.93 1.93 0 0 1-.118 2.587l-1.222 1.223a1.91 1.91 0 0 1-1.364.566c-.515 0-.999-.2-1.363-.566l-1.222-1.223a1.937 1.937 0 0 1 0-2.732l1.222-1.224c.683-.685 1.839-.718 2.581-.117L5.766 8.741a.52.52 0 0 0-.59.106L3.954 10.07a.53.53 0 0 0 0 .749l1.221 1.223c.2.198.55.198.748 0z\" clip-rule=\"evenodd\"&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/svg&gt; &lt;strong&gt;Get link&lt;/strong&gt; in the top-right corner.&lt;/li&gt;\n&lt;li&gt;For a bucket with restricted access, specify the link &lt;strong&gt;Lifetime&lt;/strong&gt; in hours or days (the maximum time is 30 days).&lt;/li&gt;\n&lt;li&gt;Click &lt;strong&gt;Get link&lt;/strong&gt;.&lt;/li&gt;\n&lt;li&gt;Copy the link.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;You cannot extend the validity period of a pre-signed URL to an object in a bucket with restricted access. If the URL has expired, generate a new one.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Follow this guide to get a link to download an object from a bucket in Object Storage."}],"style":["_assets/tabs-extension.css"],"script":["_assets/tabs-extension.js"],"title":"Getting a link to download an object from a bucket in Yandex Object Storage","description":"Follow this guide to get a link to download an object from a bucket in Object Storage."},"headings":[],"title":"Getting a download link"},"router":{"pathname":"en/storage/operations/objects/link-for-download","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/storage/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        <script type="application/javascript" defer src="_assets/tabs-extension.js"></script>
+        
+    </body>
+</html>

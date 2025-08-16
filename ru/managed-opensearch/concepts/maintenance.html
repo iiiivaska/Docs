@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Техническое обслуживание в Yandex Managed Service for OpenSearch | Yandex Managed Service for OpenSearch</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Под техническим обслуживанием в Managed Service for OpenSearch понимается автоматическая установка обновлений и исправлений СУБД для хостов (в т. ч. для выключенных кластеров), изменение класса хостов и объема хранилища и другие сервисные работы.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Под техническим обслуживанием понимается:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;автоматическая установка обновлений и исправлений OpenSearch для групп хостов (в т. ч. для выключенных кластеров);&lt;/li&gt;\n&lt;li&gt;плановое автоматическое увеличение размера хранилища;&lt;/li&gt;\n&lt;li&gt;другие сервисные работы.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Изменение мажорной версии СУБД не включено в техническое обслуживание. Подробнее о переходе между мажорными версиями см. в разделе &lt;a href=\"ru/managed-opensearch/operations/cluster-version-update.html\"&gt;Обновление версии OpenSearch&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"maintenance-window\"&gt;&lt;a href=\"ru/managed-opensearch/concepts/maintenance.html#maintenance-window\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Окно обслуживания&lt;/span&gt;&lt;/a&gt;Окно обслуживания&lt;/h2&gt;\n&lt;p&gt;Предпочтительное время технического обслуживания можно задать при &lt;a href=\"ru/managed-opensearch/operations/cluster-create.html\"&gt;создании кластера&lt;/a&gt; или &lt;a href=\"ru/managed-opensearch/operations/update.html\"&gt;изменении его настроек&lt;/a&gt;:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Вариант &lt;strong&gt;произвольное&lt;/strong&gt; (по умолчанию) разрешает проводить техническое обслуживание в любое время.&lt;/li&gt;\n&lt;li&gt;Вариант &lt;strong&gt;по расписанию&lt;/strong&gt; позволяет указать предпочтительное время начала обслуживания: нужные день недели и час дня по UTC. Например, можно выбрать время, когда кластер наименее загружен.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"maintenance-order\"&gt;&lt;a href=\"ru/managed-opensearch/concepts/maintenance.html#maintenance-order\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Порядок обслуживания&lt;/span&gt;&lt;/a&gt;Порядок обслуживания&lt;/h2&gt;\n&lt;p&gt;В однохостовых кластерах Managed Service for OpenSearch техническое обслуживание проходит единственный хост. Поэтому если во время технического обслуживания потребуется его перезагрузка, такой кластер станет недоступным.&lt;/p&gt;\n&lt;p&gt;В многохостовых кластерах хосты последовательно проходят техническое обслуживание. Порядок хостов в очереди определяется случайным образом. Если во время технического обслуживания потребуется перезагрузка хоста, он станет недоступным на это время. Если вы используете для доступа к кластеру &lt;a href=\"ru/managed-opensearch/operations/connect.html#fqdn\"&gt;FQDN хоста OpenSearch&lt;/a&gt;, такой кластер может стать недоступным. Чтобы обеспечить бесперебойную работу приложения, подключайтесь к кластеру через &lt;a href=\"ru/managed-opensearch/operations/connect.html#special-fqdns\"&gt;особый FQDN&lt;/a&gt;, всегда указывающий на доступный хост.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Под техническим обслуживанием в Managed Service for OpenSearch понимается автоматическая установка обновлений и исправлений СУБД для хостов (в т. ч. для выключенных кластеров), изменение класса хостов и объема хранилища и другие сервисные работы."}],"title":"Техническое обслуживание в Yandex Managed Service for OpenSearch","description":"Под техническим обслуживанием в Managed Service for OpenSearch понимается автоматическая установка обновлений и исправлений СУБД для хостов (в т. ч. для выключенных кластеров), изменение класса хостов и объема хранилища и другие сервисные работы."},"headings":[{"title":"Окно обслуживания","href":"ru/managed-opensearch/concepts/maintenance.html#maintenance-window","level":2},{"title":"Порядок обслуживания","href":"ru/managed-opensearch/concepts/maintenance.html#maintenance-order","level":2}],"title":"Техническое обслуживание в Managed Service for OpenSearch"},"router":{"pathname":"ru/managed-opensearch/concepts/maintenance","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/managed-opensearch/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

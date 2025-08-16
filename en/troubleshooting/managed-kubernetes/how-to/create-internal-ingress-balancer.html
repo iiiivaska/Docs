@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>How to create an internal Ingress controller | All solutions</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"case-description\"&gt;&lt;a href=\"en/troubleshooting/managed-kubernetes/how-to/create-internal-ingress-balancer.html#case-description\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Scenario description&lt;/span&gt;&lt;/a&gt;Scenario description&lt;/h2&gt;\n&lt;p&gt;You need to create an internal Ingress controller.&lt;/p&gt;\n&lt;h2 id=\"case-resolution\"&gt;&lt;a href=\"en/troubleshooting/managed-kubernetes/how-to/create-internal-ingress-balancer.html#case-resolution\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Solution&lt;/span&gt;&lt;/a&gt;Solution&lt;/h2&gt;\n&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;The feature of using internal controllers is in Preview: please contact &lt;a href=\"https://console.cloud.yandex.ru/support?section=contact\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;support&lt;/a&gt; to enable it.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;To ensure Ingress creates an internal controller, set up a number of parameters in the &lt;code&gt;values.yaml&lt;/code&gt; file and use it when installing the controller via Helm Chart:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;Set the &lt;code&gt;internal.enabled&lt;/code&gt; parameter value to &lt;a href=\"https://github.com/kubernetes/ingress-nginx/blob/3aa53aaf5b210dd937598928e172ef1478e90e69/charts/ingress-nginx/values.yaml#L526\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;true&lt;/a&gt;;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"https://github.com/kubernetes/ingress-nginx/blob/3aa53aaf5b210dd937598928e172ef1478e90e69/charts/ingress-nginx/values.yaml#L528\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Add&lt;/a&gt; the following annotations to the service:&lt;/li&gt;\n&lt;/ol&gt;\n\n    &lt;div class=\"yfm-clipboard\"&gt;\n        &lt;pre&gt;&lt;code class=\"hljs\"&gt;yandex.cloud/load-balancer-type: internal\nyandex.cloud/subnet-id: &amp;lt;ID of subnet from which the internal IP will be issued&amp;gt;\n&lt;/code&gt;&lt;/pre&gt;\n\n        &lt;button class=\"yfm-clipboard-button\"&gt;\n            &lt;svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" class=\"yfm-clipboard-icon\" data-animation=\"34\"&gt;\n                &lt;path fill=\"currentColor\" d=\"M19,21H8V7H19M19,5H8A2,2 0 0,0 6,7V21A2,2 0 0,0 8,23H19A2,2 0 0,0 21,21V7A2,2 0 0,0 19,5M16,1H4A2,2 0 0,0 2,3V17H4V3H16V1Z\"&gt;&lt;/path&gt;\n                &lt;path stroke=\"currentColor\" fill=\"transparent\" stroke-width=\"1.5\" d=\"M9.5 13l3 3l5 -5\" visibility=\"hidden\"&gt;\n                    &lt;animate id=\"visibileAnimation-34\" attributeName=\"visibility\" from=\"hidden\" to=\"visible\" dur=\"0.2s\" fill=\"freeze\" begin&gt;&lt;/animate&gt;\n                    &lt;animate id=\"hideAnimation-34\" attributeName=\"visibility\" from=\"visible\" to=\"hidden\" dur=\"1s\" begin=\"visibileAnimation-34.end+1\" fill=\"freeze\"&gt;&lt;/animate&gt;\n                &lt;/path&gt;\n            &lt;/svg&gt;\n        &lt;/button&gt;\n    &lt;/div&gt;\n&lt;ol start=\"3\" style=\"--hier-list-start:2\"&gt;\n&lt;li&gt;&lt;a href=\"https://github.com/kubernetes/ingress-nginx/blob/3aa53aaf5b210dd937598928e172ef1478e90e69/charts/ingress-nginx/values.yaml#L521\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Disable external controller&lt;/a&gt; by setting the &lt;code&gt;external.enabled&lt;/code&gt; parameter to false.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;p&gt;After creating the load balancer via Helm Chart, health checks will be automatically added.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Scenario description","href":"en/troubleshooting/managed-kubernetes/how-to/create-internal-ingress-balancer.html#case-description","level":2},{"title":"Solution","href":"en/troubleshooting/managed-kubernetes/how-to/create-internal-ingress-balancer.html#case-resolution","level":2}],"title":"How to create an internal Ingress controller"},"router":{"pathname":"en/troubleshooting/managed-kubernetes/how-to/create-internal-ingress-balancer","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/troubleshooting/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

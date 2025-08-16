@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Networking in Cloud Functions | Yandex Cloud Functions</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;By default, the function is launched in the isolated IPv4 network with the enabled &lt;a href=\"en/vpc/concepts/gateways.html\"&gt;NAT gateway&lt;/a&gt;. For this reason, only public IPv4 addresses are available.&lt;/p&gt;\n&lt;h2 id=\"user-network\"&gt;&lt;a href=\"en/functions/concepts/networking.html#user-network\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;User network&lt;/span&gt;&lt;/a&gt;User network&lt;/h2&gt;\n&lt;p&gt;If necessary, you can specify a &lt;a href=\"en/vpc/concepts/network.html#network\"&gt;cloud network&lt;/a&gt; in the function settings. In this case, the function will have access to the internet and user resources in the specified network, such as databases and VMs.&lt;/p&gt;\n&lt;p&gt;A cloud network must meet the following conditions:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Has &lt;a href=\"en/vpc/concepts/network#subnet\"&gt;subnets&lt;/a&gt; in all &lt;a href=\"en/overview/concepts/geo-scope.html\"&gt;availability zones&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;Has at least one resource with an IP address in the specified cloud network.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;If the network does not meet the conditions above, the service does not guarantee its operation.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;If the user specifies a network in the function settings, this will create a service subnet with addresses from the 198.19.0.0/16 range for each &lt;a href=\"en/overview/concepts/geo-scope.html\"&gt;availability zone&lt;/a&gt;. Once run, the function will be assigned an IP address from the respective subnet and will have access to all network resources.&lt;/p&gt;\n&lt;p&gt;Networking between two functions, as well as between functions and user resources, is limited:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Outbound connections over TCP, UDP, and ICMP are supported. For example, a function may access a Compute Cloud VM or Managed Service for YDB database in the user network.&lt;/li&gt;\n&lt;li&gt;Inbound connections are not supported. For example, there is no way to access internal function components over the network even if you know the IP address of its instance.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;It may take longer than usual to run a new instance of the function whose settings specify the network. Regardless of the settings, any function is called only via the public API. More about &lt;a href=\"en/functions/concepts/function-invoke.html\"&gt;function calls&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;To delete the network specified in the function, delete all the functions, containers, and API gateways it was set in and wait from 15 minutes to 24 hours.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"User network","href":"en/functions/concepts/networking.html#user-network","level":2}],"title":"Networking in Cloud Functions"},"router":{"pathname":"en/functions/concepts/networking","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/functions/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

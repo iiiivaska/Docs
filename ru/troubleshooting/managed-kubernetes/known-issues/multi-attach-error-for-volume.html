@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Устранение ошибки <code>Multi-Attach error for volume</code> | Все решения</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"issue-description\"&gt;&lt;a href=\"ru/troubleshooting/managed-kubernetes/known-issues/multi-attach-error-for-volume.html#issue-description\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Описание проблемы&lt;/span&gt;&lt;/a&gt;Описание проблемы&lt;/h2&gt;\n&lt;p&gt;При попытке использовать &lt;code&gt;persistent volume&lt;/code&gt; на нескольких подах одновременно возникют ошибки вида:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;code&gt;Multi-Attach error for volume \"&amp;lt;volume-name&amp;gt;\" Volume is already used by pod(s) &amp;lt;pod1&amp;gt;, &amp;lt;pod2&amp;gt;&lt;/code&gt;;&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;Multi-Attach error for volume \"&amp;lt;volume-name&amp;gt;\" Volume is already exclusively attached to one node and can't be attached to another&lt;/code&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"issue-resolution\"&gt;&lt;a href=\"ru/troubleshooting/managed-kubernetes/known-issues/multi-attach-error-for-volume.html#issue-resolution\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Решение&lt;/span&gt;&lt;/a&gt;Решение&lt;/h2&gt;\n&lt;p&gt;По умолчанию с кластером поставляются классы хранилищ, которые основаны на сетевых дисках, и они не поддерживают режим множественного доступа. Подробнее об этом пишем в &lt;a href=\"ru/managed-kubernetes/operations/volumes/manage-storage-class.html\"&gt;документации Managed Service for Kubernetes&lt;/a&gt;. Это ограничения нашего &lt;a href=\"https://github.com/yandex-cloud/k8s-csi-s3\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;драйвера&lt;/a&gt;, использовать его для множественного доступа невозможно, даже если создать собственный класс хранилища на его основе.&lt;/p&gt;\n&lt;p&gt;Также такие ошибки могут появляться, если поды, которые должны использовать &lt;code&gt;volume&lt;/code&gt;, находятся &lt;a href=\"https://kubernetes.io/docs/concepts/storage/persistent-volumes/#access-modes\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;на разных узлах&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;При необходимости использовать &lt;code&gt;ReadWriteMany&lt;/code&gt;, рекомендуем воспользоваться CSI для нашего объектного хранилища, потому что тома на его основе поддерживают такой режим доступа. Автоматическая установка через маркетплейс или Helm-чарт описана &lt;a href=\"ru/managed-kubernetes/operations/applications/csi-s3.html\"&gt;здесь&lt;/a&gt;, а ручная интеграция — &lt;a href=\"ru/managed-kubernetes/operations/volumes/s3-csi-integration.html\"&gt;здесь&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"if-issue-still-persists\"&gt;&lt;a href=\"ru/troubleshooting/managed-kubernetes/known-issues/multi-attach-error-for-volume.html#if-issue-still-persists\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Если проблема осталась&lt;/span&gt;&lt;/a&gt;Если проблема осталась&lt;/h2&gt;\n&lt;p&gt;Если вышеописанные действия не помогли решить проблему, то можно организовать хранилище самостоятельно. Некоторые из возможных решений, например nfs или CEPH, поддерживают множественный доступ. Подробнее можно прочесть в &lt;a href=\"https://kubernetes.io/docs/concepts/storage/persistent-volumes/#access-modes\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;официальной документации Kubernetes&lt;/a&gt;.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Описание проблемы","href":"ru/troubleshooting/managed-kubernetes/known-issues/multi-attach-error-for-volume.html#issue-description","level":2},{"title":"Решение","href":"ru/troubleshooting/managed-kubernetes/known-issues/multi-attach-error-for-volume.html#issue-resolution","level":2},{"title":"Если проблема осталась","href":"ru/troubleshooting/managed-kubernetes/known-issues/multi-attach-error-for-volume.html#if-issue-still-persists","level":2}],"title":"Устранение ошибки &lt;code&gt;Multi-Attach error for volume&lt;/code&gt;"},"router":{"pathname":"ru/troubleshooting/managed-kubernetes/known-issues/multi-attach-error-for-volume","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/troubleshooting/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

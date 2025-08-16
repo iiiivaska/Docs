@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Memory management in Yandex Managed Service for Valkey™ | Yandex Managed Service for Valkey™</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;For user data on the Yandex Managed Service for Valkey™ cluster hosts, 75% of the total amount of RAM is allocated. The remaining RAM is reserved for the Valkey™ process's own needs. You can reduce the amount of RAM allocated for user data by using the &lt;a href=\"en/managed-redis/concepts/settings-list.html#settings-maxmemory-percent\"&gt;Maxmemory percent&lt;/a&gt; parameter. This may be helpful if an out-of-memory error occurs in the cluster.&lt;/p&gt;\n&lt;p&gt;By reserving RAM on the host, you can:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/managed-redis/concepts/memory-management.html#valkey-performance\"&gt;Improve the Valkey™ process performance and stability&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/managed-redis/concepts/memory-management.html#backup-create\"&gt;Ensure backup stability&lt;/a&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"valkey-performance\"&gt;&lt;a href=\"en/managed-redis/concepts/memory-management.html#valkey-performance\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Improving the performance and stability of the Valkey™ process&lt;/span&gt;&lt;/a&gt;Improving the performance and stability of the Valkey™ process&lt;/h2&gt;\n&lt;p&gt;Yandex Managed Service for Valkey™ cluster hosts use the &lt;code&gt;vm.overcommit_memory = 0&lt;/code&gt; &lt;a href=\"https://www.kernel.org/doc/Documentation/vm/overcommit-accounting\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Linux kernel setting&lt;/a&gt;. The Valkey™ process leverages it to minimize the number of swap file accesses. This increases performance and ensures stable operation of the Valkey™ process, for example, during &lt;a href=\"en/managed-redis/concepts/replication.html\"&gt;replication&lt;/a&gt; and &lt;a href=\"en/managed-redis/concepts/memory-management.html#backup-create\"&gt;backups&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"backup-create\"&gt;&lt;a href=\"en/managed-redis/concepts/memory-management.html#backup-create\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Backup stability&lt;/span&gt;&lt;/a&gt;Backup stability&lt;/h2&gt;\n&lt;p&gt;&lt;a href=\"en/managed-redis/concepts/backup.html\"&gt;Backups&lt;/a&gt; in Yandex Managed Service for Valkey™ are created based on a consistent snapshot of the process memory. The snapshot is created by copying the original Valkey™ process through the &lt;code&gt;fork()&lt;/code&gt; system call.&lt;/p&gt;\n&lt;p&gt;With &lt;code&gt;fork()&lt;/code&gt;, you can reduce RAM usage, as the original Valkey™ process and its copy share the same memory pages. Reserved RAM and the &lt;code&gt;vm.overcommit_memory = 0&lt;/code&gt; setting make &lt;code&gt;fork()&lt;/code&gt; more secure: creating backups does not affect the performance of the main Valkey™ process.&lt;/p&gt;\n&lt;p&gt;&lt;code&gt;fork()&lt;/code&gt; uses the &lt;a href=\"https://en.wikipedia.org/wiki/Copy-on-write\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Copy-on-Write&lt;/a&gt; mechanism: if a shared memory page is modified, its copy is created, and the changes are written into that copy. So if you write to the cluster while a backup is being created, the updated and new data are going to take up extra RAM space. Therefore, intense writing may deplete host memory even with reserved RAM available. In which case the host's operating system will terminate the Valkey™ processes citing &lt;em&gt;out of memory&lt;/em&gt;. Valkey™ will become unavailable on this host, and the replication and backup operations will be interrupted. To avoid this:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Make sure to &lt;a href=\"en/managed-redis/operations/update.html#change-additional-settings\"&gt;start backups&lt;/a&gt; when the cluster load is minimum.&lt;/li&gt;\n&lt;li&gt;Increase the amount of RAM &lt;a href=\"en/managed-redis/operations/update.html#change-resource-preset\"&gt;by upgrading the host class&lt;/a&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Improving the performance and stability of the Valkey™ process","href":"en/managed-redis/concepts/memory-management.html#valkey-performance","level":2},{"title":"Backup stability","href":"en/managed-redis/concepts/memory-management.html#backup-create","level":2}],"title":"Memory management in Yandex Managed Service for Valkey™"},"router":{"pathname":"en/managed-redis/concepts/memory-management","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/managed-redis/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Таблицы DynamoDB | Yandex Managed Service for YDB</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;В &lt;a href=\"ru/ydb/concepts/serverless-and-dedicated.html#serverless\"&gt;бессерверном режиме работы&lt;/a&gt; базы данных Managed Service for YDB вы можете использовать &lt;em&gt;документные таблицы&lt;/em&gt;.&lt;/p&gt;\n&lt;p&gt;Документные таблицы Managed Service for YDB совместимы с &lt;a href=\"https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/HowItWorks.CoreComponents.html#HowItWorks.CoreComponents.TablesItemsAttributes\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;таблицами Amazon DynamoDB&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Документная таблица содержит данные в виде набора элементов. При создании документной таблицы обязательно требуется задать первичный ключ, который служит уникальным идентификатором элементов таблицы.&lt;/p&gt;\n&lt;p&gt;Элемент – это группа атрибутов. Каждый элемент имеет уникальный идентификатор или первичный ключ, который отличает его от всех остальных в таблице. Первичный ключ представляет собой набор атрибутов. Все элементы таблицы обязаны содержать атрибуты, входящие в первичный ключ таблицы. За исключением первичного ключа, элементы могут содержать произвольные атрибуты произвольных типов. Элементы документных таблиц во многом похожи на строки, записи или кортежи в других СУБД.&lt;/p&gt;\n&lt;p&gt;Атрибут — единица данных, представленная в документной таблице в виде пары ключ-значение, атрибуты во многом похожи на поля или столбцы в других СУБД.&lt;/p&gt;\n&lt;p&gt;Для работы с документными таблицами &lt;a href=\"ru/ydb/docapi/tools/aws-setup.html\"&gt;используйте Document API&lt;/a&gt;. Работа через &lt;a href=\"https://ydb.tech/docs/ru//reference/ydb-sdk/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;YDB API&lt;/a&gt; возможна только в режиме чтения.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[],"title":"Таблицы DynamoDB"},"router":{"pathname":"ru/ydb/concepts/dynamodb-tables","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/ydb/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

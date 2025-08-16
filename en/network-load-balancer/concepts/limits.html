@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Quotas and limits in Yandex Network Load Balancer | Yandex Network Load Balancer</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Yandex Network Load Balancer has limits and quotas on the number of load balancers and target groups per cloud. For more information about the service restrictions, read this article.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Yandex Network Load Balancer has the following limits:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"https://console.yandex.cloud/cloud?section=quotas\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;&lt;em&gt;Quotas&lt;/em&gt;&lt;/a&gt; are organizational constraints that can be changed by support on request.&lt;/li&gt;\n&lt;li&gt;&lt;em&gt;Limits&lt;/em&gt; are technical constraints of the Yandex Cloud architecture. You cannot change the limits.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;If you need more resources, you can increase your quotas in one of the following ways:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"https://console.yandex.cloud/cloud?section=quotas\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Make a request to increase your quotas&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;Contact &lt;a href=\"https://center.yandex.cloud/support\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;support&lt;/a&gt; and specify which quotas you want increased and by how much.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;To have your request processed, you must have the &lt;code&gt;quota-manager.requestOperator&lt;/code&gt; &lt;a href=\"en/network-load-balancer/iam/roles-reference.html#quota-manager-requestoperator\"&gt;role&lt;/a&gt; or higher, e.g., &lt;code&gt;editor&lt;/code&gt; or &lt;code&gt;admin&lt;/code&gt;.&lt;/p&gt;\n&lt;p&gt;You can manage your quotas with &lt;a href=\"en/network-load-balancer/quota-manager/quickstart.html\"&gt;Cloud Quota Manager&lt;/a&gt;.&lt;/p&gt;\n&lt;h4 id=\"load-balancer-quotas\"&gt;&lt;a href=\"en/network-load-balancer/concepts/limits.html#load-balancer-quotas\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Quotas&lt;/span&gt;&lt;/a&gt;Quotas&lt;/h4&gt;\n&lt;table&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;Type of limitation&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;Value&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;Number of load balancers per cloud&lt;br /&gt;\n&lt;code&gt;ylb.networkLoadBalancers.count&lt;/code&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;2&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;Number of target groups per cloud&lt;br /&gt;\n&lt;code&gt;ylb.targetGroups.count&lt;/code&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;100&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n&lt;h4 id=\"load-balancer-limits\"&gt;&lt;a href=\"en/network-load-balancer/concepts/limits.html#load-balancer-limits\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Limits&lt;/span&gt;&lt;/a&gt;Limits&lt;/h4&gt;\n&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th&gt;Type of limitation&lt;/th&gt;\n&lt;th&gt;Value&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;Number of targets per target group&lt;/td&gt;\n&lt;td&gt;254&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Number of ports per listener&lt;/td&gt;\n&lt;td&gt;10&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Number of health checks per attached target group&lt;/td&gt;\n&lt;td&gt;1&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Health check protocol&lt;/td&gt;\n&lt;td&gt;TCP, HTTP&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n&lt;h4 id=\"load-balancer-other-restrictions\"&gt;&lt;a href=\"en/network-load-balancer/concepts/limits.html#load-balancer-other-restrictions\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Other restrictions&lt;/span&gt;&lt;/a&gt;Other restrictions&lt;/h4&gt;\n&lt;p&gt;A single target group can only contain targets from a single cloud network.&lt;/p&gt;\n&lt;p&gt;Within a single availability zone, a target group can only include targets on the same subnet.&lt;/p&gt;\n&lt;p&gt;If you add a target to the internal load balancer's target group, it will not be directly accessible on the target port.&lt;/p&gt;\n&lt;p&gt;You can create a load balancer without a listener.&lt;/p&gt;\n&lt;p&gt;Health check traffic comes from the &lt;code&gt;198.18.235.0/24&lt;/code&gt; and &lt;code&gt;198.18.248.0/24&lt;/code&gt; ranges.&lt;/p&gt;\n&lt;p&gt;When adding targets for a load balancer, keep in mind the &lt;a href=\"en/network-load-balancer/vpc/concepts/limits.html#limits\"&gt;limit&lt;/a&gt; on the maximum number of concurrent TCP/UDP connections per VM.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Yandex Network Load Balancer has limits and quotas on the number of load balancers and target groups per cloud. For more information about the service restrictions, read this article."}],"title":"Quotas and limits in Yandex Network Load Balancer","description":"Yandex Network Load Balancer has limits and quotas on the number of load balancers and target groups per cloud. For more information about the service restrictions, read this article."},"headings":[],"title":"Quotas and limits in Network Load Balancer"},"router":{"pathname":"en/network-load-balancer/concepts/limits","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/network-load-balancer/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

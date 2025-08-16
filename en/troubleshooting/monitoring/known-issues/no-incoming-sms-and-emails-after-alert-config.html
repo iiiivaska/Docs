@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>You set up a notification channel in Yandex Monitoring, but you don't receive any event alerts | All solutions</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"issue-description\"&gt;&lt;a href=\"en/troubleshooting/monitoring/known-issues/no-incoming-sms-and-emails-after-alert-config.html#issue-description\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Issue description&lt;/span&gt;&lt;/a&gt;Issue description&lt;/h2&gt;\n&lt;p&gt;You set up alerts with the &lt;strong&gt;SMS&lt;/strong&gt; or &lt;strong&gt;Email&lt;/strong&gt; notification methods in Yandex Monitoring.&lt;br /&gt;\nHowever, when an alert triggers, you do not get notified on the phone number or at the email specified in the channel settings.&lt;/p&gt;\n&lt;h2 id=\"issue-resolution\"&gt;&lt;a href=\"en/troubleshooting/monitoring/known-issues/no-incoming-sms-and-emails-after-alert-config.html#issue-resolution\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Solution&lt;/span&gt;&lt;/a&gt;Solution&lt;/h2&gt;\n&lt;ol&gt;\n&lt;li&gt;\n&lt;p&gt;Notification contacts are missing.&lt;br /&gt;\nGo to &lt;a href=\"https://console.cloud.yandex.ru/settings\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;&lt;strong&gt;Settings&lt;/strong&gt;&lt;/a&gt; in the management console and double-check your account's email address and phone number under &lt;strong&gt;Notifications&lt;/strong&gt;.&lt;br /&gt;\nMake sure the &lt;strong&gt;Monitoring&lt;/strong&gt;:&lt;br /&gt;\n&lt;img src=\"en/_assets/troubleshooting/monitoring/add-a-phone-number-in-settings.png\" alt=\"add-a-phone-number-in-settings\" /&gt; option is enabled in the &lt;strong&gt;Phone number settings&lt;/strong&gt; and &lt;strong&gt;Email settings&lt;/strong&gt; sections.&lt;/p&gt;\n&lt;p&gt;For more information, see &lt;a href=\"en/monitoring/qa/alerts.html#alert-receive-failed\"&gt;Alerts/notifications&lt;/a&gt; in the Yandex Monitoring documentation.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Check that you specified a valid email address in your Yandex ID profile or federated account.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;The phone number exceeded the limit of 50 SMS, that's why the alert has not been sent to this number.&lt;br /&gt;\nTo learn about limits in Yandex Monitoring, see &lt;a href=\"en/monitoring/concepts/limits.html#monitoring-alerting-limits\"&gt;Quotas and limits&lt;/a&gt; in the Yandex Monitoring documentation.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Check SMS messages in the Spam folder on your phone, as well as the blacklisted numbers. To receive the notifications, disable your antispam filter if you are using it. We also recommend deleting old messages, restarting your device, and requesting inbound SMS itemization from your mobile operator.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;To receive notifications from Yandex Monitoring, your account needs minimum rights for viewing metrics in Yandex Monitoring. This is the &lt;code&gt;monitoring.viewer&lt;/code&gt; role for the folder the notification channel is set up in.&lt;br /&gt;\nTo learn more about the list of roles in the service, see &lt;a href=\"en/monitoring/security/index.html#monitoring-viewer\"&gt;Access management in Yandex Monitoring&lt;/a&gt; in the Yandex Monitoring documentation.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ol&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Issue description","href":"en/troubleshooting/monitoring/known-issues/no-incoming-sms-and-emails-after-alert-config.html#issue-description","level":2},{"title":"Solution","href":"en/troubleshooting/monitoring/known-issues/no-incoming-sms-and-emails-after-alert-config.html#issue-resolution","level":2}],"title":"You set up a notification channel in Yandex Monitoring, but you don't receive any event alerts"},"router":{"pathname":"en/troubleshooting/monitoring/known-issues/no-incoming-sms-and-emails-after-alert-config","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/troubleshooting/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

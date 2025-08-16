@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Разработка на .NET Core в Yandex Cloud Functions. Обзор | Yandex Cloud Functions</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="С помощью сервиса Cloud Functions вы можете запускать приложения, написанные на C# (CSharp), для платформы .NET Core. Сервис предоставляет среду выполнения .NET Core 3.1.417 с версией языка С# 8.0 и операционной системой Ubuntu 18.04.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;С помощью сервиса Cloud Functions вы можете запускать приложения, написанные на &lt;a href=\"https://docs.microsoft.com/ru-ru/dotnet/csharp/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;C#&lt;/a&gt;, для платформы &lt;a href=\"https://docs.microsoft.com/ru-ru/dotnet/core/about\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;.NET Core&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Сервис предоставляет несколько &lt;a href=\"ru/functions/functions/concepts/runtime/index.html\"&gt;сред выполнения&lt;/a&gt; с различными версиями. Версии, которые больше не поддерживаются сервисом, не рекомендуются к использованию.&lt;/p&gt;\n&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th&gt;Название&lt;/th&gt;\n&lt;th&gt;Версия .NET Core&lt;/th&gt;\n&lt;th&gt;Версия языка С#&lt;/th&gt;\n&lt;th&gt;Операционная &lt;br /&gt;система&lt;/th&gt;\n&lt;th&gt;Предзагружаемая&lt;/th&gt;\n&lt;th&gt;Поддерживается сервисом&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;dotnetcore31&lt;/td&gt;\n&lt;td&gt;3.1.417&lt;/td&gt;\n&lt;td&gt;8.0&lt;/td&gt;\n&lt;td&gt;Ubuntu 18.04&lt;/td&gt;\n&lt;td&gt;Нет&lt;/td&gt;\n&lt;td&gt;Нет&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;dotnet6&lt;/td&gt;\n&lt;td&gt;6.0.400&lt;/td&gt;\n&lt;td&gt;8.0&lt;/td&gt;\n&lt;td&gt;Ubuntu 18.04&lt;/td&gt;\n&lt;td&gt;Нет&lt;/td&gt;\n&lt;td&gt;Да&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;dotnet8&lt;/td&gt;\n&lt;td&gt;8.0.100-rc.2&lt;/td&gt;\n&lt;td&gt;12.0&lt;/td&gt;\n&lt;td&gt;Ubuntu 22.04 LTS&lt;/td&gt;\n&lt;td&gt;Нет&lt;/td&gt;\n&lt;td&gt;Да&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n&lt;p&gt;В среду выполнения можно подключить &lt;a href=\"https://github.com/yandex-cloud/dotnet-sdk\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;SDK-библиотеку&lt;/a&gt; для работы с API Yandex Cloud. Подробнее о способах использования SDK читайте в разделе &lt;a href=\"ru/functions/lang/csharp/sdk.html\"&gt;Использование SDK&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;В процессе создания новой &lt;a href=\"ru/functions/concepts/function.html#version\"&gt;версии функции&lt;/a&gt; &lt;a href=\"ru/functions/concepts/builder.html\"&gt;сборщик&lt;/a&gt; автоматически установит все объявленные зависимости, необходимые для работы функции. Ознакомьтесь подробнее с требованиями и ограничениями в разделе &lt;a href=\"ru/functions/lang/csharp/dependencies.html\"&gt;Сборка и управление зависимостями функции на .NET Core&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Среда выполнения автоматически загружает ваш код и вызывает указанный вами &lt;a href=\"ru/functions/lang/csharp/handler.html\"&gt;обработчик запросов&lt;/a&gt;. В качестве аргументов он получает входящий запрос и &lt;a href=\"ru/functions/lang/csharp/context.html\"&gt;контекст вызова&lt;/a&gt;, который содержит дополнительную информацию о параметрах функции.&lt;/p&gt;\n&lt;p&gt;Сервис Cloud Functions автоматически захватывает потоки стандартного вывода приложения и отправляет их в централизованную систему журналирования, доступную в Yandex Cloud. Туда же сохраняются служебные записи о начале и окончании выполнения функции и обо всех ошибках, которые произошли во время выполнения. Подробнее о формате журналов читайте в разделе &lt;a href=\"ru/functions/lang/csharp/logging.html\"&gt;Журналирование выполнения функции на .NET Core&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Если вы хотите больше узнать о том, как писать на языке программирования C# или как работают те или иные конструкции, рекомендуем пройти базовый &lt;a href=\"https://stepik.org/course/4143/promo\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;курс на Stepik&lt;/a&gt;.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"С помощью сервиса Cloud Functions вы можете запускать приложения, написанные на C# (CSharp), для платформы .NET Core. Сервис предоставляет среду выполнения .NET Core 3.1.417 с версией языка С# 8.0 и операционной системой Ubuntu 18.04."}],"title":"Разработка на .NET Core в Yandex Cloud Functions. Обзор","description":"С помощью сервиса Cloud Functions вы можете запускать приложения, написанные на C# (CSharp), для платформы .NET Core. Сервис предоставляет среду выполнения .NET Core 3.1.417 с версией языка С# 8.0 и операционной системой Ubuntu 18.04."},"headings":[],"title":"Разработка на .NET Core. Обзор"},"router":{"pathname":"ru/functions/lang/csharp/index","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/functions/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

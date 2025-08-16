@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Алерты/уведомления | Yandex Monitoring</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h4 id=\"reduce-false-alerts\"&gt;&lt;a href=\"ru/monitoring/qa/alerts.html#reduce-false-alerts\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Как уменьшить число ложных срабатываний алерта?&lt;/span&gt;&lt;/a&gt;Как уменьшить число ложных срабатываний алерта?&lt;/h4&gt;\n&lt;p&gt;Вы можете увеличить &lt;a href=\"ru/monitoring/concepts/alerting/alert.html#evaluation-window\"&gt;окно вычисления&lt;/a&gt; или поменять &lt;a href=\"ru/monitoring/concepts/alerting/alert.html#aggregation\"&gt;функцию агрегации&lt;/a&gt; в параметрах &lt;a href=\"ru/monitoring/concepts/alerting/alert.html#alert-parameters\"&gt;алерта&lt;/a&gt;.&lt;/p&gt;\n&lt;h4 id=\"threshold-values\"&gt;&lt;a href=\"ru/monitoring/qa/alerts.html#threshold-values\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Какое значение указывать в пороге?&lt;/span&gt;&lt;/a&gt;Какое значение указывать в пороге?&lt;/h4&gt;\n&lt;p&gt;Значение порога задают в единицах измерения выбранной метрики.&lt;/p&gt;\n&lt;p&gt;Например, для порога свободного места на диске кластера баз данных значение указывается в байтах. Значение порога удобно задавать, передвигая ползунок на графике с реальными данными. Значение порога для &lt;strong&gt;Warning&lt;/strong&gt; не должно превышать значение порога для &lt;strong&gt;Alarm&lt;/strong&gt;.&lt;/p&gt;\n&lt;h4 id=\"alert-recipient\"&gt;&lt;a href=\"ru/monitoring/qa/alerts.html#alert-recipient\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Как задать получателя алерта?&lt;/span&gt;&lt;/a&gt;Как задать получателя алерта?&lt;/h4&gt;\n&lt;p&gt;В &lt;a href=\"ru/monitoring/concepts/alerting/notification-channel.html\"&gt;канале уведомлений&lt;/a&gt; поддерживаются следующие методы:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;code&gt;Email&lt;/code&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;SMS&lt;/code&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;Push-уведомления&lt;/code&gt; (в &lt;a href=\"ru/overview/mobile-app/index.html\"&gt;мобильном приложении&lt;/a&gt; Yandex Cloud).&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;Telegram&lt;/code&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;В качестве получателя почтовых уведомлений нужно указать аккаунт в Yandex Cloud. Это может быть аккаунт владельца или специально добавленный для этих целей &lt;a href=\"ru/iam/concepts/index.html#accounts\"&gt;дополнительный аккаунт&lt;/a&gt;, например федеративный аккаунт или Яндекс ID.&lt;/p&gt;\n&lt;h4 id=\"alert-receive-failed\"&gt;&lt;a href=\"ru/monitoring/qa/alerts.html#alert-receive-failed\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Почему пользователю не приходят алерты?&lt;/span&gt;&lt;/a&gt;Почему пользователю не приходят алерты?&lt;/h4&gt;\n&lt;p&gt;Проверьте настройки почтового ящика и номера телефона в аккаунте пользователя в &lt;a href=\"ru/monitoring/concepts/alerting/notification-channel.html\"&gt;канале уведомлений&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Чтобы получать уведомления, пользователь должен:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;иметь роль &lt;code&gt;monitoring.viewer&lt;/code&gt; на каталог, в котором настроен алерт.&lt;/li&gt;\n&lt;li&gt;в &lt;a href=\"https://console.yandex.cloud/settings\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;настройках&lt;/a&gt; консоли управления:\n&lt;ul&gt;\n&lt;li&gt;включить опцию &lt;strong&gt;Мониторинг&lt;/strong&gt;;&lt;/li&gt;\n&lt;li&gt;указать адрес электронной почты, номер телефона и Telegram-аккаунт или группу.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h4 id=\"alert-no-data\"&gt;&lt;a href=\"ru/monitoring/qa/alerts.html#alert-no-data\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Что делать, если нет данных?&lt;/span&gt;&lt;/a&gt;Что делать, если нет данных?&lt;/h4&gt;\n&lt;p&gt;При отсутствии данных отображается временная шкала за последний час. Чтобы увидеть данные, измените время в &lt;a href=\"ru/monitoring/concepts/alerting/alert.html#evaluation-window\"&gt;окне вычисления&lt;/a&gt; — в него должна войти последняя точка.&lt;/p&gt;\n&lt;p&gt;Если ошибок функций нет, то данные отображаться не будут. Подробнее см. в разделе &lt;a href=\"ru/monitoring/concepts/alerting/alert.html#no-data-policy\"&gt;Обработка отсутствия данных&lt;/a&gt;&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[],"title":"Алерты/уведомления"},"router":{"pathname":"ru/monitoring/qa/alerts","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/monitoring/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

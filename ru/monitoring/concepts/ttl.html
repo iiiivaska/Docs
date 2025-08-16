@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Удаление устаревших метрик (TTL) | Yandex Monitoring</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Из статьи вы узнаете про удаление устаревших метрик (TTL).">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;В Yandex Monitoring существует два типа метрик:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;пользовательские;&lt;/li&gt;\n&lt;li&gt;системные — метрики, которые автоматически собираются со всех активных ресурсов Yandex Cloud.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Метрики, для которых новые значения не поступали в течение 30 дней, считаются устаревшими и автоматически удаляются из Yandex Monitoring. Автоматическое удаление устаревших метрик запускается один раз в день.&lt;/p&gt;\n&lt;p&gt;Сбор метрик с конкретного ресурса прекращается после его удаления. Данные метрик для удаленных ресурсов доступны в течение 30 дней. По истечении этого срока метрики автоматически удаляются.&lt;/p&gt;\n&lt;p&gt;Для некоторых сервисов действуют особые условия:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Для Yandex Managed Service for Prometheus® действует отдельная &lt;a href=\"ru/monitoring/operations/prometheus/index.html#quotas-per-endpoint\"&gt;квота&lt;/a&gt; на время хранения устаревших метрик.&lt;/li&gt;\n&lt;li&gt;Для Yandex Compute Cloud устаревшие метрики хранятся 7 дней. Например, если в вашем каталоге есть &lt;a href=\"ru/glossary/vm.html\"&gt;виртуальная машина&lt;/a&gt;, и вы удалите или остановите ее &lt;code&gt;1 августа 2020&lt;/code&gt;, то ее метрики будут доступны в Yandex Monitoring до &lt;code&gt;8 августа 2020&lt;/code&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Чтобы сократить срок хранения метрик, обратитесь в &lt;a href=\"https://center.yandex.cloud/support\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;техническую поддержку&lt;/a&gt;.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Из статьи вы узнаете про удаление устаревших метрик (TTL)."}],"title":"Удаление устаревших метрик (TTL)","description":"Из статьи вы узнаете про удаление устаревших метрик (TTL)."},"headings":[],"title":"Удаление устаревших метрик (TTL)"},"router":{"pathname":"ru/monitoring/concepts/ttl","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/monitoring/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

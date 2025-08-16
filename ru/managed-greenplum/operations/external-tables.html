@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Работа с PXF | Yandex Managed Service for Greenplum®</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Протокол &lt;a href=\"https://techdocs.broadcom.com/us/en/vmware-tanzu/data-solutions/tanzu-greenplum-platform-extension-framework/6-11/gp-pxf/intro_pxf.html\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Greenplum® Platform Extension Framework&lt;/a&gt; (PXF) используется для доступа к данным во внешних СУБД.&lt;/p&gt;\n&lt;p&gt;Допустим, есть таблица, которая отражает данные по продажам за несколько лет. В ней есть три вида данных:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;горячие данные за последние несколько месяцев, хранятся в MySQL®;&lt;/li&gt;\n&lt;li&gt;теплые данные за последние несколько лет, хранятся в Greenplum®;&lt;/li&gt;\n&lt;li&gt;холодные данные за более ранний период, хранятся в S3.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Чем холоднее данные, тем реже к ним обращаются.&lt;/p&gt;\n&lt;p&gt;Чтобы распределить данные по нескольким СУБД и иметь доступ к ним, с помощью PXF создаются &lt;a href=\"ru/managed-greenplum/concepts/external-tables.html\"&gt;внешние таблицы&lt;/a&gt; — специальные объекты в Greenplum®, которые ссылаются на таблицы, бакеты или файлы внешних источников. В этом разделе приведены &lt;a href=\"ru/managed-greenplum/operations/external-tables.html#work-with-pxf\"&gt;инструкции&lt;/a&gt;, как создать внешние таблицы, ссылающиеся на внешние СУБД.&lt;/p&gt;\n&lt;p&gt;Для таких таблиц можно указать настройки внешнего источника данных в SQL-запросе. Либо вы можете &lt;a href=\"ru/managed-greenplum/operations/external-tables.html#work-with-pxf\"&gt;создать источник&lt;/a&gt; в Managed Service for Greenplum® с нужными настройками и передать этот источник в SQL-запросе.&lt;/p&gt;\n&lt;h2 id=\"before-you-begin\"&gt;&lt;a href=\"ru/managed-greenplum/operations/external-tables.html#before-you-begin\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Перед началом работы&lt;/span&gt;&lt;/a&gt;Перед началом работы&lt;/h2&gt;\n&lt;ol&gt;\n&lt;li&gt;В подсети кластера Managed Service for Greenplum® &lt;a href=\"ru/vpc/operations/create-nat-gateway.html\"&gt;настройте NAT-шлюз и привяжите таблицу маршрутизации&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;В той же подсети &lt;a href=\"ru/vpc/operations/security-group-create.html\"&gt;создайте группу безопасности&lt;/a&gt;, разрешающую весь входящий и исходящий трафик со всех адресов.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;h2 id=\"work-with-pxf\"&gt;&lt;a href=\"ru/managed-greenplum/operations/external-tables.html#work-with-pxf\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Начните работу с внешними таблицами по протоколу PXF&lt;/span&gt;&lt;/a&gt;Начните работу с внешними таблицами по протоколу PXF&lt;/h2&gt;\n&lt;ol&gt;\n&lt;li&gt;\n&lt;p&gt;Добавьте источник данных в Managed Service for Greenplum®. Инструкции по добавлению источника зависят от его типа подключения:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/managed-greenplum/operations/pxf/create-s3-source.html\"&gt;S3&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/managed-greenplum/operations/pxf/create-jdbc-source.html\"&gt;JDBC&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/managed-greenplum/operations/pxf/create-hdfs-source.html\"&gt;HDFS&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/managed-greenplum/operations/pxf/create-hive-source.html\"&gt;Hive&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;a href=\"ru/managed-greenplum/operations/pxf/create-table.html\"&gt;Создайте внешнюю таблицу&lt;/a&gt; по протоколу PXF.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;(Опционально) &lt;a href=\"ru/managed-greenplum/operations/pxf/settings.html\"&gt;Измените настройки PXF&lt;/a&gt;, заданные по умолчанию.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ol&gt;\n&lt;p&gt;&lt;em&gt;Greenplum® и Greenplum Database® являются зарегистрированными товарными знаками или товарными знаками Broadcom Inc в США и/или других странах.&lt;/em&gt;&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Перед началом работы","href":"ru/managed-greenplum/operations/external-tables.html#before-you-begin","level":2},{"title":"Начните работу с внешними таблицами по протоколу PXF","href":"ru/managed-greenplum/operations/external-tables.html#work-with-pxf","level":2}],"title":"Работа с PXF"},"router":{"pathname":"ru/managed-greenplum/operations/external-tables","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/managed-greenplum/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

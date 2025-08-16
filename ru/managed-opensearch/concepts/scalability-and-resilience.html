@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Шардирование и репликация в Yandex Managed Service for OpenSearch | Yandex Managed Service for OpenSearch</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="В кластере OpenSearch с помощью шардирования можно обеспечить возможность масштабирования при росте объема данных в индексах. С помощью репликации можно повысить отказоустойчивость кластера и сохранность данных в индексах.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;В кластере OpenSearch:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;С помощью &lt;a href=\"ru/glossary/sharding.html\"&gt;шардирования&lt;/a&gt; можно обеспечить возможность масштабирования при росте объема данных в индексах.&lt;/li&gt;\n&lt;li&gt;С помощью репликации можно повысить отказоустойчивость кластера и сохранность данных в индексах (только для многохостовых конфигураций кластера).&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"sharding\"&gt;&lt;a href=\"ru/managed-opensearch/concepts/scalability-and-resilience.html#sharding\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Шардирование индексов&lt;/span&gt;&lt;/a&gt;Шардирование индексов&lt;/h2&gt;\n&lt;p&gt;Yandex Managed Service for OpenSearch использует стандартный механизм шардирования индексов OpenSearch. Для каждого индекса вы можете создать один или несколько первичных шардов (primary shards), между которыми распределяются запросы на запись в индекс. Количество первичных шардов можно задать только при создании индекса, потом их число нельзя будет изменить.&lt;/p&gt;\n&lt;p&gt;OpenSearch равномерно распределяет первичные шарды по хостам кластера. Это снижает нагрузку на каждый отдельный хост и позволяет легко отмасштабировать кластер, если нагрузка вдруг возрастет.&lt;/p&gt;\n&lt;h2 id=\"replication\"&gt;&lt;a href=\"ru/managed-opensearch/concepts/scalability-and-resilience.html#replication\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Репликация индексов&lt;/span&gt;&lt;/a&gt;Репликация индексов&lt;/h2&gt;\n&lt;p&gt;Managed Service for OpenSearch использует стандартный механизм репликации индексов OpenSearch. Чтобы включить его, при создании индекса укажите фактор репликации — число реплик для каждого первичного шарда индекса. В результате будет создано нужное количество шардов-реплик (replica shard) для каждого первичного шарда.&lt;/p&gt;\n&lt;p&gt;При настроенной репликации:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Запись в индекс идет только через первичные шарды.&lt;/li&gt;\n&lt;li&gt;Чтение из индекса может выполняться одновременно и с первичных шардов, и с шардов-реплик.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;OpenSearch автоматически управляет шардами-репликами, перемещая их между хостами кластера при изменении размера кластера.&lt;/p&gt;\n&lt;p&gt;Количество шардов-реплик можно регулировать: в отличие от первичных шардов, их количество не фиксируется при создании индекса.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"В кластере OpenSearch с помощью шардирования можно обеспечить возможность масштабирования при росте объема данных в индексах. С помощью репликации можно повысить отказоустойчивость кластера и сохранность данных в индексах."}],"title":"Шардирование и репликация в Yandex Managed Service for OpenSearch","description":"В кластере OpenSearch с помощью шардирования можно обеспечить возможность масштабирования при росте объема данных в индексах. С помощью репликации можно повысить отказоустойчивость кластера и сохранность данных в индексах."},"headings":[{"title":"Шардирование индексов","href":"ru/managed-opensearch/concepts/scalability-and-resilience.html#sharding","level":2},{"title":"Репликация индексов","href":"ru/managed-opensearch/concepts/scalability-and-resilience.html#replication","level":2}],"title":"Шардирование и репликация в Managed Service for OpenSearch"},"router":{"pathname":"ru/managed-opensearch/concepts/scalability-and-resilience","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/managed-opensearch/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

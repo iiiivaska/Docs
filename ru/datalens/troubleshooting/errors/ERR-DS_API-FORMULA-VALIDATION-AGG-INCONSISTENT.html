@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Ошибка ERR.DS_API.FORMULA.VALIDATION.AGG.INCONSISTENT | Yandex DataLens</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="На странице приведено описание ошибки ERR.DS_API.FORMULA.VALIDATION.AGG.INCONSISTENT.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;&lt;code&gt;ERR.DS_API.FORMULA.VALIDATION.AGG.INCONSISTENT&lt;/code&gt;&lt;/p&gt;\n&lt;p&gt;Происходит, когда аргументами одной и той же функции (или операндами одного оператора) являются одновременно агрегированное и неагрегированное выражения.&lt;/p&gt;\n&lt;p&gt;При вычислении агрегированного значения происходит преобразование большого набора строк в единственное значение. Для этого применяются специальные &lt;a href=\"ru/datalens/function-ref/aggregation-functions.html\"&gt;агрегатные функции&lt;/a&gt;. Наиболее часто применяются функции &lt;code&gt;SUM&lt;/code&gt;, &lt;code&gt;MIN&lt;/code&gt;, &lt;code&gt;MAX&lt;/code&gt;, &lt;code&gt;AVG&lt;/code&gt; и &lt;code&gt;COUNT&lt;/code&gt;. Агрегатные функции рассчитывают и возвращают одно результирующее значение для всех строк запроса. Если используется группировка, то рассчитываются и возвращаются значения отдельно для каждой группы, на которые разбивается результат запроса.&lt;/p&gt;\n&lt;p&gt;В DataLens вы не можете использовать в одном выражении агрегированные и неагрегированные значения. Нельзя использовать в одном выражении &lt;a href=\"ru/datalens/dataset/data-model.html#field\"&gt;показатели&lt;/a&gt; (отображаются в датасете и в визарде синим цветом) и &lt;a href=\"ru/datalens/dataset/data-model.html#field\"&gt;измерения&lt;/a&gt; (отображаются в датасете и в визарде зеленым цветом).&lt;/p&gt;\n&lt;p&gt;Примеры:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;code&gt;[Sales] / SUM([Sales])&lt;/code&gt;. Для данного выражения можно рассчитать агрегированное значение (показатель) &lt;code&gt;SUM([Sales])&lt;/code&gt;. Это будет единственное значение для всех строк запроса. Но поле &lt;code&gt;Sales&lt;/code&gt; не является ни агрегацией, ни измерением в рамках группы. Оно не имеет фиксированного значения — в каждой строке оно может быть разным. Поэтому невозможно определить, какое конкретно значение поля &lt;code&gt;Sales&lt;/code&gt; должно быть выбрано при вычислении выражения &lt;code&gt;[Sales] / SUM([Sales])&lt;/code&gt;. Это выражение вычислить невозможно. В подобных случаях возникает ошибка. Чтобы избежать ошибки, в данном случае можно указать тип агрегации для поля &lt;code&gt;Sales&lt;/code&gt;. Тогда это поле станет показателем и исходная формула будет корректной. Например: &lt;code&gt;AVG([Sales]) / SUM([Sales])&lt;/code&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;[Total Sales] - [Profit]&lt;/code&gt;. Где поле &lt;code&gt;Total Sales&lt;/code&gt; — агрегированное выражение (показатель), а поле &lt;code&gt;Profit&lt;/code&gt; — неагрегированное выражение. Здесь появляется ошибка, потому что подобное выражение невозможно вычислить: &lt;code&gt;[Total Sales]&lt;/code&gt; — результат комбинирования всех записей группы, а выражение &lt;code&gt;[Profit]&lt;/code&gt; имеет разное значение для каждой записи, а для группы не понятно, какое значение нужно брать. Такое выражение лишено смысла. В данной ситуации скорее всего пользователь имеет в виду &lt;code&gt;[Total Sales] - SUM([Profit])&lt;/code&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Еще ошибка может появиться, когда у оконной функции в разделе &lt;code&gt;WITHIN&lt;/code&gt; есть поля, не являющиеся ни агрегацией, ни измерением в чарте.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"На странице приведено описание ошибки ERR.DS_API.FORMULA.VALIDATION.AGG.INCONSISTENT."}],"title":"Ошибка ERR.DS_API.FORMULA.VALIDATION.AGG.INCONSISTENT","description":"На странице приведено описание ошибки ERR.DS_API.FORMULA.VALIDATION.AGG.INCONSISTENT."},"headings":[],"title":"Inconsistent aggregation among operands"},"router":{"pathname":"ru/datalens/troubleshooting/errors/ERR-DS_API-FORMULA-VALIDATION-AGG-INCONSISTENT","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/datalens/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

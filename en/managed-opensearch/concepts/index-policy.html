@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Index policies | Yandex Managed Service for OpenSearch</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;A &lt;em&gt;policy&lt;/em&gt; is a set of rules that describes how to manage an index. You can work with policies using the &lt;a href=\"https://opensearch.org/docs/latest/im-plugin/ism/index/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;OpenSearch Index State Management (ISM)&lt;/a&gt; plugin.&lt;/p&gt;\n&lt;p&gt;In a policy, you define:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;em&gt;States&lt;/em&gt; the index can be in. You can name states according to your preference. Each policy must have at least one state.&lt;/li&gt;\n&lt;li&gt;&lt;em&gt;Actions&lt;/em&gt; to perform when the index enters a particular state. Actions are performed in the order they are listed.&lt;/li&gt;\n&lt;li&gt;Conditions for the index to switch to a different state (&lt;em&gt;transitions&lt;/em&gt;). Transitions are checked in the order they are listed.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;For example, you can set up a policy that will make the index &lt;code&gt;read_only&lt;/code&gt; in 30 days and delete it in 90 days. You can also configure a policy that notifies you when the index is deleted.&lt;/p&gt;\n&lt;p&gt;Each policy must have at least one state. Actions and transitions are optional. If no transition conditions are specified, the index will switch states unconditionally the moment the check takes place.&lt;/p&gt;\n&lt;p&gt;Once a &lt;a href=\"en/managed-opensearch/tutorials/opensearch-index-policy.html\"&gt;policy is created and linked to the index&lt;/a&gt;, the ISM plugin creates a job that checks the index transition conditions and performs the policy actions. By default, the job is performed every 5 minutes.&lt;/p&gt;\n&lt;p&gt;For more information about policies, see the &lt;a href=\"https://opensearch.org/docs/latest/im-plugin/ism/policies/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;OpenSearch documentation&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"examples\"&gt;&lt;a href=\"en/managed-opensearch/concepts/index-policy.html#examples\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Use cases&lt;/span&gt;&lt;/a&gt;Use cases&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/managed-opensearch/tutorials/opensearch-index-policy.html\"&gt;Configuring an index policy in Managed Service for OpenSearch&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Use cases","href":"en/managed-opensearch/concepts/index-policy.html#examples","level":2}],"title":"Index policies"},"router":{"pathname":"en/managed-opensearch/concepts/index-policy","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/managed-opensearch/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

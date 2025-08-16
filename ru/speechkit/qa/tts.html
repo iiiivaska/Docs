@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Синтез речи (TTS) | Yandex SpeechKit</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h4 id=\"long-texts\"&gt;&lt;a href=\"ru/speechkit/qa/tts.html#long-texts\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Как озвучивать длинные тексты?&lt;/span&gt;&lt;/a&gt;Как озвучивать длинные тексты?&lt;/h4&gt;\n&lt;p&gt;Чтобы озвучить большой текст, разбейте его на части любым удобным для вас способом. &lt;a href=\"ru/speechkit/concepts/limits.html#speechkit-limits\"&gt;Максимальный размер&lt;/a&gt; запросов на синтеза речи составляет 5000 символов.&lt;/p&gt;\n&lt;h4 id=\"tts-stress-pronunciation\"&gt;&lt;a href=\"ru/speechkit/qa/tts.html#tts-stress-pronunciation\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Как настроить ударения и произношение?&lt;/span&gt;&lt;/a&gt;Как настроить ударения и произношение?&lt;/h4&gt;\n&lt;p&gt;Чтобы скорректировать произношение отдельных слов и текста в целом, воспользуйтесь разметкой &lt;a href=\"ru/speechkit/tts/markup/ssml.html\"&gt;SSML&lt;/a&gt; или &lt;a href=\"ru/speechkit/tts/markup/tts-markup.html\"&gt;TTS&lt;/a&gt;.&lt;/p&gt;\n&lt;h4 id=\"add-pause\"&gt;&lt;a href=\"ru/speechkit/qa/tts.html#add-pause\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Как добавить паузу в тексте?&lt;/span&gt;&lt;/a&gt;Как добавить паузу в тексте?&lt;/h4&gt;\n&lt;p&gt;Чтобы поставить паузу в тексте, используйте &lt;a href=\"ru/speechkit/tts/markup/tts-markup#markup-elements\"&gt;TTS-разметку&lt;/a&gt;. В скобках укажите длительность паузы в миллисекундах. Пауза появится в тех местах, где вы поставите тег. Например: &lt;code&gt;Начало sil&amp;lt;[3000]&amp;gt; продолжение через 3 секунды&lt;/code&gt;. Максимальное значение — 7 000.&lt;/p&gt;\n&lt;p&gt;Обратите внимание, что указание паузы носит лишь рекомендательных характер. Сервис SpeechKit предназначен для генерации естественной речи.&lt;/p&gt;\n&lt;h4 id=\"curl-powershell\"&gt;&lt;a href=\"ru/speechkit/qa/tts.html#curl-powershell\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Запрос cURL не работает в Windows PowerShell&lt;/span&gt;&lt;/a&gt;Запрос cURL не работает в Windows PowerShell&lt;/h4&gt;\n&lt;p&gt;В терминале Windows PowerShell команда &lt;code&gt;curl&lt;/code&gt; является псевдонимом системного вызова &lt;a href=\"https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/invoke-webrequest\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Invoke-WebRequest&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;В документации Yandex Cloud примеры вызовов API даны в синтаксисе командной оболочки Bash. Вы можете запустить эти примеры без изменений в консоли Linux, терминале macOS или терминале WSL Windows 10 и выше. Чтобы запустить примеры в Windows PowerShell, потребуется их переработать самостоятельно. Подробнее о соответствии команд Bash и Powershell и советы см. в разделе &lt;a href=\"ru/overview/concepts/console-syntax-guide.html\"&gt;Работа с Yandex Cloud CLI и API в Microsoft Windows&lt;/a&gt;.&lt;/p&gt;\n&lt;h4 id=\"tts-cost\"&gt;&lt;a href=\"ru/speechkit/qa/tts.html#tts-cost\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Из чего складывается стоимость синтеза?&lt;/span&gt;&lt;/a&gt;Из чего складывается стоимость синтеза?&lt;/h4&gt;\n&lt;p&gt;Примеры расчета стоимости использования, правила тарификации и актуальные цены смотрите в разделе &lt;a href=\"ru/speechkit/pricing.html\"&gt;{#T}&lt;/a&gt;.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[],"title":"Синтез речи (TTS)"},"router":{"pathname":"ru/speechkit/qa/tts","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/speechkit/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

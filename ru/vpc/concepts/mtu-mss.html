@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>MTU и TCP MSS | Yandex Virtual Private Cloud</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="MTU — это максимальный размер в байтах пакета данных, который может быть передан по участку сети. Стандартным MTU считается значение в 1500 байт, но MTU могут отличаться в разных сетях, через которые передаются пакеты.">
+        <meta name="keywords" content="mtu,что такое mtu">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;&lt;a href=\"https://ru.wikipedia.org/wiki/Maximum_transmission_unit\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;MTU&lt;/a&gt; — это максимальный размер в байтах пакета данных, который может быть передан по участку &lt;a href=\"ru/vpc/concepts/network.html#network\"&gt;сети&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Стандартным MTU считается значение в 1500 байт, но MTU могут отличаться в разных сетях, через которые передаются пакеты. Например, при использовании &lt;a href=\"ru/vpc/ddos-protection/index.html\"&gt;Yandex DDoS Protection&lt;/a&gt; или &lt;a href=\"ru/glossary/vpn.html\"&gt;VPN-туннелей&lt;/a&gt; значение MTU должно быть уменьшено, чтобы избежать потерь пакетов. Потери пакетов при проблемах с MTU могут выглядеть как зависание TCP-сессии, например, во время TLS handshake или при доступе по &lt;a href=\"ru/glossary/ssh-keygen.html\"&gt;SSH&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Повлиять на размер передаваемых пакетов можно несколькими способами:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;Настроить MTU на интерфейсе &lt;a href=\"ru/compute/concepts/vm.html\"&gt;виртуальной машины&lt;/a&gt; — это повлияет на все типы передаваемых пакетов.&lt;/li&gt;\n&lt;li&gt;Настроить значение TCP &lt;a href=\"https://ru.wikipedia.org/wiki/Maximum_segment_size\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;MSS&lt;/a&gt;. TCP MSS можно задать только для определенных пакетов, например, отправляемых по маршруту по умолчанию.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;div class=\"yfm-note yfm-accent-alert\" note-type=\"alert\"&gt;&lt;p class=\"yfm-note-title\"&gt;Внимание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Когда вы включаете DDoS Protection, нужно задать значение MTU равным 1450 байт, если требуется ограничить размер всех пакетов, и значение TCP MSS равным 1410, если требуется ограничить размер только TCP-пакетов.&lt;/p&gt;\n&lt;p&gt;&lt;a href=\"ru/vpc/operations/adjust-mtu-ddos-protection.html\"&gt;Инструкции по настройке MTU&lt;/a&gt; для ряда платформ в Yandex Cloud.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;При использовании VPN-туннелей значения MTU и TCP MSS должны быть уменьшены на размер используемых туннельных заголовков и заголовков протокола соответственно.&lt;/p&gt;\n&lt;h2 id=\"examples\"&gt;&lt;a href=\"ru/vpc/concepts/mtu-mss.html#examples\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Примеры использования&lt;/span&gt;&lt;/a&gt;Примеры использования&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/vpc/tutorials/remote-wireguard-vpn.html\"&gt;Защищенный доступ пользователей к облачным ресурсам на основе WireGuard VPN&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"MTU — это максимальный размер в байтах пакета данных, который может быть передан по участку сети. Стандартным MTU считается значение в 1500 байт, но MTU могут отличаться в разных сетях, через которые передаются пакеты."}],"description":"MTU — это максимальный размер в байтах пакета данных, который может быть передан по участку сети. Стандартным MTU считается значение в 1500 байт, но MTU могут отличаться в разных сетях, через которые передаются пакеты.","keywords":["mtu","что такое mtu"]},"headings":[{"title":"Примеры использования","href":"ru/vpc/concepts/mtu-mss.html#examples","level":2}],"title":"MTU и TCP MSS"},"router":{"pathname":"ru/vpc/concepts/mtu-mss","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/vpc/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

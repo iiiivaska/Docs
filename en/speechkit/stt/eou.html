@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Detecting the end of utterance in Yandex SpeechKit | Yandex SpeechKit</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Follow this guide to detect the end of an utterance.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;EOU (End-of-Utterance, &lt;q&gt;end of utterance&lt;/q&gt; is a flag indicating the end of utterance in &lt;a href=\"en/speechkit/stt/streaming.html\"&gt;streaming recognition&lt;/a&gt;. In the course of streaming recognition, the SpeechKit server returns the recognition results for parts of the utterance, not the whole utterance:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Intermediate: Results with the &lt;code&gt;partial&lt;/code&gt; flag, a part of the utterance may change.&lt;/li&gt;\n&lt;li&gt;Final: Results with the &lt;code&gt;final&lt;/code&gt; flag, a part of the utterance is fixed.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;SpeechKit only returns a complete utterance after detecting the EOU. Precise EOU detection allows listening to a speaker to the end without any interruptions and recognizing their speech, as well as helping a voice assistant respond more naturally (with a reply or request for clarification).&lt;/p&gt;\n&lt;p&gt;EOU occurs in the following cases:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;The gRPC session is terminated.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Silence is recognized in the last &lt;a href=\"en/speechkit/stt/streaming.html#results\"&gt;speech fragment&lt;/a&gt;. Silence can be represented by one of these &lt;a href=\"en/speechkit/stt-v3/api-ref/grpc/Recognizer/recognizeStreaming.html#speechkit.stt.v3.StreamingRequest\"&gt;two parameters&lt;/a&gt;:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;code&gt;chunk&lt;/code&gt;: Sound recognized as silence.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;silence_chunk&lt;/code&gt;: Silence duration in milliseconds. This parameter allows you to reduce the audio packet size by excluding silence that does not require recognition.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;To impact EOU detection, set up how to use &lt;a href=\"en/speechkit/stt-v3/api-ref/grpc/\"&gt;API v3&lt;/a&gt;:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Set the &lt;code&gt;max_pause_between_words_hint_ms&lt;/code&gt; &lt;a href=\"en/speechkit/stt-v3/api-ref/grpc/Recognizer/recognizeStreaming#speechkit.stt.v3.DefaultEouClassifier\"&gt;parameter&lt;/a&gt; that controls the expected duration (in milliseconds) of pauses between words within an utterance. With this parameter, you can avoid incorrect EOU detection when a speaker is dictating numbers slowly or set up how fast the voice assistant should respond to the end of speech.&lt;/li&gt;\n&lt;li&gt;Set the &lt;code&gt;type&lt;/code&gt; &lt;a href=\"en/speechkit/stt-v3/api-ref/grpc/Recognizer/recognizeStreaming#speechkit.stt.v3.DefaultEouClassifier\"&gt;parameter&lt;/a&gt; in &lt;code&gt;eou_classifier_options=default_classifier&lt;/code&gt;, which defines the EOU detection method sensitivity:\n&lt;ul&gt;\n&lt;li&gt;&lt;code&gt;DEFAULT&lt;/code&gt;: Default method.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;HIGH&lt;/code&gt;: Compared to &lt;code&gt;DEFAULT&lt;/code&gt;, detects EOU faster (shorter server response time) but false positives are possible (lower detection precision).&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;You can also detect the EOU on your own based on data from SpeechKit (parts of utterances, recognition statistics, etc.):&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;In your API request that initiates a &lt;a href=\"en/speechkit/stt/streaming.html#requests\"&gt;recognition session&lt;/a&gt;, set the &lt;code&gt;eou_classifier_options=external_classifier&lt;/code&gt; &lt;a href=\"en/speechkit/stt-v3/api-ref/grpc/Recognizer/recognizeStreaming.html#speechkit.stt.v3.EouClassifierOptions\"&gt;parameter&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;If EOU is detected within the session, add the &lt;code&gt;eou&lt;/code&gt; parameter to the SpeechKit server request (leave it blank).&lt;/li&gt;\n&lt;/ol&gt;\n&lt;p&gt;SpeechKit will use it as a pointer to EOU and return a complete utterance in response.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Follow this guide to detect the end of an utterance."}],"title":"Detecting the end of utterance in Yandex SpeechKit","description":"Follow this guide to detect the end of an utterance."},"headings":[],"title":"Detecting the end of utterance"},"router":{"pathname":"en/speechkit/stt/eou","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/speechkit/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

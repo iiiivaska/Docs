@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Evicting pods from a node | Yandex Managed Service for Kubernetes</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;When you update a node group, the pods are evicted from the old node and migrated to the new one. To make sure that eviction does not affect the availability of the services provided by your applications in the Kubernetes cluster, configure the Kubernetes API &lt;a href=\"https://kubernetes.io/docs/reference/kubernetes-api/policy-resources/pod-disruption-budget-v1/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;PodDisruptionBudget&lt;/a&gt; object for the pods of your application.&lt;/p&gt;\n&lt;p&gt;The &lt;code&gt;PodDisruptionBudget&lt;/code&gt; object is defined by three fields:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;code&gt;.spec.selector&lt;/code&gt;: Selector Kubernetes label that marks the set of pods it applies to. This is a required field.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;.spec.minAvailable&lt;/code&gt;: Minimum number of pods from the set to be available after eviction. You can specify it as a percentage value.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;.spec.maxUnavailable&lt;/code&gt;: Maximum number of pods from the set that may be unavailable after eviction. You can specify it as a percentage value.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;If you do not define the &lt;a href=\"https://kubernetes.io/docs/tasks/administer-cluster/safely-drain-node/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;PodDisruptionBudget policy&lt;/a&gt;, the pods will be evicted all at once, which may cause issues in your application.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-warning\" note-type=\"warning\"&gt;&lt;p class=\"yfm-note-title\"&gt;Важно&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;ul&gt;\n&lt;li&gt;A pod can only be evicted if it was created by an application replication controller: &lt;a href=\"https://kubernetes.io/docs/concepts/workloads/controllers/replicaset/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;ReplicaSet&lt;/a&gt;, &lt;a href=\"https://kubernetes.io/docs/concepts/workloads/controllers/deployment/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Deployment&lt;/a&gt;, or &lt;a href=\"https://kubernetes.io/docs/concepts/workloads/controllers/statefulset/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;StatefulSet&lt;/a&gt;. If a pod is created without a controller, it will be lost during the update.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/managed-kubernetes/concepts/volume.html\"&gt;Persistent volumes&lt;/a&gt; (&lt;code&gt;PersistentVolumes&lt;/code&gt; objects) used by the pods, which are managed by the &lt;code&gt;StatefulSet&lt;/code&gt; controller, can only be moved between nodes within a single availability zone.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;Specifics for evicting pods from nodes:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Configure the &lt;code&gt;PodDisruptionBudgets&lt;/code&gt; policy to make it impossible to evict too many pods at once, but possible to evict at least one pod.&lt;/li&gt;\n&lt;li&gt;Pod eviction is subject to the node stop timeout (7 minutes). The node is stopped even if not all pods are evicted during that time.&lt;/li&gt;\n&lt;li&gt;When you downsize a node group to evict pods and then delete nodes, the nodes without pods are drained and deleted first. You can also manually drain the nodes you no longer need using the &lt;code&gt;kubectl drain&lt;/code&gt; command.&lt;/li&gt;\n&lt;li&gt;The nodes to be drained and stopped are marked &lt;code&gt;Unschedulable&lt;/code&gt;. This helps you avoid creating new pods on them.&lt;/li&gt;\n&lt;li&gt;Nodes in the group are drained one at a time.&lt;/li&gt;\n&lt;li&gt;Nodes are not drained when a node group is deleted. If requests are sent to pods on the deleted nodes, they will not processed until Kubernetes diagnoses the nodes as unhealthy and creates pods on the running nodes. To avoid this, change the size of the node group to zero, wait for the operation to complete, and delete the node group.&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[],"title":"Evicting pods from a node"},"router":{"pathname":"en/managed-kubernetes/concepts/node-group/node-drain","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/managed-kubernetes/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

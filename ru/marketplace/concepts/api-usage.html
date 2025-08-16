@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Тарификация продуктов на основе метрик издателя | Yandex Cloud Marketplace</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Marketplace предоставляет API учета потребления, чтобы продукты могли учитывать потребление и выставлять счета пользователям Yandex Cloud через сервис Yandex Cloud Billing. Интеграция с API требуется для любого продукта, использующего один или несколько планов тарификации с пользовательскими измерениями, чтобы учитывать события потребления.&lt;/p&gt;\n&lt;p&gt;На основе установленных вами метрик приложение (продукт) должно фиксировать события потребления и отправлять данные о них с помощью API учета потребления. В одном запросе вы можете отправить одно или несколько событий потребления.&lt;/p&gt;\n&lt;p&gt;Спецификацию API выставления счетов по тарифу см. в разделе &lt;a href=\"ru/marketplace/metering/api-ref/index.html\"&gt;Marketplace Metering API: REST reference&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"guidelines\"&gt;&lt;a href=\"ru/marketplace/concepts/api-usage.html#guidelines\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Рекомендации по разработке и тестированию&lt;/span&gt;&lt;/a&gt;Рекомендации по разработке и тестированию&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Для авторизации приложения используйте &lt;a href=\"ru/iam/concepts/users/service-accounts.html\"&gt;сервисный аккаунт&lt;/a&gt; с ролью &lt;code&gt;marketplace.meteringAgent&lt;/code&gt;.&lt;/li&gt;\n&lt;li&gt;Чтобы создать тариф для продукта с пользовательскими метриками, оставьте заявку в кабинете партнера Marketplace. Используйте выданный тарифу &lt;code&gt;skuId&lt;/code&gt; для отправки записей о потреблении.&lt;/li&gt;\n&lt;li&gt;При установке приложение должно проверить, что у пользователя достаточно прав для его использования и отправка событий потребления возможна. Для этого необходимо отправить запрос &lt;a href=\"ru/marketplace/metering/api-ref/ImageProductUsage/write.html\"&gt;write&lt;/a&gt; с параметром &lt;code&gt;validateOnly: true&lt;/code&gt;.&lt;/li&gt;\n&lt;li&gt;Приложение должно учитывать возможность неудачной попытки отправки событий потребления.&lt;/li&gt;\n&lt;li&gt;Перед публикацией продукта рекомендуем тестировать интеграцию с API с помощью ID и SKU демонстрационного продукта: &lt;code&gt;productId: f2e4tmlj4qqciunhr7e6&lt;/code&gt;, &lt;code&gt;skuId: dn272e8979uvek5cnuhk&lt;/code&gt;. Примеры работы с API см. в разделе &lt;a href=\"ru/marketplace/api-ref/quickstart.html\"&gt;Как начать работать с Marketplace Metering API&lt;/a&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"test\"&gt;&lt;a href=\"ru/marketplace/concepts/api-usage.html#test\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Тестирование интеграции&lt;/span&gt;&lt;/a&gt;Тестирование интеграции&lt;/h2&gt;\n&lt;p&gt;Примеры кода и тестовый сервер для проверки работы интеграции с Metering API доступны в &lt;a href=\"https://github.com/yandex-cloud-examples/yc-marketplace-api-usage-examples/blob/main/metering/README.md\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;репозитории на GitHub&lt;/a&gt;.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Рекомендации по разработке и тестированию","href":"ru/marketplace/concepts/api-usage.html#guidelines","level":2},{"title":"Тестирование интеграции","href":"ru/marketplace/concepts/api-usage.html#test","level":2}],"title":"Тарификация продуктов на основе метрик издателя"},"router":{"pathname":"ru/marketplace/concepts/api-usage","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/marketplace/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

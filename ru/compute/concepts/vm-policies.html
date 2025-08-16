@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Политики обслуживания виртуальных машин | Yandex Compute Cloud</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Из этой статьи вы узнаете про политики обслуживания виртуальных машин.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;&lt;em&gt;Политики обслуживания&lt;/em&gt; виртуальных машин (Compute Maintenance Policies) дают возможность сообщить о плановом воздействии на ВМ пользователя со стороны инфраструктуры облака с помощью &lt;a href=\"ru/compute/concepts/vm-metadata.html\"&gt;сервиса метаданных&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Под плановым воздействием понимается наступление одного из следующих событий обслуживания для ВМ:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;code&gt;TERMINATE_ON_HOST_MAINTENANCE&lt;/code&gt; — запланирован перезапуск ВМ пользователя.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;MIGRATE_ON_HOST_MAINTENANCE&lt;/code&gt; — запланирована &lt;a href=\"ru/compute/concepts/live-migration.html\"&gt;динамическая миграция&lt;/a&gt; ВМ пользователя на другой хост (сервер).&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Политику обслуживания ВМ можно определить с помощью:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Типа политики обслуживания — &lt;code&gt;maintenance_policy&lt;/code&gt;.&lt;/li&gt;\n&lt;li&gt;Времени начала ее исполнения — &lt;code&gt;maintenance_grace_period&lt;/code&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Поддерживаются следующие типы политики обслуживания:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;code&gt;RESTART&lt;/code&gt; — при наступлении события обслуживания в метаданных появляется строчка &lt;code&gt;TERMINATE_ON_HOST_MAINTENANCE&lt;/code&gt;. По прошествии &lt;code&gt;maintenance_grace_period&lt;/code&gt; ВМ будет перемещена на другой хост через процедуры остановки ВМ и ее запуска.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;MIGRATE&lt;/code&gt; — при наступлении события обслуживания в метаданных ВМ появляется строка &lt;code&gt;MIGRATE_ON_HOST_MAINTENANCE&lt;/code&gt;. По прошествии &lt;code&gt;maintenance_grace_period&lt;/code&gt; ВМ будет перемещена на другой хост с помощью процедуры живой миграции.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;MAINTENANCE_POLICY_UNSPECIFIED&lt;/code&gt; — политика не задана. В сервис метаданных ничего не выставляется, ожидание перед обслуживанием не происходит.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;При задании времени начала обслуживания следует помнить, что начало выполнения можно максимально задержать на следующий интервал времени от момента наступления события обслуживания:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;code&gt;до 1 минуты&lt;/code&gt; для ВМ без GPU.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;до 24 часов&lt;/code&gt; для ВМ с GPU.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h3 id=\"preemptible-vm\"&gt;&lt;a href=\"ru/compute/concepts/vm-policies.html#preemptible-vm\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Особенности для прерываемых ВМ&lt;/span&gt;&lt;/a&gt;Особенности для прерываемых ВМ&lt;/h3&gt;\n&lt;p&gt;&lt;a href=\"ru/compute/concepts/preemptible-vm.html\"&gt;Прерываемые ВМ&lt;/a&gt; при наступлении событий обслуживания не мигрируют, а просто останавливаются. При этом никаких событий обслуживания в метаданных ВМ не появляется.&lt;/p&gt;\n&lt;h3 id=\"vm-with-gpu\"&gt;&lt;a href=\"ru/compute/concepts/vm-policies.html#vm-with-gpu\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Особенности для ВМ с GPU&lt;/span&gt;&lt;/a&gt;Особенности для ВМ с GPU&lt;/h3&gt;\n&lt;p&gt;Если для ВМ с GPU (непрерываемых) настроена политика &lt;code&gt;RESTART&lt;/code&gt;, &lt;a href=\"ru/resource-manager/concepts/notify.html#technical\"&gt;уведомления на электронную почту&lt;/a&gt; о планируемых работах на таких ВМ отключаются. При планируемых работах произойдет автоматический перезапуск ВМ через &lt;code&gt;maintenance_grace_period&lt;/code&gt; после появления события обслуживания в метаданных.&lt;/p&gt;\n&lt;h3 id=\"apply\"&gt;&lt;a href=\"ru/compute/concepts/vm-policies.html#apply\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Как включить&lt;/span&gt;&lt;/a&gt;Как включить&lt;/h3&gt;\n&lt;p&gt;&lt;a href=\"ru/compute/operations/vm-control/vm-update-policies.html\"&gt;Включить и настроить&lt;/a&gt; политики обслуживания ВМ можно с помощью &lt;a href=\"ru/cli/index.html\"&gt;CLI&lt;/a&gt; и &lt;a href=\"ru/tutorials/infrastructure-management/terraform-quickstart.html\"&gt;Terraform&lt;/a&gt;. В консоли управления политики обслуживания сейчас настраивать нельзя.&lt;/p&gt;\n&lt;h3 id=\"limits\"&gt;&lt;a href=\"ru/compute/concepts/vm-policies.html#limits\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Ограничения&lt;/span&gt;&lt;/a&gt;Ограничения&lt;/h3&gt;\n&lt;p&gt;Событие обслуживания может быть сгенерировано только в случае планового воздействия на ВМ. При возникновении неисправности ВМ может быть перезапущена на другом физическом хосте. В этом случае в сервис метаданных ничего не выставляется. Уведомление о &lt;a href=\"ru/resource-manager/concepts/notify.html#infra\"&gt;сбое&lt;/a&gt; придет в электронном письме.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Из этой статьи вы узнаете про политики обслуживания виртуальных машин."}],"title":"Политики обслуживания виртуальных машин","description":"Из этой статьи вы узнаете про политики обслуживания виртуальных машин."},"headings":[],"title":"Политики обслуживания виртуальных машин"},"router":{"pathname":"ru/compute/concepts/vm-policies","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/compute/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

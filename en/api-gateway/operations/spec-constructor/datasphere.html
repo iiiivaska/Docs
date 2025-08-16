@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Adding the Yandex DataSphere extension | Yandex API Gateway</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Follow this guide to add the Yandex DataSphere extension using the specification constructor.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+        <link type="text/css" rel="stylesheet" href="_assets/tabs-extension.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;div class=\"yfm-tabs\" data-diplodoc-group=\"defaultTabsGroup-dh0r8vuv\" data-diplodoc-variant=\"regular\"&gt;\n&lt;div class=\"yfm-tab-list\" role=\"tablist\"&gt;\n&lt;div data-diplodoc-id=\"management-console\" data-diplodoc-key=\"management%20console\" class=\"yfm-tab yfm-tab-group active\" role=\"tab\" tabindex=\"0\" data-diplodoc-is-active=\"true\"&gt;Management console&lt;/div&gt;\n&lt;/div&gt;\n&lt;div id=\"qs5qpykl\" class=\"yfm-tab-panel active\" role=\"tabpanel\" data-title=\"Management console\"&gt;\n&lt;ol&gt;\n&lt;li&gt;\n&lt;p&gt;In the &lt;a href=\"https://console.yandex.cloud\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;management console&lt;/a&gt;, select the &lt;a href=\"en/resource-manager/concepts/resources-hierarchy.html#folder\"&gt;folder&lt;/a&gt; in which you created or want to create an &lt;a href=\"en/api-gateway/concepts/index.html\"&gt;API gateway&lt;/a&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;In the list of services, select &lt;strong&gt;API Gateway&lt;/strong&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Select an API gateway or click &lt;strong&gt;Create API gateway&lt;/strong&gt; to create a new one.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;In the &lt;strong&gt;Specification&lt;/strong&gt; field, click &lt;svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 16 16\"&gt;&lt;path d=\"M.063 9h10.019a1.502 1.502 0 0 0 2.477.563 1.51 1.51 0 0 0 0-2.126A1.502 1.502 0 0 0 11.496 7c-.652 0-1.21.414-1.414 1H0v.027V8c0-4.414 3.586-8 8-8 1.2 0 2.383.27 3.465.79A7.97 7.97 0 0 1 14.242 3H7.914a1.504 1.504 0 0 0-2.746-.191 1.514 1.514 0 0 0 .105 1.558c.16.223.38.399.63.508a1.507 1.507 0 0 0 1.547-.21c.21-.177.374-.407.464-.665h7.016A7.98 7.98 0 0 1 16 8a7.93 7.93 0 0 1-1.074 4H7.914a1.504 1.504 0 0 0-2.746-.191 1.514 1.514 0 0 0 .105 1.558c.16.223.38.399.63.508a1.507 1.507 0 0 0 1.547-.21c.21-.177.374-.407.464-.665h6.328a7.97 7.97 0 0 1-2.777 2.21A8.003 8.003 0 0 1 2.707 14 7.994 7.994 0 0 1 .063 9Zm0 0\"&gt;&lt;/path&gt;&lt;/svg&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Specify the following in the field:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;strong&gt;Path&lt;/strong&gt;: Integration relative path to add to the API Gateway URL. Remember to wrap variables in braces, e.g., &lt;code&gt;/static/{function_id}&lt;/code&gt;. For more information, see the &lt;a href=\"https://github.com/OAI/OpenAPI-Specification\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;OpenAPI 3.0&lt;/a&gt; specification.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;HTTP method&lt;/strong&gt;: Method to use to work with the integration.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;ul&gt;\n&lt;li&gt;Optionally, &lt;strong&gt;Service account&lt;/strong&gt;: Service account for authorization when invoking the DataSphere &lt;a href=\"en/datasphere/concepts/deploy/index.html#node\"&gt;node&lt;/a&gt;. If you do not have a service account, &lt;a href=\"en/iam/operations/sa/create.html\"&gt;create&lt;/a&gt; one.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Folder&lt;/strong&gt;: Folder the DataSphere &lt;a href=\"en/datasphere/concepts/project.html\"&gt;project&lt;/a&gt; was created and the node was deployed in.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Node ID&lt;/strong&gt;: The DataSphere node ID.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Click &lt;strong&gt;Add&lt;/strong&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ol&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;p&gt;The &lt;strong&gt;Specification&lt;/strong&gt; field will display the OpenAPI specification with the specified parameter values.&lt;/p&gt;\n&lt;h2 id=\"see-also\"&gt;&lt;a href=\"en/api-gateway/operations/spec-constructor/datasphere.html#see-also\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;See also&lt;/span&gt;&lt;/a&gt;See also&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/api-gateway/concepts/extensions/datasphere.html\"&gt;x-yc-apigateway-integration:cloud_datasphere extension&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Follow this guide to add the Yandex DataSphere extension using the specification constructor."}],"style":["_assets/tabs-extension.css"],"script":["_assets/tabs-extension.js"],"title":"Adding the Yandex DataSphere extension","description":"Follow this guide to add the Yandex DataSphere extension using the specification constructor."},"headings":[{"title":"See also","href":"en/api-gateway/operations/spec-constructor/datasphere.html#see-also","level":2}],"title":"Adding the x-yc-apigateway-integration:cloud_datasphere extension"},"router":{"pathname":"en/api-gateway/operations/spec-constructor/datasphere","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/api-gateway/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        <script type="application/javascript" defer src="_assets/tabs-extension.js"></script>
+        
+    </body>
+</html>

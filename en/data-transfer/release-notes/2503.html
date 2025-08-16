@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Yandex Data Transfer release notes: March 2025 | Yandex Data Transfer</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="This section outlines the changes made to Data Transfer in March 2025.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"problems-solved\"&gt;&lt;a href=\"en/data-transfer/release-notes/2503.html#problems-solved\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Fixed issues&lt;/span&gt;&lt;/a&gt;Fixed issues&lt;/h2&gt;\n&lt;ol&gt;\n&lt;li&gt;\n&lt;p&gt;Fixed the behavior of the &lt;strong&gt;&lt;a href=\"en/data-transfer/concepts/data-transformation.html#convert-to-string\"&gt;Converting column values to strings&lt;/a&gt;&lt;/strong&gt; transformer.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Fixed the query to the &lt;a href=\"en/data-transfer/operations/endpoint/source/mysql.html\"&gt;MySQL®&lt;/a&gt; source to make sure a transfer works correctly with large values of the &lt;code&gt;gtid_executed&lt;/code&gt; variable.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Instead of the &lt;code&gt;Upload error: context canceled&lt;/code&gt; message, the actual error that caused the transfer to fail is now displayed.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Fixed the issue of failing &lt;a href=\"en/data-transfer/operations/endpoint/source/clickhouse.html\"&gt;ClickHouse®&lt;/a&gt;-to-&lt;a href=\"en/data-transfer/operations/endpoint/target/clickhouse.html\"&gt;ClickHouse®&lt;/a&gt; transfers when a table contains a field with a Cyrillic name.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Fixed parsing while running &lt;code&gt;DDL CREATE TABLE&lt;/code&gt; for transfers from custom &lt;a href=\"en/data-transfer/operations/endpoint/source/clickhouse.html\"&gt;ClickHouse®&lt;/a&gt; installations.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Fixed the issue with saving a Schema Registry password in the Debezium parser settings.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Fixed the export of large files from the &lt;a href=\"en/data-transfer/operations/endpoint/source/s3.html\"&gt;S3&lt;/a&gt; source.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;The &lt;a href=\"en/data-transfer/operations/endpoint/target/data-streams.html\"&gt;Yandex Data Streams&lt;/a&gt; target now uses the YDB Topic API. Fixed issues causing the &lt;code&gt;LB sink write timeout exceeded&lt;/code&gt; and &lt;code&gt;trying to send message larger than max&lt;/code&gt; errors.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ol&gt;\n&lt;p&gt;&lt;em&gt;ClickHouse® is a registered trademark of &lt;a href=\"https://clickhouse.com\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;ClickHouse, Inc&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"This section outlines the changes made to Data Transfer in March 2025."}],"title":"Yandex Data Transfer release notes: March 2025","description":"This section outlines the changes made to Data Transfer in March 2025."},"headings":[{"title":"Fixed issues","href":"en/data-transfer/release-notes/2503.html#problems-solved","level":2}],"title":"Data Transfer release notes: March 2025"},"router":{"pathname":"en/data-transfer/release-notes/2503","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/data-transfer/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

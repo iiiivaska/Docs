@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>ClickHouse® dictionaries | Yandex Managed Service for ClickHouse®</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;&lt;em&gt;Dictionaries&lt;/em&gt; in ClickHouse® are key-value data stores that are fully or partially loaded to the ClickHouse® server memory.&lt;br /&gt;\nTo access dictionary data, you need to use &lt;a href=\"https://clickhouse.com/docs/en/sql-reference/functions/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;dedicated functions&lt;/a&gt;, which run faster than standard SQL queries. Access to dictionaries is read-only. You cannot write data to a dictionary using ClickHouse®.&lt;/p&gt;\n&lt;p&gt;The main advantage of dictionaries is that they are faster compared to &lt;code&gt;JOIN&lt;/code&gt; operations. Dictionaries are useful when you have to frequently access reference lists to get a set of values from a key.&lt;/p&gt;\n&lt;p&gt;As their data sources, dictionaries can use &lt;a href=\"https://clickhouse.com/docs/en/sql-reference/dictionaries/internal-dicts/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;ClickHouse® internal dictionaries&lt;/a&gt; or &lt;a href=\"https://clickhouse.com/docs/en/sql-reference/dictionaries/external-dictionaries/external-dicts\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;external sources&lt;/a&gt;: an HTTP(s) resource or any other DBMS, such as MySQL®, ClickHouse®, MongoDB, and PostgreSQL.&lt;/p&gt;\n&lt;h2 id=\"internal-dicts\"&gt;&lt;a href=\"en/managed-clickhouse/concepts/dictionaries.html#internal-dicts\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Internal dictionaries&lt;/span&gt;&lt;/a&gt;Internal dictionaries&lt;/h2&gt;\n&lt;p&gt;Managed Service for ClickHouse® contains a built-in geobase dictionary and a set of functions to work with it. This dictionary allows you to:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Get the name of a region in the required language by the region ID.&lt;/li&gt;\n&lt;li&gt;Get the ID of a city, region, state/province, country, and continent by the region ID.&lt;/li&gt;\n&lt;li&gt;Check whether one region is part of another.&lt;/li&gt;\n&lt;li&gt;Get a chain of parent regions.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;For more about the functions you can use to manage built-in dictionaries, see the &lt;a href=\"https://clickhouse.com/docs/en/sql-reference/functions/ym-dict-functions\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;ClickHouse® documentation&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;If you are not satisfied with the built-in geobase, you can add &lt;a href=\"en/managed-clickhouse/operations/geobase.html\"&gt;your own geobase&lt;/a&gt; to ClickHouse®.&lt;/p&gt;\n&lt;h2 id=\"external-dicts\"&gt;&lt;a href=\"en/managed-clickhouse/concepts/dictionaries.html#external-dicts\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;External dictionaries&lt;/span&gt;&lt;/a&gt;External dictionaries&lt;/h2&gt;\n&lt;p&gt;For external dictionaries, you can use HTTP(s) resources and other DBMS's, such as MySQL®, ClickHouse®, MongoDB, and PostgreSQL, as data sources.&lt;/p&gt;\n&lt;p&gt;Depending on the dictionary settings, ClickHouse® fully or partially stores dictionaries in RAM, updates them on a regular basis, and dynamically loads the missing values.&lt;/p&gt;\n&lt;p&gt;To learn how to add and configure a dictionary using Yandex Managed Service for ClickHouse®, see &lt;a href=\"en/managed-clickhouse/operations/dictionaries.html\"&gt;Adding external dictionaries&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"examples\"&gt;&lt;a href=\"en/managed-clickhouse/concepts/dictionaries.html#examples\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Use cases&lt;/span&gt;&lt;/a&gt;Use cases&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/managed-clickhouse/operations/dictionaries.html\"&gt;Connecting external dictionaries in Managed Service for ClickHouse®&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;em&gt;ClickHouse® is a registered trademark of &lt;a href=\"https://clickhouse.com\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;ClickHouse, Inc&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Internal dictionaries","href":"en/managed-clickhouse/concepts/dictionaries.html#internal-dicts","level":2},{"title":"External dictionaries","href":"en/managed-clickhouse/concepts/dictionaries.html#external-dicts","level":2},{"title":"Use cases","href":"en/managed-clickhouse/concepts/dictionaries.html#examples","level":2}],"title":"ClickHouse® dictionaries"},"router":{"pathname":"en/managed-clickhouse/concepts/dictionaries","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/managed-clickhouse/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

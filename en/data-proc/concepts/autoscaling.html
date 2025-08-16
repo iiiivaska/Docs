@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Autoscaling of subclusters | Yandex Data Processing</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="In this article, you will learn about autoscaling of subclusters.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Autoscaling of subclusters is supported for Yandex Data Processing clusters version 1.4 and higher.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;Yandex Data Processing supports autoscaling of &lt;a href=\"en/data-proc/concepts/index.html\"&gt;data processing subclusters&lt;/a&gt; based on metrics received by &lt;a href=\"en/monitoring/concepts/index.html\"&gt;Yandex Monitoring&lt;/a&gt;:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;If the metric value exceeds the specified threshold, new hosts will be added to a subcluster. You can start using them in a YARN cluster running Apache Spark or Apache Hive as soon as the host status changes to &lt;strong&gt;Alive&lt;/strong&gt;.&lt;/li&gt;\n&lt;li&gt;If the value of the key metric falls below the specified threshold, the system will first start &lt;a href=\"en/data-proc/concepts/decommission.html\"&gt;decommissioning&lt;/a&gt; and then removing redundant hosts in the subcluster.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;You can read more about autoscaling in the &lt;a href=\"en/compute/concepts/instance-groups/scale.html#auto-scale\"&gt;Instance Groups documentation&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;You can choose the scaling method that best suits your needs:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;strong&gt;Default scaling&lt;/strong&gt;: Scaling based on the &lt;code&gt;yarn.cluster.containersPending&lt;/code&gt; metric.&lt;/p&gt;\n&lt;p&gt;This is an internal YARN metric that shows the number of resource allocation units that pending jobs in the queue expect to get assigned. It is suitable for clusters that have lots of relatively small jobs managed by Apache Hadoop® YARN. This scaling method does not require any additional configuration.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;strong&gt;CPU utilization target, %&lt;/strong&gt;: Scaling based on the vCPU usage metric. You can learn more about this type of scaling in the &lt;a href=\"en/compute/concepts/instance-groups/scale.html#cpu-utilization\"&gt;Instance Groups documentation&lt;/a&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;To set up autoscaling of your cluster based on other metrics and formulas, &lt;a href=\"en/support/qa.html\"&gt;contact support&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;You can set the following autoscaling parameters:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Initial (minimum) size of the group.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/data-proc/concepts/decommission.html\"&gt;Decommissioning&lt;/a&gt; timeout in seconds. The maximum value is &lt;code&gt;86400&lt;/code&gt; seconds (24 hours). The default value is &lt;code&gt;120&lt;/code&gt; seconds.&lt;/li&gt;\n&lt;li&gt;Type of VM instances: standard or preemptible.&lt;/li&gt;\n&lt;li&gt;Maximum group size.&lt;/li&gt;\n&lt;li&gt;Time period for calculating the average load on each VM instance in the group.&lt;/li&gt;\n&lt;li&gt;Instance warmup period: Interval during which instance metrics are not used after it starts. Average metric values for the group are used instead.&lt;/li&gt;\n&lt;li&gt;Stabilization period (minutes or seconds): Interval during which the number of instances in the group cannot be decreased.&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"In this article, you will learn about autoscaling of subclusters."}],"title":"Autoscaling of subclusters","description":"In this article, you will learn about autoscaling of subclusters."},"headings":[],"title":"Autoscaling of subclusters"},"router":{"pathname":"en/data-proc/concepts/autoscaling","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/data-proc/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

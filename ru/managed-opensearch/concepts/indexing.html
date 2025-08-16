@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Индексы в OpenSearch | Yandex Managed Service for OpenSearch</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Когда документ сохраняется в OpenSearch, он индексируется и помещается в определенный &lt;em&gt;индекс&lt;/em&gt; по выбору пользователя, становясь доступным для поиска и анализа. Индекс можно рассматривать как аналог таблицы с данными в классических СУБД.&lt;/p&gt;\n&lt;p&gt;С точки зрения OpenSearch, документ — это набор полей, где каждое поле — это пара &lt;code&gt;ключ: значение&lt;/code&gt;. Индекс хранит документ в оптимизированном виде, чтобы обеспечить возможность быстрого поиска по полям в документе. Оптимизация достигается за счет того, что каждое поле документа имеет определенный тип — это позволяет эффективно хранить данные этого поля в индексе. Подробнее о такой оптимизации см. в &lt;a href=\"https://opensearch.org/docs/latest/opensearch/mappings/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;документации OpenSearch&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;В отличие от классических СУБД, OpenSearch не требует явного задания схемы (взаимосвязей между полями документа и их типами), чтобы сохранить документ в индексе. Хотя это и рекомендуемый подход, можно сохранять документы в индекс без явного указания типа полей — OpenSearch попытается определить тип автоматически для каждого поля документа. Это позволяет быстро наполнить хранилище OpenSearch документами и начать работу с ними.&lt;/p&gt;\n&lt;p&gt;Подробнее об устройстве индексов см. в &lt;a href=\"https://opensearch.org/docs/latest/opensearch/index-data/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;документации OpenSearch&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;В многохостовых кластерах доступны &lt;a href=\"ru/managed-opensearch/concepts/scalability-and-resilience.html\"&gt;шардирование и репликация&lt;/a&gt; индексов. Это упрощает масштабирование кластера и повышает его отказоустойчивость.&lt;/p&gt;\n&lt;h2 id=\"examples\"&gt;&lt;a href=\"ru/managed-opensearch/concepts/indexing.html#examples\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Примеры использования&lt;/span&gt;&lt;/a&gt;Примеры использования&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/managed-opensearch/tutorials/migration-from-mkf.html\"&gt;Поставка данных из Yandex Managed Service for Apache Kafka® с помощью Yandex Data Transfer&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/managed-opensearch/tutorials/migration-from-standalone.html\"&gt;Миграция данных из стороннего кластера OpenSearch с помощью Yandex Data Transfer&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/managed-opensearch/tutorials/migration-to-opensearch.html\"&gt;Миграция данных из Elasticsearch&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/managed-opensearch/tutorials/opensearch-index-policy.html\"&gt;Настройка политики индексов в Managed Service for OpenSearch&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/managed-opensearch/tutorials/opensearch-to-clickhouse.html\"&gt;Копирование данных из Managed Service for OpenSearch в Managed Service for ClickHouse® с помощью Yandex Data Transfer&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/managed-opensearch/tutorials/opensearch-yandex-lemmer.html\"&gt;Использование плагина yandex-lemmer в Managed Service for OpenSearch&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Примеры использования","href":"ru/managed-opensearch/concepts/indexing.html#examples","level":2}],"title":"Индексы в OpenSearch"},"router":{"pathname":"ru/managed-opensearch/concepts/indexing","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/managed-opensearch/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

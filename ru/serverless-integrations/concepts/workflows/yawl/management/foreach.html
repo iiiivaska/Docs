@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../../../" />
+        <title>Управляющий шаг Foreach | Yandex Serverless Integrations</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="В статье описаны поля для управляющего шага Foreach.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Выполняет последовательность шагов, указанную в &lt;code&gt;do&lt;/code&gt;, над каждым элементом входных данных. Выходные данные — массив результатов выполнения шагов, указанных в &lt;code&gt;do&lt;/code&gt;. Для шагов в &lt;code&gt;do&lt;/code&gt; в поле &lt;code&gt;next&lt;/code&gt; можно указывать только шаги, которые есть в списке шагов в &lt;code&gt;do&lt;/code&gt;. Подробнее о &lt;a href=\"ru/serverless-integrations/concepts/workflows/workflow.html#state-for-Foreach\"&gt;состоянии рабочего процесса при выполнении шага Foreach&lt;/a&gt;.&lt;/p&gt;\n&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th&gt;Имя поля&lt;/th&gt;\n&lt;th&gt;Тип&lt;/th&gt;\n&lt;th&gt;Обязательное&lt;/th&gt;\n&lt;th&gt;Значение по умолчанию&lt;/th&gt;\n&lt;th&gt;Поддерживается &lt;a href=\"ru/serverless-integrations/concepts/workflows/templating.html\"&gt;шаблонизация&lt;/a&gt;&lt;/th&gt;\n&lt;th&gt;Описание&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;input&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;&lt;code&gt;string&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Да&lt;/td&gt;\n&lt;td&gt;Нет&lt;/td&gt;\n&lt;td&gt;Да&lt;/td&gt;\n&lt;td&gt;jq-шаблон, формирующий массив объектов. Если результат не является массивом объектов, запуск завершается с ошибкой.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;output&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;&lt;code&gt;string&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Да&lt;/td&gt;\n&lt;td&gt;Нет&lt;/td&gt;\n&lt;td&gt;Да&lt;/td&gt;\n&lt;td&gt;jq-шаблон, формирующий объект с результатом работы &lt;code&gt;foreach&lt;/code&gt;. Если результат не является объектом, запуск завершается с ошибкой.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;do&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;&lt;a href=\"ru/serverless-integrations/concepts/workflows/yawl/management/foreach.html#ForeachDo\"&gt;ForeachDo&lt;/a&gt;&lt;/td&gt;\n&lt;td&gt;Да&lt;/td&gt;\n&lt;td&gt;Нет&lt;/td&gt;\n&lt;td&gt;Нет&lt;/td&gt;\n&lt;td&gt;Последовательность шагов, которые будут выполнены над каждым элементом входных данных.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;concurrency&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;&lt;code&gt;int&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Нет&lt;/td&gt;\n&lt;td&gt;1&lt;/td&gt;\n&lt;td&gt;Нет&lt;/td&gt;\n&lt;td&gt;Количество элементов входных данных, над которыми одновременно выполняется последовательность шагов, указанная в &lt;code&gt;do&lt;/code&gt;.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;next&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;&lt;code&gt;string&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Нет&lt;/td&gt;\n&lt;td&gt;Нет&lt;/td&gt;\n&lt;td&gt;Нет&lt;/td&gt;\n&lt;td&gt;Идентификатор следующего шага.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n&lt;h2 id=\"ForeachDo\"&gt;&lt;a href=\"ru/serverless-integrations/concepts/workflows/yawl/management/foreach.html#ForeachDo\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Объект ForeachDo&lt;/span&gt;&lt;/a&gt;Объект ForeachDo&lt;/h2&gt;\n&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th&gt;Имя поля&lt;/th&gt;\n&lt;th&gt;Тип&lt;/th&gt;\n&lt;th&gt;Обязательное&lt;/th&gt;\n&lt;th&gt;Описание&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;start&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;&lt;code&gt;string&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Да&lt;/td&gt;\n&lt;td&gt;Идентификатор шага, с которого начнется выполнение.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;steps&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;&lt;code&gt;map&amp;lt;string, Step&amp;gt;&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Да&lt;/td&gt;\n&lt;td&gt;Описание шагов. Объект, где ключ — идентификатор шага, значение — объект, который описывает параметры шага. Структура аналогична структуре поля &lt;code&gt;steps&lt;/code&gt; &lt;a href=\"ru/serverless-integrations/concepts/workflows/yawl/index.html#workflow\"&gt;верхнего уровня спецификации&lt;/a&gt;.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"В статье описаны поля для управляющего шага Foreach."}],"title":"Управляющий шаг Foreach","description":"В статье описаны поля для управляющего шага Foreach."},"headings":[{"title":"Объект ForeachDo","href":"ru/serverless-integrations/concepts/workflows/yawl/management/foreach.html#ForeachDo","level":2}],"title":"Foreach"},"router":{"pathname":"ru/serverless-integrations/concepts/workflows/yawl/management/foreach","depth":7,"base":"../../../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/serverless-integrations/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

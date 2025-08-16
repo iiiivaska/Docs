@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Настройка группы безопасности для кластера Hive Metastore | Yandex MetaData Hub</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Следуя данной инструкции, вы сможете настроить группы безопасности для кластера Metastore.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Если в вашей облачной сети используются группы безопасности, они могут препятствовать работе кластера Metastore. В этом случае настройте группу безопасности по умолчанию на работу с Metastore. Для этого &lt;a href=\"ru/vpc/operations/security-group-add-rule.html\"&gt;добавьте&lt;/a&gt; в нее следующие правила:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;Для входящего трафика от клиентов:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;strong&gt;Диапазон портов&lt;/strong&gt; — &lt;code&gt;30000-32767&lt;/code&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Протокол&lt;/strong&gt; — &lt;code&gt;Любой&lt;/code&gt; (&lt;code&gt;Any&lt;/code&gt;).&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Источник&lt;/strong&gt; — &lt;code&gt;CIDR&lt;/code&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;CIDR блоки&lt;/strong&gt; — &lt;code&gt;0.0.0.0/0&lt;/code&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Для входящего трафика от балансировщика:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;strong&gt;Диапазон портов&lt;/strong&gt; — &lt;code&gt;10256&lt;/code&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Протокол&lt;/strong&gt; — &lt;code&gt;Любой&lt;/code&gt; (&lt;code&gt;Any&lt;/code&gt;).&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Источник&lt;/strong&gt; — &lt;code&gt;Проверки состояния балансировщика&lt;/code&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Если планируется использовать несколько групп безопасности для кластера, разрешите весь трафик между этими группами.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Вы можете задать более детальные правила для групп безопасности, например, разрешающие трафик только в определенных подсетях.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Следуя данной инструкции, вы сможете настроить группы безопасности для кластера Metastore."}],"title":"Настройка группы безопасности для кластера Hive Metastore","description":"Следуя данной инструкции, вы сможете настроить группы безопасности для кластера Metastore."},"headings":[],"title":"Настройка группы безопасности для кластера Metastore"},"router":{"pathname":"ru/metadata-hub/operations/metastore/configure-security-group","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/metadata-hub/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

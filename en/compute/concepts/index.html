@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Resource relationships in Yandex Compute Cloud | Yandex Compute Cloud</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="This tutorial explains how Compute Cloud resources and resource types are related, as well as how they relate to other Yandex Cloud services.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;All resources in Compute Cloud break down into three types:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;em&gt;Basic&lt;/em&gt; resources, which include &lt;a href=\"en/compute/concepts/vm.html\"&gt;virtual machines&lt;/a&gt; and &lt;a href=\"en/compute/concepts/disk.html\"&gt;disks&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;em&gt;Auxiliary&lt;/em&gt; resources, which include &lt;a href=\"en/compute/concepts/snapshot.html\"&gt;snapshots&lt;/a&gt; and &lt;a href=\"en/compute/concepts/image.html\"&gt;images&lt;/a&gt;. These resources are only used for creating other resources.&lt;/li&gt;\n&lt;li&gt;&lt;em&gt;Information&lt;/em&gt; resources, such as disk types and availability zones. These resources are read-only.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;In addition, when creating VMs, Compute Cloud uses resources of other services, such as subnets and folders.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-tip\" note-type=\"tip\"&gt;&lt;p class=\"yfm-note-title\"&gt;Совет&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;To quickstart with Compute Cloud, see the tutorial on how to create a VM using a &lt;a href=\"en/compute/quickstart/simple-form-vm.html\"&gt;simple form&lt;/a&gt;.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;h2 id=\"basic-resource\"&gt;&lt;a href=\"en/compute/concepts/index.html#basic-resource\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Basic resources&lt;/span&gt;&lt;/a&gt;Basic resources&lt;/h2&gt;\n&lt;p&gt;Compute Cloud allows you to create VMs and attach disks to them.&lt;/p&gt;\n&lt;p&gt;A VM must have at least one disk attached, which is a boot disk. You can create a new empty disk or restore one from a snapshot or image.&lt;/p&gt;\n&lt;h2 id=\"auxillary-resource\"&gt;&lt;a href=\"en/compute/concepts/index.html#auxillary-resource\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Auxiliary resources&lt;/span&gt;&lt;/a&gt;Auxiliary resources&lt;/h2&gt;\n&lt;p&gt;Snapshots and images are mainly designed for saving and restoring data disks.&lt;/p&gt;\n&lt;p&gt;You can only create a snapshot from a disk. Snapshot information contains the ID of its source disk.&lt;/p&gt;\n&lt;p&gt;As for an image, you can create it from a disk, snapshot, another image, or file.&lt;/p&gt;\n&lt;h2 id=\"information-resource\"&gt;&lt;a href=\"en/compute/concepts/index.html#information-resource\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Information resources&lt;/span&gt;&lt;/a&gt;Information resources&lt;/h2&gt;\n&lt;p&gt;When creating disks and VMs, you need to specify the &lt;a href=\"en/overview/concepts/geo-scope.html\"&gt;availability zone&lt;/a&gt; where they will reside; disk images and snapshots are not associated with any availability zones.&lt;/p&gt;\n&lt;p&gt;You can view a list of availability zones and find out their current status. To reserve &lt;a href=\"en/compute/concepts/vm.html#types\"&gt;computing resources&lt;/a&gt; for as many VMs as you need in a specific availability zone, you can create a &lt;a href=\"en/compute/concepts/reserved-pools.html\"&gt;reserved instance pool&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;When creating a disk, you also specify its type. You can view possible disk types and find out in which zones they are available.&lt;/p&gt;\n&lt;h2 id=\"relationship-with-resources-of-other-services\"&gt;&lt;a href=\"en/compute/concepts/index.html#relationship-with-resources-of-other-services\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Relationship with resources of other services&lt;/span&gt;&lt;/a&gt;Relationship with resources of other services&lt;/h2&gt;\n&lt;p&gt;When creating a VM, you need to specify the subnet it will be connected to. You can find more information about cloud networks &lt;a href=\"en/vpc/concepts/network.html\"&gt;here&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;All Compute Cloud resources are created within folders. Learn more about the Yandex Cloud resource hierarchy &lt;a href=\"en/resource-manager/concepts/resources-hierarchy.html\"&gt;here&lt;/a&gt;.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"This tutorial explains how Compute Cloud resources and resource types are related, as well as how they relate to other Yandex Cloud services."}],"title":"Resource relationships in Yandex Compute Cloud","description":"This tutorial explains how Compute Cloud resources and resource types are related, as well as how they relate to other Yandex Cloud services."},"headings":[{"title":"Basic resources","href":"en/compute/concepts/index.html#basic-resource","level":2},{"title":"Auxiliary resources","href":"en/compute/concepts/index.html#auxillary-resource","level":2},{"title":"Information resources","href":"en/compute/concepts/index.html#information-resource","level":2},{"title":"Relationship with resources of other services","href":"en/compute/concepts/index.html#relationship-with-resources-of-other-services","level":2}],"title":"Resource relationships in Yandex Compute Cloud"},"router":{"pathname":"en/compute/concepts/index","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/compute/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

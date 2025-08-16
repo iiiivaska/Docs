@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Как работать с сетевым балансировщиком. Пошаговые инструкции | Yandex Network Load Balancer</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Пошаговые инструкции по работе с сетевым балансировщиком в Yandex Cloud. Из статьи вы узнаете, как создавать балансировщики, отслеживать состояние ресурсов, работать с целевыми группами.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"load-balancer\"&gt;&lt;a href=\"ru/network-load-balancer/operations/index.html#load-balancer\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Сетевой балансировщик&lt;/span&gt;&lt;/a&gt;Сетевой балансировщик&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/network-load-balancer/operations/load-balancer-list.html\"&gt;Информация об имеющихся сетевых балансировщиках&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/network-load-balancer/operations/load-balancer-create.html\"&gt;Создать сетевой балансировщик&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/network-load-balancer/operations/load-balancer-start-and-stop.html\"&gt;Остановить и запустить сетевой балансировщик&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/network-load-balancer/operations/load-balancer-update.html\"&gt;Изменить настройки сетевого балансировщика&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/network-load-balancer/operations/load-balancer-change-zone.html\"&gt;Переместить ВМ в целевую группу в новой зоне доступности&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/network-load-balancer/operations/load-balancer-delete.html\"&gt;Удалить сетевой балансировщик&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/network-load-balancer/operations/check-resource-health.html\"&gt;Проверить состояние целевых ресурсов&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/network-load-balancer/operations/listener-add.html\"&gt;Добавить обработчик к сетевому балансировщику&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/network-load-balancer/operations/listener-remove.html\"&gt;Удалить обработчик&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"upravlenie-zonoj-dostupnosti\"&gt;&lt;a href=\"ru/network-load-balancer/operations/index.html#upravlenie-zonoj-dostupnosti\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Управление зоной доступности&lt;/span&gt;&lt;/a&gt;Управление зоной доступности&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/network-load-balancer/operations/manage-zone/allow-and-deny-shift.html\"&gt;Разрешить и запретить перенос трафика между зонами доступности&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/network-load-balancer/operations/manage-zone/disable-enable-zone.html\"&gt;Отключить и включить зоны доступности&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"target-group\"&gt;&lt;a href=\"ru/network-load-balancer/operations/index.html#target-group\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Целевая группа&lt;/span&gt;&lt;/a&gt;Целевая группа&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/network-load-balancer/operations/target-group-list.html\"&gt;Информация об имеющихся целевых группах&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/network-load-balancer/operations/target-group-create.html\"&gt;Создать целевую группу Network Load Balancer&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/network-load-balancer/operations/target-group-attach.html\"&gt;Подключить целевую группу к сетевому балансировщику&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/network-load-balancer/operations/target-group-detach.html\"&gt;Отключить целевую группу от сетевого балансировщика&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/network-load-balancer/operations/target-group-delete.html\"&gt;Удалить целевую группу Network Load Balancer&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Пошаговые инструкции по работе с сетевым балансировщиком в Yandex Cloud. Из статьи вы узнаете, как создавать балансировщики, отслеживать состояние ресурсов, работать с целевыми группами."}],"title":"Как работать с сетевым балансировщиком. Пошаговые инструкции","description":"Пошаговые инструкции по работе с сетевым балансировщиком в Yandex Cloud. Из статьи вы узнаете, как создавать балансировщики, отслеживать состояние ресурсов, работать с целевыми группами."},"headings":[{"title":"Сетевой балансировщик","href":"ru/network-load-balancer/operations/index.html#load-balancer","level":2},{"title":"Управление зоной доступности","href":"ru/network-load-balancer/operations/index.html#upravlenie-zonoj-dostupnosti","level":2},{"title":"Целевая группа","href":"ru/network-load-balancer/operations/index.html#target-group","level":2}],"title":"Пошаговые инструкции для Network Load Balancer"},"router":{"pathname":"ru/network-load-balancer/operations/index","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/network-load-balancer/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

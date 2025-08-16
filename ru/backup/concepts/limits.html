@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Квоты в Yandex Cloud Backup | Yandex Cloud Backup</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="В сервисе Cloud Backup действуют квоты на виртуальные машины и суммарный размер резервных копий. Более подробно об ограничениях в сервисе вы узнаете из данной статьи.">
+        <meta name="editable" content="false">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;В сервисе Cloud Backup действуют &lt;a href=\"https://console.yandex.cloud/cloud?section=quotas\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;&lt;em&gt;квоты&lt;/em&gt;&lt;/a&gt; — организационные ограничения, которые можно изменить по запросу в техническую поддержку.&lt;/p&gt;\n&lt;p&gt;Если вам необходимо больше ресурсов, увеличьте квоты одним из способов:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"https://console.yandex.cloud/cloud?section=quotas\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Сформируйте запрос на увеличение&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;Обратитесь в &lt;a href=\"https://center.yandex.cloud/support\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;техническую поддержку&lt;/a&gt; и расскажите, какие потребляемые квоты нужно увеличить и на сколько.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Чтобы ваш запрос был рассмотрен, у вас должна быть &lt;a href=\"ru/backup/iam/roles-reference.html#quota-manager-requestoperator\"&gt;роль&lt;/a&gt; &lt;code&gt;quota-manager.requestOperator&lt;/code&gt; или выше (&lt;code&gt;editor&lt;/code&gt; или &lt;code&gt;admin&lt;/code&gt;).&lt;/p&gt;\n&lt;p&gt;Управлять квотами позволяет сервис &lt;a href=\"ru/backup/quota-manager/quickstart.html\"&gt;Cloud Quota Manager&lt;/a&gt;.&lt;/p&gt;\n&lt;h4 id=\"backup-quotas\"&gt;&lt;a href=\"ru/backup/concepts/limits.html#backup-quotas\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Квоты&lt;/span&gt;&lt;/a&gt;Квоты&lt;/h4&gt;\n&lt;table&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;Вид ограничения&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;Значение&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;Количество виртуальных машин, подключенных к Cloud Backup, в одном облаке&lt;sup&gt;1&lt;/sup&gt;&lt;br /&gt;\n&lt;code&gt;backup.vms.count&lt;/code&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;50&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;Суммарный размер резервных копий в одном облаке&lt;br /&gt;\n&lt;code&gt;backup.storage.size&lt;/code&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;10 ТБ&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n&lt;p&gt;&lt;sup&gt;1&lt;/sup&gt; Виртуальная машина считается подключенной к Cloud Backup, если она привязана хотя бы к одной &lt;a href=\"ru/backup/backup/concepts/policy.html\"&gt;политике резервного копирования&lt;/a&gt;. При превышении квоты вы не сможете привязывать новые ВМ к политикам резервного копирования.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"В сервисе Cloud Backup действуют квоты на виртуальные машины и суммарный размер резервных копий. Более подробно об ограничениях в сервисе вы узнаете из данной статьи."}],"title":"Квоты в Yandex Cloud Backup","description":"В сервисе Cloud Backup действуют квоты на виртуальные машины и суммарный размер резервных копий. Более подробно об ограничениях в сервисе вы узнаете из данной статьи.","editable":false},"headings":[],"title":"Квоты в Cloud Backup"},"router":{"pathname":"ru/backup/concepts/limits","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/backup/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Сообщения | Yandex Message Queue</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Сообщения передаются через очереди и могут содержать в теле обычный текст. Сообщения получают потребители, которые удаляют сообщения из очереди после обработки.&lt;/p&gt;\n&lt;p&gt;Сообщение может находиться в трех состояниях:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Сообщение отправлено в очередь отправителем. Если сообщение отправлено в очередь, но еще не принято получателем, считается, что оно находится в очереди.&lt;/li&gt;\n&lt;li&gt;Сообщение принято получателем. Если сообщение принято получателем, но еще не удалено из очереди, считается, что оно находится в обработке.&lt;/li&gt;\n&lt;li&gt;Сообщение удалено из очереди.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;В стандартных очередях в обработке одновременно могут находиться до 120000 сообщений. Чтобы избежать превышения лимита сообщения следует вовремя удалять из очереди. В очередях FIFO в обработке могут находиться 20000 сообщений.&lt;/p&gt;\n&lt;p&gt;В состав сообщения входит несколько полей:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;Тело сообщения.&lt;/li&gt;\n&lt;li&gt;Набор атрибутов сообщения, указывающих время отправки, количество приемов сообщения, время первого приема получателем.&lt;/li&gt;\n&lt;li&gt;Идентификатор получения. Каждый раз при получении сообщения из очереди формируется идентификатор, указывающий на факт получения сообщения. Этот идентификатор используется для удаления полученного сообщения из очереди или изменения его &lt;a href=\"ru/message-queue/concepts/visibility-timeout.html\"&gt;таймаута видимости&lt;/a&gt;. Сообщение обязательно должно быть принято получателем перед удалением. Если сообщение принято несколько раз, в каждом случае ему будет присваиваться новый идентификатор получения. Необходимо использовать самый последний идентификатор, чтобы удалить сообщение или изменить его таймаут видимости.&lt;/li&gt;\n&lt;li&gt;Хэш-сумма тела сообщения.&lt;/li&gt;\n&lt;li&gt;Идентификатор сообщения. Каждому сообщению присваивается уникальный идентификатор, который возвращается в ответе на вызов метода &lt;a href=\"ru/message-queue/api-ref/message/SendMessage.html\"&gt;SendMessage&lt;/a&gt;. Идентификатор может использоваться для обращения к сообщениям, но для удаления сообщений из очереди используется идентификатор получения — параметр &lt;code&gt;ReceiptHandle&lt;/code&gt;.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;p&gt;Вид сообщения с обычным текстом и без дополнительных параметров:&lt;/p&gt;\n\n    &lt;div class=\"yfm-clipboard\"&gt;\n        &lt;pre&gt;&lt;code class=\"hljs\"&gt;{\n            \"Body\": \"Sample message\",\n            \"Attributes\": {\n                \"ApproximateFirstReceiveTimestamp\": \"1544718635323\",\n                \"ApproximateReceiveCount\": \"1\",\n                \"SentTimestamp\": \"1544718633138\"\n            },\n            \"ReceiptHandle\": \"EAsgu6Kfw_osKAE\",\n            \"MD5OfBody\": \"5b792970792ac60da66329aa********\",\n            \"MessageId\": \"fa6bcfb7-6f121e1d-fb3b33aa***-*****\"\n}\n&lt;/code&gt;&lt;/pre&gt;\n\n        &lt;button class=\"yfm-clipboard-button\"&gt;\n            &lt;svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" class=\"yfm-clipboard-icon\" data-animation=\"59\"&gt;\n                &lt;path fill=\"currentColor\" d=\"M19,21H8V7H19M19,5H8A2,2 0 0,0 6,7V21A2,2 0 0,0 8,23H19A2,2 0 0,0 21,21V7A2,2 0 0,0 19,5M16,1H4A2,2 0 0,0 2,3V17H4V3H16V1Z\"&gt;&lt;/path&gt;\n                &lt;path stroke=\"currentColor\" fill=\"transparent\" stroke-width=\"1.5\" d=\"M9.5 13l3 3l5 -5\" visibility=\"hidden\"&gt;\n                    &lt;animate id=\"visibileAnimation-59\" attributeName=\"visibility\" from=\"hidden\" to=\"visible\" dur=\"0.2s\" fill=\"freeze\" begin&gt;&lt;/animate&gt;\n                    &lt;animate id=\"hideAnimation-59\" attributeName=\"visibility\" from=\"visible\" to=\"hidden\" dur=\"1s\" begin=\"visibileAnimation-59.end+1\" fill=\"freeze\"&gt;&lt;/animate&gt;\n                &lt;/path&gt;\n            &lt;/svg&gt;\n        &lt;/button&gt;\n    &lt;/div&gt;\n&lt;h2 id=\"examples\"&gt;&lt;a href=\"ru/message-queue/concepts/message.html#examples\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Примеры использования&lt;/span&gt;&lt;/a&gt;Примеры использования&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/message-queue/tutorials/autoscale-monitoring.html\"&gt;Автоматическое масштабирование группы виртуальных машин для обработки сообщений из очереди Message Queue&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/message-queue/tutorials/video-converting-queue.html\"&gt;Конвертация видео в GIF на Python&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/message-queue/tutorials/websocket-app.html\"&gt;Создание интерактивного serverless-приложения с использованием WebSocket&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/message-queue/tutorials/serverless-trigger-budget-queue-vm-tg.html\"&gt;Создание триггеров, которые вызывают функции {{ sf-name }} для остановки ВМ и отправки уведомлений в Telegram&lt;/a&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Примеры использования","href":"ru/message-queue/concepts/message.html#examples","level":2}],"title":"Сообщения"},"router":{"pathname":"ru/message-queue/concepts/message","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/message-queue/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

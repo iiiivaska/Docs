@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Устранение проблем со скоростью сетевого соединения при работе с облачными ресурсами | Все решения</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"issue-description\"&gt;&lt;a href=\"ru/troubleshooting/vpc/known-issues/network-perfomance-issue.html#issue-description\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Описание проблемы&lt;/span&gt;&lt;/a&gt;Описание проблемы&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Низкая производительность сетевой подсистемы на облачных ресурсах;&lt;/li&gt;\n&lt;li&gt;Низкая скорость при загрузке данных из виртуальной машины или на виртуальную машину при незначительном задействовании ее вычислительных ресурсов: CPU или I/O.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"issue-resolution\"&gt;&lt;a href=\"ru/troubleshooting/vpc/known-issues/network-perfomance-issue.html#issue-resolution\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Решение&lt;/span&gt;&lt;/a&gt;Решение&lt;/h2&gt;\n&lt;p&gt;Со стороны Yandex Cloud ширина сетевого канала не ограничивается. Пропускная способность сетевых интерфейсов может достигать сотен мегабит для исходящего и входящего трафика суммарно.&lt;/p&gt;\n&lt;p&gt;Итоговая скорость сильно зависит от профиля сетевой нагрузки, мощности конечных точек передачи трафика, качества связывающих каналов, правил обработки трафика на промежуточных узлах. Скорость от ВМ до удаленной точки в глобальной сети будет зависеть от маршрута.&lt;/p&gt;\n&lt;p&gt;Если на ваш инстанс ожидается высокая сетевая нагрузка, рекомендуем рассмотреть &lt;a href=\"ru/vpc/concepts/software-accelerated-network.html\"&gt;программно-ускоренную сеть&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Также вы можете получить выделенный канал с гарантированной полосой с помощью сервиса &lt;a href=\"ru/interconnect/\"&gt;Cloud Interconnect&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"if-issue-still-persists\"&gt;&lt;a href=\"ru/troubleshooting/vpc/known-issues/network-perfomance-issue.html#if-issue-still-persists\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Если проблема осталась&lt;/span&gt;&lt;/a&gt;Если проблема осталась&lt;/h2&gt;\n&lt;p&gt;Если вышеописанные рекомендации не помогли решить проблему, &lt;a href=\"https://center.yandex.cloud/support\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;создайте запрос в техническую поддержку&lt;/a&gt;. При создании запроса укажите следующую информацию:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;Идентификатор проблемных облачных ресурсов.&lt;/li&gt;\n&lt;li&gt;Описание проблемы.&lt;/li&gt;\n&lt;/ol&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Описание проблемы","href":"ru/troubleshooting/vpc/known-issues/network-perfomance-issue.html#issue-description","level":2},{"title":"Решение","href":"ru/troubleshooting/vpc/known-issues/network-perfomance-issue.html#issue-resolution","level":2},{"title":"Если проблема осталась","href":"ru/troubleshooting/vpc/known-issues/network-perfomance-issue.html#if-issue-still-persists","level":2}],"title":"Устранение проблем со скоростью сетевого соединения при работе с облачными ресурсами"},"router":{"pathname":"ru/troubleshooting/vpc/known-issues/network-perfomance-issue","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/troubleshooting/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

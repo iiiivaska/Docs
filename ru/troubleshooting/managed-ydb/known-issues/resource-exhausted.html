@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Устранение ошибки <code>RESOURCE_EXHAUSTED</code> | Все решения</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"issue-description\"&gt;&lt;a href=\"ru/troubleshooting/managed-ydb/known-issues/resource-exhausted.html#issue-description\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Описание проблемы&lt;/span&gt;&lt;/a&gt;Описание проблемы&lt;/h2&gt;\n&lt;p&gt;При работе с Managed Service for YDB возникает ошибка &lt;code&gt;RESOURCE_EXHAUSTED&lt;/code&gt;.&lt;/p&gt;\n&lt;h2 id=\"issue-resolution\"&gt;&lt;a href=\"ru/troubleshooting/managed-ydb/known-issues/resource-exhausted.html#issue-resolution\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Решение&lt;/span&gt;&lt;/a&gt;Решение&lt;/h2&gt;\n&lt;p&gt;Проверьте графики мониторинга кластера на предмет превышения &lt;a href=\"ru/ydb/concepts/limits.html\"&gt;квот и лимитов Managed Service for YDB&lt;/a&gt;.&lt;br /&gt;\nДля просмотра графиков мониторинга состояния базы данных Managed Service for YDB выполните следующие действия:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;Перейдите на страницу вашего облачного каталога и выберите сервис Managed Service for YDB.&lt;/li&gt;\n&lt;li&gt;Нажмите на имя нужной базы данных и выберите вкладку &lt;strong&gt;Мониторинг&lt;/strong&gt;.&lt;/li&gt;\n&lt;li&gt;Чтобы перейти к работе с метриками, дашбордами или алертами в сервисе Yandex Monitoring, нажмите кнопку &lt;strong&gt;Открыть в Мониторинге&lt;/strong&gt; на панели сверху.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;p&gt;На открывшейся страницы вы увидите графики состояния базы данных. Если метрики &lt;code&gt;Requsts per second&lt;/code&gt; и &lt;code&gt;Request units per second&lt;/code&gt; на графиках мониторинга базы часто достигают значений, близких к лимитам сервиса, &lt;a href=\"ru/ydb/operations/manage-databases.html#update-db-serverless\"&gt;увеличьте пропускную способность&lt;/a&gt; в параметрах кластера Managed Service for YDB.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-warning\" note-type=\"warning\"&gt;&lt;p class=\"yfm-note-title\"&gt;Важно&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Увеличение пропускной способности в настройках базы может привести к повышению стоимости ее использования.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;Вы также можете &lt;a href=\"https://console.yandex.cloud/cloud?section=quotas\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;создать запрос на увеличение квот&lt;/a&gt; Managed Service for YDB из &lt;a href=\"https://console.yandex.cloud\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Консоли управления&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"if-issue-still-persists\"&gt;&lt;a href=\"ru/troubleshooting/managed-ydb/known-issues/resource-exhausted.html#if-issue-still-persists\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Если проблема осталась&lt;/span&gt;&lt;/a&gt;Если проблема осталась&lt;/h2&gt;\n&lt;p&gt;Если вышеописанные действия не помогли решить проблему, &lt;a href=\"https://center.yandex.cloud/support\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;создайте запрос в техническую поддержку&lt;/a&gt;. При создании запроса укажите следующую информацию:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;Идентификатор кластера YDB.&lt;/li&gt;\n&lt;li&gt;Дату и время возникновения проблемы.&lt;/li&gt;\n&lt;li&gt;Ссылку на график состояния базы в сервисе Yandex Monitoring.&lt;/li&gt;\n&lt;li&gt;Сообщения об ошибке, появляющиеся при подключении к базе из клиентских приложений или средствами YDB CLI.&lt;/li&gt;\n&lt;/ol&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Описание проблемы","href":"ru/troubleshooting/managed-ydb/known-issues/resource-exhausted.html#issue-description","level":2},{"title":"Решение","href":"ru/troubleshooting/managed-ydb/known-issues/resource-exhausted.html#issue-resolution","level":2},{"title":"Если проблема осталась","href":"ru/troubleshooting/managed-ydb/known-issues/resource-exhausted.html#if-issue-still-persists","level":2}],"title":"Устранение ошибки &lt;code&gt;RESOURCE_EXHAUSTED&lt;/code&gt;"},"router":{"pathname":"ru/troubleshooting/managed-ydb/known-issues/resource-exhausted","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/troubleshooting/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

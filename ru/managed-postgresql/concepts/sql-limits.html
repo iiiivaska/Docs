@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Ограничения для команд SQL в Yandex Managed Service for PostgreSQL | Yandex Managed Service for PostgreSQL</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="В сервисе Managed Service for PostgreSQL существуют ограничения на действия владельца БД с помощью команд SQL.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;В сервисе Managed Service for PostgreSQL существуют ограничения на действия владельца БД с помощью команд SQL:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Нельзя менять настройки PostgreSQL.&lt;/li&gt;\n&lt;li&gt;Нельзя управлять пользователями, а также создавать и назначать роли. Однако можно &lt;a href=\"ru/managed-postgresql/operations/grant.html\"&gt;назначать пользователям привилегии&lt;/a&gt; на уровне отдельных объектов баз данных.&lt;/li&gt;\n&lt;li&gt;Нельзя создавать базы данных. Однако владельцу БД и пользователям с &lt;a href=\"ru/managed-postgresql/concepts/roles.html\"&gt;ролью&lt;/a&gt; &lt;code&gt;mdb_admin&lt;/code&gt; или &lt;code&gt;mdb_superuser&lt;/code&gt; можно выполнять команду &lt;code&gt;ALTER DATABASE&lt;/code&gt; для ранее созданной БД.&lt;/li&gt;\n&lt;li&gt;Нельзя подключаться к системной БД &lt;code&gt;postgres&lt;/code&gt;.&lt;/li&gt;\n&lt;li&gt;Нельзя запрашивать пароль пользователя &lt;code&gt;postgres&lt;/code&gt; и подключаться к БД от его имени.&lt;/li&gt;\n&lt;li&gt;Нельзя управлять расширениями PostgreSQL.&lt;/li&gt;\n&lt;li&gt;Недоступны никакие действия, требующие прав суперпользователя.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Выполнение этих действий с помощью инструментов Yandex Cloud описано в &lt;a href=\"ru/managed-postgresql/operations/index.html\"&gt;пошаговых инструкциях&lt;/a&gt;.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"В сервисе Managed Service for PostgreSQL существуют ограничения на действия владельца БД с помощью команд SQL."}],"title":"Ограничения для команд SQL в Yandex Managed Service for PostgreSQL","description":"В сервисе Managed Service for PostgreSQL существуют ограничения на действия владельца БД с помощью команд SQL."},"headings":[],"title":"Ограничения для команд SQL"},"router":{"pathname":"ru/managed-postgresql/concepts/sql-limits","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/managed-postgresql/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

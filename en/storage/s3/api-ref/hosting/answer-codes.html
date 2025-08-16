@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../../" />
+        <title>Static website response codes | Yandex Object Storage</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;If a bucket is configured to host static websites, the user trying to access it may get any of the response codes described in the table below.&lt;/p&gt;\n&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th&gt;Code&lt;/th&gt;\n&lt;th&gt;Description&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;200 OK&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Successful response.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;302 Found&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;If Object Storage receives a request to the &lt;code&gt;http://website.yandexcloud.net/bucket/x&lt;/code&gt; resource without &lt;code&gt;/&lt;/code&gt; at the end, Object Storage will first try to find the &lt;code&gt;x&lt;/code&gt; object. If this object does not exist but &lt;code&gt;x/index.html&lt;/code&gt; is set as the website home page, the user will get code 302 and will be redirected to &lt;code&gt;http://website.yandexcloud.net/bucket/x/&lt;/code&gt;.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;304 Not Modified&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Object Storage uses the &lt;code&gt;If-Modified-Since&lt;/code&gt;, &lt;code&gt;If-Unmodified-Since&lt;/code&gt;, &lt;code&gt;If-Match&lt;/code&gt;, &lt;code&gt;If-None-Match&lt;/code&gt; request headers to determine whether an object has been modified compared to the one previously cached on the client side. If the object is not modified, the user will get the &lt;code&gt;304 Not Modified&lt;/code&gt; response.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;403 Forbidden&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;This code is returned if the bucket to receive the request has no public access configured.&lt;br /&gt;&lt;br /&gt;&lt;a href=\"en/storage/operations/buckets/bucket-availability.html\"&gt;Configuring public access to a bucket&lt;/a&gt;.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;404 Not Found&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;This code is returned if the resource to receive the request does not exist or the bucket containing the requested resource is not configured for hosting static websites.&lt;br /&gt;&lt;br /&gt;&lt;a href=\"en/storage/operations/hosting/setup.html\"&gt;Setting up hosting&lt;/a&gt;.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;500 Service Error&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Internal error in Object Storage.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;503 Service Unavailable&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;The load on the service is too high. You need to reduce your request rate.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n&lt;h4 id=\"see-also\"&gt;&lt;a href=\"en/storage/s3/api-ref/hosting/answer-codes.html#see-also\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;See also&lt;/span&gt;&lt;/a&gt;See also&lt;/h4&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/storage/s3/storage/s3/s3-api-quickstart.html\"&gt;Getting started with the AWS S3 API in Yandex Object Storage&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/storage/s3/storage/s3/signing-requests.html#debugging\"&gt;Debugging requests using the AWS CLI&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/storage/s3/storage/api-ref/authentication.html#s3-api-example\"&gt;Example of sending a signed request using curl&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/storage/s3/storage/concepts/pre-signed-urls.html#code-examples\"&gt;Code example for generating a signature&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[],"title":"Static website response codes"},"router":{"pathname":"en/storage/s3/api-ref/hosting/answer-codes","depth":6,"base":"../../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/storage/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

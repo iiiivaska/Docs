@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Управление шардами Sharded PostgreSQL | Yandex Managed Service for Sharded PostgreSQL</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Следуя данной инструкции, вы сможете создать шарды в кластере Managed Service for Sharded PostgreSQL.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+        <link type="text/css" rel="stylesheet" href="_assets/tabs-extension.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Сервис находится на стадии &lt;a href=\"ru/managed-spqr/overview/concepts/launch-stages.html\"&gt;Preview&lt;/a&gt;.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;h2 id=\"create-shard\"&gt;&lt;a href=\"ru/managed-spqr/operations/shards.html#create-shard\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Создать шард&lt;/span&gt;&lt;/a&gt;Создать шард&lt;/h2&gt;\n&lt;p&gt;Шарды Sharded PostgreSQL создаются на основе существующих кластеров Yandex Managed Service for PostgreSQL, расположенных в том же каталоге и в той же облачной сети, что и кластер Sharded PostgreSQL.&lt;/p&gt;\n&lt;div class=\"yfm-tabs\" data-diplodoc-group=\"instructions\" data-diplodoc-variant=\"regular\"&gt;\n&lt;div class=\"yfm-tab-list\" role=\"tablist\"&gt;\n&lt;div data-diplodoc-id=\"console\" data-diplodoc-key=\"console\" class=\"yfm-tab yfm-tab-group active\" role=\"tab\" tabindex=\"0\" data-diplodoc-is-active=\"true\"&gt;Консоль управления&lt;/div&gt;\n&lt;/div&gt;\n&lt;div id=\"sv4wko21\" class=\"yfm-tab-panel active\" role=\"tabpanel\" data-title=\"Консоль управления\"&gt;\n&lt;ol&gt;\n&lt;li&gt;Перейдите на &lt;a href=\"https://console.yandex.cloud\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;страницу каталога&lt;/a&gt; и выберите сервис &lt;strong&gt;Yandex Managed Service for Sharded PostgreSQL&lt;/strong&gt;.&lt;/li&gt;\n&lt;li&gt;Нажмите на имя нужного кластера и выберите вкладку &lt;strong&gt;Шарды&lt;/strong&gt;.&lt;/li&gt;\n&lt;li&gt;Нажмите кнопку &lt;strong&gt;Создать шард&lt;/strong&gt;.&lt;/li&gt;\n&lt;li&gt;Укажите имя шарда и выберите кластер PostgreSQL, хосты которого будут использоваться в качестве хостов с данными в кластере Sharded PostgreSQL.&lt;/li&gt;\n&lt;li&gt;Нажмите кнопку &lt;strong&gt;Создать&lt;/strong&gt;.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;h2 id=\"delete-shard\"&gt;&lt;a href=\"ru/managed-spqr/operations/shards.html#delete-shard\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Удалить шард&lt;/span&gt;&lt;/a&gt;Удалить шард&lt;/h2&gt;\n&lt;p&gt;При удалении шарда Sharded PostgreSQL кластер Managed Service for PostgreSQL не удаляется.&lt;/p&gt;\n&lt;div class=\"yfm-tabs\" data-diplodoc-group=\"instructions\" data-diplodoc-variant=\"regular\"&gt;\n&lt;div class=\"yfm-tab-list\" role=\"tablist\"&gt;\n&lt;div data-diplodoc-id=\"console-1\" data-diplodoc-key=\"console\" class=\"yfm-tab yfm-tab-group active\" role=\"tab\" tabindex=\"0\" data-diplodoc-is-active=\"true\"&gt;Консоль управления&lt;/div&gt;\n&lt;/div&gt;\n&lt;div id=\"6q51d3ik\" class=\"yfm-tab-panel active\" role=\"tabpanel\" data-title=\"Консоль управления\"&gt;\n&lt;ol&gt;\n&lt;li&gt;Перейдите на &lt;a href=\"https://console.yandex.cloud\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;страницу каталога&lt;/a&gt; и выберите сервис &lt;strong&gt;Yandex Managed Service for Sharded PostgreSQL&lt;/strong&gt;.&lt;/li&gt;\n&lt;li&gt;Нажмите на имя нужного кластера и выберите вкладку &lt;strong&gt;Шарды&lt;/strong&gt;.&lt;/li&gt;\n&lt;li&gt;Нажмите на значок &lt;svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" fill=\"none\" viewBox=\"0 0 16 16\"&gt;&lt;path fill=\"currentColor\" fill-rule=\"evenodd\" d=\"M3 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3M9.5 8a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0m5 0a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0\" clip-rule=\"evenodd\"&gt;&lt;/path&gt;&lt;/svg&gt; в строке нужного шарда и выберите пункт &lt;strong&gt;Удалить&lt;/strong&gt;.&lt;/li&gt;\n&lt;li&gt;В открывшемся окне нажмите кнопку &lt;strong&gt;Удалить&lt;/strong&gt;.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Следуя данной инструкции, вы сможете создать шарды в кластере Managed Service for Sharded PostgreSQL."}],"style":["_assets/tabs-extension.css"],"script":["_assets/tabs-extension.js"],"title":"Управление шардами Sharded PostgreSQL","description":"Следуя данной инструкции, вы сможете создать шарды в кластере Managed Service for Sharded PostgreSQL."},"headings":[{"title":"Создать шард","href":"ru/managed-spqr/operations/shards.html#create-shard","level":2},{"title":"Удалить шард","href":"ru/managed-spqr/operations/shards.html#delete-shard","level":2}],"title":"Управление шардами Sharded PostgreSQL"},"router":{"pathname":"ru/managed-spqr/operations/shards","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/managed-spqr/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        <script type="application/javascript" defer src="_assets/tabs-extension.js"></script>
+        
+    </body>
+</html>

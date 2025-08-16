@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Node.js function invocation context | Yandex Cloud Functions</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;&lt;em&gt;Invocation context&lt;/em&gt; is an object that is accepted by the &lt;a href=\"en/functions/lang/nodejs/handler.html\"&gt;request handler&lt;/a&gt; of a function in Node.js as the second argument.&lt;/p&gt;\n&lt;p&gt;The invocation context provides additional information about a Node.js function version properties:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;code&gt;functionName&lt;/code&gt;: The function ID.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;functionVersion&lt;/code&gt;: The ID of the function version.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;memoryLimitInMB&lt;/code&gt;: The amount of memory specified when creating the version, MB.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;requestId&lt;/code&gt;: The ID of the request being handled.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;token&lt;/code&gt;: Yandex Cloud API authentication parameters.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;The context also contains the following helper methods:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;code&gt;getRemainingTimeInMillis()&lt;/code&gt;: Returns the time, in ms, remaining to complete the current request.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;getPayload()&lt;/code&gt;: Returns the request body if &lt;a href=\"en/functions/concepts/function-invoke.html#http\"&gt;HTTP integration&lt;/a&gt;. By default, HTTP integration is used for all functions invoked if no &lt;code&gt;?integration=raw&lt;/code&gt; parameter is specified.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"use\"&gt;&lt;a href=\"en/functions/lang/nodejs/context.html#use\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Using the invocation context&lt;/span&gt;&lt;/a&gt;Using the invocation context&lt;/h2&gt;\n&lt;p&gt;You can use the invocation context to authenticate in the Yandex Cloud API and manage the process of getting the HTTP request body (the &lt;code&gt;body&lt;/code&gt; parameter).&lt;/p&gt;\n&lt;h3 id=\"token\"&gt;&lt;a href=\"en/functions/lang/nodejs/context.html#token\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Authentication in the Yandex Cloud API&lt;/span&gt;&lt;/a&gt;Authentication in the Yandex Cloud API&lt;/h3&gt;\n&lt;p&gt;If a function has a service account specified, the &lt;code&gt;token&lt;/code&gt; parameter contains information for authentication on behalf of this service account:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;code&gt;access_token&lt;/code&gt;: &lt;a href=\"en/iam/concepts/authorization/iam-token.html\"&gt;IAM token&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;expires_in&lt;/code&gt;: Token lifetime in seconds.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;token_type&lt;/code&gt;: Token type (&lt;code&gt;Bearer&lt;/code&gt;).&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;You can also get this information using the metadata service. For more information, see &lt;a href=\"en/compute/operations/vm-connect/auth-inside-vm.html#auth-inside-vm\"&gt;Authentication from within a VM&lt;/a&gt;.&lt;/p&gt;\n&lt;h3 id=\"getpayload\"&gt;&lt;a href=\"en/functions/lang/nodejs/context.html#getpayload\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Getting the request body&lt;/span&gt;&lt;/a&gt;Getting the request body&lt;/h3&gt;\n&lt;p&gt;&lt;code&gt;getPayload()&lt;/code&gt; is a helper method that makes it easier to get the request body (the &lt;code&gt;body&lt;/code&gt; parameter). Depending on the content of the request body and header, the function handles data using different methods:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;If a JSON document is passed as the request body and the header is set to &lt;code&gt;Content-Type: application/json&lt;/code&gt;, the function returns the result of executing the &lt;code&gt;JSON.parse&lt;/code&gt; method over the data that is passed in the request body.&lt;/li&gt;\n&lt;li&gt;If form parameters are passed as the request body and the header is set to &lt;code&gt;Content-Type: application/x-www-form-urlencoded&lt;/code&gt;, the function returns the result of executing the &lt;code&gt;querystring.parse&lt;/code&gt; method: an object containing field keys and passed values.&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Using the invocation context","href":"en/functions/lang/nodejs/context.html#use","level":2,"items":[{"title":"Authentication in the Yandex Cloud API","href":"en/functions/lang/nodejs/context.html#token","level":3},{"title":"Getting the request body","href":"en/functions/lang/nodejs/context.html#getpayload","level":3}]}],"title":"Node.js function invocation context"},"router":{"pathname":"en/functions/lang/nodejs/context","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/functions/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

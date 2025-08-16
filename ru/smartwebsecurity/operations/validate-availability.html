@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Как проверить доступность ресурсов в домене Smart Web Security | Yandex Smart Web Security</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Следуя данной инструкции, вы сможете проверить статус и доступность ваших ресурсов из балансировщика прокси-сервера Yandex Smart Web Security.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+        <link type="text/css" rel="stylesheet" href="_assets/tabs-extension.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Убедитесь, что &lt;a href=\"ru/smartwebsecurity/concepts/domain-protect.html#proxy\"&gt;прокси-сервер&lt;/a&gt;, &lt;a href=\"ru/smartwebsecurity/concepts/domain-protect.html#domain\"&gt;домен&lt;/a&gt; и ваша инфраструктура настроены корректно, а балансировщик прокси-сервера имеет доступ к привязанным ресурсам:&lt;/p&gt;\n&lt;div class=\"yfm-tabs\" data-diplodoc-group=\"instructions\" data-diplodoc-variant=\"regular\"&gt;\n&lt;div class=\"yfm-tab-list\" role=\"tablist\"&gt;\n&lt;div data-diplodoc-id=\"console\" data-diplodoc-key=\"console\" class=\"yfm-tab yfm-tab-group active\" role=\"tab\" tabindex=\"0\" data-diplodoc-is-active=\"true\"&gt;Консоль управления&lt;/div&gt;\n&lt;/div&gt;\n&lt;div id=\"cfirb5ax\" class=\"yfm-tab-panel active\" role=\"tabpanel\" data-title=\"Консоль управления\"&gt;\n&lt;ol&gt;\n&lt;li&gt;\n&lt;p&gt;В разделе &lt;svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" class=\"g-icon gn-composite-bar-item__icon\" fill=\"currentColor\" stroke=\"none\" aria-hidden=\"true\"&gt;&lt;svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" viewBox=\"0 0 17 17\"&gt;&lt;path fill=\"currentColor\" d=\"M7.944 2.068a2.4 2.4 0 0 1 2.115-.02l4.577 2.198c.34.163.557.507.557.885v.86a9.25 9.25 0 0 1-4.264 7.792l-.927.593c-.32.205-.692.314-1.071.314-.317 0-.602-.074-.833-.213a14 14 0 0 1-2.109-1.551c-.782-.707-1.474-1.536-1.83-2.427a.844.844 0 0 0-1.567.627c.49 1.227 1.39 2.26 2.265 3.052a15.6 15.6 0 0 0 2.37 1.745c.534.32 1.13.454 1.704.454.702 0 1.39-.2 1.98-.58l.928-.593a10.94 10.94 0 0 0 5.042-9.213v-.86a2.67 2.67 0 0 0-1.514-2.407L10.79.528A4.09 4.09 0 0 0 7.187.56L2.813 2.755a2.55 2.55 0 0 0-1.407 2.28v.715a.844.844 0 0 0 1.688 0v-.714c0-.327.184-.626.476-.772z\"&gt;&lt;/path&gt;&lt;path fill=\"currentColor\" d=\"M12.128 7.403c.33.33.33.864 0 1.194l-2.813 2.812a.844.844 0 0 1-1.193-1.193L9.49 8.848H1.688a.844.844 0 0 1 0-1.687h7.81L8.123 5.784a.844.844 0 1 1 1.193-1.193z\"&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/svg&gt; &lt;strong&gt;Защита доменов&lt;/strong&gt; выберите созданный прокси-сервер.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;В меню слева перейдите на вкладку &lt;svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" fill=\"none\" viewBox=\"0 0 16 16\"&gt;&lt;path fill=\"currentColor\" fill-rule=\"evenodd\" d=\"M9.208 12.346c-.485 1-.953 1.154-1.208 1.154s-.723-.154-1.208-1.154c-.372-.768-.647-1.858-.749-3.187a21 21 0 0 0 3.914 0c-.102 1.329-.377 2.419-.75 3.187m.788-4.699C9.358 7.714 8.69 7.75 8 7.75s-1.358-.036-1.996-.103c.037-1.696.343-3.075.788-3.993C7.277 2.654 7.745 2.5 8 2.5s.723.154 1.208 1.154c.445.918.75 2.297.788 3.993m1.478 1.306c-.085 1.516-.375 2.848-.836 3.874a5.5 5.5 0 0 0 2.843-4.364c-.621.199-1.295.364-2.007.49m1.918-2.043c-.572.204-1.21.379-1.901.514-.056-1.671-.354-3.14-.853-4.251a5.5 5.5 0 0 1 2.754 3.737m-8.883.514c.056-1.671.354-3.14.853-4.251A5.5 5.5 0 0 0 2.608 6.91c.572.204 1.21.379 1.901.514M2.52 8.463a5.5 5.5 0 0 0 2.843 4.364c-.46-1.026-.75-2.358-.836-3.874a15.5 15.5 0 0 1-2.007-.49M15 8A7 7 0 1 0 1 8a7 7 0 0 0 14 0\" clip-rule=\"evenodd\"&gt;&lt;/path&gt;&lt;/svg&gt; &lt;strong&gt;Домены&lt;/strong&gt; и выберите созданный домен.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;В блоке &lt;strong&gt;Целевые ресурсы&lt;/strong&gt; убедитесь, что ваш ресурс находится в статусе &lt;strong&gt;Доступен&lt;/strong&gt;.&lt;/p&gt;\n&lt;p&gt;Если это не так, прокси-сервер не может соединиться с вашим ресурсом. Проверьте адрес вашего веб-сервера и настройки сети. Убедитесь, что к веб-серверу разрешен доступ с &lt;a href=\"ru/overview/concepts/public-ips.html\"&gt;IP-адресов Yandex Cloud&lt;/a&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;На панели слева убедитесь, что ваш домен находится в статусе &lt;strong&gt;Доступен&lt;/strong&gt;.&lt;/p&gt;\n&lt;p&gt;Если это не так, проверьте адрес домена и А-запись, а также валидность сертификата.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ol&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;h3 id=\"see-also\"&gt;&lt;a href=\"ru/smartwebsecurity/operations/validate-availability.html#see-also\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;См. также&lt;/span&gt;&lt;/a&gt;См. также&lt;/h3&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/smartwebsecurity/operations/setup-infrastructure.html\"&gt;Настроить инфраструктуру&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/smartwebsecurity/operations/proxy-create.html\"&gt;Создать прокси-сервер&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/smartwebsecurity/operations/domain-create.html\"&gt;Добавить домен&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/smartwebsecurity/operations/host-connect.html\"&gt;Подключить профиль безопасности к ресурсу&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Следуя данной инструкции, вы сможете проверить статус и доступность ваших ресурсов из балансировщика прокси-сервера Yandex Smart Web Security."}],"style":["_assets/tabs-extension.css"],"script":["_assets/tabs-extension.js"],"title":"Как проверить доступность ресурсов в домене Smart Web Security","description":"Следуя данной инструкции, вы сможете проверить статус и доступность ваших ресурсов из балансировщика прокси-сервера Yandex Smart Web Security."},"headings":[],"title":"Проверить доступность ресурсов"},"router":{"pathname":"ru/smartwebsecurity/operations/validate-availability","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/smartwebsecurity/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        <script type="application/javascript" defer src="_assets/tabs-extension.js"></script>
+        
+    </body>
+</html>

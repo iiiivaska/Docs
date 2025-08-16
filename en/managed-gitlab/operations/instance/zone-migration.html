@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Migrating a Yandex Managed Service for GitLab instance to a different availability zone | Yandex Managed Service for GitLab</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="In this tutorial, you will learn how to migrate a Managed Service for GitLab instance to a different availability zone.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+        <link type="text/css" rel="stylesheet" href="_assets/tabs-extension.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;This feature is at the &lt;a href=\"en/overview/concepts/launch-stages.html\"&gt;Preview&lt;/a&gt; stage and is available upon request.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;VMs with Managed Service for GitLab instances reside in Yandex Cloud &lt;a href=\"en/overview/concepts/geo-scope.html\"&gt;availability zones&lt;/a&gt;. To change the availability zone:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;\n&lt;p&gt;If you do not have a subnet in the target availability zone, &lt;a href=\"en/vpc/operations/subnet-create.html\"&gt;create one&lt;/a&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;If the &lt;a href=\"en/managed-gitlab/operations/configure-security-group.html\"&gt;instance's security group&lt;/a&gt; is set up for a subnet in the source availability zone, recongifure the group for the new subnet. To do so, replace the source subnet CIDR with the new subnet CIDR in the security group rules.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Change the instance's availability zone:&lt;/p&gt;\n&lt;div class=\"yfm-tabs\" data-diplodoc-group=\"instructions\" data-diplodoc-variant=\"regular\"&gt;\n&lt;div class=\"yfm-tab-list\" role=\"tablist\"&gt;\n&lt;div data-diplodoc-id=\"console\" data-diplodoc-key=\"console\" class=\"yfm-tab yfm-tab-group active\" role=\"tab\" tabindex=\"0\" data-diplodoc-is-active=\"true\"&gt;Management console&lt;/div&gt;\n&lt;/div&gt;\n&lt;div id=\"vghizt1n\" class=\"yfm-tab-panel active\" role=\"tabpanel\" data-title=\"Management console\"&gt;\n&lt;ol&gt;\n&lt;li&gt;\n&lt;p&gt;In the &lt;a href=\"https://console.yandex.cloud\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;management console&lt;/a&gt;, go to the folder page and select &lt;strong&gt;Managed Service for GitLab&lt;/strong&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Click the instance name and select the &lt;strong&gt;Migration&lt;/strong&gt; tab.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;If unable to use the migration functionality, request access to it.&lt;/p&gt;\n&lt;p&gt;When your request is approved, you will be notified by email. To continue, reload the page in your browser.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Specify the target availability zone and subnet.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Click &lt;strong&gt;Move instance&lt;/strong&gt;.&lt;/p&gt;\n&lt;p&gt;The instance will start to upgrade. Wait for the instance to change its status back to &lt;code&gt;Running&lt;/code&gt;. This will take a few minutes for a small instance or at least 30 minutes if the instance is over 200 GB in size. After a few more minutes, the GitLab instance will start.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;To test the instance's performance, select the &lt;svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" fill=\"none\" viewBox=\"0 0 16 16\"&gt;&lt;path fill=\"currentColor\" fill-rule=\"evenodd\" d=\"M7.47 3.588a4.45 4.45 0 0 0-4.15-.224.55.55 0 0 0-.32.499v5.533a6.25 6.25 0 0 1 5.547.439l.344.207a4.02 4.02 0 0 0 3.865.148.44.44 0 0 0 .244-.395V4.182a6.26 6.26 0 0 1-5.386-.508zm5.957 7.944a5.52 5.52 0 0 1-5.307-.204l-.345-.207a4.75 4.75 0 0 0-4.314-.293L3 11.026v3.255a.75.75 0 0 1-1.5 0V3.863c0-.8.465-1.526 1.19-1.861a5.95 5.95 0 0 1 5.552.3l.144.086a4.76 4.76 0 0 0 4.447.24l.603-.278a.75.75 0 0 1 1.064.681v6.764c0 .735-.416 1.408-1.073 1.737\" clip-rule=\"evenodd\"&gt;&lt;/path&gt;&lt;/svg&gt; &lt;strong&gt;Overview&lt;/strong&gt; tab and click the link in the &lt;strong&gt;Domain&lt;/strong&gt; field.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;On the &lt;strong&gt;Migration&lt;/strong&gt; tab:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;If the instance works properly, click &lt;strong&gt;Complete migration&lt;/strong&gt;.&lt;/li&gt;\n&lt;li&gt;If the instance is inoperable, click &lt;strong&gt;Cancel migration&lt;/strong&gt; to move it back to the initial availability zone or contact &lt;a href=\"https://center.yandex.cloud/support\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;support&lt;/a&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;/ol&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;/li&gt;\n&lt;/ol&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"In this tutorial, you will learn how to migrate a Managed Service for GitLab instance to a different availability zone."}],"style":["_assets/tabs-extension.css"],"script":["_assets/tabs-extension.js"],"title":"Migrating a Yandex Managed Service for GitLab instance to a different availability zone","description":"In this tutorial, you will learn how to migrate a Managed Service for GitLab instance to a different availability zone."},"headings":[],"title":"Migrating an instance to a different availability zone"},"router":{"pathname":"en/managed-gitlab/operations/instance/zone-migration","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/managed-gitlab/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        <script type="application/javascript" defer src="_assets/tabs-extension.js"></script>
+        
+    </body>
+</html>

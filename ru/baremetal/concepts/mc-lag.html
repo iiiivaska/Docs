@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Резервирование сетевого подключения Yandex BareMetal с помощью MC-LAG | Yandex BareMetal</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Из этой статьи вы узнаете об особенностях и преимуществах резервирования сетевого подключения Yandex BareMetal с помощью технологии MC-LAG.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Для решения особо критичных задач, требующих повышенной отказоустойчивости сетевого оборудования, Yandex BareMetal предлагает решение по резервированию сетевого подключения с помощью технологии &lt;a href=\"https://ru.wikipedia.org/wiki/MC-LAG\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;MC-LAG&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;MC-LAG (Multi-chassis link aggregation group) — это тип групп агрегирования каналов связи, резервирующих подключение к &lt;a href=\"https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D1%82%D0%B5%D0%B2%D0%BE%D0%B9_%D0%BA%D0%BE%D0%BC%D0%BC%D1%83%D1%82%D0%B0%D1%82%D0%BE%D1%80\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;сетевым коммутаторам&lt;/a&gt;. Технологию MC-LAG поддерживают &lt;a href=\"ru/baremetal/concepts/server-configurations.html\"&gt;конфигурации&lt;/a&gt; серверов BareMetal, имеющие по два сетевых интерфейса, подключенных к каждой из сетей (&lt;a href=\"ru/baremetal/concepts/network.html#public-network\"&gt;публичной&lt;/a&gt; и &lt;a href=\"ru/baremetal/concepts/network.html#private-network\"&gt;приватной&lt;/a&gt;).&lt;/p&gt;\n&lt;p&gt;Серверы с поддержкой MC-LAG в каждой из сетей подключены через два независимых порта на сетевой карте одновременно к двум разным коммутаторам, образующим MC-LAG пару. При выходе из строя одной сетевой карты или одного из коммутаторов сервер сохраняет сетевую связность за счет второго, действующего соединения, что обеспечивает отказоустойчивость.&lt;/p&gt;\n&lt;h2 id=\"additional-setup\"&gt;&lt;a href=\"ru/baremetal/concepts/mc-lag.html#additional-setup\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Особенности настройки групп агрегирования и сетевых интерфейсов&lt;/span&gt;&lt;/a&gt;Особенности настройки групп агрегирования и сетевых интерфейсов&lt;/h2&gt;\n&lt;p&gt;Серверы с поддержкой MC-LAG подключены к каждой сети одновременно с помощью двух сетевых карт, каждая из которых соединена с отдельным сетевым коммутатором по протоколу LACP 802.3ad. Пары сетевых интерфейсов, подключенные к сетям, на стороне сервера объединены в &lt;em&gt;группы агрегирования&lt;/em&gt;.&lt;/p&gt;\n&lt;p&gt;При установке операционной системы сервера с поддержкой MC-LAG из публичного &lt;a href=\"ru/baremetal/concepts/images.html#marketplace-images\"&gt;образа Marketplace&lt;/a&gt; группы агрегирования настраиваются автоматически в процессе установки ОС, и дополнительных действий от пользователя не требуется.&lt;/p&gt;\n&lt;p&gt;При установке ОС из &lt;a href=\"ru/baremetal/concepts/images.html#user-images\"&gt;собственного образа&lt;/a&gt; сетевые интерфейсы сервера не будут объединены в группы агрегирования, при этом из двух интерфейсов, подключенных к каждой из сетей (публичной и приватной), будет работать только один. Пользователю потребуется самостоятельно &lt;a href=\"ru/baremetal/operations/servers/set-up-mc-lag.html\"&gt;настроить&lt;/a&gt; группы агрегирования. При настройке групп агрегирования сервис &lt;a href=\"ru/baremetal/concepts/dhcp.html\"&gt;DHCP&lt;/a&gt; для сетевых интерфейсов должен быть выключен, а для создаваемых групп агрегирования — включен.&lt;/p&gt;\n&lt;p&gt;Подробнее о настройке MC-LAG на стороне сервера см. в разделе &lt;a href=\"ru/baremetal/operations/servers/set-up-mc-lag.html\"&gt;Настроить группу агрегирования MC-LAG&lt;/a&gt;.&lt;/p&gt;\n&lt;h4 id=\"see-also\"&gt;&lt;a href=\"ru/baremetal/concepts/mc-lag.html#see-also\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;См. также&lt;/span&gt;&lt;/a&gt;См. также&lt;/h4&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/baremetal/concepts/network.html\"&gt;Сеть&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/baremetal/concepts/dhcp.html\"&gt;Сервис DHCP в сети Yandex BareMetal&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/baremetal/concepts/network-restrictions.html\"&gt;Ограничения в сетях BareMetal&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/baremetal/concepts/images.html\"&gt;Образы операционных систем&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/baremetal/operations/servers/set-up-mc-lag.html\"&gt;Настроить группу агрегирования MC-LAG&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Из этой статьи вы узнаете об особенностях и преимуществах резервирования сетевого подключения Yandex BareMetal с помощью технологии MC-LAG."}],"title":"Резервирование сетевого подключения Yandex BareMetal с помощью MC-LAG","description":"Из этой статьи вы узнаете об особенностях и преимуществах резервирования сетевого подключения Yandex BareMetal с помощью технологии MC-LAG."},"headings":[{"title":"Особенности настройки групп агрегирования и сетевых интерфейсов","href":"ru/baremetal/concepts/mc-lag.html#additional-setup","level":2}],"title":"Резервирование сетевого подключения BareMetal с помощью технологии MC-LAG"},"router":{"pathname":"ru/baremetal/concepts/mc-lag","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/baremetal/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

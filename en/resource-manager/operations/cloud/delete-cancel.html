@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Canceling cloud deletion | Yandex Resource Manager</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+        <link type="text/css" rel="stylesheet" href="_assets/tabs-extension.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;This section explains how to cancel cloud deletion if &lt;a href=\"en/resource-manager/operations/cloud/delete.html\"&gt;initiated&lt;/a&gt; by mistake. You cannot cancel the deletion of a cloud linked to a billing account with the &lt;code&gt;SUSPENDED&lt;/code&gt; status. For information about canceling deletion due to outstanding payments, see &lt;a href=\"en/billing/payment/billing-cycle-individual.html\"&gt;Billing cycle for individuals&lt;/a&gt; and &lt;a href=\"en/billing/payment/billing-cycle-business.html\"&gt;Billing cycle for businesses and individual entrepreneurs&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;You can cancel deletion while the cloud status is &lt;code&gt;PENDING_DELETION&lt;/code&gt;.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-alert\" note-type=\"alert\"&gt;&lt;p class=\"yfm-note-title\"&gt;Внимание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;While the cloud is &lt;code&gt;PENDING_DELETION&lt;/code&gt;, your disks, reserved IP addresses, and other data remain in storage. The storage cost is calculated at the previous rate. Track how much the resources cost you in &lt;a href=\"https://center.yandex.cloud/billing/accounts\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Yandex Cloud Billing&lt;/a&gt;.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;To be able to cancel the deletion of a cloud, you must have the &lt;code&gt;resource-manager.clouds.owner&lt;/code&gt; role for the cloud. If you cannot perform this operation, contact the &lt;a href=\"en/resource-manager/concepts/resources-hierarchy.html#owner\"&gt;cloud owner&lt;/a&gt;.&lt;/p&gt;\n&lt;div class=\"yfm-tabs\" data-diplodoc-group=\"instructions\" data-diplodoc-variant=\"regular\"&gt;\n&lt;div class=\"yfm-tab-list\" role=\"tablist\"&gt;\n&lt;div data-diplodoc-id=\"console\" data-diplodoc-key=\"console\" class=\"yfm-tab yfm-tab-group active\" role=\"tab\" tabindex=\"0\" data-diplodoc-is-active=\"true\"&gt;Management console&lt;/div&gt;\n&lt;div data-diplodoc-id=\"api\" data-diplodoc-key=\"api\" class=\"yfm-tab yfm-tab-group\" role=\"tab\" tabindex=\"-1\" data-diplodoc-is-active=\"false\"&gt;API&lt;/div&gt;\n&lt;/div&gt;\n&lt;div id=\"6zxluqeu\" class=\"yfm-tab-panel active\" role=\"tabpanel\" data-title=\"Management console\"&gt;\n&lt;ol&gt;\n&lt;li&gt;\n&lt;p&gt;In the &lt;a href=\"https://console.yandex.cloud\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;management console&lt;/a&gt;, select the appropriate cloud from the list on the left.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;In the upper-right corner, click &lt;svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" fill=\"none\" viewBox=\"0 0 16 16\"&gt;&lt;path fill=\"currentColor\" fill-rule=\"evenodd\" d=\"M3 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3M9.5 8a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0m5 0a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0\" clip-rule=\"evenodd\"&gt;&lt;/path&gt;&lt;/svg&gt; and select &lt;strong&gt;Cancel deletion&lt;/strong&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ol&gt;\n&lt;p&gt;The pending cloud deletion will be canceled.&lt;/p&gt;\n&lt;/div&gt;\n&lt;div id=\"1vi358r4\" class=\"yfm-tab-panel\" role=\"tabpanel\" data-title=\"API\"&gt;\n&lt;p&gt;Currently, you cannot cancel cloud deletion using the API.&lt;/p&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}],"style":["_assets/tabs-extension.css"],"script":["_assets/tabs-extension.js"]},"headings":[],"title":"Canceling cloud deletion"},"router":{"pathname":"en/resource-manager/operations/cloud/delete-cancel","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/resource-manager/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        <script type="application/javascript" defer src="_assets/tabs-extension.js"></script>
+        
+    </body>
+</html>

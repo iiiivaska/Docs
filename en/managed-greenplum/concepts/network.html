@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Network and DB clusters in Yandex Managed Service for Greenplum® | Yandex Managed Service for Greenplum®</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="In this tutorial, you will learn about the basic network interface settings for a Greenplum® cluster.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;When creating a cluster, you can:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Set the network and subnet for the cluster.&lt;/li&gt;\n&lt;li&gt;Request public access to connect to the cluster from outside Yandex Cloud.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;You can only connect to Managed Service for Greenplum® clusters via master hosts. You cannot connect to segment hosts directly.&lt;/p&gt;\n&lt;p&gt;Segment hosts are combined into a virtual network, where each of them is a cloud resource. Data is replicated and rebalanced across the segments within this network.&lt;/p&gt;\n&lt;p&gt;By default, master hosts are available for connection from the VMs located in the same cloud network. For more information about networking, see the &lt;a href=\"en/vpc/concepts/index.html\"&gt;Yandex Virtual Private Cloud documentation&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"hostname\"&gt;&lt;a href=\"en/managed-greenplum/concepts/network.html#hostname\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Host name and FQDN&lt;/span&gt;&lt;/a&gt;Host name and FQDN&lt;/h2&gt;\n&lt;p&gt;When you create a cluster, Managed Service for Greenplum® automatically assigns its hosts both short and full (FQDN) names. These cannot be changed.&lt;/p&gt;\n&lt;p&gt;To learn how to get host FQDN, see &lt;a href=\"en/managed-greenplum/operations/connect.html#fqdn\"&gt;this guide&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;You can use FQDNs to access master hosts from both inside and outside Yandex Cloud.&lt;/p&gt;\n&lt;h2 id=\"public-access-to-a-host\"&gt;&lt;a href=\"en/managed-greenplum/concepts/network.html#public-access-to-a-host\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Public access to clusters&lt;/span&gt;&lt;/a&gt;Public access to clusters&lt;/h2&gt;\n&lt;p&gt;To enable public access to master hosts from outside Yandex Cloud, enable &lt;strong&gt;Public access&lt;/strong&gt; when creating a cluster. To connect to a cluster, use the FQDNs of its master hosts.&lt;/p&gt;\n&lt;p&gt;Once you create a cluster, you cannot request or disable public addresses.&lt;/p&gt;\n&lt;h2 id=\"security-groups\"&gt;&lt;a href=\"en/managed-greenplum/concepts/network.html#security-groups\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Security groups&lt;/span&gt;&lt;/a&gt;Security groups&lt;/h2&gt;\n&lt;div class=\"yfm-note yfm-accent-tip\" note-type=\"tip\"&gt;&lt;p class=\"yfm-note-title\"&gt;Совет&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;When connecting to a cluster from the same cloud network, &lt;a href=\"en/managed-greenplum/operations/connect.html#configuring-security-groups\"&gt;configure security groups&lt;/a&gt; both for the cluster and the connecting host.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;Specifics of working with security groups:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;To connect to a cluster, you &lt;a href=\"en/managed-greenplum/operations/connect.html#configuring-security-groups\"&gt;need rules&lt;/a&gt; that allow traffic between the cluster and the connecting host, even if they are in the same security group.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Security group settings affect the ability to connect to the cluster, its performance, and the network connectivity between its hosts.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;For more information, see the relevant &lt;a href=\"en/vpc/concepts/security-groups.html\"&gt;Virtual Private Cloud documentation&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"examples\"&gt;&lt;a href=\"en/managed-greenplum/concepts/network.html#examples\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Use cases&lt;/span&gt;&lt;/a&gt;Use cases&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/managed-greenplum/tutorials/config-server-for-s3.html\"&gt;Creating an external table from a {{ objstorage-full-name }} bucket table using a configuration file&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;em&gt;Greenplum® and Greenplum Database® are registered trademarks or trademarks of Broadcom Inc. in the United States and/or other countries.&lt;/em&gt;&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"In this tutorial, you will learn about the basic network interface settings for a Greenplum® cluster."}],"title":"Network and DB clusters in Yandex Managed Service for Greenplum®","description":"In this tutorial, you will learn about the basic network interface settings for a Greenplum® cluster."},"headings":[{"title":"Host name and FQDN","href":"en/managed-greenplum/concepts/network.html#hostname","level":2},{"title":"Public access to clusters","href":"en/managed-greenplum/concepts/network.html#public-access-to-a-host","level":2},{"title":"Security groups","href":"en/managed-greenplum/concepts/network.html#security-groups","level":2},{"title":"Use cases","href":"en/managed-greenplum/concepts/network.html#examples","level":2}],"title":"Network and DB clusters in Managed Service for Greenplum®"},"router":{"pathname":"en/managed-greenplum/concepts/network","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/managed-greenplum/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Взаимосвязь ресурсов в Yandex Managed Service for PostgreSQL | Yandex Managed Service for PostgreSQL</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Основная сущность, которой оперирует сервис Managed Service for PostgreSQL, — кластер баз данных. Каждый кластер состоит из одного или нескольких хостов БД — виртуальных машин с развернутыми серверами СУБД. Хосты кластера могут находиться в разных зонах доступности. Кластер из нескольких хостов автоматически отказоустойчив — один из хостов-реплик возьмет на себя роль мастера, если текущий хост-мастер выйдет из строя.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Основная сущность, которой оперирует сервис Managed Service for PostgreSQL, — &lt;em&gt;&lt;a href=\"ru/glossary/cluster.html\"&gt;кластер&lt;/a&gt; баз данных&lt;/em&gt;.&lt;/p&gt;\n&lt;p&gt;Каждый кластер состоит из одного или нескольких &lt;em&gt;хостов БД&lt;/em&gt; — виртуальных машин с развернутыми серверами СУБД. Хосты кластера могут находиться в разных зонах доступности. Подробнее о географии Yandex Cloud см. в разделе &lt;a href=\"ru/overview/concepts/geo-scope.html\"&gt;Обзор платформы&lt;/a&gt;.&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;Кластер из нескольких хостов автоматически отказоустойчив — один из хостов-реплик возьмет на себя роль мастера, если текущий хост-мастер выйдет из строя.&lt;/p&gt;\n&lt;p&gt;Реплики, для которых явно указан источник потока репликации, не могут выполнять роль мастера. Подробнее см. в разделе &lt;a href=\"ru/managed-postgresql/concepts/replication.html\"&gt;Репликация&lt;/a&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Кластер из одного хоста обойдется дешевле, но отказоустойчивости не обеспечивает.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Минимальное количество хостов в кластере зависит от выбранного &lt;a href=\"ru/managed-postgresql/concepts/storage.html\"&gt;типа диска&lt;/a&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Вычислительная мощность кластера зависит от &lt;em&gt;класса хостов&lt;/em&gt; — шаблона виртуальной машины, по которому будут развертываться хосты кластера. Список доступных классов хостов и их характеристики см. в разделе &lt;a href=\"ru/managed-postgresql/concepts/instance-types.html\"&gt;Классы хостов&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;В архитектуру сервиса встроен &lt;em&gt;менеджер подключений Odyssey&lt;/em&gt; для управления соединениями и балансировки нагрузки на кластер. Подробнее см. в разделе &lt;a href=\"ru/managed-postgresql/concepts/pooling.html\"&gt;Управление соединениями&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Созданный в каталоге кластер доступен по сети для всех виртуальных машин, подключенных к этой же облачной сети. Подробнее о работе сети см. в &lt;a href=\"ru/vpc/\"&gt;документации Virtual Private Cloud&lt;/a&gt;.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-alert\" note-type=\"alert\"&gt;&lt;p class=\"yfm-note-title\"&gt;Внимание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Сервис может в автоматическом режиме обращаться к системной и диагностической информации ваших баз данных, чтобы отрисовывать графики мониторинга и поддерживать работоспособность кластера. Сервис никогда не запрашивает и не использует данные, которые вы записали в базу самостоятельно.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Основная сущность, которой оперирует сервис Managed Service for PostgreSQL, — кластер баз данных. Каждый кластер состоит из одного или нескольких хостов БД — виртуальных машин с развернутыми серверами СУБД. Хосты кластера могут находиться в разных зонах доступности. Кластер из нескольких хостов автоматически отказоустойчив — один из хостов-реплик возьмет на себя роль мастера, если текущий хост-мастер выйдет из строя."}],"title":"Взаимосвязь ресурсов в Yandex Managed Service for PostgreSQL","description":"Основная сущность, которой оперирует сервис Managed Service for PostgreSQL, — кластер баз данных. Каждый кластер состоит из одного или нескольких хостов БД — виртуальных машин с развернутыми серверами СУБД. Хосты кластера могут находиться в разных зонах доступности. Кластер из нескольких хостов автоматически отказоустойчив — один из хостов-реплик возьмет на себя роль мастера, если текущий хост-мастер выйдет из строя."},"headings":[],"title":"Взаимосвязь ресурсов в Managed Service for PostgreSQL"},"router":{"pathname":"ru/managed-postgresql/concepts/index","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/managed-postgresql/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

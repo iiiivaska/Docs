@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Логи Cloud Logging | Yandex Cloud Notification Service</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Вы можете &lt;a href=\"ru/notifications/operations/configure-logging.html\"&gt;настроить сохранение логов&lt;/a&gt; создания эндпоинтов и отправки уведомлений в сервис &lt;a href=\"ru/logging/\"&gt;Cloud Logging&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Описание возможного содержимого логов (&lt;code&gt;json_payload&lt;/code&gt;) приведено в таблице ниже.&lt;/p&gt;\n&lt;table&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;strong&gt;Поле&lt;/strong&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;strong&gt;Комментарий&lt;/strong&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;code&gt;message_id&lt;/code&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;Идентификатор сообщения&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;code&gt;event&lt;/code&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;Название события&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;code&gt;status&lt;/code&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;Статус отправки сообщения. Может принимать одно из значений:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;code&gt;conveyed&lt;/code&gt; — отправлено успешно;&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;filtered&lt;/code&gt; — сообщение отклонено фильтром;&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;expired&lt;/code&gt; — время жизни сообщения (TTL) истекло;&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;client_error&lt;/code&gt; — не удалось отправить сообщение из-за ошибки запроса или данных;&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;server_error&lt;/code&gt; — не удалось отправить сообщение из-за ошибки сервера&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;code&gt;error&lt;/code&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;Расшифровка статуса &lt;code&gt;client_error&lt;/code&gt; при отправке сообщения:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;code&gt;rate_limit&lt;/code&gt; — слишком много запросов на отправку;&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;misconfigured_channel&lt;/code&gt; — неправильная конфигурация канала (например, неправильный секрет мобильного приложения);&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;invalid_or_revoked_endpoint&lt;/code&gt; — эндпоинт некорректный или не принимается платформой отправки сообщений;&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;invalid_message_or_endpoint&lt;/code&gt; — некорректное сообщение, параметры отправки или атрибуты эндпоинта (чаще всего — ошибка в токене)&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;code&gt;endpoint_id&lt;/code&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;Идентификатор эндпоинта — уникальная часть ARN эндпоинта&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;code&gt;channel_name&lt;/code&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;Имя канала&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;code&gt;message_type&lt;/code&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;Тип сообщения&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;code&gt;platform&lt;/code&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;Название платформы мобильных уведомлений&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[],"title":"Логи Cloud Logging"},"router":{"pathname":"ru/notifications/concepts/logging","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/notifications/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Долгоживущие контейнеры Yandex Serverless Containers | Yandex Serverless Containers</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="На данной странице описаны особенности работы долгоживущих контейнеров Serverless Containers — контейнеров с таймаутом выполнения до одного часа.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;&lt;em&gt;Долгоживущий контейнер&lt;/em&gt; — это контейнер, в настройках &lt;a href=\"ru/serverless-containers/concepts/container.html#revision\"&gt;ревизии&lt;/a&gt; которого задан таймаут, превышающий десять минут. Максимально возможное значение таймаута см. в разделе &lt;a href=\"ru/serverless-containers/concepts/limits.html#serverless-containers-limits\"&gt;Лимиты&lt;/a&gt;.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Функциональность находится на стадии &lt;a href=\"ru/serverless-containers/overview/concepts/launch-stages.html\"&gt;Preview&lt;/a&gt;. Чтобы получить доступ, обратитесь в &lt;a href=\"https://center.yandex.cloud/support\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;техническую поддержку&lt;/a&gt; или к вашему аккаунт-менеджеру.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;h3 id=\"possible-termination\"&gt;&lt;a href=\"ru/serverless-containers/concepts/long-lived-containers.html#possible-termination\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Принудительная остановка экземпляра долгоживущего контейнера&lt;/span&gt;&lt;/a&gt;Принудительная остановка экземпляра долгоживущего контейнера&lt;/h3&gt;\n&lt;p&gt;В некоторых случаях сервис может принудительно остановить &lt;a href=\"ru/serverless-containers/concepts/container.html#scaling\"&gt;экземпляр&lt;/a&gt; долгоживущего контейнера, обрабатывающий вызов, до истечения срока таймаута, заданного в настройках ревизии контейнера.&lt;/p&gt;\n&lt;p&gt;В таких случаях в код &lt;a href=\"ru/container-registry/concepts/docker-image.html\"&gt;Docker-образа&lt;/a&gt; поступит &lt;a href=\"ru/serverless-containers/concepts/termination-notifications.html#notify-when-active\"&gt;уведомление&lt;/a&gt; о предстоящей принудительной остановке экземпляра контейнера. Такое уведомление направляется в контейнер за десять минут до фактического принудительного завершения работы экземпляра.&lt;/p&gt;\n&lt;p&gt;С момента отправки уведомления о предстоящей принудительной остановке экземпляра контейнера:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;У экземпляра контейнера остается не более десяти минут на завершение обработки текущих вызовов.&lt;/li&gt;\n&lt;li&gt;Новые вызовы перестают поступать в экземпляр контейнера.&lt;/li&gt;\n&lt;li&gt;Экземпляр контейнера будет принудительно остановлен после завершения обработки всех текущих вызовов или по истечении десяти минут, в зависимости от того, что произойдет раньше.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;div class=\"yfm-note yfm-accent-warning\" note-type=\"warning\"&gt;&lt;p class=\"yfm-note-title\"&gt;Важно&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Если до истечения срока таймаута, заданного в настройках ревизии контейнера, остается менее десяти минут, уведомление о принудительной остановке экземпляра контейнера в код Docker-образа не направляется.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"На данной странице описаны особенности работы долгоживущих контейнеров Serverless Containers — контейнеров с таймаутом выполнения до одного часа."}],"title":"Долгоживущие контейнеры Yandex Serverless Containers","description":"На данной странице описаны особенности работы долгоживущих контейнеров Serverless Containers — контейнеров с таймаутом выполнения до одного часа."},"headings":[],"title":"Долгоживущие контейнеры"},"router":{"pathname":"ru/serverless-containers/concepts/long-lived-containers","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/serverless-containers/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

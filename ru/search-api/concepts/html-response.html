@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>HTML-формат ответа при текстовом запросе к Yandex Search API | Yandex Search API</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="В данной статье описан HTML-формат ответа, получаемого от сервиса Yandex Search API при текстовом поисковом запросе.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;В ответ на текстовый поисковый запрос Yandex Search API может возвращать HTML-файл с результатами поиска. Возвращаемый HTML-файл идентичен HTML-странице соответствующей поисковой выдачи на главной странице &lt;a href=\"https://yandex.ru\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Яндекс Поиска&lt;/a&gt; в &lt;a href=\"https://ru.wikipedia.org/wiki/%D0%A0%D0%B5%D0%B6%D0%B8%D0%BC_%D0%B8%D0%BD%D0%BA%D0%BE%D0%B3%D0%BD%D0%B8%D1%82%D0%BE\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;режиме инкогнито&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Результат запроса в HTML-формате содержит больше данных, чем результат аналогичного запроса в &lt;a href=\"ru/search-api/concepts/response.html\"&gt;XML-формате&lt;/a&gt;: результат в HTML-формате включает в себя рекламу, быстрые ответы, а также другие элементы, которые могут появиться в поисковой выдаче. HTML-формат ответа регулярно обновляется вместе с форматом поисковой выдачи Яндекса.&lt;/p&gt;\n&lt;p&gt;Ответ в HTML-формате возвращается для текстовых запросов с использованием как интерфейса &lt;a href=\"ru/search-api/concepts/index.html#api-v2\"&gt;API v2&lt;/a&gt;, так и интерфейса API v1.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-warning\" note-type=\"warning\"&gt;&lt;p class=\"yfm-note-title\"&gt;Важно&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Интерфейс API v1 устарел и перестанет поддерживаться 30 сентября 2025 года. До этого времени переведите свои проекты на интерфейс API v2, а также используйте API v2 в новых проектах.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;См. &lt;a href=\"https://storage.yandexcloud.net/doc-files/search-api-html-result-example.html\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;пример&lt;/a&gt; поисковой выдачи в HTML-формате.&lt;/p&gt;\n&lt;p&gt;По каждому поисковому запросу возвращается не более 1000 результатов. Количество результатов поиска на странице задается в поле &lt;a href=\"ru/search-api/concepts/web-search#parameters\"&gt;groupsOnPage&lt;/a&gt;. Например, если в поле &lt;code&gt;groupsOnPage&lt;/code&gt; задано значение &lt;code&gt;10&lt;/code&gt;, то может быть сформировано не более 100 страниц, содержащих результаты поиска, а если задано значение &lt;code&gt;50&lt;/code&gt; – то может быть сформировано не более 20 страниц. Количество результатов поиска на странице можно задать только в интерфейсе &lt;a href=\"ru/search-api/concepts/index.html#api-v2\"&gt;API v2&lt;/a&gt;.&lt;/p&gt;\n&lt;h4 id=\"see-also\"&gt;&lt;a href=\"ru/search-api/concepts/html-response.html#see-also\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;См. также&lt;/span&gt;&lt;/a&gt;См. также&lt;/h4&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/search-api/operations/web-search-sync.html\"&gt;Выполнение текстовых поисковых запросов с помощью API v2 в синхронном режиме&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/search-api/operations/web-search.html\"&gt;Выполнение текстовых поисковых запросов с помощью API v2 в отложенном режиме&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/search-api/concepts/web-search.html\"&gt;Текстовый поиск&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"В данной статье описан HTML-формат ответа, получаемого от сервиса Yandex Search API при текстовом поисковом запросе."}],"title":"HTML-формат ответа при текстовом запросе к Yandex Search API","description":"В данной статье описан HTML-формат ответа, получаемого от сервиса Yandex Search API при текстовом поисковом запросе."},"headings":[],"title":"HTML-формат ответа при текстовом поиске"},"router":{"pathname":"ru/search-api/concepts/html-response","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/search-api/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

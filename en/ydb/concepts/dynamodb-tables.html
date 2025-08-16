@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>DynamoDB tables | Yandex Managed Service for YDB</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;In Managed Service for YDB &lt;a href=\"en/ydb/concepts/serverless-and-dedicated.html#serverless\"&gt;serverless operation mode&lt;/a&gt;, you can use &lt;em&gt;document tables&lt;/em&gt;.&lt;/p&gt;\n&lt;p&gt;Managed Service for YDB document tables are compatible with &lt;a href=\"https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/HowItWorks.CoreComponents.html#HowItWorks.CoreComponents.TablesItemsAttributes\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Amazon DynamoDB tables&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;A document table contains data represented as a set of items. When creating a document table, you must specify a primary key that serves as a unique identifier for table items.&lt;/p&gt;\n&lt;p&gt;An item is a group of attributes. Each item has a unique ID or primary key that distinguishes them from any other table item. A primary key is a set of attributes. All table items must contain attributes that are part of the table's primary key. Except for the primary key, items may contain arbitrary attributes of arbitrary types. Document table items are pretty much similar to rows, records, or tuples in other DBMS's.&lt;/p&gt;\n&lt;p&gt;An attribute is a data unit represented in a document table as a key-value pair. Attributes are much like fields or columns in other DBMS's.&lt;/p&gt;\n&lt;p&gt;To work with document tables, &lt;a href=\"en/ydb/docapi/tools/aws-setup.html\"&gt;use the Document API&lt;/a&gt;. You can only use the &lt;a href=\"https://ydb.tech/docs/en//reference/ydb-sdk/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;YDB API&lt;/a&gt; in read mode.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[],"title":"DynamoDB tables"},"router":{"pathname":"en/ydb/concepts/dynamodb-tables","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/ydb/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

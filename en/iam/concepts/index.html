@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Yandex Identity and Access Management overview | Yandex Identity and Access Management</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="The Identity and Access Management (IAM) service controls access to resources and enables you to configure access rights. You determine who should have rights to a certain resource and what these rights are, while IAM grants access according to the assigned rights.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;The IAM service controls access to resources and lets you configure access rights. You determine who should have rights for a certain resource and what these rights are, while IAM grants access according to the assigned rights.&lt;/p&gt;\n&lt;p&gt;With IAM, you can:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/iam/concepts/index.html#access\"&gt;Grant access to resources&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/iam/concepts/index.html#accounts\"&gt;Manage accounts in Yandex Cloud&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/iam/concepts/index.html#keys\"&gt;Manage authentication keys&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/iam/concepts/index.html#auth\"&gt;Log in to Yandex Cloud&lt;/a&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"access\"&gt;&lt;a href=\"en/iam/concepts/index.html#access\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Resource access&lt;/span&gt;&lt;/a&gt;Resource access&lt;/h2&gt;\n&lt;p&gt;To grant a user access to a resource, you assign them &lt;a href=\"en/iam/concepts/access-control/roles.html\"&gt;roles&lt;/a&gt; for the resource. Each role consists of a set of permissions that describe operations that can be performed with the resource.&lt;/p&gt;\n&lt;p&gt;Before performing an operation with a resource, such as creating a VM, Yandex Cloud sends a request to the IAM service to check whether this operation is allowed. IAM compares the list of required permissions to the list of permissions granted to the user who is performing this operation. If any of the permissions are missing, the operation is not allowed and Yandex Cloud returns an error. For more information, see &lt;a href=\"en/iam/concepts/access-control/index.html\"&gt;How access management works in Yandex Cloud&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"accounts\"&gt;&lt;a href=\"en/iam/concepts/index.html#accounts\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Accounts in Yandex Cloud&lt;/span&gt;&lt;/a&gt;Accounts in Yandex Cloud&lt;/h2&gt;\n&lt;p&gt;To identify users performing operations with resources, Yandex Cloud allows using various account types. For more information, see &lt;a href=\"en/iam/concepts/users/accounts.html\"&gt;Accounts in Yandex Cloud&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"keys\"&gt;&lt;a href=\"en/iam/concepts/index.html#keys\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Authentication keys&lt;/span&gt;&lt;/a&gt;Authentication keys&lt;/h2&gt;\n&lt;p&gt;There are three types of keys used for authentication in Yandex Cloud:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/iam/concepts/authorization/api-key.html\"&gt;API keys&lt;/a&gt;: Used instead of IAM tokens for simplified authorization.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/iam/concepts/authorization/key.html\"&gt;Authorized keys&lt;/a&gt;: Used to obtain IAM tokens for service accounts.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/iam/concepts/authorization/access-key.html\"&gt;Static access keys&lt;/a&gt;: Used in services with AWS-compatible APIs.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;These keys are currently only used for service accounts.&lt;/p&gt;\n&lt;h2 id=\"auth\"&gt;&lt;a href=\"en/iam/concepts/index.html#auth\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Authorization&lt;/span&gt;&lt;/a&gt;Authorization&lt;/h2&gt;\n&lt;p&gt;The user must pass authentication so that IAM can authorize them (i.e., check whether the user has rights). Authentication is performed in different ways, depending on the type of account and the interface used. For more information, see &lt;a href=\"en/iam/concepts/authorization/index.html\"&gt;How to choose the appropriate authentication method in Yandex Cloud&lt;/a&gt;.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"The Identity and Access Management (IAM) service controls access to resources and enables you to configure access rights. You determine who should have rights to a certain resource and what these rights are, while IAM grants access according to the assigned rights."}],"title":"Yandex Identity and Access Management overview","description":"The Identity and Access Management (IAM) service controls access to resources and enables you to configure access rights. You determine who should have rights to a certain resource and what these rights are, while IAM grants access according to the assigned rights."},"headings":[{"title":"Resource access","href":"en/iam/concepts/index.html#access","level":2},{"title":"Accounts in Yandex Cloud","href":"en/iam/concepts/index.html#accounts","level":2},{"title":"Authentication keys","href":"en/iam/concepts/index.html#keys","level":2},{"title":"Authorization","href":"en/iam/concepts/index.html#auth","level":2}],"title":"Yandex Identity and Access Management overview"},"router":{"pathname":"en/iam/concepts/index","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/iam/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

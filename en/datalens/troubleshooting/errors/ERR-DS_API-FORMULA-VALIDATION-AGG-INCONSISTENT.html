@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>ERR.DS_API.FORMULA.VALIDATION.AGG.INCONSISTENT error | Yandex DataLens</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="This page describes the ERR.DS_API.FORMULA.VALIDATION.AGG.INCONSISTENT error.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;&lt;code&gt;ERR.DS_API.FORMULA.VALIDATION.AGG.INCONSISTENT&lt;/code&gt;&lt;/p&gt;\n&lt;p&gt;This occurs when a single function (or a single operator) uses an aggregated and an unaggregated expression as arguments (operands).&lt;/p&gt;\n&lt;p&gt;When computing an aggregate value, a large set of rows is converted into a single value. Special &lt;a href=\"en/datalens/function-ref/aggregation-functions.html\"&gt;aggregate functions&lt;/a&gt; are used for this. The most common functions are &lt;code&gt;SUM&lt;/code&gt;, &lt;code&gt;MIN&lt;/code&gt;, &lt;code&gt;MAX&lt;/code&gt;, &lt;code&gt;AVG&lt;/code&gt;, and &lt;code&gt;COUNT&lt;/code&gt;. Aggregate functions compute and return one resulting value for all query strings. If data grouping is used, values are computed and returned separately for each group, which the query result is divided into.&lt;/p&gt;\n&lt;p&gt;In DataLens, you can't use aggregated and non-aggregated values in the same expression. You can't use &lt;a href=\"en/datalens/dataset/data-model.html#field\"&gt;measures&lt;/a&gt; (displayed in the dataset and wizard in blue) and &lt;a href=\"en/datalens/dataset/data-model.html#field\"&gt;dimensions&lt;/a&gt; (displayed in the dataset and wizard in green) in the same expression.&lt;/p&gt;\n&lt;p&gt;Examples:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;code&gt;[Sales] / SUM([Sales])&lt;/code&gt;. You can compute the &lt;code&gt;SUM([Sales])&lt;/code&gt; aggregate value (measure) for this expression. It will be a single value for all query strings. However, the &lt;code&gt;Sales&lt;/code&gt; field is neither an aggregation nor a dimension within the group. It does not have a fixed value and may vary from row to row. Therefore, it is impossible to determine what specific value of the &lt;code&gt;Sales&lt;/code&gt; field needs to be selected to calculate the &lt;code&gt;[Sales] / SUM([Sales])&lt;/code&gt; expression. It is impossible to compute this expression. An error occurs in such cases. To avoid an error, you can specify an aggregation type for the &lt;code&gt;Sales&lt;/code&gt; field. In this case, this field will become a measure and the original formula will be correct, e.g., &lt;code&gt;AVG([Sales]) / SUM([Sales])&lt;/code&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;[Total Sales] - [Profit]&lt;/code&gt;. Where the &lt;code&gt;Total Sales&lt;/code&gt; field is an aggregated expression (measure), whilst the &lt;code&gt;Profit&lt;/code&gt; field is an unaggregated expression. This produces an error because this expression cannot be computed: &lt;code&gt;[Total Sales]&lt;/code&gt; is the output of aggregating all the records in a group whereas the &lt;code&gt;[Profit]&lt;/code&gt; expression has a different value for every record, and it is unclear which value should be used for the group. Such an expression does not make sense. In this situation, the user is most likely looking for &lt;code&gt;[Total Sales] - SUM([Profit])&lt;/code&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Another error is likely to occur when the window function in the &lt;code&gt;WITHIN&lt;/code&gt; section has fields that are neither an aggregation nor a dimension in the chart.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"This page describes the ERR.DS_API.FORMULA.VALIDATION.AGG.INCONSISTENT error."}],"title":"ERR.DS_API.FORMULA.VALIDATION.AGG.INCONSISTENT error","description":"This page describes the ERR.DS_API.FORMULA.VALIDATION.AGG.INCONSISTENT error."},"headings":[],"title":"Inconsistent aggregation among operands"},"router":{"pathname":"en/datalens/troubleshooting/errors/ERR-DS_API-FORMULA-VALIDATION-AGG-INCONSISTENT","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/datalens/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

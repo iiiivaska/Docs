@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Лог-группа в Yandex Cloud Logging | Yandex Cloud Logging</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Лог-группа — это способ группировки логов сервисов и пользовательских сообщений.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;&lt;em&gt;Лог-группа&lt;/em&gt; — это способ группировки логов сервисов и пользовательских сообщений. Группы бывают двух видов:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;По умолчанию.&lt;/p&gt;\n&lt;p&gt;Имя лог-группы по умолчанию — &lt;code&gt;default&lt;/code&gt;. Она создается автоматически, когда &lt;a href=\"ru/logging/concepts/log-group.html#services\"&gt;сервис&lt;/a&gt; или приложение пишет логи, указав в качестве назначения идентификатор каталога. Пользователь может самостоятельно &lt;a href=\"ru/logging/operations/write-logs.html\"&gt;добавлять записи&lt;/a&gt; в нее. Если &lt;a href=\"ru/logging/operations/create-group.html\"&gt;создать лог-группу&lt;/a&gt; с именем &lt;code&gt;default&lt;/code&gt;, она будет лог-группой по умолчанию для того каталога, в котором создана.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Пользовательские.&lt;/p&gt;\n&lt;p&gt;Пользователь может самостоятельно создать лог-группу и добавлять записи в нее.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;При добавлении записи в лог-группу можно указать время ее создания (&lt;code&gt;timestamp&lt;/code&gt;). Время создания записи может отличаться от времени ее добавления в лог-группу и должно удовлетворять следующим условиям:&lt;/p&gt;\n\n    &lt;div class=\"yfm-clipboard\"&gt;\n        &lt;pre&gt;&lt;code class=\"hljs text\"&gt;Текущая дата - 30 дней &amp;lt; Время создания записи &amp;lt; Текущая дата + 1 день\n&lt;/code&gt;&lt;/pre&gt;\n\n        &lt;button class=\"yfm-clipboard-button\"&gt;\n            &lt;svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" class=\"yfm-clipboard-icon\" data-animation=\"24\"&gt;\n                &lt;path fill=\"currentColor\" d=\"M19,21H8V7H19M19,5H8A2,2 0 0,0 6,7V21A2,2 0 0,0 8,23H19A2,2 0 0,0 21,21V7A2,2 0 0,0 19,5M16,1H4A2,2 0 0,0 2,3V17H4V3H16V1Z\"&gt;&lt;/path&gt;\n                &lt;path stroke=\"currentColor\" fill=\"transparent\" stroke-width=\"1.5\" d=\"M9.5 13l3 3l5 -5\" visibility=\"hidden\"&gt;\n                    &lt;animate id=\"visibileAnimation-24\" attributeName=\"visibility\" from=\"hidden\" to=\"visible\" dur=\"0.2s\" fill=\"freeze\" begin&gt;&lt;/animate&gt;\n                    &lt;animate id=\"hideAnimation-24\" attributeName=\"visibility\" from=\"visible\" to=\"hidden\" dur=\"1s\" begin=\"visibileAnimation-24.end+1\" fill=\"freeze\"&gt;&lt;/animate&gt;\n                &lt;/path&gt;\n            &lt;/svg&gt;\n        &lt;/button&gt;\n    &lt;/div&gt;\n&lt;h2 id=\"services\"&gt;&lt;a href=\"ru/logging/concepts/log-group.html#services\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Сервисы, которые могут писать логи в Cloud Logging&lt;/span&gt;&lt;/a&gt;Сервисы, которые могут писать логи в Cloud Logging&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/application-load-balancer/\"&gt;Application Load Balancer&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/api-gateway/\"&gt;API Gateway&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/audit-trails/\"&gt;Audit Trails&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/functions/\"&gt;Cloud Functions&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/container-registry/\"&gt;Container Registry&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/postbox/\"&gt;Yandex Cloud Postbox&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/data-proc/\"&gt;Yandex Data Processing&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/datasphere/\"&gt;DataSphere&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/managed-airflow/\"&gt;Managed Service for Apache Airflow™&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/managed-kubernetes/\"&gt;Managed Service for Kubernetes®&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/serverless-containers/\"&gt;Serverless Containers&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/serverless-integrations/\"&gt;Serverless Integrations&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/iot-core/\"&gt;Yandex IoT Core&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Лог-группа — это способ группировки логов сервисов и пользовательских сообщений."}],"title":"Лог-группа в Yandex Cloud Logging","description":"Лог-группа — это способ группировки логов сервисов и пользовательских сообщений."},"headings":[{"title":"Сервисы, которые могут писать логи в Cloud Logging","href":"ru/logging/concepts/log-group.html#services","level":2}],"title":"Лог-группа в Cloud Logging"},"router":{"pathname":"ru/logging/concepts/log-group","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/logging/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

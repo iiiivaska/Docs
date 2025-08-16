@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Миграция сервисов с балансировщика NLB на L7-балансировщик ALB для защиты от DDoS-атак с помощью Yandex Smart Web Security | Yandex Application Load Balancer</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="noIndex" content="true">
+        <meta name="canonical" content="https://yandex.cloud/ru/docs/tutorials/security/migration-from-nlb-to-alb/">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;&lt;a href=\"https://ru.wikipedia.org/wiki/DoS-%D0%B0%D1%82%D0%B0%D0%BA%D0%B0\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;DDoS&lt;/a&gt; (Distributed Denial of Service) — это кибератака, при которой отправляется множество запросов на сервер или сеть с целью перегрузить их и вывести из строя.&lt;/p&gt;\n&lt;p&gt;Сервисы могут быть развернуты в Yandex Cloud с использованием балансировщика &lt;a href=\"ru/application-load-balancer/network-load-balancer/\"&gt;Yandex Network Load Balancer&lt;/a&gt;, который распределяет трафик по облачным ресурсам. Для защиты таких сервисов от DDoS-атак и ботов на уровне приложений (L7) с помощью &lt;a href=\"ru/application-load-balancer/smartwebsecurity/\"&gt;Yandex Smart Web Security&lt;/a&gt; потребуется мигрировать сервис с балансировщика Network Load Balancer на L7-балансировщик &lt;a href=\"ru/application-load-balancer/application-load-balancer/\"&gt;Yandex Application Load Balancer&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Миграция сервисов зависит от того, какие целевые ресурсы использует Network Load Balancer:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/application-load-balancer/tutorials/security/migration-from-nlb-to-alb/nlb-with-target-resource-vm/index.html\"&gt;Network Load Balancer с целевыми ресурсами из виртуальных машин&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/application-load-balancer/tutorials/security/migration-from-nlb-to-alb/nlb-with-target-resource-group-vm/index.html\"&gt;Network Load Balancer с целевыми ресурсами из группы виртуальных машин (Instance Groups)&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/application-load-balancer/tutorials/security/migration-from-nlb-to-alb/nlb-with-target-resource-k8s/index.html\"&gt;Network Load Balancer с целевыми ресурсами из кластера Managed Service for Kubernetes&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/application-load-balancer/tutorials/security/migration-from-nlb-to-alb/nlb-as-target-resource-alb/index.html\"&gt;Network Load Balancer как целевой ресурс для Application Load Balancer&lt;/a&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}],"noIndex":true,"canonical":"https://yandex.cloud/ru/docs/tutorials/security/migration-from-nlb-to-alb/"},"headings":[],"title":"Миграция сервисов с балансировщика NLB на L7-балансировщик ALB для защиты от DDoS-атак с помощью Yandex Smart Web Security"},"router":{"pathname":"ru/application-load-balancer/tutorials/migration-from-nlb-to-alb/index","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/application-load-balancer/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

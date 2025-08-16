@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Валидация домена | Yandex SmartCaptcha</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;При создании капчи указывается список доменов, на которых она будет размещена. По умолчанию SmartCaptcha проверяет имя домена и позволяет использовать капчу только на сайтах, которые входят в этот список.&lt;/p&gt;\n&lt;p&gt;Проверку можно отключить, но это представляет большой риск для безопасности — капча может быть размещена на любом сайте, и кто угодно сможет использовать ваш &lt;a href=\"ru/smartcaptcha/concepts/keys.html\"&gt;ключ&lt;/a&gt;. В этом случае выполняйте проверку самостоятельно на своем сервере. Отключение может быть полезно, когда список имен доменов очень длинный, часто меняется или неизвестен.&lt;/p&gt;\n&lt;p&gt;Чтобы отключить проверку, при &lt;a href=\"ru/smartcaptcha/operations/create-captcha.html\"&gt;создании&lt;/a&gt; или редактировании капчи включите опцию &lt;strong&gt;Отключить проверку домена&lt;/strong&gt;.&lt;/p&gt;\n&lt;p&gt;Когда проверка отключена, необходимо проверять поле &lt;code&gt;host&lt;/code&gt; в &lt;a href=\"ru/smartcaptcha/concepts/validation.html#service-response\"&gt;ответе сервиса&lt;/a&gt; и отклонять любые результаты, поступающие из неожиданных источников.&lt;/p&gt;\n&lt;p&gt;В некоторых случаях сервис может возвращать пустое значение в поле &lt;code&gt;host&lt;/code&gt;:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/resource-manager/concepts/resources-hierarchy.html#cloud\"&gt;Облако&lt;/a&gt; заблокировано. В таком случае сервис возвращает &lt;code&gt;\"status\": \"ok\"&lt;/code&gt; даже для запросов от роботов.&lt;/li&gt;\n&lt;li&gt;Сервису SmartCaptcha не удалось определить имя сайта из-за внутреннего сбоя. Тогда пустой &lt;code&gt;host&lt;/code&gt; можно рассматривать как доверенный.&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[],"title":"Валидация домена"},"router":{"pathname":"ru/smartcaptcha/concepts/domain-validation","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/smartcaptcha/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

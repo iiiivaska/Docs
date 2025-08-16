@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Операции над трансфером Yandex Data Transfer | Yandex Data Transfer</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Операция — это действие над трансфером, которое может быть инициировано пользователем, самим трансфером или администраторами Yandex Cloud.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Операция — это действие над трансфером, которое может быть инициировано:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;пользователем, например, при активации или деактивации трансфера;&lt;/li&gt;\n&lt;li&gt;самим трансфером, например, при возникновении ошибки в работе трансфера;&lt;/li&gt;\n&lt;li&gt;администраторами Yandex Cloud, например, при обновлении версии трансфера.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;История операций над трансфером доступна на странице операций.&lt;/p&gt;\n&lt;h2 id=\"user-operations\"&gt;&lt;a href=\"ru/data-transfer/concepts/operations.html#user-operations\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Операции, инициируемые пользователем&lt;/span&gt;&lt;/a&gt;Операции, инициируемые пользователем&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;strong&gt;Activate&lt;/strong&gt; — при &lt;a href=\"ru/data-transfer/operations/transfer.html#activate\"&gt;активации&lt;/a&gt; трансфера.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Deactivate&lt;/strong&gt; — при &lt;a href=\"ru/data-transfer/operations/transfer.html#deactivate\"&gt;деактивации&lt;/a&gt; трансфера.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Restart&lt;/strong&gt; — при редактировании настроек одного из эндпоинтов трансфера, который находится в состоянии &lt;strong&gt;Реплицируется&lt;/strong&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;UpdateTransfer&lt;/strong&gt; — при редактировании настроек трансфера, находящегося в состоянии &lt;strong&gt;Реплицируется&lt;/strong&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"transfer-operations\"&gt;&lt;a href=\"ru/data-transfer/concepts/operations.html#transfer-operations\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Операции, инициируемые трансфером&lt;/span&gt;&lt;/a&gt;Операции, инициируемые трансфером&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;strong&gt;Termination&lt;/strong&gt; — при возникновении в работе трансфера непоправимой ошибки, приводящей к завершению работы (например, при удалении слота репликации в случае поставки из PostgreSQL).&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;CleanupResource&lt;/strong&gt; — при необходимости удаления внешних ресурсов, созданных трансфером. Возникает при завершении работы трансфера в случае ошибки и при деактивации.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"administrator-operations\"&gt;&lt;a href=\"ru/data-transfer/concepts/operations.html#administrator-operations\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Операции, инициируемые администратором&lt;/span&gt;&lt;/a&gt;Операции, инициируемые администратором&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;strong&gt;Update version&lt;/strong&gt; — при релизе новой версии сервиса Data Transfer и обновлении версии трансфера.&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Операция — это действие над трансфером, которое может быть инициировано пользователем, самим трансфером или администраторами Yandex Cloud."}],"title":"Операции над трансфером Yandex Data Transfer","description":"Операция — это действие над трансфером, которое может быть инициировано пользователем, самим трансфером или администраторами Yandex Cloud."},"headings":[{"title":"Операции, инициируемые пользователем","href":"ru/data-transfer/concepts/operations.html#user-operations","level":2},{"title":"Операции, инициируемые трансфером","href":"ru/data-transfer/concepts/operations.html#transfer-operations","level":2},{"title":"Операции, инициируемые администратором","href":"ru/data-transfer/concepts/operations.html#administrator-operations","level":2}],"title":"Операции над трансфером"},"router":{"pathname":"ru/data-transfer/concepts/operations","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/data-transfer/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

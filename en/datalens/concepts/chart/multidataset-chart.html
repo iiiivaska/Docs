@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Multi-dataset charts | Yandex DataLens</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="In this tutorial, you will learn about multi-dataset charts and their features.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Multi-dataset charts are charts that visualize data from different datasets.&lt;/p&gt;\n&lt;p&gt;Queries for each dataset are processed independently of each other. You cannot create calculable fields from fields in multiple datasets.&lt;br /&gt;\nWhen you add a second DataLens dataset, a link is automatically created based on the first match for the field name and field data type.&lt;/p&gt;\n&lt;p&gt;In this case, you can:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Change links.&lt;/li&gt;\n&lt;li&gt;Add new links.&lt;/li&gt;\n&lt;li&gt;Delete links.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;You do not have to link datasets in a chart.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;Consider the following specifics of working with linked datasets in charts, except for geochart layers:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;One chart can use any measures from datasets, regardless of their links.&lt;/li&gt;\n&lt;li&gt;One chart can only use linked dimensions.&lt;/li&gt;\n&lt;li&gt;Filters by linked dimensions are applied to all datasets.&lt;/li&gt;\n&lt;li&gt;Filters by non-linked dimensions are applied only to their own dataset.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;The following specifics apply to working with linked datasets in geovisualizations on different layers:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;A geolayer can use any measures from datasets regardless of their links.&lt;/li&gt;\n&lt;li&gt;A geolayer can only use its linked dimensions.&lt;/li&gt;\n&lt;li&gt;Filters by linked dimensions from the &lt;strong&gt;General filters&lt;/strong&gt; section are applied to all datasets in all layers.&lt;/li&gt;\n&lt;li&gt;Filters from the &lt;strong&gt;General filters&lt;/strong&gt; section that use non-linked dimensions only apply to their own dataset in all layers.&lt;/li&gt;\n&lt;li&gt;Filters in the &lt;strong&gt;Layer filters&lt;/strong&gt; section that use linked dimensions apply to all datasets within the current layer.&lt;/li&gt;\n&lt;li&gt;Filters in the &lt;strong&gt;Layer filters&lt;/strong&gt; section that use non-linked dimensions only apply to their own dataset within the current layer.&lt;/li&gt;\n&lt;li&gt;There are no restrictions on using non-linked dimensions in different layers.&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"In this tutorial, you will learn about multi-dataset charts and their features."}],"title":"Multi-dataset charts","description":"In this tutorial, you will learn about multi-dataset charts and their features."},"headings":[],"title":"Multi-dataset charts"},"router":{"pathname":"en/datalens/concepts/chart/multidataset-chart","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/datalens/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

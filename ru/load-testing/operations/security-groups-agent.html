@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Как настроить группы безопасности агента тестирования | Yandex Load Testing</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Следуя данной инструкции, вы сможете настроить группы безопасности агента тестирования.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;div class=\"yfm-note yfm-accent-warning\" note-type=\"warning\"&gt;&lt;p class=\"yfm-note-title\"&gt;Важно&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Группы безопасности необходимо создать и настроить перед созданием &lt;a href=\"ru/load-testing/concepts/agent.html\"&gt;агента&lt;/a&gt;. Так вы сможете ограничить доступы с агента.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;ol&gt;\n&lt;li&gt;&lt;a href=\"ru/vpc/operations/security-group-create.html\"&gt;Создайте группу безопасности&lt;/a&gt; &lt;a href=\"ru/load-testing/concepts/agent.html\"&gt;агента&lt;/a&gt; &lt;code&gt;agent-sg&lt;/code&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/vpc/operations/security-group-add-rule.html\"&gt;Добавьте правила&lt;/a&gt;:\n&lt;ol&gt;\n&lt;li&gt;\n&lt;p&gt;Правило для исходящего HTTPS-трафика к публичному API Load Testing:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;strong&gt;Диапазон портов&lt;/strong&gt;: &lt;code&gt;443&lt;/code&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Протокол&lt;/strong&gt;: &lt;code&gt;TCP&lt;/code&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Назначение&lt;/strong&gt;: &lt;code&gt;CIDR&lt;/code&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;CIDR блоки&lt;/strong&gt;: &lt;code&gt;0.0.0.0/0&lt;/code&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Это позволит подключить агент к сервису Load Testing, чтобы управлять тестами из интерфейса и получать результаты тестирования.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Правило для входящего &lt;a href=\"ru/glossary/ssh-keygen.html\"&gt;SSH-трафика&lt;/a&gt;:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;strong&gt;Диапазон портов&lt;/strong&gt;: &lt;code&gt;22&lt;/code&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Протокол&lt;/strong&gt;: &lt;code&gt;TCP&lt;/code&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Назначение&lt;/strong&gt;: &lt;code&gt;CIDR&lt;/code&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;CIDR блоки&lt;/strong&gt;: &lt;code&gt;0.0.0.0/0&lt;/code&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Это позволит подключаться к агенту по протоколу SSH и управлять тестами из консоли или собирать отладочную информацию.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Правило для исходящего трафика при подаче нагрузки к цели тестирования:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;strong&gt;Диапазон портов&lt;/strong&gt;: &lt;code&gt;0-65535&lt;/code&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Протокол&lt;/strong&gt;: &lt;code&gt;Любой&lt;/code&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Назначение&lt;/strong&gt;: &lt;code&gt;Группа безопасности&lt;/code&gt;.&lt;br /&gt;\nВыберите &lt;code&gt;Из списка&lt;/code&gt;. Укажите &lt;a href=\"ru/vpc/concepts/security-groups.html\"&gt;группу безопасности&lt;/a&gt;, в которой находится нужная цель тестирования.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Создайте такое правило для каждой цели тестирования с уникальной группой безопасности.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ol&gt;\n&lt;/li&gt;\n&lt;/ol&gt;\n&lt;p&gt;Если планируется использовать несколько групп безопасности для агента, разрешите весь трафик между этими группами.&lt;br /&gt;\nЧтобы назначить еще одну группу безопасности, &lt;a href=\"ru/compute/operations/vm-control/vm-update.html\"&gt;отредактируйте&lt;/a&gt; сетевые настройки виртуальной машины в Yandex Compute Cloud.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Вы можете задать более детальные правила для групп безопасности, например, разрешающие трафик только в определенных подсетях.&lt;/p&gt;\n&lt;p&gt;Важно, чтобы группы безопасности были корректно настроены для всех подсетей, в которых будут размещены агенты, генерирующие трафик.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Следуя данной инструкции, вы сможете настроить группы безопасности агента тестирования."}],"title":"Как настроить группы безопасности агента тестирования","description":"Следуя данной инструкции, вы сможете настроить группы безопасности агента тестирования."},"headings":[],"title":"Настройка групп безопасности агента тестирования"},"router":{"pathname":"ru/load-testing/operations/security-groups-agent","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/load-testing/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

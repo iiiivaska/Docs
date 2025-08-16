@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Disks in Cloud Desktop | Yandex Cloud Desktop</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Disks are virtual counterparts of physical storage devices, such as SSDs and HDDs. Disks are designed to store data and are attached to desktops as network block devices.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;&lt;em&gt;Disks&lt;/em&gt; are virtual counterparts of physical storage devices, such as SSDs and HDDs.&lt;/p&gt;\n&lt;p&gt;Disks are designed to store data and are attached to &lt;a href=\"en/cloud-desktop/concepts/desktops-and-groups.html\"&gt;desktops&lt;/a&gt; as &lt;a href=\"https://en.wikipedia.org/wiki/Network_block_device\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;network block devices&lt;/a&gt;. In case you stop a desktop, its data will be still there.&lt;/p&gt;\n&lt;p&gt;Cloud Desktop supports network SSDs and HDDs.&lt;/p&gt;\n&lt;p&gt;Each desktop has a &lt;a href=\"en/cloud-desktop/concepts/disks.html#boot-disk\"&gt;boot&lt;/a&gt; disk and a &lt;a href=\"en/cloud-desktop/concepts/disks.html#working-disk\"&gt;working&lt;/a&gt; disk attached.&lt;/p&gt;\n&lt;p&gt;You specify disk configuration when &lt;a href=\"en/cloud-desktop/operations/desktop-groups/create.html\"&gt;creating a desktop group&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;For more information about disks, see the &lt;a href=\"en/compute/concepts/disk.html\"&gt;Compute Cloud documentation&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"boot-disk\"&gt;&lt;a href=\"en/cloud-desktop/concepts/disks.html#boot-disk\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Boot disk&lt;/span&gt;&lt;/a&gt;Boot disk&lt;/h2&gt;\n&lt;p&gt;A boot disk contains OS files and desktop software components.&lt;/p&gt;\n&lt;p&gt;You cannot edit the boot disk configuration after creating a desktop group.&lt;/p&gt;\n&lt;p&gt;Updating an &lt;a href=\"en/cloud-desktop/concepts/images.html\"&gt;image&lt;/a&gt;, working disk size, vCPU, vCPU and RAM share will delete all data on the boot disk.&lt;/p&gt;\n&lt;h2 id=\"working-disk\"&gt;&lt;a href=\"en/cloud-desktop/concepts/disks.html#working-disk\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Working disk&lt;/span&gt;&lt;/a&gt;Working disk&lt;/h2&gt;\n&lt;p&gt;A working disk contains user files. On Linux desktops, this disk is mounted to the user directory.&lt;/p&gt;\n&lt;p&gt;You can &lt;a href=\"en/cloud-desktop/operations/desktop-groups/update.html\"&gt;increase&lt;/a&gt; the size of the working disk after creating a desktop group.&lt;/p&gt;\n&lt;p&gt;In case you update the desktop group image, the data on the working disk will be still there.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Disks are virtual counterparts of physical storage devices, such as SSDs and HDDs. Disks are designed to store data and are attached to desktops as network block devices."}],"title":"Disks in Cloud Desktop","description":"Disks are virtual counterparts of physical storage devices, such as SSDs and HDDs. Disks are designed to store data and are attached to desktops as network block devices."},"headings":[{"title":"Boot disk","href":"en/cloud-desktop/concepts/disks.html#boot-disk","level":2},{"title":"Working disk","href":"en/cloud-desktop/concepts/disks.html#working-disk","level":2}],"title":"Disks"},"router":{"pathname":"en/cloud-desktop/concepts/disks","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/cloud-desktop/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

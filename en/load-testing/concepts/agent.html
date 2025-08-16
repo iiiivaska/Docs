@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Agent | Yandex Load Testing</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;An &lt;em&gt;agent&lt;/em&gt; is a VM that provides computing resources to generate load on the target application. This load comes as preset test data, such as requests, parameters, or scripts.&lt;/p&gt;\n&lt;p&gt;Note that, during load generation, you need to monitor the agent system resources, such as vCPUs, memory, disks, and network. If you run out of any resource, you will not be able to generate load and measure responses in an appropriate way.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Agents automatically clean up disk space. By default, an agent cleans up 2 GB of space. You can use the &lt;a href=\"en/load-testing/concepts/resource-check.html\"&gt;Resource Check plugin's&lt;/a&gt; &lt;code&gt;disk_limit&lt;/code&gt; parameter to manage the amount of cleaned up space.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;All agents have a load testing tool on board; they also have a connector that enables this tool to work with Load Testing.&lt;/p&gt;\n&lt;h2 id=\"benchmark\"&gt;&lt;a href=\"en/load-testing/concepts/agent.html#benchmark\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Agent performance&lt;/span&gt;&lt;/a&gt;Agent performance&lt;/h2&gt;\n&lt;p&gt;Load Testing supports three types of agents:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;strong&gt;Small: 2 vCPUs, 2GB RAM, 15GB HDD&lt;/strong&gt;: In simple use cases, such an agent allows you to generate a load of more than 10,000 requests per second with both Phantom and Pandora. This type of agent is suitable for most load tests. If you do not need to emulate a very large request flow or special conditions (such as creating a large number of concurrent connections), you are unlikely to look any further.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Medium: 4 vCPUs, 4GB RAM, 30GB HDD&lt;/strong&gt;: Allows you to establish a larger number of concurrent connections and generate a load of more than 20,000 requests per second. This type is suitable for more complex tests. You may want to choose it if the &lt;strong&gt;small&lt;/strong&gt; type is not enough. With a larger storage capacity, a &lt;strong&gt;medium&lt;/strong&gt; agent allows you to establish more connections or run longer tests.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Large: 8 vCPUs, 8GB RAM, 60GB HDD&lt;/strong&gt;: Generates up to 40,000 requests per second. Use &lt;strong&gt;large&lt;/strong&gt; agents for long tests with a large number of concurrent connections.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Specific load metrics highly depend on the test configuration. For example, you can generate more requests with the &lt;code&gt;Connection: Keep-Alive&lt;/code&gt; header than with &lt;code&gt;Connection: Close&lt;/code&gt;, long responses reduce the maximum possible number of requests per second, etc.&lt;/p&gt;\n&lt;p&gt;If the &lt;strong&gt;large&lt;/strong&gt; agent type is not powerful enough to meet your needs, contact &lt;a href=\"en/support/overview.html\"&gt;support&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"examples\"&gt;&lt;a href=\"en/load-testing/concepts/agent.html#examples\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Use cases&lt;/span&gt;&lt;/a&gt;Use cases&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/load-testing/tutorials/loadtesting-grpc.html\"&gt;Load testing a gRPC service&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/load-testing/tutorials/loadtesting-https-phantom.html\"&gt;Fixed-load HTTPS testing with Phantom&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/load-testing/tutorials/loadtesting-https-pandora.html\"&gt;Step-load HTTPS testing with Pandora&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/load-testing/tutorials/loadtesting-http-scenario-pandora.html\"&gt;Scripted HTTP load testing with Pandora&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/load-testing/tutorials/loadtesting-jmeter.html\"&gt;JMeter load testing&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/load-testing/tutorials/loadtesting-multiply.html\"&gt;Load testing using multiple agents&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/load-testing/tutorials/loadtesting-external-agent.html\"&gt;Running external agents for load testing&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/load-testing/tutorials/loadtesting-results-compare.html\"&gt;Comparing load test results&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Agent performance","href":"en/load-testing/concepts/agent.html#benchmark","level":2},{"title":"Use cases","href":"en/load-testing/concepts/agent.html#examples","level":2}],"title":"Agent"},"router":{"pathname":"en/load-testing/concepts/agent","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/load-testing/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

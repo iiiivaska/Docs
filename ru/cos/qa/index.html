@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Вопросы и ответы про Yandex Container Solution | Yandex Container Solution</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="На странице представлены вопросы и ответы про Container Solution.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h4 id=\"auto-update\"&gt;&lt;a href=\"ru/cos/qa/index.html#auto-update\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Как сделать автоматическое обновление по неизменному тегу?&lt;/span&gt;&lt;/a&gt;Как сделать автоматическое обновление по неизменному тегу?&lt;/h4&gt;\n&lt;p&gt;Обновление &lt;a href=\"/blog/posts/2022/03/docker-containers\"&gt;Docker-контейнера&lt;/a&gt; не будет работать с &lt;a href=\"ru/container-registry/concepts/docker-image.html#version\"&gt;тегами&lt;/a&gt;, которые переходят от версии к версии. Мы рекомендуем использовать новый тег для каждого &lt;a href=\"ru/cos/concepts/docker-image.html\"&gt;Docker-образа&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"before-you-begin\"&gt;&lt;a href=\"ru/cos/qa/index.html#before-you-begin\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Перед началом работы&lt;/span&gt;&lt;/a&gt;Перед началом работы&lt;/h2&gt;\n&lt;p&gt;Недостатки использования переходящих от версии к версии тегов:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;При возникновении проблемы, сложно найти ее источник, если у нескольких одинаковых &lt;a href=\"ru/compute/concepts/vm.html\"&gt;виртуальных машин&lt;/a&gt; один тег, но разный код.&lt;/li&gt;\n&lt;li&gt;Кластер из нескольких ВМ может быть неоднородным, например, если одна ВМ перезагрузилась и обновила Docker-образ.&lt;/li&gt;\n&lt;li&gt;Сложно различать версии Docker-образов на ВМ.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h4 id=\"create-container\"&gt;&lt;a href=\"ru/cos/qa/index.html#create-container\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;У меня не создается Docker-контейнер. Почему так?&lt;/span&gt;&lt;/a&gt;У меня не создается Docker-контейнер. Почему так?&lt;/h4&gt;\n&lt;div class=\"yfm-note yfm-accent-warning\" note-type=\"warning\"&gt;&lt;p class=\"yfm-note-title\"&gt;Важно&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;В &lt;a href=\"ru/cos/concepts/coi-specifications.html#compose-spec\"&gt;Docker Compose спецификации&lt;/a&gt; не поддерживается инструкция &lt;code&gt;build&lt;/code&gt;: Docker-образ должен быть собран заранее. Кроме того, в Docker Compose спецификации не должно быть ссылок на другие файлы: они не доставляются на ВМ.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;ul&gt;\n&lt;li&gt;Проверьте, что имя Docker-образа указано верно.&lt;/li&gt;\n&lt;li&gt;Проверьте, что у &lt;a href=\"ru/iam/concepts/users/service-accounts.html\"&gt;сервисного аккаунта&lt;/a&gt;, привязанного к ВМ, есть права &lt;code&gt;container-registry.images.puller&lt;/code&gt; на нужный Docker-образ.&lt;/li&gt;\n&lt;li&gt;Проверьте, что ВМ имеет доступ в интернет.&lt;/li&gt;\n&lt;li&gt;Вы также можете посмотреть &lt;a href=\"ru/cos/error/index.html\"&gt;ошибки в логах&lt;/a&gt;, выполнив на ВМ команду &lt;code&gt;sudo journalctl -eu yc-container-daemon&lt;/code&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h4 id=\"port\"&gt;&lt;a href=\"ru/cos/qa/index.html#port\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Как можно закрыть порт для публичного доступа и оставить для внутрисетевого?&lt;/span&gt;&lt;/a&gt;Как можно закрыть порт для публичного доступа и оставить для внутрисетевого?&lt;/h4&gt;\n&lt;ul&gt;\n&lt;li&gt;Если использовать Container Optimized Image в стандартном варианте — один Docker-контейнер, настраиваемый параметрами, то все порты, которые открыты в контейнере, будут открыты и на хосте.&lt;/li&gt;\n&lt;li&gt;Если нужны другие настройки &lt;a href=\"ru/vpc/concepts/network.html#network\"&gt;сети&lt;/a&gt; для Docker-контейнеров, можно сделать это, используя Container Optimized Image с Docker Compose спецификацией.&lt;/li&gt;\n&lt;li&gt;Если необходимо, чтобы порт Docker-контейнера был открыт на хосте, но при этом закрыт в интернет, можно использовать &lt;a href=\"ru/vpc/concepts/security-groups.html\"&gt;группы безопасности&lt;/a&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"На странице представлены вопросы и ответы про Container Solution."}],"title":"Вопросы и ответы про Yandex Container Solution","description":"На странице представлены вопросы и ответы про Container Solution."},"headings":[{"title":"Перед началом работы","href":"ru/cos/qa/index.html#before-you-begin","level":2}],"title":"Вопросы и ответы про Container Solution"},"router":{"pathname":"ru/cos/qa/index","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/cos/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Yandex Network Load Balancer metrics | Yandex Monitoring</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="In this tutorial, you will learn about Network Load Balancer metrics.">
+        <meta name="editable" content="false">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;This section describes &lt;a href=\"en/network-load-balancer/\"&gt;Network Load Balancer&lt;/a&gt; metrics delivered to Monitoring.&lt;/p&gt;\n&lt;p&gt;The &lt;code&gt;name&lt;/code&gt; label contains the metric name.&lt;/p&gt;\n&lt;p&gt;All Network Load Balancer metrics share the &lt;code&gt;service=network-load-balancer&lt;/code&gt; label.&lt;/p&gt;\n&lt;h2 id=\"nlb-net-metrics\"&gt;&lt;a href=\"en/monitoring/metrics-ref/network-load-balancer-ref.html#nlb-net-metrics\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Network metrics&lt;/span&gt;&lt;/a&gt;Network metrics&lt;/h2&gt;\n&lt;p&gt;Labels shared by all network metrics:&lt;/p&gt;\n&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th&gt;Label&lt;/th&gt;\n&lt;th&gt;Value&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;downstream_port&lt;/td&gt;\n&lt;td&gt;Inbound traffic port number&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;instance&lt;/td&gt;\n&lt;td&gt;Instance ID&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;downstream_ip&lt;/td&gt;\n&lt;td&gt;Inbound traffic IP address&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;balancer_type&lt;/td&gt;\n&lt;td&gt;Load balancer type, &lt;code&gt;internal&lt;/code&gt; or &lt;code&gt;external&lt;/code&gt;&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;protocol&lt;/td&gt;\n&lt;td&gt;Protocol: &lt;code&gt;TCP&lt;/code&gt; or &lt;code&gt;UDP&lt;/code&gt;&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;network_load_balancer&lt;/td&gt;\n&lt;td&gt;Load balancer ID&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;upstream_ip&lt;/td&gt;\n&lt;td&gt;Outbound traffic IP address&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;direction&lt;/td&gt;\n&lt;td&gt;Traffic direction: &lt;code&gt;ingress&lt;/code&gt; or &lt;code&gt;egress&lt;/code&gt;&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;upstream_port&lt;/td&gt;\n&lt;td&gt;Outbound traffic port number&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th&gt;Metric name&lt;br /&gt;Type, units&lt;/th&gt;\n&lt;th&gt;Description&lt;br /&gt;Labels&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;processed_bytes&lt;/code&gt;&lt;br /&gt;&lt;code&gt;RATE&lt;/code&gt;, bytes&lt;/td&gt;\n&lt;td&gt;Inbound and outbound traffic in bytes routed through the load balancer, including IP headers and excluding health check traffic.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;processed_packets&lt;/code&gt;&lt;br /&gt;&lt;code&gt;RATE&lt;/code&gt;, packets&lt;/td&gt;\n&lt;td&gt;Inbound and outbound traffic in packets routed through the load balancer, including IP headers and excluding health check traffic.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"In this tutorial, you will learn about Network Load Balancer metrics."}],"title":"Yandex Network Load Balancer metrics","description":"In this tutorial, you will learn about Network Load Balancer metrics.","editable":false},"headings":[{"title":"Network metrics","href":"en/monitoring/metrics-ref/network-load-balancer-ref.html#nlb-net-metrics","level":2}],"title":"Yandex Network Load Balancer metrics"},"router":{"pathname":"en/monitoring/metrics-ref/network-load-balancer-ref","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/monitoring/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

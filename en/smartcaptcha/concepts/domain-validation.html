@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Domain validation | Yandex SmartCaptcha</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;When creating a CAPTCHA, a list of domains is specified it will be hosted on. By default, SmartCaptcha validates domain names and allows using the CAPTCHA only on websites that are on the list.&lt;/p&gt;\n&lt;p&gt;You can disable domain validation, but this poses a high security risk: the CAPTCHA can be added to any website and anyone can use your &lt;a href=\"en/smartcaptcha/concepts/keys.html\"&gt;key&lt;/a&gt;. In this case, you should perform domain validation on your own server yourself. Disabling validation may be useful if the list of domains is too long, frequently updated, or unknown.&lt;/p&gt;\n&lt;p&gt;To disable domain validation when &lt;a href=\"en/smartcaptcha/operations/create-captcha.html\"&gt;creating&lt;/a&gt; or editing a CAPTCHA, enable the &lt;strong&gt;Disable domain check&lt;/strong&gt; option.&lt;/p&gt;\n&lt;p&gt;If domain validation is off, check the &lt;code&gt;host&lt;/code&gt; field value in the &lt;a href=\"en/smartcaptcha/concepts/validation.html#service-response\"&gt;service response&lt;/a&gt; and reject any results you get from unknown sources.&lt;/p&gt;\n&lt;p&gt;In some cases, the service may return an empty value in the &lt;code&gt;host&lt;/code&gt; field:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;The &lt;a href=\"en/resource-manager/concepts/resources-hierarchy.html#cloud\"&gt;cloud&lt;/a&gt; is blocked. If so, the service returns &lt;code&gt;\"status\": \"ok\"&lt;/code&gt; even in response to bot queries.&lt;/li&gt;\n&lt;li&gt;SmartCaptcha could not identify the website name due to an internal failure. In this case, the empty &lt;code&gt;host&lt;/code&gt; can be treated as a trusted one.&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[],"title":"Domain validation"},"router":{"pathname":"en/smartcaptcha/concepts/domain-validation","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/smartcaptcha/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

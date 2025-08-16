@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Мониторинг сетевых соединений | Yandex Virtual Private Cloud</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Для обеспечения работы &lt;a href=\"ru/network-load-balancer\"&gt;сетевого балансировщика&lt;/a&gt; и &lt;a href=\"ru/vpc/concepts/security-groups.html\"&gt;групп безопасности&lt;/a&gt; VPC использует мониторинг сетевых соединений.&lt;/p&gt;\n&lt;p&gt;Под сетевым соединением подразумевается поток сетевого трафика (&lt;a href=\"https://en.wikipedia.org/wiki/Traffic_flow_%28computer_networking%29\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Traffic flow&lt;/a&gt;) в любом направлении. Соединение однозначно определяется пятью параметрами: IP-адресом источника, портом источника, IP-адресом приемника, портом приемника и протоколом сетевого взаимодействия. Порядок приемника и источника не учитывается.&lt;/p&gt;\n&lt;p&gt;При использовании групп безопасности соединение создается, если первый пакет получен в направлении с разрешающим правилом.&lt;/p&gt;\n&lt;p&gt;Жизненный цикл сетевого соединения заканчивается в следующих случаях:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;через три минуты после передачи последнего пакета в любом направлении;&lt;/li&gt;\n&lt;li&gt;для TCP-соединения — через короткое время после получения пакета &lt;a href=\"https://ru.wikipedia.org/wiki/%D0%90%D1%82%D0%B0%D0%BA%D0%B0_TCP_Reset\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;RST&lt;/a&gt; или пакета с &lt;a href=\"https://ru.wikipedia.org/wiki/Transmission_Control_Protocol\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;флагом FIN&lt;/a&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;В связи с этим, для ОС виртуальной машины и для ваших приложений рекомендуется устанавливать параметр &lt;code&gt;keepalive&lt;/code&gt; на время меньше трех минут.&lt;/p&gt;\n&lt;blockquote&gt;\n&lt;p&gt;Например, для ОС на базе Linux рекомендуются следующие настройки системных параметров &lt;code&gt;sysctl&lt;/code&gt;:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;net.ipv4.tcp_keepalive_time = 120&lt;/li&gt;\n&lt;li&gt;net.ipv4.tcp_keepalive_intvl = 60&lt;/li&gt;\n&lt;li&gt;net.ipv4.tcp_keepalive_probes = 4&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/blockquote&gt;\n&lt;p&gt;Ограничение на количество соединений — 350 000 при использовании групп безопасности. Обратите внимание, что ограничение действует только если ВМ назначена группа безопасности, созданная пользователем. При достижении этого ограничения новые соединения отбрасываются. Ограничение действует для отдельного сетевого интерфейса виртуальной машины.&lt;/p&gt;\n&lt;p&gt;Подробнее о &lt;a href=\"ru/vpc/operations/connections-view.html\"&gt;просмотре графика подключений&lt;/a&gt;.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[],"title":"Мониторинг сетевых соединений"},"router":{"pathname":"ru/vpc/concepts/monitoring-connections","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/vpc/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

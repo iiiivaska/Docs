@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Квоты и лимиты в Managed Service for Apache Spark™ | Yandex Managed Service for Apache Spark™</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="В Managed Service for Apache Spark™ действуют лимиты и квоты на количество кластеров, суммарное количество ядер процессора для всех компонентов кластера, суммарный объем виртуальной памяти для всех компонентов кластера. Более подробно об ограничениях в сервисе вы узнаете из данной статьи.">
+        <meta name="editable" content="false">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Функциональность находится на стадии &lt;a href=\"ru/managed-spark/overview/concepts/launch-stages.html\"&gt;Preview&lt;/a&gt;.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;В сервисе Managed Service for Apache Spark™ действуют следующие ограничения:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"https://console.yandex.cloud/cloud?section=quotas\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;&lt;em&gt;Квоты&lt;/em&gt;&lt;/a&gt; — организационные ограничения, которые можно изменить по запросу в техническую поддержку.&lt;/li&gt;\n&lt;li&gt;&lt;em&gt;Лимиты&lt;/em&gt; — технические ограничения, обусловленные особенностями архитектуры Yandex Cloud. Изменить лимиты невозможно.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Если вам необходимо больше ресурсов, увеличьте квоты одним из способов:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"https://console.yandex.cloud/cloud?section=quotas\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Сформируйте запрос на увеличение&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;Обратитесь в &lt;a href=\"https://center.yandex.cloud/support\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;техническую поддержку&lt;/a&gt; и расскажите, какие потребляемые квоты нужно увеличить и на сколько.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Чтобы ваш запрос был рассмотрен, у вас должна быть &lt;a href=\"ru/managed-spark/iam/roles-reference.html#quota-manager-requestoperator\"&gt;роль&lt;/a&gt; &lt;code&gt;quota-manager.requestOperator&lt;/code&gt; или выше (&lt;code&gt;editor&lt;/code&gt; или &lt;code&gt;admin&lt;/code&gt;).&lt;/p&gt;\n&lt;p&gt;Управлять квотами позволяет сервис &lt;a href=\"ru/managed-spark/quota-manager/quickstart.html\"&gt;Cloud Quota Manager&lt;/a&gt;.&lt;/p&gt;\n&lt;h4 id=\"quotas\"&gt;&lt;a href=\"ru/managed-spark/concepts/limits.html#quotas\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Квоты&lt;/span&gt;&lt;/a&gt;Квоты&lt;/h4&gt;\n&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th style=\"text-align:left\"&gt;Вид ограничения&lt;/th&gt;\n&lt;th style=\"text-align:left\"&gt;Значение&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td style=\"text-align:left\"&gt;Количество кластеров в одном облаке&lt;/td&gt;\n&lt;td style=\"text-align:left\"&gt;2&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td style=\"text-align:left\"&gt;Суммарное количество ядер процессора для всех хостов под драйверы и исполнители в одном облаке&lt;/td&gt;\n&lt;td style=\"text-align:left\"&gt;128&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td style=\"text-align:left\"&gt;Суммарный объем виртуальной памяти для всех хостов под драйверы и исполнители в одном облаке&lt;/td&gt;\n&lt;td style=\"text-align:left\"&gt;256 ГБ&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n&lt;h4 id=\"limits\"&gt;&lt;a href=\"ru/managed-spark/concepts/limits.html#limits\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Лимиты&lt;/span&gt;&lt;/a&gt;Лимиты&lt;/h4&gt;\n&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th style=\"text-align:left\"&gt;Вид ограничения&lt;/th&gt;\n&lt;th style=\"text-align:left\"&gt;Минимальное значение&lt;/th&gt;\n&lt;th style=\"text-align:left\"&gt;Максимальное значение&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td style=\"text-align:left\"&gt;Класс хоста&lt;/td&gt;\n&lt;td style=\"text-align:left\"&gt;c2-m8 (2 vCPU, 8 ГБ RAM)&lt;/td&gt;\n&lt;td style=\"text-align:left\"&gt;c32-m256 (32 vCPU, 256 ГБ RAM)&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td style=\"text-align:left\"&gt;Количество хостов для драйверов в кластере&lt;/td&gt;\n&lt;td style=\"text-align:left\"&gt;0&lt;/td&gt;\n&lt;td style=\"text-align:left\"&gt;100&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td style=\"text-align:left\"&gt;Количество хостов для исполнителей в кластере&lt;/td&gt;\n&lt;td style=\"text-align:left\"&gt;0&lt;/td&gt;\n&lt;td style=\"text-align:left\"&gt;100&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"В Managed Service for Apache Spark™ действуют лимиты и квоты на количество кластеров, суммарное количество ядер процессора для всех компонентов кластера, суммарный объем виртуальной памяти для всех компонентов кластера. Более подробно об ограничениях в сервисе вы узнаете из данной статьи."}],"title":"Квоты и лимиты в Managed Service for Apache Spark™","description":"В Managed Service for Apache Spark™ действуют лимиты и квоты на количество кластеров, суммарное количество ядер процессора для всех компонентов кластера, суммарный объем виртуальной памяти для всех компонентов кластера. Более подробно об ограничениях в сервисе вы узнаете из данной статьи.","editable":false},"headings":[],"title":"Квоты и лимиты в Managed Service for Apache Spark™"},"router":{"pathname":"ru/managed-spark/concepts/limits","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/managed-spark/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

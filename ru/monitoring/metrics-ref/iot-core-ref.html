@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Метрики Yandex IoT Core | Yandex Monitoring</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Из статьи вы узнаете про метрики Yandex IoT Core.">
+        <meta name="editable" content="false">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;В этом разделе описаны метрики сервиса &lt;a href=\"ru/iot-core/\"&gt;Yandex IoT Core&lt;/a&gt;, поставляемые в Monitoring.&lt;/p&gt;\n&lt;p&gt;Имя метрики пишется в метку &lt;code&gt;name&lt;/code&gt;.&lt;/p&gt;\n&lt;p&gt;Все метрики сервиса Yandex IoT Core имеют общую метку &lt;code&gt;service=iot-core&lt;/code&gt;.&lt;/p&gt;\n&lt;h2 id=\"registry-metrics\"&gt;&lt;a href=\"ru/monitoring/metrics-ref/iot-core-ref.html#registry-metrics\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Метрики реестров&lt;/span&gt;&lt;/a&gt;Метрики реестров&lt;/h2&gt;\n&lt;p&gt;Общие метки для всех метрик реестров:&lt;/p&gt;\n&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th&gt;Метка&lt;/th&gt;\n&lt;th&gt;Значение&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;registry&lt;/td&gt;\n&lt;td&gt;Идентификатор &lt;a href=\"iot-core/concepts/index.html#registry\"&gt;реестра&lt;/a&gt;&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th&gt;Имя&lt;br /&gt;Тип, единицы измерения&lt;/th&gt;\n&lt;th&gt;Описание&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;iot.registry.billing_messages_per_second&lt;/code&gt;&lt;br /&gt;&lt;code&gt;DGAUGE&lt;/code&gt;, штуки/с&lt;/td&gt;\n&lt;td&gt;Количество тарифицируемых сообщений в секунду.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;iot.registry.connections&lt;/code&gt;&lt;br /&gt;&lt;code&gt;DGAUGE&lt;/code&gt;, штуки&lt;/td&gt;\n&lt;td&gt;Количество активных соединений с устройствами.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;iot.registry.sent_bytes_per_second&lt;/code&gt;&lt;br /&gt;&lt;code&gt;DGAUGE&lt;/code&gt;, байты/с&lt;/td&gt;\n&lt;td&gt;Скорость отправки данных.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;iot.registry.received_bytes_per_second&lt;/code&gt;&lt;br /&gt;&lt;code&gt;DGAUGE&lt;/code&gt;, байты/с&lt;/td&gt;\n&lt;td&gt;Скорость получения данных.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n&lt;h2 id=\"broker-metrics\"&gt;&lt;a href=\"ru/monitoring/metrics-ref/iot-core-ref.html#broker-metrics\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Метрики брокеров&lt;/span&gt;&lt;/a&gt;Метрики брокеров&lt;/h2&gt;\n&lt;p&gt;Общие метки для всех метрик брокеров:&lt;/p&gt;\n&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th&gt;Метка&lt;/th&gt;\n&lt;th&gt;Значение&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;broker&lt;/td&gt;\n&lt;td&gt;Идентификатор &lt;a href=\"iot-core/concepts/index.html#broker\"&gt;брокера&lt;/a&gt;&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th&gt;Имя&lt;br /&gt;Тип, единицы измерения&lt;/th&gt;\n&lt;th&gt;Описание&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;iot.broker.billing_messages_per_second&lt;/code&gt;&lt;br /&gt;&lt;code&gt;DGAUGE&lt;/code&gt;, штуки/с&lt;/td&gt;\n&lt;td&gt;Количество тарифицируемых сообщений в секунду.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;iot.broker.connections&lt;/code&gt;&lt;br /&gt;&lt;code&gt;DGAUGE&lt;/code&gt;, штуки&lt;/td&gt;\n&lt;td&gt;Количество активных соединений с устройствами.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;iot.broker.sent_bytes_per_second&lt;/code&gt;&lt;br /&gt;&lt;code&gt;DGAUGE&lt;/code&gt;, байты/с&lt;/td&gt;\n&lt;td&gt;Скорость отправки данных.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;iot.broker.received_bytes_per_second&lt;/code&gt;&lt;br /&gt;&lt;code&gt;DGAUGE&lt;/code&gt;, байты/с&lt;/td&gt;\n&lt;td&gt;Скорость получения данных.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Из статьи вы узнаете про метрики Yandex IoT Core."}],"title":"Метрики Yandex IoT Core","description":"Из статьи вы узнаете про метрики Yandex IoT Core.","editable":false},"headings":[{"title":"Метрики реестров","href":"ru/monitoring/metrics-ref/iot-core-ref.html#registry-metrics","level":2},{"title":"Метрики брокеров","href":"ru/monitoring/metrics-ref/iot-core-ref.html#broker-metrics","level":2}],"title":"Метрики Yandex IoT Core"},"router":{"pathname":"ru/monitoring/metrics-ref/iot-core-ref","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/monitoring/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

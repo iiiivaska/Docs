@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Available commands | Yandex DataSphere</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;DataSphere Notebook allows you to use IPython magic commands. You can use them to measure program runtime, run bash commands in separate cells, identify variable types, etc. The majority of standard commands from the &lt;a href=\"https://ipython.readthedocs.io/en/stable/interactive/magics.html\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;IPython documentation&lt;/a&gt; is available in notebooks. For the restrictions and additions, see below.&lt;/p&gt;\n&lt;h2 id=\"bash\"&gt;&lt;a href=\"en/datasphere/concepts/magic.html#bash\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Running bash commands&lt;/span&gt;&lt;/a&gt;Running bash commands&lt;/h2&gt;\n&lt;p&gt;To run bash commands, put &lt;code&gt;bash&lt;/code&gt; explicitly at the beginning of the cell:&lt;/p&gt;\n\n    &lt;div class=\"yfm-clipboard\"&gt;\n        &lt;pre&gt;&lt;code class=\"hljs python\"&gt;&lt;span class=\"hljs-comment\"&gt;#!:bash&lt;/span&gt;\n&lt;/code&gt;&lt;/pre&gt;\n\n        &lt;button class=\"yfm-clipboard-button\"&gt;\n            &lt;svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" class=\"yfm-clipboard-icon\" data-animation=\"9\"&gt;\n                &lt;path fill=\"currentColor\" d=\"M19,21H8V7H19M19,5H8A2,2 0 0,0 6,7V21A2,2 0 0,0 8,23H19A2,2 0 0,0 21,21V7A2,2 0 0,0 19,5M16,1H4A2,2 0 0,0 2,3V17H4V3H16V1Z\"&gt;&lt;/path&gt;\n                &lt;path stroke=\"currentColor\" fill=\"transparent\" stroke-width=\"1.5\" d=\"M9.5 13l3 3l5 -5\" visibility=\"hidden\"&gt;\n                    &lt;animate id=\"visibileAnimation-9\" attributeName=\"visibility\" from=\"hidden\" to=\"visible\" dur=\"0.2s\" fill=\"freeze\" begin&gt;&lt;/animate&gt;\n                    &lt;animate id=\"hideAnimation-9\" attributeName=\"visibility\" from=\"visible\" to=\"hidden\" dur=\"1s\" begin=\"visibileAnimation-9.end+1\" fill=\"freeze\"&gt;&lt;/animate&gt;\n                &lt;/path&gt;\n            &lt;/svg&gt;\n        &lt;/button&gt;\n    &lt;/div&gt;\n&lt;p&gt;&lt;strong&gt;Restrictions&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;The following restrictions apply to using bash commands:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Background jobs, such as &lt;code&gt;sshd&lt;/code&gt;, are not supported.&lt;/li&gt;\n&lt;li&gt;Running &lt;code&gt;pip&lt;/code&gt; is not supported; use the &lt;code&gt;%pip&lt;/code&gt; format instead.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"block\"&gt;&lt;a href=\"en/datasphere/concepts/magic.html#block\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Disabled regular commands&lt;/span&gt;&lt;/a&gt;Disabled regular commands&lt;/h2&gt;\n&lt;p&gt;Regular commands that are not available in a notebook:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;code&gt;%%bash&lt;/code&gt;&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;%%perl&lt;/code&gt;&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;%%python&lt;/code&gt;&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;%%python2&lt;/code&gt;&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;%%python3&lt;/code&gt;&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;%%ruby&lt;/code&gt;&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;%%script&lt;/code&gt;&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;%%sh&lt;/code&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h4 id=\"see-also\"&gt;&lt;a href=\"en/datasphere/concepts/magic.html#see-also\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;See also&lt;/span&gt;&lt;/a&gt;See also&lt;/h4&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/datasphere/operations/projects/install-dependencies.html\"&gt;Installing dependencies&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/datasphere/concepts/configurations.html\"&gt;Computing resource configurations&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/datasphere/concepts/limits.html\"&gt;Quotas and limits in DataSphere&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/datasphere/operations/index.html\"&gt;Step-by-step guides for DataSphere&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Running bash commands","href":"en/datasphere/concepts/magic.html#bash","level":2},{"title":"Disabled regular commands","href":"en/datasphere/concepts/magic.html#block","level":2}],"title":"Available commands"},"router":{"pathname":"en/datasphere/concepts/magic","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/datasphere/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

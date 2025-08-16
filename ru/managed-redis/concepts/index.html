@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Взаимосвязь ресурсов сервиса Yandex Managed Service for Valkey™ | Yandex Managed Service for Valkey™</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Valkey™ — высокопроизводительная СУБД для данных типа ключ-значение, работающая в оперативной памяти. Сервис Yandex Managed Service for Valkey™ позволяет легко создавать кластеры хостов Valkey™ с высокой отказоустойчивостью. Основная сущность, которой оперирует сервис Yandex Managed Service for Valkey™, — кластер баз данных.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Valkey™ — высокопроизводительная СУБД для данных типа «ключ-значение», работающая в оперативной памяти. Сервис Yandex Managed Service for Valkey™ позволяет легко создавать &lt;a href=\"ru/glossary/cluster.html\"&gt;кластеры&lt;/a&gt; хостов Valkey™ с высокой отказоустойчивостью.&lt;/p&gt;\n&lt;p&gt;Основная сущность, которой оперирует сервис Yandex Managed Service for Valkey™, — &lt;em&gt;кластер баз данных&lt;/em&gt;.&lt;/p&gt;\n&lt;p&gt;Каждый кластер состоит из одного или нескольких &lt;em&gt;хостов БД&lt;/em&gt; — виртуальных машин с развернутыми серверами СУБД. Хосты кластера могут находиться в разных зонах и даже разных регионах доступности. Подробнее о географии Yandex Cloud см. в разделе &lt;a href=\"ru/overview/concepts/geo-scope.html\"&gt;Обзор платформы&lt;/a&gt;.&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;Кластер из 3 и более хостов автоматически отказоустойчив — хосты могут заменять друг друга в качестве основной реплики кластера.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Кластер из одного или двух хостов обойдется дешевле, но отказоустойчивости не обеспечивает.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;При создании кластера необходимо указывать:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;em&gt;Класс хостов&lt;/em&gt; — шаблон виртуальной машины, по которому будут развертываться хосты кластера. Список доступных классов хостов и их характеристики см. в разделе &lt;a href=\"ru/managed-redis/concepts/instance-types.html\"&gt;Классы хостов&lt;/a&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;em&gt;Окружение&lt;/em&gt; — среду, в которой будет развертываться кластер:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;code&gt;PRODUCTION&lt;/code&gt; — для стабильных версий ваших приложений.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;PRESTABLE&lt;/code&gt; — для тестирования. Prestable-окружение аналогично Production-окружению и на него также распространяется SLA, но при этом на нем раньше появляются новые функциональные возможности, улучшения и исправления ошибок. В Prestable-окружении вы можете протестировать совместимость новых версий с вашим приложением.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Выделенный для хоста объем памяти также определяет параметр конфигурации &lt;code&gt;maxmemory&lt;/code&gt; для хостов Valkey™: максимальный объем данных равен 75% доступной памяти. Например, для класса хоста с 8 ГБ памяти значение &lt;code&gt;maxmemory&lt;/code&gt; будет 6 ГБ.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;Созданный в каталоге кластер доступен по сети для всех виртуальных машин, подключенных к этой же облачной сети. Подробнее о работе сети см. в &lt;a href=\"ru/vpc/\"&gt;документации Virtual Private Cloud&lt;/a&gt;.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-alert\" note-type=\"alert\"&gt;&lt;p class=\"yfm-note-title\"&gt;Внимание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Сервис может в автоматическом режиме обращаться к системной и диагностической информации ваших баз данных, чтобы отрисовывать графики мониторинга и поддерживать работоспособность кластера. Сервис никогда не запрашивает и не использует данные, которые вы записали в базу самостоятельно.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Valkey™ — высокопроизводительная СУБД для данных типа ключ-значение, работающая в оперативной памяти. Сервис Yandex Managed Service for Valkey™ позволяет легко создавать кластеры хостов Valkey™ с высокой отказоустойчивостью. Основная сущность, которой оперирует сервис Yandex Managed Service for Valkey™, — кластер баз данных."}],"title":"Взаимосвязь ресурсов сервиса Yandex Managed Service for Valkey™","description":"Valkey™ — высокопроизводительная СУБД для данных типа ключ-значение, работающая в оперативной памяти. Сервис Yandex Managed Service for Valkey™ позволяет легко создавать кластеры хостов Valkey™ с высокой отказоустойчивостью. Основная сущность, которой оперирует сервис Yandex Managed Service for Valkey™, — кластер баз данных."},"headings":[],"title":"Взаимосвязь ресурсов в Yandex Managed Service for Valkey™"},"router":{"pathname":"ru/managed-redis/concepts/index","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/managed-redis/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

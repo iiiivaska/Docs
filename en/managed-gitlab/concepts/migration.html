@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Running migration from GitLab to Managed Service for GitLab | Yandex Managed Service for GitLab</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;During migration from a GitLab custom installation to Managed Service for GitLab, you can migrate such entities as projects, users, &lt;a href=\"https://docs.gitlab.com/ee/user/group/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;user groups&lt;/a&gt;, configured access rights, and pipelines. You can also reconfigure your &lt;a href=\"https://docs.gitlab.com/ee/user/project/pages/custom_domains_ssl_tls_certification/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;custom domain name&lt;/a&gt; to a new &lt;a href=\"en/managed-gitlab/concepts/index.html#instance\"&gt;GitLab instance&lt;/a&gt;. As a result, all the data and settings you need will be migrated to the cloud.&lt;/p&gt;\n&lt;p&gt;Migration is only available for a &lt;em&gt;custom installation&lt;/em&gt; where GitLab is installed on a server or local computer (self-managed GitLab). You cannot migrate data from GitLab.com.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;The migration service is at the &lt;a href=\"en/overview/concepts/launch-stages.html\"&gt;Preview&lt;/a&gt; stage.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;h2 id=\"process\"&gt;&lt;a href=\"en/managed-gitlab/concepts/migration.html#process\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;How to run migration&lt;/span&gt;&lt;/a&gt;How to run migration&lt;/h2&gt;\n&lt;p&gt;The migration process consists of two stages: test and production. At the test stage, the system verifies whether the data are correctly transferred to the cloud. Then, the production migration date is set during which the data is again migrated to the cloud.&lt;/p&gt;\n&lt;p&gt;At each migration stage, it is assumed that data is migrated using a backup of your GitLab custom installation. You provide this backup to the Yandex Cloud technical support, and they use it to deploy a Managed Service for GitLab instance.&lt;/p&gt;\n&lt;p&gt;For more information on how to run migration, read &lt;a href=\"en/managed-gitlab/operations/instance/migration.html\"&gt;this guide&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;The GitLab version in the custom installation must match the GitLab version in the Managed Service for GitLab instance. To learn which cloud version to use, consult our technical support during migration, as GitLab regularly releases new versions.&lt;/p&gt;\n&lt;h2 id=\"packages\"&gt;&lt;a href=\"en/managed-gitlab/concepts/migration.html#packages\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Migration service packages&lt;/span&gt;&lt;/a&gt;Migration service packages&lt;/h2&gt;\n&lt;p&gt;There are two packages available for migration in Managed Service for GitLab:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;strong&gt;Basic package&lt;/strong&gt;: During the migration you configure your Managed Service for GitLab instance yourself; if issues occur, you can submit a separate support request. Generally, the &lt;em&gt;one request per issue&lt;/em&gt; rule applies.&lt;/p&gt;\n&lt;p&gt;To use the basic package, you must meet at least one of these conditions:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Your GitLab instance type determining the &lt;a href=\"en/compute/concepts/vm-platforms.html\"&gt;number of cores (vCPU) and amount of memory (RAM)&lt;/a&gt; is &lt;code&gt;s2.small&lt;/code&gt; or higher.&lt;/li&gt;\n&lt;li&gt;Your Yandex Cloud &lt;a href=\"https://yandex.cloud/en/support\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;service plan&lt;/a&gt; is either &lt;q&gt;Business&lt;/q&gt; or &lt;q&gt;Premium&lt;/q&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;strong&gt;Extended package&lt;/strong&gt;: You tell our technical support which instance settings you need and how you prefer to run your migration. Next, they help you to perform the migration and give you instance setup advice within a single request. The support also helps you to set the &lt;a href=\"en/managed-gitlab/concepts/approval-rules.html\"&gt;approval rules&lt;/a&gt; and resolve the related issues. As a result, you can move your data to the cloud and customize your instance faster compared to the basic package.&lt;/p&gt;\n&lt;p&gt;To use the extended package, you must meet one of these conditions:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Your service plan is &lt;q&gt;Premium&lt;/q&gt;.&lt;/li&gt;\n&lt;li&gt;Your service plan is &lt;q&gt;Business&lt;/q&gt; and your instance type is &lt;code&gt;s2.small&lt;/code&gt; or higher.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"How to run migration","href":"en/managed-gitlab/concepts/migration.html#process","level":2},{"title":"Migration service packages","href":"en/managed-gitlab/concepts/migration.html#packages","level":2}],"title":"Running migration from GitLab to Managed Service for GitLab"},"router":{"pathname":"en/managed-gitlab/concepts/migration","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/managed-gitlab/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

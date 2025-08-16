@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Кластер слишком долго находится в состоянии <code>STARTING</code> | Все решения</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"issue-description\"&gt;&lt;a href=\"ru/troubleshooting/managed-kubernetes/known-issues/cluster-stuck-in-starting-state.html#issue-description\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Описание проблемы&lt;/span&gt;&lt;/a&gt;Описание проблемы&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;При попытке создать или запустить существующий кластер Managed Service for Kubernetes кластер переходит в состояние &lt;code&gt;STARTING&lt;/code&gt;, но даже спустя длительное время не переходит в состояние &lt;code&gt;RUNNING&lt;/code&gt;;&lt;/li&gt;\n&lt;li&gt;Кластер завис в состоянии &lt;code&gt;STARTING&lt;/code&gt;;&lt;/li&gt;\n&lt;li&gt;Состояние кластера Managed Service for Kubernetes не изменяется на &lt;code&gt;RUNNING&lt;/code&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"issue-resolution\"&gt;&lt;a href=\"ru/troubleshooting/managed-kubernetes/known-issues/cluster-stuck-in-starting-state.html#issue-resolution\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Решение&lt;/span&gt;&lt;/a&gt;Решение&lt;/h2&gt;\n&lt;p&gt;Одной из причин того, что операция создания или запуска кластера Managed Service for Kubernetes «застревает» в процессе выполнения, может быть превышение одной или нескольких квот из этого списка:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;strong&gt;Количество vCPU виртуальных машин&lt;/strong&gt;;&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Общий объем RAM виртуальных машин&lt;/strong&gt;;&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Количество дисков&lt;/strong&gt;;&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Общий объем HDD-дисков&lt;/strong&gt;;&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Общий объем SSD-дисков&lt;/strong&gt;;&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Количество кластеров Kubernetes&lt;/strong&gt;;&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Количество групп узлов&lt;/strong&gt;;&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Количество узлов&lt;/strong&gt;;&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Суммарное количество vCPU для всех узлов&lt;/strong&gt;;&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Суммарный объем RAM&lt;/strong&gt;;&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Суммарный объем дисков&lt;/strong&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Выполните следующие действия для решения проблемы:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;Проверьте потребление по квотам из указанного выше списка. Если потребление по одной или нескольким из этих квот превышено либо близко к превышению, операции создания новых ресурсов могут завершаться с ошибкой. Выяснить текущий уровень использования квот и запросить их повышение вы можете &lt;a href=\"https://console.yandex.cloud/cloud?section=quotas\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;на этой странице&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;Проверьте, привязан ли к кластеру Managed Service for Kubernetes сервисный аккаунт и имеет ли он необходимые роли:\n&lt;ul&gt;\n&lt;li&gt;Роль &lt;code&gt;k8s.clusters.agent&lt;/code&gt; обязательна для всех сервисных аккаунтов, привязанных ко всем кластерам Managed Service for Kubernetes;&lt;/li&gt;\n&lt;li&gt;Роль &lt;code&gt;vpc.publicAdmin&lt;/code&gt; обязательна для сервисных аккаунтов, привязанных к кластерам Managed Service for Kubernetes, с мастер-узлами или рабочими узлами которых сопоставлены публичные IP-адреса.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;/ol&gt;\n&lt;h2 id=\"if-issue-still-persists\"&gt;&lt;a href=\"ru/troubleshooting/managed-kubernetes/known-issues/cluster-stuck-in-starting-state.html#if-issue-still-persists\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Если проблема осталась&lt;/span&gt;&lt;/a&gt;Если проблема осталась&lt;/h2&gt;\n&lt;p&gt;Если вышеописанные действия не помогли решить проблему, &lt;a href=\"https://center.yandex.cloud/support\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;создайте запрос в техническую поддержку&lt;/a&gt;. При создании запроса укажите идентификатор проблемного кластера Managed Service for Kubernetes.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Описание проблемы","href":"ru/troubleshooting/managed-kubernetes/known-issues/cluster-stuck-in-starting-state.html#issue-description","level":2},{"title":"Решение","href":"ru/troubleshooting/managed-kubernetes/known-issues/cluster-stuck-in-starting-state.html#issue-resolution","level":2},{"title":"Если проблема осталась","href":"ru/troubleshooting/managed-kubernetes/known-issues/cluster-stuck-in-starting-state.html#if-issue-still-persists","level":2}],"title":"Кластер слишком долго находится в состоянии &lt;code&gt;STARTING&lt;/code&gt;"},"router":{"pathname":"ru/troubleshooting/managed-kubernetes/known-issues/cluster-stuck-in-starting-state","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/troubleshooting/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

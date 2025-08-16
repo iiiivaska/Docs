@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Cloud DNS metric monitoring | Yandex Cloud DNS</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="In this tutorial, you will learn how to view DNS zone and query metrics.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+        <link type="text/css" rel="stylesheet" href="_assets/tabs-extension.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Cloud DNS automatically sends zone and query metrics to &lt;a href=\"en/monitoring\"&gt;Yandex Monitoring&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;You can view the general operational statistics on the &lt;a href=\"en/dns/operations/monitoring.html#storage-ui\"&gt;zone page&lt;/a&gt; or the detailed statistics in the &lt;a href=\"en/dns/operations/monitoring.html#monitoring\"&gt;Monitoring interface&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;For a full list of metrics, see &lt;a href=\"en/dns/metrics.html\"&gt;this reference&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"zone-ui\"&gt;&lt;a href=\"en/dns/operations/monitoring.html#zone-ui\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Viewing zone query statistics on the zone page&lt;/span&gt;&lt;/a&gt;Viewing zone query statistics on the zone page&lt;/h2&gt;\n&lt;div class=\"yfm-tabs\" data-diplodoc-group=\"instructions\" data-diplodoc-variant=\"regular\"&gt;\n&lt;div class=\"yfm-tab-list\" role=\"tablist\"&gt;\n&lt;div data-diplodoc-id=\"console\" data-diplodoc-key=\"console\" class=\"yfm-tab yfm-tab-group active\" role=\"tab\" tabindex=\"0\" data-diplodoc-is-active=\"true\"&gt;Management console&lt;/div&gt;\n&lt;/div&gt;\n&lt;div id=\"vs2vbum7\" class=\"yfm-tab-panel active\" role=\"tabpanel\" data-title=\"Management console\"&gt;\n&lt;ol&gt;\n&lt;li&gt;\n&lt;p&gt;In the &lt;a href=\"https://console.yandex.cloud\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;management console&lt;/a&gt;, select the folder where your zone resides.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;In the list of services, select &lt;strong&gt;Cloud DNS&lt;/strong&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Select the zone whose statistics you want to view.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Navigate to the &lt;strong&gt;Monitoring&lt;/strong&gt; tab.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Select the statistics time interval: 1 hour, 3 hours, 1 day, 1 week, or 1 month.&lt;/p&gt;\n&lt;p&gt;You will see the &lt;strong&gt;Zone requests&lt;/strong&gt; dashboard showing the number of incoming requests for the selected zone and time interval.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ol&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;h2 id=\"monitoring\"&gt;&lt;a href=\"en/dns/operations/monitoring.html#monitoring\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;View detailed statistics in Monitoring&lt;/span&gt;&lt;/a&gt;View detailed statistics in Monitoring&lt;/h2&gt;\n&lt;div class=\"yfm-tabs\" data-diplodoc-group=\"instructions\" data-diplodoc-variant=\"regular\"&gt;\n&lt;div class=\"yfm-tab-list\" role=\"tablist\"&gt;\n&lt;div data-diplodoc-id=\"console-1\" data-diplodoc-key=\"console\" class=\"yfm-tab yfm-tab-group active\" role=\"tab\" tabindex=\"0\" data-diplodoc-is-active=\"true\"&gt;Management console&lt;/div&gt;\n&lt;/div&gt;\n&lt;div id=\"3clfykv7\" class=\"yfm-tab-panel active\" role=\"tabpanel\" data-title=\"Management console\"&gt;\n&lt;ol&gt;\n&lt;li&gt;In the &lt;a href=\"https://console.yandex.cloud\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;management console&lt;/a&gt;, select the folder containing your zone.&lt;/li&gt;\n&lt;li&gt;In the list of services, select &lt;strong&gt;Monitoring&lt;/strong&gt;.&lt;/li&gt;\n&lt;li&gt;In the left-hand panel, select &lt;svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" fill=\"currentColor\" aria-hidden=\"true\" class=\"yc-icon\"&gt;&lt;svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" viewBox=\"0 0 16 16\"&gt;&lt;path fill=\"currentColor\" fill-rule=\"evenodd\" d=\"M13.5 8a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0ZM15 8A7 7 0 1 1 1 8a7 7 0 0 1 14 0Zm-6.09 2.303-2.899.805a.909.909 0 0 1-1.12-1.119l.806-2.9A2 2 0 0 1 7.09 5.697l2.9-.805a.909.909 0 0 1 1.12 1.119l-.806 2.9a2 2 0 0 1-1.392 1.392ZM9 8a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z\" clip-rule=\"evenodd\"&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/svg&gt; &lt;strong&gt;Metrics&lt;/strong&gt;.&lt;/li&gt;\n&lt;li&gt;In the query, specify the following:\n&lt;ol&gt;\n&lt;li&gt;&lt;strong&gt;Cloud DNS&lt;/strong&gt;.&lt;/li&gt;\n&lt;li&gt;Metric you want to visualize.&lt;/li&gt;\n&lt;li&gt;Metric label.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;/li&gt;\n&lt;/ol&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"In this tutorial, you will learn how to view DNS zone and query metrics."}],"style":["_assets/tabs-extension.css"],"script":["_assets/tabs-extension.js"],"title":"Cloud DNS metric monitoring","description":"In this tutorial, you will learn how to view DNS zone and query metrics."},"headings":[{"title":"Viewing zone query statistics on the zone page","href":"en/dns/operations/monitoring.html#zone-ui","level":2},{"title":"View detailed statistics in Monitoring","href":"en/dns/operations/monitoring.html#monitoring","level":2}],"title":"Viewing zone metrics"},"router":{"pathname":"en/dns/operations/monitoring","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/dns/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        <script type="application/javascript" defer src="_assets/tabs-extension.js"></script>
+        
+    </body>
+</html>

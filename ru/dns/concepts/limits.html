@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Квоты и лимиты в Yandex Cloud DNS | Yandex Cloud DNS</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="В сервисе Cloud DNS действуют лимиты и квоты на количество зон в одном облаке, количество наборов записей в одном облаке, количество наборов записей в одной зоне. Более подробно об ограничениях в сервисе вы узнаете из данной статьи.">
+        <meta name="editable" content="false">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;В сервисе Cloud DNS действуют следующие ограничения:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"https://console.yandex.cloud/cloud?section=quotas\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;&lt;em&gt;Квоты&lt;/em&gt;&lt;/a&gt; — организационные ограничения, которые можно изменить по запросу в техническую поддержку.&lt;/li&gt;\n&lt;li&gt;&lt;em&gt;Лимиты&lt;/em&gt; — технические ограничения, обусловленные особенностями архитектуры Yandex Cloud. Изменить лимиты невозможно.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Если вам необходимо больше ресурсов, увеличьте квоты одним из способов:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"https://console.yandex.cloud/cloud?section=quotas\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Сформируйте запрос на увеличение&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;Обратитесь в &lt;a href=\"https://center.yandex.cloud/support\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;техническую поддержку&lt;/a&gt; и расскажите, какие потребляемые квоты нужно увеличить и на сколько.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Чтобы ваш запрос был рассмотрен, у вас должна быть &lt;a href=\"ru/dns/iam/roles-reference.html#quota-manager-requestoperator\"&gt;роль&lt;/a&gt; &lt;code&gt;quota-manager.requestOperator&lt;/code&gt; или выше (&lt;code&gt;editor&lt;/code&gt; или &lt;code&gt;admin&lt;/code&gt;).&lt;/p&gt;\n&lt;p&gt;Управлять квотами позволяет сервис &lt;a href=\"ru/dns/quota-manager/quickstart.html\"&gt;Cloud Quota Manager&lt;/a&gt;.&lt;/p&gt;\n&lt;h4 id=\"cloud-dns-quotas\"&gt;&lt;a href=\"ru/dns/concepts/limits.html#cloud-dns-quotas\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Квоты&lt;/span&gt;&lt;/a&gt;Квоты&lt;/h4&gt;\n&lt;table&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;Вид ограничения&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;Значение&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;Количество зон в одном облаке&lt;br /&gt;\n&lt;code&gt;dns.zones.count&lt;/code&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;100&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;Количество наборов записей в одном облаке&lt;br /&gt;\n&lt;code&gt;dns.recordSets.count&lt;/code&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;1 000&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;Количество наборов записей в одной зоне&lt;br /&gt;\n&lt;code&gt;dns.recordSetsPerZone.count&lt;/code&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;100&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n&lt;h4 id=\"cloud-dns-limits\"&gt;&lt;a href=\"ru/dns/concepts/limits.html#cloud-dns-limits\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Лимиты&lt;/span&gt;&lt;/a&gt;Лимиты&lt;/h4&gt;\n&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th&gt;Вид ограничения&lt;/th&gt;\n&lt;th&gt;Значение&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;Максимальное количество записей в одном наборе записей&lt;/td&gt;\n&lt;td&gt;100&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Максимальное количество одновременно изменяемых наборов записей&lt;/td&gt;\n&lt;td&gt;1000&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Максимальное количество сетей в одной зоне&lt;/td&gt;\n&lt;td&gt;50&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n&lt;h2 id=\"other-restrictions\"&gt;&lt;a href=\"ru/dns/concepts/limits.html#other-restrictions\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Прочие ограничения&lt;/span&gt;&lt;/a&gt;Прочие ограничения&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Нельзя создавать публичные зоны верхнего уровня (TLD-зоны).&lt;/li&gt;\n&lt;li&gt;Нельзя сразу добавить запись с публичным IP-адресом в доменную зону во время создания &lt;a href=\"ru/glossary/vm.html\"&gt;ВМ&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;Автоматическое создание PTR-записей доступно только во внутренних зонах.&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"В сервисе Cloud DNS действуют лимиты и квоты на количество зон в одном облаке, количество наборов записей в одном облаке, количество наборов записей в одной зоне. Более подробно об ограничениях в сервисе вы узнаете из данной статьи."}],"title":"Квоты и лимиты в Yandex Cloud DNS","description":"В сервисе Cloud DNS действуют лимиты и квоты на количество зон в одном облаке, количество наборов записей в одном облаке, количество наборов записей в одной зоне. Более подробно об ограничениях в сервисе вы узнаете из данной статьи.","editable":false},"headings":[{"title":"Прочие ограничения","href":"ru/dns/concepts/limits.html#other-restrictions","level":2}],"title":"Квоты и лимиты в Cloud DNS"},"router":{"pathname":"ru/dns/concepts/limits","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/dns/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

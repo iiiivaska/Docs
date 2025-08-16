@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Multipart upload | Yandex Object Storage</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Object Storage allows you to store objects that are up to several terabytes in size (see &lt;a href=\"en/storage/concepts/limits.html\"&gt;Quotas and limits in Object Storage&lt;/a&gt; for details). The larger the object, the more likely the upload will fail with a network error. For this reason, it is more efficient to upload large objects in smaller parts. This method of sending objects to Object Storage is called a multipart upload. For more information about multipart upload support, see &lt;a href=\"en/storage/s3/api-ref/multipart.html\"&gt;Multipart upload process&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Many of the tools listed in &lt;a href=\"en/storage/tools/index.html\"&gt;Supported tools&lt;/a&gt; support multipart uploads.&lt;/p&gt;\n&lt;p&gt;After opening a bucket overview in the Yandex Cloud management console, you may see the following messages:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\"N incomplete uploads.\"&lt;/li&gt;\n&lt;li&gt;\"Wait for the upload to complete or use the tool of your choice to end or delete the upload processes.\"&lt;/li&gt;\n&lt;li&gt;\"Some multipart uploads are not complete.\"&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;All these messages indicate that there are incomplete multipart uploads in your bucket. Do not ignore such messages, since you pay for storing an object even if it has not been fully uploaded. See &lt;a href=\"en/storage/pricing.html\"&gt;Object Storage pricing policy&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;To delete an incomplete upload manually, follow &lt;a href=\"en/storage/operations/objects/deleting-multipart.html\"&gt;this guide&lt;/a&gt;. You can also schedule auto-deletion of incomplete uploads for a bucket. To do this, create a &lt;a href=\"en/storage/concepts/lifecycles.html\"&gt;lifecycle&lt;/a&gt; using the &lt;code&gt;AbortIncompleteMultipartUpload&lt;/code&gt; action (for more information, see &lt;a href=\"en/storage/operations/buckets/lifecycles.html\"&gt;this guide&lt;/a&gt;).&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[],"title":"Multipart upload"},"router":{"pathname":"en/storage/concepts/multipart","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/storage/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

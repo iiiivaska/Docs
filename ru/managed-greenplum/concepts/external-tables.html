@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Внешние таблицы | Yandex Managed Service for Greenplum®</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Greenplum® позволяет работать с данными в источниках, внешних по отношению к кластеру Managed Service for Greenplum®. Для этого используются &lt;em&gt;внешние таблицы&lt;/em&gt; — специальные объекты в базе данных Greenplum®, которые ссылаются на таблицы, бакеты или файлы внешних источников. Для доступа к данным во внешних СУБД используется протокол &lt;a href=\"ru/managed-greenplum/operations/external-tables.html\"&gt;Greenplum® Platform Extension Framework&lt;/a&gt; (PXF), а к файлам на внешних файловых серверах — утилита &lt;a href=\"ru/managed-greenplum/operations/gpfdist/connect.html\"&gt;Greenplum® Parallel File Server&lt;/a&gt; (&lt;code&gt;gpfdist&lt;/code&gt;).&lt;/p&gt;\n&lt;p&gt;С помощью внешних таблиц вы можете:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;выполнять запросы к внешним источникам данных;&lt;/li&gt;\n&lt;li&gt;загружать наборы данных из внешних источников в БД Greenplum®;&lt;/li&gt;\n&lt;li&gt;объединять локальные и внешние таблицы в запросах;&lt;/li&gt;\n&lt;li&gt;записывать данные во внешние таблицы или файлы.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Для обеспечения безопасности в Managed Service for Greenplum® недоступно создание внешних веб-таблиц, использующих shell-скрипты.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;h2 id=\"pxf-data-sources\"&gt;&lt;a href=\"ru/managed-greenplum/concepts/external-tables.html#pxf-data-sources\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Внешние источники данных для работы по протоколу PXF&lt;/span&gt;&lt;/a&gt;Внешние источники данных для работы по протоколу PXF&lt;/h2&gt;\n&lt;p&gt;В сервисе Managed Service for Greenplum® используются &lt;em&gt;внешние источники данных&lt;/em&gt; для создания внешних таблиц. Каждый источник является аналогом конфигурации на веб-сервере, которая используется для доступа к данным во внешних СУБД. Поэтому источники используются только для работы с PXF.&lt;/p&gt;\n&lt;p&gt;Источники позволяют:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Указать в конфигурации параметры, которые нельзя передать в &lt;a href=\"ru/managed-greenplum/operations/pxf/create-table.html\"&gt;SQL-запросе на создание внешней таблицы&lt;/a&gt;, работающей по протоколу PXF.&lt;/li&gt;\n&lt;li&gt;Не указывать явно пароль пользователя в SQL-запросе на создание внешней таблицы.&lt;/li&gt;\n&lt;li&gt;Упростить SQL-запрос на создание таблицы, так как с выделенным и настроенным источником не нужно перечислять параметры конфигурации в запросе.&lt;/li&gt;\n&lt;li&gt;Упростить изменение конфигурации — параметры достаточно переопределить один раз на источнике, не изменяя их отдельно для каждой таблицы.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"examples\"&gt;&lt;a href=\"ru/managed-greenplum/concepts/external-tables.html#examples\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Примеры использования&lt;/span&gt;&lt;/a&gt;Примеры использования&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/managed-greenplum/tutorials/config-server-for-s3.html\"&gt;Создание внешней таблицы на базе таблицы из бакета {{ objstorage-full-name }} с помощью конфигурационного файла&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;em&gt;Greenplum® и Greenplum Database® являются зарегистрированными товарными знаками или товарными знаками Broadcom Inc в США и/или других странах.&lt;/em&gt;&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Внешние источники данных для работы по протоколу PXF","href":"ru/managed-greenplum/concepts/external-tables.html#pxf-data-sources","level":2},{"title":"Примеры использования","href":"ru/managed-greenplum/concepts/external-tables.html#examples","level":2}],"title":"Внешние таблицы"},"router":{"pathname":"ru/managed-greenplum/concepts/external-tables","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/managed-greenplum/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

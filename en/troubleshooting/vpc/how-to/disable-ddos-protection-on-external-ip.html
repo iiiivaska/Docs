@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>How to disable DDoS protection | All solutions</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"case-description\"&gt;&lt;a href=\"en/troubleshooting/vpc/how-to/disable-ddos-protection-on-external-ip.html#case-description\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Issue description&lt;/span&gt;&lt;/a&gt;Issue description&lt;/h2&gt;\n&lt;p&gt;You need to disable DDoS protection on an existing IP.&lt;/p&gt;\n&lt;h2 id=\"case-resolution\"&gt;&lt;a href=\"en/troubleshooting/vpc/how-to/disable-ddos-protection-on-external-ip.html#case-resolution\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Solution&lt;/span&gt;&lt;/a&gt;Solution&lt;/h2&gt;\n&lt;p&gt;DDoS-protected IPs are issued from a separate IP pool.&lt;br /&gt;\nYou cannot disable or enable DDoS protection on an external IP already linked to a VM.&lt;br /&gt;\nYou can unlink the existing IP from your VM and link a new IP, without DDoS protection.&lt;/p&gt;\n&lt;p&gt;For this, in the management console, follow the steps:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;Go to the VM properties page in the management console web interface.&lt;/li&gt;\n&lt;li&gt;On the overview tab, click the ellipsis icon (&lt;strong&gt;\"...\"&lt;/strong&gt;) in the upper-right part of the &lt;strong&gt;Network&lt;/strong&gt; section.&lt;/li&gt;\n&lt;li&gt;Select &lt;strong&gt;\"Disassociate public IP address\"&lt;/strong&gt;.&lt;/li&gt;\n&lt;li&gt;When the public IP is removed, repeat the action and select \"Add public IP address\".&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Do not&lt;/strong&gt; select \"DDoS protection\" in the pop-up window.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;div class=\"yfm-note yfm-accent-alert\" note-type=\"alert\"&gt;&lt;p class=\"yfm-note-title\"&gt;Внимание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Note that this action will change the VM's public IP, and it will no longer be available at this IP.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Issue description","href":"en/troubleshooting/vpc/how-to/disable-ddos-protection-on-external-ip.html#case-description","level":2},{"title":"Solution","href":"en/troubleshooting/vpc/how-to/disable-ddos-protection-on-external-ip.html#case-resolution","level":2}],"title":"How to disable DDoS protection"},"router":{"pathname":"en/troubleshooting/vpc/how-to/disable-ddos-protection-on-external-ip","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/troubleshooting/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

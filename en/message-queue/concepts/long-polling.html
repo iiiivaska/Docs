@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>What is Long Polling? | Yandex Message Queue</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Long Polling is a technique implemented to optimize the use of Yandex Message Queue by reducing the number of ReceiveMessage requests sent to empty queues.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;The Long Polling technique is implemented to optimize the use of Yandex Message Queue by reducing the number of &lt;a href=\"en/message-queue/api-ref/message/ReceiveMessage.html\"&gt;ReceiveMessage&lt;/a&gt; requests sent to empty queues. Instead of making repeated requests, Yandex Message Queue lets consumers wait for messages to arrive in a queue and read them immediately. In addition, a longer poll time allows Long Polling to avoid false empty responses.&lt;/p&gt;\n&lt;h2 id=\"set-up-long-polling\"&gt;&lt;a href=\"en/message-queue/concepts/long-polling.html#set-up-long-polling\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Using&lt;/span&gt;&lt;/a&gt;Using&lt;/h2&gt;\n&lt;p&gt;You can use Long Polling by setting a non-zero value for the &lt;code&gt;WaitTimeSeconds&lt;/code&gt; parameter of the &lt;code&gt;ReceiveMessage&lt;/code&gt; method. This parameter determines how long a client will wait for messages to arrive in an empty queue. An empty response is returned to the client only after this time has passed. The maximum &lt;code&gt;WaitTimeSeconds&lt;/code&gt; value is 20 sec.&lt;/p&gt;\n&lt;p&gt;In response to &lt;code&gt;ReceiveMessage&lt;/code&gt;, at least one of the messages from the queue is returned. The maximum number of messages to return is limited by the &lt;code&gt;MaxNumberOfMessages&lt;/code&gt; parameter.&lt;/p&gt;\n&lt;h2 id=\"advantages\"&gt;&lt;a href=\"en/message-queue/concepts/long-polling.html#advantages\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Advantages over Short Polling&lt;/span&gt;&lt;/a&gt;Advantages over Short Polling&lt;/h2&gt;\n&lt;p&gt;Standard behavior of the &lt;code&gt;ReceiveMessage&lt;/code&gt; method implies that the Short Polling technique is used: the method does not wait for messages to arrive in a queue, and only part of the queue's shards are polled when it is called. There might be no new messages in the selected shards, while new messages in the shards that have not been selected will remain unread. This results in false empty responses: &lt;code&gt;ReceiveMessage&lt;/code&gt; reports no messages while there are messages in the queue.&lt;/p&gt;\n&lt;p&gt;Long Polling allows you to avoid false empty responses thanks to polling all the shards in the queue during the set wait time, and not just the shards selected when executing a request with the &lt;code&gt;WaitTimeSeconds&lt;/code&gt; parameter set to zero.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Long Polling is a technique implemented to optimize the use of Yandex Message Queue by reducing the number of ReceiveMessage requests sent to empty queues."}],"title":"What is Long Polling?","description":"Long Polling is a technique implemented to optimize the use of Yandex Message Queue by reducing the number of ReceiveMessage requests sent to empty queues."},"headings":[{"title":"Using","href":"en/message-queue/concepts/long-polling.html#set-up-long-polling","level":2},{"title":"Advantages over Short Polling","href":"en/message-queue/concepts/long-polling.html#advantages","level":2}],"title":"Long Polling"},"router":{"pathname":"en/message-queue/concepts/long-polling","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/message-queue/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

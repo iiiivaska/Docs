@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../../../" />
+        <title>Foundation Models Dataset Service API, gRPC: DatasetService | Yandex Foundation Models</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="editable" content="false">
+        <meta name="sourcePath" content="en/_api-ref-grpc/ai/dataset/v1/dataset/api-ref/grpc/Dataset/index.md">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;A set of methods for managing datasets.&lt;/p&gt;\n&lt;h2 id=\"methods\"&gt;&lt;a href=\"en/foundation-models/dataset/api-ref/grpc/Dataset/index.html#methods\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Methods&lt;/span&gt;&lt;/a&gt;Methods&lt;/h2&gt;\n&lt;table&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;Method&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;Description&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;a href=\"en/foundation-models/dataset/api-ref/grpc/Dataset/describe.html\"&gt;Describe&lt;/a&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;Returns dataset information by dataset id.&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;a href=\"en/foundation-models/dataset/api-ref/grpc/Dataset/validate.html\"&gt;Validate&lt;/a&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;Starts dataset validation process.&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;a href=\"en/foundation-models/dataset/api-ref/grpc/Dataset/create.html\"&gt;Create&lt;/a&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;Creates dataset.&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;a href=\"en/foundation-models/dataset/api-ref/grpc/Dataset/update.html\"&gt;Update&lt;/a&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;Updates dataset.&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;a href=\"en/foundation-models/dataset/api-ref/grpc/Dataset/delete.html\"&gt;Delete&lt;/a&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;Deletes dataset.&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;a href=\"en/foundation-models/dataset/api-ref/grpc/Dataset/list.html\"&gt;List&lt;/a&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;Lists datasets in specified folder.&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;a href=\"en/foundation-models/dataset/api-ref/grpc/Dataset/listUploadFormats.html\"&gt;ListUploadFormats&lt;/a&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;Deprecated. Use ListUploadSchemas.&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;a href=\"en/foundation-models/dataset/api-ref/grpc/Dataset/listUploadSchemas.html\"&gt;ListUploadSchemas&lt;/a&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;Lists supported dataset upload formats types and schemas for the specified dataset task type.&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;a href=\"en/foundation-models/dataset/api-ref/grpc/Dataset/getUploadDraftUrl.html\"&gt;GetUploadDraftUrl&lt;/a&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;Returns an S3 presigned URL for dataset upload.&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;a href=\"en/foundation-models/dataset/api-ref/grpc/Dataset/getDownloadUrls.html\"&gt;GetDownloadUrls&lt;/a&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;Get urls to download dataset&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;a href=\"en/foundation-models/dataset/api-ref/grpc/Dataset/startMultipartUploadDraft.html\"&gt;StartMultipartUploadDraft&lt;/a&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;Returns a list of S3 presigned URLs for multipart upload of dataset.&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;a href=\"en/foundation-models/dataset/api-ref/grpc/Dataset/finishMultipartUploadDraft.html\"&gt;FinishMultipartUploadDraft&lt;/a&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;Finishes multipart upload of the dataset.&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;a href=\"en/foundation-models/dataset/api-ref/grpc/Dataset/listTypes.html\"&gt;ListTypes&lt;/a&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;Returns a list of dataset types&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;a href=\"en/foundation-models/dataset/api-ref/grpc/Dataset/getPreview.html\"&gt;GetPreview&lt;/a&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;Returns a preview of dataset types&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;a href=\"en/foundation-models/dataset/api-ref/grpc/Dataset/listOperationsIds.html\"&gt;ListOperationsIds&lt;/a&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}],"editable":false,"sourcePath":"en/_api-ref-grpc/ai/dataset/v1/dataset/api-ref/grpc/Dataset/index.md"},"headings":[{"title":"Methods","href":"en/foundation-models/dataset/api-ref/grpc/Dataset/index.html#methods","level":2}],"title":"Foundation Models Dataset Service API, gRPC: DatasetService"},"router":{"pathname":"en/foundation-models/dataset/api-ref/grpc/Dataset/index","depth":7,"base":"../../../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/foundation-models/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

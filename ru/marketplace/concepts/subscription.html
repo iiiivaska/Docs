@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Подписка для партнеров | Yandex Cloud Marketplace</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Из статьи вы узнаете об условиях подписки для партнеров.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Подписки — тип тарификации, который работает по предоплате. Подписка действует только на один экземпляр продукта. Для одного продукта можно создать несколько подписок разной стоимости на разные периоды. Создать подписку можно двумя способами: используя и не используя интеграцию с &lt;a href=\"ru/marketplace/license-manager/api-ref/quickstart.html\"&gt;License Manager API&lt;/a&gt; или &lt;a href=\"ru/marketplace/license-manager/saas/api-ref/quickstart.html\"&gt;License Manager SaaS API&lt;/a&gt;.&lt;/p&gt;\n&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th&gt;&lt;/th&gt;\n&lt;th&gt;&lt;strong&gt;Без интеграции&lt;/strong&gt;&lt;/th&gt;\n&lt;th&gt;&lt;strong&gt;С интеграцией&lt;/strong&gt;&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;strong&gt;Дополнительные настройки&lt;/strong&gt;&lt;/td&gt;\n&lt;td&gt;Не требуются&lt;/td&gt;\n&lt;td&gt;Необходимо самостоятельно &lt;a href=\"ru/marketplace/operations/license-manager-integration.html\"&gt;настроить интеграцию&lt;/a&gt; с License Manager API или License Manager SaaS API и доработать код своего приложения, чтобы проверять статус подписок, их типы и реализовать соответствующую бизнес-логику&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;strong&gt;Поддерживаемые сервисы&lt;/strong&gt;&lt;/td&gt;\n&lt;td&gt;Compute Cloud&lt;/td&gt;\n&lt;td&gt;Compute Cloud, Managed Service for Kubernetes, SaaS, в будущем планируется поддержка других сервисов&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;strong&gt;Требования к типу тарифа&lt;/strong&gt;&lt;/td&gt;\n&lt;td&gt;Совмещенный тариф &lt;code&gt;PAYG&lt;/code&gt; + &lt;code&gt;Subscription&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Только &lt;code&gt;Subscription&lt;/code&gt;&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;strong&gt;Варианты подписки&lt;/strong&gt;&lt;/td&gt;\n&lt;td&gt;Только на указанный период, например месяц, год&lt;/td&gt;\n&lt;td&gt;Доступны не только подписки на указанный период, но и пользовательские, например подписка на количество пользователей в месяц и т.п.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;strong&gt;Особенности&lt;/strong&gt;&lt;/td&gt;\n&lt;td&gt;&lt;li&gt;Если подписка заканчивается, пользователь автоматически переходит на тариф &lt;code&gt;PAYG&lt;/code&gt;&lt;/li&gt;&lt;li&gt;Пользователь в любой момент может перейти с подписки на тариф &lt;code&gt;PAYG&lt;/code&gt;&lt;/li&gt;&lt;li&gt;Пользователь может не приобретать подписку, а использовать продукты только по тарифу &lt;code&gt;PAYG&lt;/code&gt;&lt;/li&gt;&lt;/td&gt;\n&lt;td&gt;&lt;li&gt;Если подписка заканчивается, продукт перестает работать&lt;/li&gt;&lt;li&gt;Партнер самостоятельно контролирует учет потребления и ограничения для пользователей при превышении лимитов&lt;/li&gt;&lt;li&gt;При запуске продукта пользователь должен привязать &lt;a href=\"ru/iam/concepts/users/service-accounts.html\"&gt;сервисный аккаунт&lt;/a&gt; с ролями &lt;code&gt;license-manager.user&lt;/code&gt; и &lt;code&gt;license-manager.subscriptionAgent&lt;/code&gt;, иначе продукт не будет работать&lt;/li&gt;&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n&lt;p&gt;Подписка начинает действовать с момента ее покупки. Если вы измените тариф с подпиской, пользователь продолжит пользоваться активной подпиской, а новую будет покупать по обновленному тарифу. Купить подписку могут пользователи с &lt;a href=\"ru/iam/concepts/access-control/roles.html\"&gt;ролью&lt;/a&gt; &lt;code&gt;license-manager.user&lt;/code&gt; на каталог.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Подписку нельзя совмещать с тарифом PAYG, в котором тарифицируются установленные издателем метрики приложения.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Из статьи вы узнаете об условиях подписки для партнеров."}],"title":"Подписка для партнеров","description":"Из статьи вы узнаете об условиях подписки для партнеров."},"headings":[],"title":"Подписка"},"router":{"pathname":"ru/marketplace/concepts/subscription","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/marketplace/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

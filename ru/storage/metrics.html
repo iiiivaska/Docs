@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../" />
+        <title>Справочник метрик сервиса Yandex Object Storage в Yandex Monitoring | Yandex Object Storage</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="На этой странице приведен справочник метрик сервиса Object Storage, поставляемых в Yandex Monitoring.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;В этом разделе описаны метрики сервиса Object Storage, поставляемые в &lt;a href=\"ru/monitoring/concepts/index.html\"&gt;Monitoring&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Имя метрики пишется в метку &lt;code&gt;name&lt;/code&gt;.&lt;/p&gt;\n&lt;p&gt;Общие метки для всех метрик сервиса Object Storage:&lt;/p&gt;\n&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th&gt;Метка&lt;/th&gt;\n&lt;th&gt;Значение&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;service&lt;/td&gt;\n&lt;td&gt;Идентификатор сервиса: &lt;code&gt;storage&lt;/code&gt;&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;resource_id&lt;/td&gt;\n&lt;td&gt;Имя &lt;a href=\"../storage/concepts/bucket.html\"&gt;бакета&lt;/a&gt;&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;resource_type&lt;/td&gt;\n&lt;td&gt;Тип ресурса: &lt;code&gt;bucket&lt;/code&gt;&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n&lt;p&gt;Метрики сервиса:&lt;/p&gt;\n&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th&gt;Имя&lt;br /&gt;Тип, единицы измерения&lt;/th&gt;\n&lt;th&gt;Описание&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;max_size&lt;/code&gt;&lt;br /&gt;&lt;code&gt;DGAUGE&lt;/code&gt;, байты&lt;/td&gt;\n&lt;td&gt;Максимальный размер бакета. Метрика доступна, если в настройках бакета выставлено ограничение на максимальный размер.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;object_count&lt;/code&gt;&lt;br /&gt;&lt;code&gt;DGAUGE&lt;/code&gt;, штуки&lt;/td&gt;\n&lt;td&gt;Количество &lt;a href=\"../storage/concepts/object.html\"&gt;объектов&lt;/a&gt; в бакете. Специальная метка &lt;code&gt;object_type&lt;/code&gt; — тип объекта.&lt;br /&gt;Возможные значения:&lt;br /&gt;&lt;ul&gt;&lt;li&gt;&lt;code&gt;MultiPart&lt;/code&gt; — объекты, загруженные &lt;a href=\"../storage/concepts/multipart.html\"&gt;по частям (multipart)&lt;/a&gt;.&lt;/li&gt;&lt;li&gt;&lt;code&gt;Parts&lt;/code&gt; — части объектов, загруженных по частям.&lt;/li&gt;&lt;li&gt;&lt;code&gt;Simple&lt;/code&gt; — объекты, загруженные без разбиения на части.&lt;/li&gt;&lt;/ul&gt;&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;rps&lt;/code&gt;&lt;br /&gt;&lt;code&gt;DGAUGE&lt;/code&gt;, запросы/с&lt;/td&gt;\n&lt;td&gt;Количество запросов в секунду. Специальная метка &lt;code&gt;method&lt;/code&gt; — тип операции.&lt;br /&gt;Возможные значения:&lt;br /&gt;&lt;ul&gt;&lt;li&gt;&lt;code&gt;GetRequests&lt;/code&gt; — &lt;code&gt;GET&lt;/code&gt;.&lt;/li&gt;&lt;li&gt;&lt;code&gt;HeadRequests&lt;/code&gt; — &lt;code&gt;HEAD&lt;/code&gt;.&lt;/li&gt;&lt;li&gt;&lt;code&gt;ListRequests&lt;/code&gt; — &lt;code&gt;LIST&lt;/code&gt;.&lt;/li&gt;&lt;li&gt;&lt;code&gt;OptionsRequests&lt;/code&gt; — &lt;code&gt;OPTIONS&lt;/code&gt;.&lt;/li&gt;&lt;li&gt;&lt;code&gt;PutRequests&lt;/code&gt; — &lt;code&gt;PUT&lt;/code&gt;.&lt;/li&gt;&lt;li&gt;&lt;code&gt;PostRequests&lt;/code&gt; — &lt;code&gt;POST&lt;/code&gt;.&lt;/li&gt;&lt;li&gt;&lt;code&gt;DeleteRequests&lt;/code&gt; — &lt;code&gt;DELETE&lt;/code&gt;.&lt;/li&gt;&lt;/ul&gt;&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;space_usage&lt;/code&gt;&lt;br /&gt;&lt;code&gt;DGAUGE&lt;/code&gt;, байты&lt;/td&gt;\n&lt;td&gt;Использованный объем хранилища.&lt;br /&gt;Специальные метки:&lt;br /&gt;&lt;ul&gt;&lt;li&gt;&lt;code&gt;object_type&lt;/code&gt; — тип объекта. Возможные значения:&lt;ul&gt;&lt;li&gt;&lt;code&gt;MultiPart&lt;/code&gt; — объекты, загруженные по частям (multipart).&lt;/li&gt;&lt;li&gt;&lt;code&gt;Parts&lt;/code&gt; — части объектов, загруженных по частям.&lt;/li&gt;&lt;li&gt;&lt;code&gt;Simple&lt;/code&gt; — объекты, загруженные без разбиения на части.&lt;/li&gt;&lt;/ul&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;storage_type&lt;/code&gt; — &lt;a href=\"../storage/concepts/storage-class.html\"&gt;класс хранилища&lt;/a&gt;. Возможные значения:&lt;ul&gt;&lt;li&gt;&lt;code&gt;All&lt;/code&gt; — все классы.&lt;/li&gt;&lt;li&gt;&lt;code&gt;ColdStorage&lt;/code&gt; — холодное.&lt;/li&gt;&lt;li&gt;&lt;code&gt;IceStorage&lt;/code&gt; — ледяное.&lt;/li&gt;&lt;li&gt;&lt;code&gt;StandardStorage&lt;/code&gt; — стандартное.&lt;/li&gt;&lt;/ul&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;traffic&lt;/code&gt;&lt;br /&gt;&lt;code&gt;DGAUGE&lt;/code&gt;, байты&lt;/td&gt;\n&lt;td&gt;Объем трафика. Специальная метка &lt;code&gt;bytes&lt;/code&gt; — направление трафика относительно хранилища.&lt;br /&gt;Возможные значения:&lt;br /&gt;&lt;ul&gt;&lt;li&gt;&lt;code&gt;BytesDownloaded&lt;/code&gt; — исходящий.&lt;/li&gt;&lt;li&gt;&lt;code&gt;BytesUploaded&lt;/code&gt; — входящий.&lt;/li&gt;&lt;/ul&gt;&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"На этой странице приведен справочник метрик сервиса Object Storage, поставляемых в Yandex Monitoring."}],"title":"Справочник метрик сервиса Yandex Object Storage в Yandex Monitoring","description":"На этой странице приведен справочник метрик сервиса Object Storage, поставляемых в Yandex Monitoring."},"headings":[],"title":"Справочник метрик Yandex Monitoring"},"router":{"pathname":"ru/storage/metrics","depth":3,"base":"../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/storage/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

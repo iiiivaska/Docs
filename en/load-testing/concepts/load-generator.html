@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Load generators | Yandex Load Testing</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;&lt;em&gt;A load generator&lt;/em&gt; is a tool that allows you to simulate the load on a service based on a given configuration. The testing tool in Load Testing uses the Pandora and Phantom load generators.&lt;/p&gt;\n&lt;h2 id=\"jmeter\"&gt;&lt;a href=\"en/load-testing/concepts/load-generator.html#jmeter\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;JMeter&lt;/span&gt;&lt;/a&gt;JMeter&lt;/h2&gt;\n&lt;p&gt;&lt;a href=\"https://jmeter.apache.org/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;JMeter&lt;/a&gt; is an open-source tool for web app testing. It can run tests with complex scenarios. It supports the following protocols:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;FTP&lt;/li&gt;\n&lt;li&gt;HTTP&lt;/li&gt;\n&lt;li&gt;IMAP&lt;/li&gt;\n&lt;li&gt;JDBC&lt;/li&gt;\n&lt;li&gt;JMS&lt;/li&gt;\n&lt;li&gt;LDAP&lt;/li&gt;\n&lt;li&gt;POP3&lt;/li&gt;\n&lt;li&gt;SOAP&lt;/li&gt;\n&lt;li&gt;TCP&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"pandora\"&gt;&lt;a href=\"en/load-testing/concepts/load-generator.html#pandora\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Pandora&lt;/span&gt;&lt;/a&gt;Pandora&lt;/h2&gt;\n&lt;p&gt;Pandora is the main load generator in Load Testing. Pandora is written in Go and can support more than 100,000 concurrent connections and generate a load of up to 90,000 simple requests per second. Pandora features built-in testing tools for the following protocols:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;gRPC&lt;/li&gt;\n&lt;li&gt;HTTP/2&lt;/li&gt;\n&lt;li&gt;HTTP(S)&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;You can use Pandora as a framework for developing custom versions. This allows you to generate a scenario-based load and to load most protocols that have client libraries written in Go (such as WebSocket, PostgreSQL, or DNS).&lt;/p&gt;\n&lt;h2 id=\"phantom\"&gt;&lt;a href=\"en/load-testing/concepts/load-generator.html#phantom\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Phantom&lt;/span&gt;&lt;/a&gt;Phantom&lt;/h2&gt;\n&lt;p&gt;A low-level generator for loading applications over HTTP and HTTPS. It can generate more than 100,000 requests per seconds and support more than 50,000 concurrent connections to a service. It uses vCPU and memory efficiently, but may require a large disk size. To generate the load, Phantom saves all the payloads to be sent to the service during load testing to the disk.&lt;/p&gt;\n&lt;h2 id=\"examples\"&gt;&lt;a href=\"en/load-testing/concepts/load-generator.html#examples\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Use cases&lt;/span&gt;&lt;/a&gt;Use cases&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/load-testing/tutorials/loadtesting-jmeter.html\"&gt;JMeter load testing&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/load-testing/tutorials/loadtesting-http-scenario-pandora.html\"&gt;Scripted HTTP load testing with Pandora&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/load-testing/tutorials/loadtesting-https-phantom.html\"&gt;Fixed-load HTTPS testing with Phantom&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/load-testing/tutorials/loadtesting-https-pandora.html\"&gt;Step-load HTTPS testing with Pandora&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/load-testing/tutorials/loadtesting-grpc.html\"&gt;Load testing a gRPC service&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"JMeter","href":"en/load-testing/concepts/load-generator.html#jmeter","level":2},{"title":"Pandora","href":"en/load-testing/concepts/load-generator.html#pandora","level":2},{"title":"Phantom","href":"en/load-testing/concepts/load-generator.html#phantom","level":2},{"title":"Use cases","href":"en/load-testing/concepts/load-generator.html#examples","level":2}],"title":"Load generators"},"router":{"pathname":"en/load-testing/concepts/load-generator","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/load-testing/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

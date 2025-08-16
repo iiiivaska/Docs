@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Квоты и лимиты в Yandex Cloud CDN | Yandex Cloud CDN</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="В сервисе Cloud CDN действуют лимиты и квоты на количество CDN-ресурсов в одном облаке, запросов на очистку кеша в минуту, путей к файлам в одном запросе на очистку кеша запросов на предзагрузку файлов в минуту, а также количество путей к предзагружаемым файлам в одном запросе. Более подробно об ограничениях в сервисах вы узнаете из этой статьи.">
+        <meta name="editable" content="false">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;В сервисе Yandex Cloud CDN действуют следующие ограничения:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"https://console.yandex.cloud/cloud?section=quotas\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;&lt;em&gt;Квоты&lt;/em&gt;&lt;/a&gt; — организационные ограничения, которые можно изменить по запросу в техническую поддержку.&lt;/li&gt;\n&lt;li&gt;&lt;em&gt;Лимиты&lt;/em&gt; — технические ограничения, обусловленные особенностями архитектуры Yandex Cloud. Изменить лимиты невозможно.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Если вам необходимо больше ресурсов, увеличьте квоты одним из способов:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"https://console.yandex.cloud/cloud?section=quotas\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Сформируйте запрос на увеличение&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;Обратитесь в &lt;a href=\"https://center.yandex.cloud/support\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;техническую поддержку&lt;/a&gt; и расскажите, какие потребляемые квоты нужно увеличить и на сколько.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Чтобы ваш запрос был рассмотрен, у вас должна быть &lt;a href=\"ru/cdn/iam/roles-reference.html#quota-manager-requestoperator\"&gt;роль&lt;/a&gt; &lt;code&gt;quota-manager.requestOperator&lt;/code&gt; или выше (&lt;code&gt;editor&lt;/code&gt; или &lt;code&gt;admin&lt;/code&gt;).&lt;/p&gt;\n&lt;p&gt;Управлять квотами позволяет сервис &lt;a href=\"ru/cdn/quota-manager/quickstart.html\"&gt;Cloud Quota Manager&lt;/a&gt;.&lt;/p&gt;\n&lt;h4 id=\"cdn-quotas\"&gt;&lt;a href=\"ru/cdn/concepts/limits.html#cdn-quotas\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Квоты&lt;/span&gt;&lt;/a&gt;Квоты&lt;/h4&gt;\n&lt;table&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;Вид ограничения&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;Значение&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;Количество &lt;a href=\"ru/cdn/concepts/resource.html\"&gt;CDN-ресурсов&lt;/a&gt; в одном облаке&lt;br /&gt;\n&lt;code&gt;cdn.resources.count&lt;/code&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;20&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n&lt;h4 id=\"cdn-limits\"&gt;&lt;a href=\"ru/cdn/concepts/limits.html#cdn-limits\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Лимиты&lt;/span&gt;&lt;/a&gt;Лимиты&lt;/h4&gt;\n&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th&gt;Вид ограничения&lt;/th&gt;\n&lt;th&gt;Значение&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;Количество запросов на &lt;a href=\"ru/cdn/concepts/caching.html#purge\"&gt;очистку кеша&lt;/a&gt; в минуту&lt;/td&gt;\n&lt;td&gt;1&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Количество путей к файлам в одном запросе на очистку кеша&lt;/td&gt;\n&lt;td&gt;10&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Количество запросов на &lt;a href=\"ru/cdn/concepts/caching.html#prefetch\"&gt;предзагрузку файлов&lt;/a&gt; в минуту&lt;/td&gt;\n&lt;td&gt;1&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Количество путей к предзагружаемым файлам в одном запросе&lt;/td&gt;\n&lt;td&gt;100&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Количество IP-адресов (префиксов подсети) в &lt;a href=\"ru/cdn/concepts/ip-address-acl.html#ip-list\"&gt;списке&lt;/a&gt; политики доступа по IP-адресам&lt;/td&gt;\n&lt;td&gt;100&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"В сервисе Cloud CDN действуют лимиты и квоты на количество CDN-ресурсов в одном облаке, запросов на очистку кеша в минуту, путей к файлам в одном запросе на очистку кеша запросов на предзагрузку файлов в минуту, а также количество путей к предзагружаемым файлам в одном запросе. Более подробно об ограничениях в сервисах вы узнаете из этой статьи."}],"title":"Квоты и лимиты в Yandex Cloud CDN","description":"В сервисе Cloud CDN действуют лимиты и квоты на количество CDN-ресурсов в одном облаке, запросов на очистку кеша в минуту, путей к файлам в одном запросе на очистку кеша запросов на предзагрузку файлов в минуту, а также количество путей к предзагружаемым файлам в одном запросе. Более подробно об ограничениях в сервисах вы узнаете из этой статьи.","editable":false},"headings":[],"title":"Квоты и лимиты в Cloud CDN"},"router":{"pathname":"ru/cdn/concepts/limits","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/cdn/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

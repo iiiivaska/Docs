@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Yandex Managed Service for Sharded PostgreSQL storage | Yandex Managed Service for Sharded PostgreSQL</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="In this article, you will learn what a storage is in Managed Service for Sharded PostgreSQL and how to select the right disk type when creating a cluster.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;At the &lt;a href=\"en/overview/concepts/launch-stages.html\"&gt;Preview&lt;/a&gt; stage, Managed Service for Sharded PostgreSQL does not use a storage, but you cannot create a cluster without one. You will need a storage later to aggregate data that does not fit into the RAM of the &lt;code&gt;SPQRINFRA&lt;/code&gt; and &lt;code&gt;SPQRROUTER&lt;/code&gt; hosts.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;With Managed Service for Sharded PostgreSQL, you can use network storage drives to set up your cluster storage. Network drives are based on network blocks, which are virtual disks in the Yandex Cloud infrastructure.&lt;/p&gt;\n&lt;p&gt;Your storage can use the following disk types:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;strong&gt;Network HDD&lt;/strong&gt; (&lt;code&gt;network-hdd&lt;/code&gt;): Standard network drive; HDD network block storage.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;strong&gt;Network SSD&lt;/strong&gt; (&lt;code&gt;network-ssd&lt;/code&gt;): Fast network drive; SSD network block storage.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Up to 5% of disk space is reserved for system use, so the disks may have less available space than indicated when creating a cluster.&lt;/p&gt;\n&lt;p&gt;For more information about sizes and performance of different disk types, see the &lt;a href=\"en/compute/concepts/limits.html#compute-limits-disks\"&gt;Yandex Compute Cloud documentation&lt;/a&gt;.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;In Managed Service for Sharded PostgreSQL, the number of hosts you can create together with a cluster depends on the sharding type rather than on the selected disk type:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;Standard sharding: One to seven &lt;code&gt;SPQRINFRA&lt;/code&gt; hosts. To ensure that your cluster is fault-tolerant, we recommend creating at least three &lt;code&gt;SPQRINFRA&lt;/code&gt; hosts in different availability zones.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Advanced sharding:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;At least one &lt;code&gt;SPQRROUTER&lt;/code&gt; host. The maximum number of &lt;code&gt;SPQRROUTER&lt;/code&gt; hosts is not limited.&lt;/li&gt;\n&lt;li&gt;At least five &lt;code&gt;SPQRCOORDINATOR&lt;/code&gt; hosts. To ensure that such a cluster is fault-tolerant, we recommend creating three &lt;code&gt;SPQRCOORDINATOR&lt;/code&gt; hosts in different availability zones.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"In this article, you will learn what a storage is in Managed Service for Sharded PostgreSQL and how to select the right disk type when creating a cluster."}],"title":"Yandex Managed Service for Sharded PostgreSQL storage","description":"In this article, you will learn what a storage is in Managed Service for Sharded PostgreSQL and how to select the right disk type when creating a cluster."},"headings":[],"title":"Yandex Managed Service for Sharded PostgreSQL storage"},"router":{"pathname":"en/managed-spqr/concepts/storage","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/managed-spqr/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Video API: gRPC reference | Yandex Cloud Video</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="editable" content="false">
+        <meta name="sourcePath" content="en/_api-ref-grpc/video/v1/api-ref/grpc/index.md">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Actions are performed by making RPC calls. For more information about API architecture, see &lt;a href=\"/docs/api-design-guide/\"&gt;API Concepts&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Interface definitions&lt;/strong&gt; available at &lt;a href=\"https://github.com/yandex-cloud/cloudapi/tree/master/yandex/cloud/video/v1\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;GitHub&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Service URL&lt;/strong&gt;: &lt;code&gt;https://video.api.cloud.yandex.net&lt;/code&gt;&lt;/p&gt;\n&lt;table&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;Service&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;Description&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;a href=\"ru/video/api-ref/grpc/Channel/index.html\"&gt;Channel&lt;/a&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;Channel management service.&lt;br /&gt;\nProvides methods for creating, retrieving, updating, and deleting channels,&lt;br /&gt;\nas well as managing channel-related operations such as access control.&lt;br /&gt;\nChannels serve as containers for videos and streams in an organization.&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;a href=\"ru/video/api-ref/grpc/Episode/index.html\"&gt;Episode&lt;/a&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;Episode management service.&lt;br /&gt;\nProvides methods for creating, retrieving, updating, and deleting episodes,&lt;br /&gt;\nwhich represent specific time segments of streams&lt;br /&gt;\nthat can be individually accessed, managed, and published.&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;a href=\"ru/video/api-ref/grpc/Operation/index.html\"&gt;Operation&lt;/a&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;A set of methods for managing operations for asynchronous API requests.&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;a href=\"ru/video/api-ref/grpc/Playlist/index.html\"&gt;Playlist&lt;/a&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;Playlist management service.&lt;br /&gt;\nProvides methods for creating, retrieving, updating, and deleting playlists,&lt;br /&gt;\nwhich are collections of videos or episodes that can be played sequentially.&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;a href=\"ru/video/api-ref/grpc/StreamLine/index.html\"&gt;StreamLine&lt;/a&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;Stream line management service.&lt;br /&gt;\nProvides methods for creating, retrieving, updating, and deleting stream lines,&lt;br /&gt;\nwhich define the technical configuration for receiving and processing video signals.&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;a href=\"ru/video/api-ref/grpc/Stream/index.html\"&gt;Stream&lt;/a&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;Stream management service.&lt;br /&gt;\nProvides methods for creating, retrieving, updating, and deleting live streams,&lt;br /&gt;\nas well as managing stream-related operations&lt;br /&gt;\nsuch as publishing, stopping, and generating playback URLs.&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;a href=\"ru/video/api-ref/grpc/StylePreset/index.html\"&gt;StylePreset&lt;/a&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;StylePreset management service.&lt;br /&gt;\nProvides methods for creating, retrieving, updating, and deleting style presets,&lt;br /&gt;\nwhich define the visual appearance and layout of video players and associated widgets.&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;a href=\"ru/video/api-ref/grpc/Subtitle/index.html\"&gt;Subtitle&lt;/a&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;Subtitle management service.&lt;br /&gt;\nProvides methods for creating, retrieving, updating, and deleting subtitles,&lt;br /&gt;\nwhich provide text translations or transcriptions of video content in various languages.&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;a href=\"ru/video/api-ref/grpc/Thumbnail/index.html\"&gt;Thumbnail&lt;/a&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;Thumbnail management service.&lt;br /&gt;\nProvides methods for creating, retrieving, and managing thumbnail images&lt;br /&gt;\nthat can be associated with various resources such as videos, streams, episodes, and channels.&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;a href=\"ru/video/api-ref/grpc/Video/index.html\"&gt;Video&lt;/a&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;Video management service.&lt;br /&gt;\nProvides methods for creating, retrieving, updating, and deleting videos,&lt;br /&gt;\nas well as managing video-related operations such as transcoding, publishing,&lt;br /&gt;\nand generating playback URLs.&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}],"editable":false,"sourcePath":"en/_api-ref-grpc/video/v1/api-ref/grpc/index.md"},"headings":[],"title":"Video API: gRPC reference"},"router":{"pathname":"ru/video/api-ref/grpc/index","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/video/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

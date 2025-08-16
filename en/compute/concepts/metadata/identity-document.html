@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Identity document in Compute Cloud VMs | Yandex Compute Cloud</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="In this article, you will learn about an identity document in the Yandex Compute Cloud VM metadata service.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;When you create a VM, an identity document that stores information about the VM is generated. It contains the IDs of the VM, Marketplace product, disk image, etc. VMs can request information about themselves from the metadata service.&lt;/p&gt;\n&lt;p&gt;For more information on how to get an identity document, see &lt;a href=\"en/compute/operations/vm-metadata/get-identity-document.html\"&gt;Getting a VM instance identity document&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"signed-identity-documents\"&gt;&lt;a href=\"en/compute/concepts/metadata/identity-document.html#signed-identity-documents\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Signed identity documents&lt;/span&gt;&lt;/a&gt;Signed identity documents&lt;/h2&gt;\n&lt;p&gt;If intending to use the contents of an identity document for critical tasks, you should check its contents and confirm its authenticity prior to using it.&lt;/p&gt;\n&lt;p&gt;Apart from identity documents, the VM &lt;a href=\"en/compute/concepts/vm-metadata.html\"&gt;metadata service&lt;/a&gt; provides their cryptographic signatures. You can use these signatures to verify the document's origin, authenticity, and integrity.&lt;/p&gt;\n&lt;p&gt;For more information on how to check the contents of the identity document and validate it, see &lt;a href=\"en/compute/operations/vm-metadata/get-identity-document.html#check-id-signature\"&gt;Checking identity document signature&lt;/a&gt;.&lt;/p&gt;\n&lt;h4 id=\"see-also\"&gt;&lt;a href=\"en/compute/concepts/metadata/identity-document.html#see-also\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;See also&lt;/span&gt;&lt;/a&gt;See also&lt;/h4&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/compute/operations/vm-metadata/get-identity-document.html\"&gt;Getting a VM identity document&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/compute/concepts/vm-metadata.html\"&gt;VM metadata&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/compute/concepts/metadata/directories.html\"&gt;Metadata folders&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/compute/concepts/metadata/public-image-keys.html\"&gt;Keys processed in public images Yandex Cloud&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/compute/concepts/metadata/sending-metadata.html\"&gt;Transferring metadata to VM instances&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/compute/concepts/metadata/accessing-metadata.html\"&gt;Access to VM instance metadata&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"In this article, you will learn about an identity document in the Yandex Compute Cloud VM metadata service."}],"title":"Identity document in Compute Cloud VMs","description":"In this article, you will learn about an identity document in the Yandex Compute Cloud VM metadata service."},"headings":[{"title":"Signed identity documents","href":"en/compute/concepts/metadata/identity-document.html#signed-identity-documents","level":2}],"title":"Identity document"},"router":{"pathname":"en/compute/concepts/metadata/identity-document","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/compute/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

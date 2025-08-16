@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Использование pg_cron в Managed Service for PostgreSQL | Yandex Managed Service for PostgreSQL</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Расширение &lt;a href=\"https://github.com/citusdata/pg_cron\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;pg_cron&lt;/a&gt; — это планировщик задач, который позволяет добавлять в базу данных задачи по расписанию и выполнять SQL-запросы прямо из задачи.&lt;/p&gt;\n&lt;h2 id=\"pg_cron-install\"&gt;&lt;a href=\"ru/managed-postgresql/operations/extensions/pg_cron.html#pg_cron-install\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Установить расширение pg_cron в кластер PostgreSQL&lt;/span&gt;&lt;/a&gt;Установить расширение pg_cron в кластер PostgreSQL&lt;/h2&gt;\n&lt;p&gt;Чтобы установить расширение &lt;code&gt;pg_cron&lt;/code&gt; в кластер PostgreSQL:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;a href=\"ru/managed-postgresql/operations/extensions/cluster-extensions.html#libraries-connection\"&gt;Подключите к кластеру библиотеку общего пользования&lt;/a&gt; с именем &lt;code&gt;pg_cron&lt;/code&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;a href=\"ru/managed-postgresql/operations/extensions/cluster-extensions.html#update-extensions\"&gt;Добавьте расширение&lt;/a&gt; &lt;code&gt;pg_cron&lt;/code&gt; к одной из баз данных. Подключить расширение к двум базам данных нельзя.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-warning\" note-type=\"warning\"&gt;&lt;p class=\"yfm-note-title\"&gt;Важно&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Установка расширения &lt;code&gt;pg_cron&lt;/code&gt; приведет к последовательной перезагрузке PostgreSQL на всех хостах кластера.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;a href=\"ru/managed-postgresql/operations/grant.html#grant-privilege\"&gt;Добавьте пользователю&lt;/a&gt;, который будет управлять задачами, &lt;a href=\"ru/managed-postgresql/concepts/roles.html#mdb-admin\"&gt;роль &lt;code&gt;mdb_admin&lt;/code&gt;&lt;/a&gt; или &lt;a href=\"ru/managed-postgresql/concepts/roles.html#mdb-superuser\"&gt;роль &lt;code&gt;mdb_superuser&lt;/code&gt;&lt;/a&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ol&gt;\n&lt;p&gt;В выбранной базе данных появится схема &lt;code&gt;cron&lt;/code&gt; с таблицами и функциями, необходимыми для работы расширения:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;Таблицы:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;code&gt;cron.job&lt;/code&gt; — содержит запланированные задачи. Разрешена команда &lt;code&gt;SELECT&lt;/code&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;cron.job_run_details&lt;/code&gt; — содержит историю запусков расширения. Разрешены команды &lt;code&gt;SELECT&lt;/code&gt;, &lt;code&gt;UPDATE&lt;/code&gt;, &lt;code&gt;DELETE&lt;/code&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Функции:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;code&gt;schedule&lt;/code&gt; — создает задачу в базе данных, в которой установлено расширение &lt;code&gt;pg_cron&lt;/code&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;schedule_in_database&lt;/code&gt; — создает задачу в другой базе данных.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;unschedule&lt;/code&gt; — удаляет задачу.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;alter_job&lt;/code&gt; — изменяет задачу.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Подробнее о расширении &lt;code&gt;pg_cron&lt;/code&gt; см. в &lt;a href=\"https://github.com/citusdata/pg_cron\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;официальной документации&lt;/a&gt;.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Установить расширение pg_cron в кластер PostgreSQL","href":"ru/managed-postgresql/operations/extensions/pg_cron.html#pg_cron-install","level":2}],"title":"Использование pg_cron в Managed Service for PostgreSQL"},"router":{"pathname":"ru/managed-postgresql/operations/extensions/pg_cron","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/managed-postgresql/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

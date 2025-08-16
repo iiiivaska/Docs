@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>How to export logs from Cloud Logging to Object Storage | Yandex Cloud Logging</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="In this guide, you will learn how to export logs from Cloud Logging to Object Storage.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+        <link type="text/css" rel="stylesheet" href="_assets/tabs-extension.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;To start log export, the user or service account must have the &lt;code&gt;logging.editor&lt;/code&gt; &lt;a href=\"en/iam/roles-reference.html#logging-roles\"&gt;role&lt;/a&gt; or higher.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;div class=\"yfm-tabs\" data-diplodoc-group=\"instructions\" data-diplodoc-variant=\"regular\"&gt;\n&lt;div class=\"yfm-tab-list\" role=\"tablist\"&gt;\n&lt;div data-diplodoc-id=\"console\" data-diplodoc-key=\"console\" class=\"yfm-tab yfm-tab-group active\" role=\"tab\" tabindex=\"0\" data-diplodoc-is-active=\"true\"&gt;Management console&lt;/div&gt;\n&lt;div data-diplodoc-id=\"api\" data-diplodoc-key=\"api\" class=\"yfm-tab yfm-tab-group\" role=\"tab\" tabindex=\"-1\" data-diplodoc-is-active=\"false\"&gt;API&lt;/div&gt;\n&lt;/div&gt;\n&lt;div id=\"wtvfrv4h\" class=\"yfm-tab-panel active\" role=\"tabpanel\" data-title=\"Management console\"&gt;\n&lt;ol&gt;\n&lt;li&gt;In the &lt;a href=\"https://console.yandex.cloud\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;management console&lt;/a&gt;, go to the folder containing your log group and log sink.&lt;/li&gt;\n&lt;li&gt;Select &lt;strong&gt;Cloud Logging&lt;/strong&gt;.&lt;/li&gt;\n&lt;li&gt;Select the log group from which you want to export logs.&lt;/li&gt;\n&lt;li&gt;Navigate to the &lt;strong&gt;Logs&lt;/strong&gt; tab.&lt;/li&gt;\n&lt;li&gt;To the right of the &lt;strong&gt;Run&lt;/strong&gt; button, click &lt;svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" fill=\"none\" viewBox=\"0 0 16 16\"&gt;&lt;path fill=\"currentColor\" fill-rule=\"evenodd\" d=\"M2.97 5.47a.75.75 0 0 1 1.06 0L8 9.44l3.97-3.97a.75.75 0 1 1 1.06 1.06l-4.5 4.5a.75.75 0 0 1-1.06 0l-4.5-4.5a.75.75 0 0 1 0-1.06\" clip-rule=\"evenodd\"&gt;&lt;/path&gt;&lt;/svg&gt; → &lt;strong&gt;Export logs&lt;/strong&gt;.&lt;/li&gt;\n&lt;li&gt;In the window that opens:\n&lt;ol&gt;\n&lt;li&gt;Specify the export period.&lt;/li&gt;\n&lt;li&gt;Select the log sink.&lt;/li&gt;\n&lt;li&gt;Enter a name for the export file.&lt;/li&gt;\n&lt;li&gt;Click &lt;strong&gt;Export logs&lt;/strong&gt;.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;/li&gt;\n&lt;/ol&gt;\n&lt;p&gt;The file will be saved to the bucket specified in the settings of the log sink you selected.&lt;/p&gt;\n&lt;/div&gt;\n&lt;div id=\"v8jki920\" class=\"yfm-tab-panel\" role=\"tabpanel\" data-title=\"API\"&gt;\n&lt;p&gt;To export logs, use the &lt;a href=\"en/logging/api-ref/Export/run.html\"&gt;run&lt;/a&gt; REST API method for the &lt;a href=\"en/logging/api-ref/Export/index.html\"&gt;Export&lt;/a&gt; resource or the &lt;a href=\"en/logging/api-ref/grpc/Export/run.html\"&gt;ExportService/Run&lt;/a&gt; gRPC API call.&lt;/p&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;h4 id=\"see-also\"&gt;&lt;a href=\"en/logging/operations/export-logs.html#see-also\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;See also&lt;/span&gt;&lt;/a&gt;See also&lt;/h4&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/logging/tutorials/replicate-logs-to-storage.html\"&gt;Replicating logs to {{ objstorage-full-name }} using Fluent Bit&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/logging/tutorials/replicate-logs-to-storage-via-data-streams.html\"&gt;Replicating logs to {{ objstorage-full-name }} using {{ yds-full-name }}&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"In this guide, you will learn how to export logs from Cloud Logging to Object Storage."}],"style":["_assets/tabs-extension.css"],"script":["_assets/tabs-extension.js"],"title":"How to export logs from Cloud Logging to Object Storage","description":"In this guide, you will learn how to export logs from Cloud Logging to Object Storage."},"headings":[],"title":"Exporting logs to Object Storage"},"router":{"pathname":"en/logging/operations/export-logs","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/logging/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        <script type="application/javascript" defer src="_assets/tabs-extension.js"></script>
+        
+    </body>
+</html>

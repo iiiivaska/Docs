@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>FAQ about Yandex Container Solution | Yandex Container Solution</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="This page covers FAQ about Container Solution.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h4 id=\"auto-update\"&gt;&lt;a href=\"en/cos/qa/index.html#auto-update\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;How do I perform auto updates based on immutable tags?&lt;/span&gt;&lt;/a&gt;How do I perform auto updates based on immutable tags?&lt;/h4&gt;\n&lt;p&gt;Updating a Docker container will not work with &lt;a href=\"en/container-registry/concepts/docker-image.html#version\"&gt;tags&lt;/a&gt; that persist from version to version. We recommend using a new tag for each &lt;a href=\"en/cos/concepts/docker-image.html\"&gt;Docker image&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"before-you-begin\"&gt;&lt;a href=\"en/cos/qa/index.html#before-you-begin\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Getting started&lt;/span&gt;&lt;/a&gt;Getting started&lt;/h2&gt;\n&lt;p&gt;Using tags that persist from version to version has multiple disadvantages:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;When an issue occurs, finding its source is difficult if multiple identical &lt;a href=\"en/compute/concepts/vm.html\"&gt;VMs&lt;/a&gt; have the same tag but various code.&lt;/li&gt;\n&lt;li&gt;A VM cluster can be heterogeneous, e.g., if one VM has restarted and updated a Docker image.&lt;/li&gt;\n&lt;li&gt;It is difficult to distinguish between Docker image versions on a VM.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h4 id=\"create-container\"&gt;&lt;a href=\"en/cos/qa/index.html#create-container\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Unable to create a Docker container. Why is that?&lt;/span&gt;&lt;/a&gt;Unable to create a Docker container. Why is that?&lt;/h4&gt;\n&lt;div class=\"yfm-note yfm-accent-warning\" note-type=\"warning\"&gt;&lt;p class=\"yfm-note-title\"&gt;Важно&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;The &lt;a href=\"en/cos/concepts/coi-specifications.html#compose-spec\"&gt;Docker Compose specification&lt;/a&gt; does not support the &lt;code&gt;build&lt;/code&gt; instruction: Make sure to build a Docker image beforehand. In addition, the Docker Compose spec should not contain any links to other files, as the VM does not get these.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;ul&gt;\n&lt;li&gt;Make sure the Docker image name is correct.&lt;/li&gt;\n&lt;li&gt;Make sure the &lt;a href=\"en/iam/concepts/users/service-accounts.html\"&gt;service account&lt;/a&gt; linked to the VM has the &lt;code&gt;container-registry.images.puller&lt;/code&gt; permissions for the appropriate Docker image.&lt;/li&gt;\n&lt;li&gt;Make sure the VM has internet access.&lt;/li&gt;\n&lt;li&gt;You can also view &lt;a href=\"en/cos/error/index.html\"&gt;log errors&lt;/a&gt; by running the &lt;code&gt;sudo journalctl -eu yc-container-daemon&lt;/code&gt; command on the VM.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h4 id=\"port\"&gt;&lt;a href=\"en/cos/qa/index.html#port\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;How can I close a port for public access and leave it accessible within the network?&lt;/span&gt;&lt;/a&gt;How can I close a port for public access and leave it accessible within the network?&lt;/h4&gt;\n&lt;ul&gt;\n&lt;li&gt;When using a standard Container Optimized Image, i.e., one Docker container configured using parameters, all ports that are open in the container will also be open on the host.&lt;/li&gt;\n&lt;li&gt;If you need other &lt;a href=\"en/vpc/concepts/network.html#network\"&gt;network&lt;/a&gt; settings for Docker containers, you can employ them using a Container Optimized Image with the Docker Compose spec.&lt;/li&gt;\n&lt;li&gt;To make your Docker container port open on the host while disabling internet access, you can use &lt;a href=\"en/vpc/concepts/security-groups.html\"&gt;security groups&lt;/a&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"This page covers FAQ about Container Solution."}],"title":"FAQ about Yandex Container Solution","description":"This page covers FAQ about Container Solution."},"headings":[{"title":"Getting started","href":"en/cos/qa/index.html#before-you-begin","level":2}],"title":"FAQ about Container Solution"},"router":{"pathname":"en/cos/qa/index","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/cos/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

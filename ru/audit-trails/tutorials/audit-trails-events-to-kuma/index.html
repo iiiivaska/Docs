@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Загрузка аудитных логов в SIEM KUMA | Yandex Audit Trails</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="canonical" content="https://yandex.cloud/ru/docs/tutorials/security/audit-trails-events-to-kuma">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;В данном руководстве вы создадите &lt;a href=\"ru/audit-trails/audit-trails/concepts/trail.html\"&gt;трейл&lt;/a&gt; Audit Trails, который будет передавать аудитные логи в коллектор &lt;a href=\"https://www.kaspersky.ru/enterprise-security/unified-monitoring-and-analysis-platform\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;KUMA&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;&lt;a href=\"https://support.kaspersky.com/help/KUMA/3.2/ru-RU/290821.htm\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Решение&lt;/a&gt;, которое описано в руководстве, работает по следующей схеме:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;Трейл загружает логи в &lt;a href=\"ru/audit-trails/storage/concepts/bucket.html\"&gt;бакет&lt;/a&gt; Yandex Object Storage с включенным &lt;a href=\"ru/audit-trails/storage/concepts/encryption.html\"&gt;шифрованием&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;Бакет монтируется как часть &lt;a href=\"https://ru.wikipedia.org/wiki/Filesystem_in_Userspace\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;файловой системы&lt;/a&gt; на сервере с установленным коллектором KUMA.&lt;/li&gt;\n&lt;li&gt;Коллектор KUMA получает и передает на обработку данные событий из смонтированного бакета.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;p&gt;Вы можете создать инфраструктуру для загрузки аудитных логов с помощью следующих инструментов:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/audit-trails/tutorials/audit-trails-events-to-kuma/console.html\"&gt;Консоль управления, CLI&lt;/a&gt; — используйте консоль управления Yandex Cloud, CLI или API чтобы создать инфраструктуру в пошаговом режиме.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/audit-trails/tutorials/audit-trails-events-to-kuma/terraform.html\"&gt;Terraform&lt;/a&gt; — используйте этот способ, чтобы упростить создание ресурсов и управление ими, используя подход «инфраструктура как код» (IaC). Скачайте пример конфигурации Terraform, а затем разверните инфраструктуру с помощью &lt;a href=\"https://terraform-provider.yandexcloud.net\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Terraform-провайдера Yandex Cloud&lt;/a&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}],"canonical":"https://yandex.cloud/ru/docs/tutorials/security/audit-trails-events-to-kuma"},"headings":[],"title":"Загрузка аудитных логов в SIEM KUMA"},"router":{"pathname":"ru/audit-trails/tutorials/audit-trails-events-to-kuma/index","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/audit-trails/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

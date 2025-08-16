@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Сервис | Yandex Managed Service for Kubernetes</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;В кластере Kubernetes каждый под имеет внутренний IP-адрес. Поды создаются и удаляются, и их IP-адреса меняются, поэтому использование IP-адресов подов напрямую не имеет смысла. Чтобы получить постоянный доступ к подам и отказаться от использования их внутренних IP-адресов, используйте &lt;em&gt;сервис&lt;/em&gt;.&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;Сервис&lt;/em&gt; — это &lt;a href=\"https://kubernetes.io/docs/reference/kubernetes-api/service-resources/service-v1\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;объект API Kubernetes (Service)&lt;/a&gt;, предназначенный для предоставления доступа к приложению, запущенному в виде набора подов в кластере Kubernetes.&lt;/p&gt;\n&lt;p&gt;С помощью сервиса вы получаете постоянный IP-адрес, который будет существовать на протяжении всего жизненного цикла сервиса, даже при изменении IP-адресов подов. Сервис также обеспечивает балансировку нагрузки. Клиенты отправляют запросы на один IP-адрес, и их запросы балансируются между подами, которые принадлежат сервису.&lt;/p&gt;\n&lt;p&gt;Набор подов, принадлежащих сервису, определяется селектором. Селектор задается пользователем при создании пода и позволяет фильтровать список ресурсов на основе меток — пар ключ-значение, прикрепленных к ресурсу. Под принадлежит сервису, если имеет все Kubernetes-метки, указанные в селекторе.&lt;/p&gt;\n&lt;p&gt;В зависимости от задачи вы можете использовать сервисы &lt;a href=\"ru/managed-kubernetes/concepts/service.html#type\"&gt;различных типов&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"type\"&gt;&lt;a href=\"ru/managed-kubernetes/concepts/service.html#type\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Типы сервисов&lt;/span&gt;&lt;/a&gt;Типы сервисов&lt;/h2&gt;\n&lt;p&gt;В кластерах Kubernetes можно использовать различные типы сервисов, в том числе:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;code&gt;ClusterIP&lt;/code&gt;\n&lt;ul&gt;\n&lt;li&gt;Доступ к сервису существует только внутри сети кластера Kubernetes по внутреннему IP-адресу.&lt;/li&gt;\n&lt;li&gt;Не требует использования дополнительных облачных ресурсов.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;NodePort&lt;/code&gt; — расширение типа &lt;code&gt;ClusterIP&lt;/code&gt;.\n&lt;ul&gt;\n&lt;li&gt;Обеспечивает доступ к сервису по внутренним или публичным IP-адресам узлов кластера Kubernetes.&lt;/li&gt;\n&lt;li&gt;Не требует использования дополнительных облачных ресурсов.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;LoadBalancer&lt;/code&gt; — расширение типа &lt;code&gt;NodePort&lt;/code&gt;.\n&lt;ul&gt;\n&lt;li&gt;Обеспечивает доступ к сервису через создаваемый облачный сетевой балансировщик нагрузки.&lt;/li&gt;\n&lt;li&gt;Требует использования дополнительных облачных ресурсов — сетевого балансировщика нагрузки.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Чтобы &lt;a href=\"ru/managed-kubernetes/operations/create-load-balancer.html\"&gt;опубликовать приложение&lt;/a&gt;, используйте сервис типа &lt;code&gt;LoadBalancer&lt;/code&gt; на основе &lt;a href=\"ru/network-load-balancer/concepts/index.html\"&gt;сетевого балансировщика нагрузки&lt;/a&gt; с публичным или внутренним IP-адресом.&lt;/p&gt;\n&lt;p&gt;Если необходима &lt;a href=\"ru/vpc/ddos-protection/index.html\"&gt;защита от DDoS&lt;/a&gt;, &lt;a href=\"ru/vpc/operations/enable-ddos-protection.html\"&gt;зарезервируйте&lt;/a&gt; публичный IP-адрес со включенной защитой и &lt;a href=\"ru/managed-kubernetes/operations/create-load-balancer.html#advanced\"&gt;укажите&lt;/a&gt; его с помощью опции &lt;code&gt;loadBalancerIP&lt;/code&gt;.&lt;/p&gt;\n&lt;p&gt;Подробнее о типах сервисов читайте в &lt;a href=\"https://kubernetes.io/docs/concepts/services-networking/service/#publishing-services-service-types\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;документации Kubernetes&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"examples\"&gt;&lt;a href=\"ru/managed-kubernetes/concepts/service.html#examples\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Примеры использования&lt;/span&gt;&lt;/a&gt;Примеры использования&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/managed-kubernetes/tutorials/marketplace/jaeger-over-ydb.html\"&gt;Использование Jaeger для трассировки запросов в Managed Service for YDB&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h4 id=\"see-also\"&gt;&lt;a href=\"ru/managed-kubernetes/concepts/service.html#see-also\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;См. также&lt;/span&gt;&lt;/a&gt;См. также&lt;/h4&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/managed-kubernetes/operations/create-load-balancer.html\"&gt;Обеспечение доступа к приложению, запущенному в кластере Kubernetes&lt;/a&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Типы сервисов","href":"ru/managed-kubernetes/concepts/service.html#type","level":2},{"title":"Примеры использования","href":"ru/managed-kubernetes/concepts/service.html#examples","level":2}],"title":"Сервис"},"router":{"pathname":"ru/managed-kubernetes/concepts/service","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/managed-kubernetes/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

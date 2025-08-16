@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../" />
+        <title>Поддерживаемые форматы аудио в Yandex SpeechKit | Yandex SpeechKit</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="SpeechKit позволяет распознавать и синтезировать аудио в форматах LPCM, OggOpus и MP3.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;SpeechKit позволяет распознавать и синтезировать аудио в форматах:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;LPCM&lt;/li&gt;\n&lt;li&gt;OggOpus&lt;/li&gt;\n&lt;li&gt;MP3&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h4 id=\"lpcm\"&gt;&lt;a href=\"ru/speechkit/formats.html#lpcm\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;LPCM&lt;/span&gt;&lt;/a&gt;LPCM&lt;/h4&gt;\n&lt;p&gt;&lt;a href=\"https://ru.wikipedia.org/wiki/%D0%98%D0%BC%D0%BF%D1%83%D0%BB%D1%8C%D1%81%D0%BD%D0%BE-%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0%D1%8F_%D0%BC%D0%BE%D0%B4%D1%83%D0%BB%D1%8F%D1%86%D0%B8%D1%8F\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Linear pulse-code modulation&lt;/a&gt; без WAV-заголовка.&lt;/p&gt;\n&lt;p&gt;Характеристики аудио в этом формате:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;Частота дискретизации:&lt;/p&gt;\n&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th&gt;Версия API&lt;/th&gt;\n&lt;th&gt;Допустимые значения&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;a href=\"ru/speechkit/tts/index.html\"&gt;API v1 синтеза&lt;/a&gt;&lt;/td&gt;\n&lt;td&gt;8, 16 или 48 кГц&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;a href=\"ru/speechkit/tts-v3/api-ref/grpc/index.html\"&gt;API v3 синтеза&lt;/a&gt;&lt;/td&gt;\n&lt;td&gt;любое значение от 8 до 48 кГц&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;a href=\"ru/speechkit/stt/index.html\"&gt;API v2 распознавания&lt;/a&gt;&lt;/td&gt;\n&lt;td&gt;8, 16 или 48 кГц&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;a href=\"ru/speechkit/stt-v3/api-ref/grpc/index.html\"&gt;API v3 распознавания&lt;/a&gt;&lt;/td&gt;\n&lt;td&gt;8, 16 или 48 кГц&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Разрядность квантования — 16 бит.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Порядок байтов — обратный (little-endian).&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Аудиоданные хранятся как знаковые числа (signed integer).&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h4 id=\"OggOpus\"&gt;&lt;a href=\"ru/speechkit/formats.html#OggOpus\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;OggOpus&lt;/span&gt;&lt;/a&gt;OggOpus&lt;/h4&gt;\n&lt;p&gt;&lt;a href=\"https://wiki.xiph.org/OggOpus\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;OggOpus&lt;/a&gt; — данные закодированы с помощью аудиокодека OPUS и упакованы в контейнер OGG.&lt;/p&gt;\n&lt;p&gt;SpeechKit распознает и синтезирует OggOpus без ограничений на качество и заголовки аудиофайлов.&lt;/p&gt;\n&lt;h4 id=\"MP3\"&gt;&lt;a href=\"ru/speechkit/formats.html#MP3\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;MP3&lt;/span&gt;&lt;/a&gt;MP3&lt;/h4&gt;\n&lt;p&gt;&lt;a href=\"https://ru.wikipedia.org/wiki/MP3\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;MP3&lt;/a&gt; — данные закодированы с помощью аудиокодека MPEG-1/2/2.5 Layer III и упакованы в контейнер MP3.&lt;/p&gt;\n&lt;p&gt;SpeechKit распознает MP3 без ограничений на качество и заголовки аудиофайлов.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-warning\" note-type=\"warning\"&gt;&lt;p class=\"yfm-note-title\"&gt;Важно&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Формат MP3 не поддерживается в API v1 &lt;a href=\"ru/speechkit/stt/api/request-api.html\"&gt;синхронного&lt;/a&gt; распознавания и API v2 &lt;a href=\"ru/speechkit/stt/api/streaming-api.html\"&gt;потокового&lt;/a&gt; распознавания.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"SpeechKit позволяет распознавать и синтезировать аудио в форматах LPCM, OggOpus и MP3."}],"title":"Поддерживаемые форматы аудио в Yandex SpeechKit","description":"SpeechKit позволяет распознавать и синтезировать аудио в форматах LPCM, OggOpus и MP3."},"headings":[],"title":"Поддерживаемые форматы аудио"},"router":{"pathname":"ru/speechkit/formats","depth":3,"base":"../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/speechkit/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Декомиссия подкластеров и хостов Yandex Data Processing | Yandex Data Processing</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Декомиссия — процедура уменьшения мощности кластера (числа хостов и их класса) без его остановки и прерывания рабочей нагрузки. Декомиссия поддерживается для кластеров Yandex Data Processing версии 1.2 и выше.&lt;/p&gt;\n&lt;p&gt;В Yandex Data Processing декомиссия реализована на основе &lt;a href=\"https://hadoop.apache.org/docs/current/hadoop-yarn/hadoop-yarn-site/YARN.html\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;YARN&lt;/a&gt; и &lt;a href=\"https://hadoop.apache.org/docs/current/hadoop-project-dist/hadoop-hdfs/HdfsDesign.html\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;HDFS&lt;/a&gt;. При выполнении декомиссии уже запущенные пользовательские задания не будут прерваны, а данные не будут потеряны.&lt;/p&gt;\n&lt;p&gt;Для подкластеров YARN вы можете задать таймаут декомиссии. В этом случае кластер будет ждать завершения текущих операций, но не более указанного времени. Без таймаута хосты подкластера завершают свою работу немедленно. Выводимые из состава хосты не будут брать новые операции и данные.&lt;/p&gt;\n&lt;p&gt;Длительность декомиссии зависит от таймаута и времени, потраченного на модификацию кластера. Максимальный таймаут — 24 часа. Максимальная длительность операций над кластером — 1 час.&lt;/p&gt;\n&lt;p&gt;Декомиссия ресурсов подкластеров YARN запускается при:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;изменении класса хостов;&lt;/li&gt;\n&lt;li&gt;увеличении размера диска;&lt;/li&gt;\n&lt;li&gt;уменьшении числа хостов в подкластерах для обработки данных.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Декомиссия ресурсов подкластеров HDFS запускается при уменьшении числа хостов в подкластерах для хранения данных.&lt;/p&gt;\n&lt;p&gt;Если для изменения кластера нужна перезагрузка хостов:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;Редактируемые или удаляемые хосты добавляются в список &lt;code&gt;excluded&lt;/code&gt; в YARN.&lt;/li&gt;\n&lt;li&gt;На хостах из списка &lt;code&gt;excluded&lt;/code&gt; не запускаются новые задания. По мере того как запущенные задания завершаются, хосты обновляются и перезагружаются.&lt;/li&gt;\n&lt;li&gt;Если задания не успевают завершиться до окончания таймаута декомиссии, они завершаются принудительно и хост обновляется и перезагружается.&lt;/li&gt;\n&lt;li&gt;После перезагрузки хосты удаляются из списка &lt;code&gt;excluded&lt;/code&gt;.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;p&gt;Когда все хосты перейдут в статус &lt;code&gt;Alive&lt;/code&gt;, декомиссия считается завершенной.&lt;/p&gt;\n&lt;p&gt;Подробнее о декомиссии подкластеров YARN читайте в &lt;a href=\"http://hadoop.apache.org/docs/current/hadoop-yarn/hadoop-yarn-site/GracefulDecommission.html\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;документации Apache Hadoop&lt;/a&gt;.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[],"title":"Декомиссия подкластеров и хостов Yandex Data Processing"},"router":{"pathname":"ru/data-proc/concepts/decommission","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/data-proc/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

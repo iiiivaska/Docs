@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Yandex Audit Trails metrics | Yandex Monitoring</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="In this tutorial, you will learn about Audit Trails metrics.">
+        <meta name="editable" content="false">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;This section describes &lt;a href=\"en/audit-trails/\"&gt;Audit Trails&lt;/a&gt; metrics delivered to Monitoring.&lt;/p&gt;\n&lt;p&gt;The &lt;code&gt;name&lt;/code&gt; label contains the metric name.&lt;/p&gt;\n&lt;p&gt;Labels shared by all Audit Trails metrics:&lt;/p&gt;\n&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th&gt;Label&lt;/th&gt;\n&lt;th&gt;Value&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;service&lt;/td&gt;\n&lt;td&gt;Service ID: &lt;code&gt;audit-trails&lt;/code&gt;&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;trail&lt;/td&gt;\n&lt;td&gt;&lt;a href=\"audit-trails/concepts/trail.html\"&gt;Trail&lt;/a&gt; ID&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;status&lt;/td&gt;\n&lt;td&gt;&lt;a href=\"audit-trails/concepts/trail.html#status\"&gt;Trail&lt;/a&gt; status&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;event_type&lt;/td&gt;\n&lt;td&gt;Event type&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;event_source&lt;/td&gt;\n&lt;td&gt;Event source service&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;destination_type&lt;/td&gt;\n&lt;td&gt;&lt;a href=\"audit-trails/concepts/trail.html#target\"&gt;Destination object&lt;/a&gt;&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n&lt;p&gt;Service metrics:&lt;/p&gt;\n&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th&gt;Metric name&lt;br /&gt;Type, units&lt;/th&gt;\n&lt;th&gt;Description&lt;br /&gt;Labels&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;trail.status&lt;/code&gt;&lt;br /&gt;&lt;code&gt;IGAUGE&lt;/code&gt;, &lt;code&gt;ACTIVE&lt;/code&gt;/&lt;code&gt;ERROR&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Current trail status.&lt;br /&gt;You can use this metric to create an alert for a trail going inactive.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;trail.processed_events_count&lt;/code&gt;&lt;br /&gt;&lt;code&gt;RATE&lt;/code&gt;, events per second&lt;/td&gt;\n&lt;td&gt;Frequency of events received for processing from the audit log &lt;a href=\"audit-trails/concepts/trail.html#collecting-area\"&gt;collection scope&lt;/a&gt;&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;trail.unauthorized_events_count&lt;/code&gt;&lt;br /&gt;&lt;code&gt;RATE&lt;/code&gt;, events per second&lt;/td&gt;\n&lt;td&gt;Frequency of events with failed authorization.&lt;br /&gt;You can use this metric to create an alert for attempts of unauthorized access to resources.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;trail.delivered_events_count&lt;/code&gt;&lt;br /&gt;&lt;code&gt;RATE&lt;/code&gt;, events per second&lt;/td&gt;\n&lt;td&gt;Frequency of events delivered to the destination object.&lt;br /&gt;You can use this metric to create an alert for temporary suspension of audit log ingestion to the destination object, e.g., due to insufficient space in the bucket or revocation of the required role from the service account.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;quota.trails_count.limit&lt;/code&gt;&lt;br /&gt;&lt;code&gt;IGAUGE&lt;/code&gt;, count&lt;/td&gt;\n&lt;td&gt;Current cloud trail &lt;a href=\"audit-trails/concepts/limits.html\"&gt;quota&lt;/a&gt;&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;quota.trails_count.usage&lt;/code&gt;&lt;br /&gt;&lt;code&gt;IGAUGE&lt;/code&gt;, count&lt;/td&gt;\n&lt;td&gt;Current usage of the cloud trail quota. You can use this metric to create an &lt;a href=\"monitoring/concepts/alerting.html\"&gt;alert&lt;/a&gt; for upcoming quota depletion.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"In this tutorial, you will learn about Audit Trails metrics."}],"title":"Yandex Audit Trails metrics","description":"In this tutorial, you will learn about Audit Trails metrics.","editable":false},"headings":[],"title":"Yandex Audit Trails metrics"},"router":{"pathname":"en/monitoring/metrics-ref/at-ref","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/monitoring/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Elasticsearch host roles | Yandex Managed Service for Elasticsearch</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Each Elasticsearch cluster consists of one or more Elasticsearch hosts with different roles: data node or master node.">
+        <meta name="keywords" content="Elasticsearch host roles,Elasticsearch,Elasticsearch hosts">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;div class=\"yfm-note yfm-accent-warning\" note-type=\"warning\"&gt;&lt;p class=\"yfm-note-title\"&gt;Важно&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Yandex Managed Service for Elasticsearch is unavailable as of April 11, 2024.&lt;/p&gt;\n&lt;p&gt;You can &lt;a href=\"managed-opensearch/operations/cluster-create.html\"&gt;create an OpenSearch cluster&lt;/a&gt; in Yandex Cloud as an alternative to Elasticsearch.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;Each Managed Service for Elasticsearch cluster consists of one or more Elasticsearch hosts with different roles: &lt;em&gt;data node&lt;/em&gt; or &lt;em&gt;master node&lt;/em&gt;.&lt;/p&gt;\n&lt;h2 id=\"data-node\"&gt;&lt;a href=\"en/managed-elasticsearch/concepts/hosts-roles.html#data-node\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Dedicated hosts with the data node role&lt;/span&gt;&lt;/a&gt;Dedicated hosts with the data node role&lt;/h2&gt;\n&lt;p&gt;Hosts with this role store one or more indexes and handle search and analysis queries. To ensure index scalability and fault tolerance, configure &lt;a href=\"en/managed-elasticsearch/concepts/scalability-and-resilience.html\"&gt;sharding and replication&lt;/a&gt; for this index.&lt;/p&gt;\n&lt;p&gt;To simplify the processing of indexes and search queries, these hosts come with pre-configured &lt;a href=\"https://www.elastic.co/kibana/features\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Kibana&lt;/a&gt;, which can be accessed from the web interface. For more information, see &lt;a href=\"en/managed-elasticsearch/operations/cluster-connect.html\"&gt;Connecting to a cluster&lt;/a&gt;.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;There should be at least one host with the &lt;em&gt;data node&lt;/em&gt; role in the cluster.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;h2 id=\"master-node\"&gt;&lt;a href=\"en/managed-elasticsearch/concepts/hosts-roles.html#master-node\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Dedicated hosts with the Master node role&lt;/span&gt;&lt;/a&gt;Dedicated hosts with the Master node role&lt;/h2&gt;\n&lt;p&gt;Hosts with this role monitor the state of the cluster and manage its configuration, ensuring the performance of all Elasticsearch components.&lt;/p&gt;\n&lt;p&gt;When using dedicated hosts with the &lt;em&gt;Master node&lt;/em&gt; role, there are three such hosts added to the cluster; you cannot change their number.&lt;/p&gt;\n&lt;p&gt;If no hosts with the &lt;em&gt;master node&lt;/em&gt; role are used, this role will be supported by the hosts with the &lt;em&gt;data node&lt;/em&gt; role. However, with dedicated hosts with the &lt;em&gt;master node&lt;/em&gt; role, the overall cluster reliability will be higher and the load on hosts with the &lt;em&gt;data node&lt;/em&gt; role will be smaller.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Each Elasticsearch cluster consists of one or more Elasticsearch hosts with different roles: data node or master node."}],"title":"Elasticsearch host roles","description":"Each Elasticsearch cluster consists of one or more Elasticsearch hosts with different roles: data node or master node.","keywords":["Elasticsearch host roles","Elasticsearch","Elasticsearch hosts"]},"headings":[{"title":"Dedicated hosts with the data node role","href":"en/managed-elasticsearch/concepts/hosts-roles.html#data-node","level":2},{"title":"Dedicated hosts with the Master node role","href":"en/managed-elasticsearch/concepts/hosts-roles.html#master-node","level":2}],"title":"Host roles"},"router":{"pathname":"en/managed-elasticsearch/concepts/hosts-roles","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/managed-elasticsearch/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

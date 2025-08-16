@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Что такое TLS? Обзор Transport Layer Security | Yandex Object Storage</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="TLS (Transport Layer Security) – это протокол, который поддерживает защищенную передачу данных между клиентом и сервисом. Чтобы надежно защитить взаимодействие с сервисом, используйте протокол TLS версии 1.2 или выше.">
+        <meta name="keywords" content="протокол tls,tls,transport layer security">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Object Storage поддерживает защищенную передачу данных между клиентом и сервисом по протоколу Transport Layer Security (TLS). Чтобы надежно защитить взаимодействие с сервисом, используйте протокол TLS версии 1.2 или выше.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-alert\" note-type=\"alert\"&gt;&lt;p class=\"yfm-note-title\"&gt;Внимание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Поддержка протокола TLS версий 1.0 и 1.1 в Object Storage прекращена с 1 августа 2025 года.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;Если вы хотите использовать протокол TLS версий 1.0 и 1.1 для взаимодействия с Object Storage, примените следующие решения:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;Для хостинга сайта — &lt;a href=\"ru/storage/concepts/bucket.html\"&gt;бакет&lt;/a&gt;, настроенный как &lt;a href=\"ru/storage/concepts/hosting.html\"&gt;хостинг статического сайта&lt;/a&gt;, в качестве &lt;a href=\"ru/cdn/concepts/origins.html\"&gt;источника&lt;/a&gt; контента в &lt;a href=\"ru/cdn/concepts/index.html\"&gt;Yandex Cloud CDN&lt;/a&gt;. Соединение между клиентом и CDN-сервером будет осуществляться по протоколу TLS версий 1.0 и 1.1, а между CDN-сервером и Object Storage — по протоколу TLS версии 1.2 или выше.&lt;/p&gt;\n&lt;p&gt;Пример размещения статического сайта в бакете Object Storage с доступом через Cloud CDN доступен в &lt;a href=\"ru/storage/tutorials/cdn-hosting.html\"&gt;практическом руководстве&lt;/a&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Для остальных сценариев — ВМ Yandex Compute Cloud с веб-сервером и функцией &lt;a href=\"ru/application-load-balancer/concepts/application-load-balancer.html\"&gt;L7-балансировки&lt;/a&gt;, например &lt;a href=\"https://nginx.org/ru/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;NGINX&lt;/a&gt;, в качестве обратного прокси-сервера. Соединение между клиентом и прокси-сервером будет осуществляться про протоколу TLS версий 1.0 или 1.1, а между прокси-сервером и Object Storage по протоколу TLS версии 1.2 или выше.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Большинство Amazon S3-совместимых клиентов к Object Storage не позволяют явно прописать версию TLS, а используют указанную в системе.&lt;/p&gt;\n&lt;p&gt;Подробнее о настройке клиентов для работы с протоколом TLS версии 1.2 и выше см. в документации:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"https://docs.aws.amazon.com/sdk-for-java/v1/developer-guide/security-java-tls.html\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;AWS SDK для Java&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"https://docs.aws.amazon.com/sdk-for-net/v3/developer-guide/enforcing-tls.html\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;AWS SDK для .NET&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"https://docs.aws.amazon.com/sdk-for-javascript/v2/developer-guide/enforcing-tls.html\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;AWS SDK для JavaScript&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"examples\"&gt;&lt;a href=\"ru/storage/concepts/tls.html#examples\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Примеры использования&lt;/span&gt;&lt;/a&gt;Примеры использования&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/storage/tutorials/gatsby-static-website.html\"&gt;Хостинг статического сайта на фреймворке Gatsby в {{ objstorage-full-name }}&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/storage/tutorials/cdn-hosting.html\"&gt;Настройка хостинга статического сайта в бакете {{ objstorage-full-name }} с доступом через {{ cdn-full-name }}&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"TLS (Transport Layer Security) – это протокол, который поддерживает защищенную передачу данных между клиентом и сервисом. Чтобы надежно защитить взаимодействие с сервисом, используйте протокол TLS версии 1.2 или выше."}],"title":"Что такое TLS? Обзор Transport Layer Security","description":"TLS (Transport Layer Security) – это протокол, который поддерживает защищенную передачу данных между клиентом и сервисом. Чтобы надежно защитить взаимодействие с сервисом, используйте протокол TLS версии 1.2 или выше.","keywords":["протокол tls","tls","transport layer security"]},"headings":[{"title":"Примеры использования","href":"ru/storage/concepts/tls.html#examples","level":2}],"title":"Протокол TLS"},"router":{"pathname":"ru/storage/concepts/tls","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/storage/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

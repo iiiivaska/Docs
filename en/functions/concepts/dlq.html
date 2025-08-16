@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Dead-letter queue in Cloud Functions | Yandex Cloud Functions</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="The Dead Letter Queue (DLQ) is a queue for messages which could not be processed by a triggered function or container. A message is considered processed if its recipient function or container ran to completion without errors. Messages moved to the DLQ are stored there for further analysis.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;The &lt;em&gt;Dead Letter Queue (DLQ)&lt;/em&gt; is a &lt;a href=\"en/message-queue/concepts/queue.html\"&gt;queue&lt;/a&gt; for messages that could not be processed by a triggered Cloud Functions &lt;a href=\"en/functions/concepts/function.html\"&gt;function&lt;/a&gt;. A message is considered processed if the function that received it ended successfully. Messages moved to the DLQ are stored there for further analysis.&lt;/p&gt;\n&lt;p&gt;If the function failed to process a message within the specified number of attempts, the message is moved to the DLQ. The number of function invocation attempts and the DLQ are specified in the redrive policy. The DLQ in Cloud Functions can only be a &lt;a href=\"en/message-queue/concepts/queue.html#standard-queues\"&gt;standard queue&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;If no redrive policy is configured, the messages that the function failed to process are deleted.&lt;/p&gt;\n&lt;h2 id=\"redrive-policy\"&gt;&lt;a href=\"en/functions/concepts/dlq.html#redrive-policy\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;The redrive policy&lt;/span&gt;&lt;/a&gt;The redrive policy&lt;/h2&gt;\n&lt;p&gt;The redrive policy defines the conditions for moving messages to the DLQ.&lt;/p&gt;\n&lt;p&gt;To configure the redrive policy for all triggers except a trigger for Yandex Message Queue, specify the following when creating a trigger:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;The queue to move messages to.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/iam/concepts/users/service-accounts.html\"&gt;Service account&lt;/a&gt; with rights to write messages to the queue.&lt;/li&gt;\n&lt;li&gt;The time after which the function will be invoked again if the current attempt fails.&lt;/li&gt;\n&lt;li&gt;The number of invocation retries before the trigger moves a message to the queue.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;The &lt;a href=\"en/message-queue/concepts/dlq.html#redrive-policy\"&gt;redrive policy&lt;/a&gt; for the Yandex Message Queue trigger is configured when creating a source queue for messages that are processed by the triggered function.&lt;/p&gt;\n&lt;p&gt;The message keeps its ID after moving to the DLQ.&lt;/p&gt;\n&lt;h2 id=\"examples\"&gt;&lt;a href=\"en/functions/concepts/dlq.html#examples\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Use cases&lt;/span&gt;&lt;/a&gt;Use cases&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/functions/tutorials/datalens.html\"&gt;Status monitoring of geographically distributed devices&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/functions/tutorials/monitoring.html\"&gt;Sensor reading monitoring and event notifications&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"The Dead Letter Queue (DLQ) is a queue for messages which could not be processed by a triggered function or container. A message is considered processed if its recipient function or container ran to completion without errors. Messages moved to the DLQ are stored there for further analysis."}],"title":"Dead-letter queue in Cloud Functions","description":"The Dead Letter Queue (DLQ) is a queue for messages which could not be processed by a triggered function or container. A message is considered processed if its recipient function or container ran to completion without errors. Messages moved to the DLQ are stored there for further analysis."},"headings":[{"title":"The redrive policy","href":"en/functions/concepts/dlq.html#redrive-policy","level":2},{"title":"Use cases","href":"en/functions/concepts/dlq.html#examples","level":2}],"title":"Dead-letter queue in Cloud Functions"},"router":{"pathname":"en/functions/concepts/dlq","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/functions/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

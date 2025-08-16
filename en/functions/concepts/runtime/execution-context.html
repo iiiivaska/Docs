@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Execution context | Yandex Cloud Functions</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;The &lt;em&gt;execution context&lt;/em&gt; is a temporary runtime environment that initializes the external dependencies of your function code, such as database connections and HTTP endpoints.&lt;/p&gt;\n&lt;p&gt;When calling each function, Cloud Functions starts the execution context based on the configuration parameters that the user defined when creating that function. The service provides and manages the resources required for function calls.&lt;/p&gt;\n&lt;p&gt;A function may be delayed when called for the first time or after an update, because the service sets up the execution context and initializes the function. For subsequent function calls, the service tries to reuse the execution context. This ensures better performance for subsequent calls, as there is no need to perform the entire startup process again or reinstall the dependencies.&lt;/p&gt;\n&lt;p&gt;Initialization only takes place when a new function instance is created. Cloud Functions creates a new function instance at function call if there are no function instances or not enough of them to process calls. If several function calls are processed by the same instance, initialization only takes place at the first call.&lt;/p&gt;\n&lt;h2 id=\"reuse-context\"&gt;&lt;a href=\"en/functions/concepts/runtime/execution-context.html#reuse-context\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Reusing the execution context&lt;/span&gt;&lt;/a&gt;Reusing the execution context&lt;/h2&gt;\n&lt;p&gt;Once a function is executed, the context is kept pending for the function to be called again. It means that:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;Any declarations in the function code (outside the &lt;a href=\"en/functions/concepts/function.html#model-desc\"&gt;handler&lt;/a&gt; code) remain initialized, providing additional optimization when the function is called again.&lt;/p&gt;\n&lt;p&gt;For example, if the function establishes a database connection, the original connection is used in subsequent calls instead of reconnecting. You can add logic to your code that will check whether a connection exists before creating a new one.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Each execution context provides 512 MB of additional disk space in the &lt;code&gt;/tmp&lt;/code&gt; folder. The directory contents remain in the execution context providing a temporary cache that can be used for multiple calls. You can add extra code to check if the cache contains any data that you saved.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;The &lt;code&gt;NOEXEC&lt;/code&gt; flag is set for the file system mounted in the &lt;code&gt;/tmp&lt;/code&gt; folder. This disables the execution of binary files saved in this folder.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Background processes or callbacks initiated by your function, which were not completed before the function execution is complete, are resumed if the execution context is reused.&lt;/p&gt;\n&lt;p&gt;There may be situations when the service needs to create a new execution context. This may lead to unexpected results, such as database connectivity failures. Make sure that any background processes or callbacks in your code have completed before the function execution is complete.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Reusing the execution context","href":"en/functions/concepts/runtime/execution-context.html#reuse-context","level":2}],"title":"Execution context"},"router":{"pathname":"en/functions/concepts/runtime/execution-context","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/functions/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

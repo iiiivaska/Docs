@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Resolving issues with updating configurations of clusters with local-ssd disks | All solutions</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"issue-description\"&gt;&lt;a href=\"en/troubleshooting/managed-postgresql/known-issues/unprocessable-entity-issue-when-enlarging-local-disk.html#issue-description\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Issue description&lt;/span&gt;&lt;/a&gt;Issue description&lt;/h2&gt;\n&lt;p&gt;When trying to increase the storage size or change the host class of a Managed Service for PostgreSQL cluster with &lt;code&gt;local-ssd&lt;/code&gt; disks, you see one or more error messages:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;code&gt;UNPROCESSABLE ENTITY&lt;/code&gt;&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;GATEWAY_REQUEST_ERROR&lt;/code&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"issue-resolution\"&gt;&lt;a href=\"en/troubleshooting/managed-postgresql/known-issues/unprocessable-entity-issue-when-enlarging-local-disk.html#issue-resolution\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Solution&lt;/span&gt;&lt;/a&gt;Solution&lt;/h2&gt;\n&lt;p&gt;You cannot expand your cluster storage because the cluster uses &lt;code&gt;local-ssd&lt;/code&gt; disks.&lt;/p&gt;\n&lt;p&gt;Try increasing the cluster size in steps of 100 GB (for Intel Broadwell and Intel Cascade Lake platforms) or in steps of 368 GB (for the Intel Ice Lake platform). Make sure to &lt;a href=\"en/managed-postgresql/operations/cluster-backups.html#create-backup\"&gt;back up&lt;/a&gt; your data in advance.&lt;/p&gt;\n&lt;p&gt;For clusters with this type of disk storage, we recommend you to change the host class by &lt;a href=\"en/managed-postgresql/operations/cluster-backups.html#create-backup\"&gt;creating&lt;/a&gt; and then &lt;a href=\"en/managed-postgresql/operations/cluster-backups.html#restore\"&gt;restoring&lt;/a&gt; a backup.&lt;/p&gt;\n&lt;h2 id=\"if-issue-still-persists\"&gt;&lt;a href=\"en/troubleshooting/managed-postgresql/known-issues/unprocessable-entity-issue-when-enlarging-local-disk.html#if-issue-still-persists\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;If the issue persists&lt;/span&gt;&lt;/a&gt;If the issue persists&lt;/h2&gt;\n&lt;p&gt;If you have a critical need to change the configuration of an existing cluster with &lt;code&gt;local-ssd&lt;/code&gt; disks, &lt;a href=\"https://console.cloud.yandex.ru/support?section=contact\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;create a request for technical support&lt;/a&gt;.&lt;br /&gt;\nIn the request, specify the following information:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;ID of the Managed Service for PostgreSQL cluster for which you want to change the disk size or host class.&lt;/li&gt;\n&lt;li&gt;Description of the use case where you need to change the disk configuration of an existing cluster.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;p&gt;When you update the configuration of an existing cluster on &lt;code&gt;local-ssd&lt;/code&gt; disks, maintenance will be sequentially launched on all cluster hosts (including the master host).&lt;br /&gt;\nThe replicas are queued randomly. A replica becomes unavailable while it is being restarted during maintenance.&lt;br /&gt;\nIf it is restarted and becomes unavailable, one of the replicas takes its role.&lt;/p&gt;\n&lt;p&gt;In case you use the master host's &lt;a href=\"en/managed-postgresql/concepts/network.html#hostname\"&gt;FQDN&lt;/a&gt; to access the cluster, such a cluster may become unavailable.&lt;br /&gt;\nTo make your application continuously available, access the cluster using a &lt;a href=\"en/managed-postgresql/operations/connect.html#fqdn-master\"&gt;special FQDN&lt;/a&gt; that always points to the master host.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Issue description","href":"en/troubleshooting/managed-postgresql/known-issues/unprocessable-entity-issue-when-enlarging-local-disk.html#issue-description","level":2},{"title":"Solution","href":"en/troubleshooting/managed-postgresql/known-issues/unprocessable-entity-issue-when-enlarging-local-disk.html#issue-resolution","level":2},{"title":"If the issue persists","href":"en/troubleshooting/managed-postgresql/known-issues/unprocessable-entity-issue-when-enlarging-local-disk.html#if-issue-still-persists","level":2}],"title":"Resolving issues with updating configurations of clusters with local-ssd disks"},"router":{"pathname":"en/troubleshooting/managed-postgresql/known-issues/unprocessable-entity-issue-when-enlarging-local-disk","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/troubleshooting/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

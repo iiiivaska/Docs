@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Adding a JS selector to a dashboard | Yandex DataLens</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="From this article, you will learn how to add a JS selector to a dashboard.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+        <link type="text/css" rel="stylesheet" href="_assets/tabs-extension.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;This feature is only available with the Business &lt;a href=\"en/datalens/datalens/pricing.html#service-plans\"&gt;service plan&lt;/a&gt;.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;Before adding a selector, make sure you have the &lt;code&gt;Write&lt;/code&gt; or &lt;code&gt;Admin&lt;/code&gt; permission for the dashboard. For more information, see &lt;a href=\"en/datalens/security/manage-access.html\"&gt;Object access permissions&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;To add a &lt;a href=\"en/datalens/charts/editor/widgets/controls.html\"&gt;selector&lt;/a&gt; to a dashboard:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;\n&lt;p&gt;In the left-hand panel, click &lt;svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" fill=\"none\" viewBox=\"0 0 16 16\"&gt;&lt;path fill=\"currentColor\" fill-rule=\"evenodd\" d=\"M12 3.5H8.75v3.75h4.75V5A1.5 1.5 0 0 0 12 3.5m1.5 5.25H8.75v3.75H12a1.5 1.5 0 0 0 1.5-1.5zm-6.25-1.5V3.5H4A1.5 1.5 0 0 0 2.5 5v2.25zM2.5 8.75h4.75v3.75H4A1.5 1.5 0 0 1 2.5 11zM4 2a3 3 0 0 0-3 3v6a3 3 0 0 0 3 3h8a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3z\" clip-rule=\"evenodd\"&gt;&lt;/path&gt;&lt;/svg&gt; &lt;strong&gt;Dashboards&lt;/strong&gt; and select the dashboard you need.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;At the top of the page, click &lt;strong&gt;Edit&lt;/strong&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;In the panel at the bottom of the page, choose &lt;strong&gt;Selector (JS)&lt;/strong&gt;.&lt;/p&gt;\n&lt;p&gt;&lt;img src=\"en/_assets/datalens/editor/widget-select-js.png\" alt=\"image\" /&gt;&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Specify the selector parameters:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;strong&gt;Header&lt;/strong&gt;: Used to pick a selector when establishing a link with other widgets.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;strong&gt;Source&lt;/strong&gt;: Sets the selector created in Editor. Choose a selector:&lt;/p&gt;\n&lt;div class=\"yfm-tabs\" data-diplodoc-group=\"defaultTabsGroup-hrl7dh45\" data-diplodoc-variant=\"regular\"&gt;\n&lt;div class=\"yfm-tab-list\" role=\"tablist\"&gt;\n&lt;div data-diplodoc-id=\"from-the-list-of-objects\" data-diplodoc-key=\"from%20the%20list%20of%20objects\" class=\"yfm-tab yfm-tab-group active\" role=\"tab\" tabindex=\"0\" data-diplodoc-is-active=\"true\"&gt;From the list of objects&lt;/div&gt;\n&lt;div data-diplodoc-id=\"via-a-link\" data-diplodoc-key=\"via%20a%20link\" class=\"yfm-tab yfm-tab-group\" role=\"tab\" tabindex=\"-1\" data-diplodoc-is-active=\"false\"&gt;Via a link&lt;/div&gt;\n&lt;/div&gt;\n&lt;div id=\"mgk6kexc\" class=\"yfm-tab-panel active\" role=\"tabpanel\" data-title=\"From the list of objects\"&gt;\n&lt;p&gt;Click &lt;strong&gt;Select&lt;/strong&gt; and choose a selector from the list of objects. If you have already done so, you can proceed to edit the selector. To do this, click &lt;strong&gt;Open&lt;/strong&gt; to the right of the selector.&lt;/p&gt;\n&lt;/div&gt;\n&lt;div id=\"9p6qy2a2\" class=\"yfm-tab-panel\" role=\"tabpanel\" data-title=\"Via a link\"&gt;\n&lt;p&gt;Click &lt;strong&gt;Specify link&lt;/strong&gt;. Paste the selector URL into the input field and click &lt;strong&gt;OK&lt;/strong&gt; below.&lt;/p&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;strong&gt;Auto height&lt;/strong&gt;: Sets the automatic height for a widget on the dashboard.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;strong&gt;Parameters&lt;/strong&gt;: Sets a list of selector parameters and their default values. For the widget to work correctly, specify here the selector parameters listed on the &lt;a href=\"en/datalens/charts/editor/tabs.html#params\"&gt;Params&lt;/a&gt; tab.&lt;/p&gt;\n&lt;p&gt;&lt;img src=\"en/_assets/datalens/editor/selector-js-params.png\" alt=\"selector-js\" /&gt;&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Click &lt;strong&gt;Add&lt;/strong&gt;. The widget will be displayed on the dashboard.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ol&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"From this article, you will learn how to add a JS selector to a dashboard."}],"style":["_assets/tabs-extension.css"],"script":["_assets/tabs-extension.js"],"title":"Adding a JS selector to a dashboard","description":"From this article, you will learn how to add a JS selector to a dashboard."},"headings":[],"title":"Adding a JS selector to a dashboard"},"router":{"pathname":"en/datalens/charts/editor/add-js-selector","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/datalens/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        <script type="application/javascript" defer src="_assets/tabs-extension.js"></script>
+        
+    </body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Configuring responses in Yandex Cloud Logging and Yandex Cloud Functions | Tutorials</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Follow this guide to customize responses in Yandex Cloud Logging and Yandex Cloud Functions.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;You can configure &lt;a href=\"en/functions/\"&gt;Cloud Functions&lt;/a&gt; to automatically respond to audit log events, e.g., to send messages through notification channels you prefer or automatically modify Yandex Cloud resource settings.&lt;/p&gt;\n&lt;h2 id=\"scheme\"&gt;&lt;a href=\"en/tutorials/serverless/logging-functions.html#scheme\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;How it works&lt;/span&gt;&lt;/a&gt;How it works&lt;/h2&gt;\n&lt;p&gt;In general, you will need the following components to configure responses via Cloud Functions:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;Trail that uploads &lt;a href=\"en/audit-trails/operations/create-trail.html\"&gt;audit logs to a log group&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/logging/concepts/log-group.html\"&gt;Log group&lt;/a&gt; that acts as an interface between the trail and a Cloud Functions trigger.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/functions/concepts/trigger/cloud-logging-trigger.html\"&gt;Yandex Cloud Logging&lt;/a&gt; trigger that invokes a function when adding a record to a log group.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/functions/concepts/function.html\"&gt;Cloud Functions&lt;/a&gt; function that implements the response logic.&lt;/li&gt;\n&lt;li&gt;Optional auxiliary component, such as a Telegram bot or mail server.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;h2 id=\"example\"&gt;&lt;a href=\"en/tutorials/serverless/logging-functions.html#example\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Implementation example&lt;/span&gt;&lt;/a&gt;Implementation example&lt;/h2&gt;\n&lt;p&gt;&lt;a href=\"https://github.com/yandex-cloud-examples/yc-security-solutions-library\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Yc-security-solutions-library&lt;/a&gt; contains a &lt;a href=\"https://github.com/yandex-cloud-examples/yc-audit-trails-automatic-response\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;solution&lt;/a&gt; example that uses Cloud Functions to notify of specific events via a Telegram bot and modify Yandex Cloud resources in line with changes using API methods.&lt;/p&gt;\n&lt;p&gt;You can get notifications of the following events:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Security groups: Allowing incoming traffic to all private addresses (&lt;code&gt;0.0.0.0/0&lt;/code&gt;).&lt;/li&gt;\n&lt;li&gt;Object Storage: Enabling public access to buckets.&lt;/li&gt;\n&lt;li&gt;Yandex Lockbox: Assigning permissions to a secret.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;The following actions may be performed on Yandex Cloud resources:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Security groups: Deleting the rule.&lt;/li&gt;\n&lt;li&gt;Yandex Lockbox: Removing assigned permissions to the secret.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;&lt;a href=\"https://github.com/yandex-cloud-examples/yc-security-solutions-library\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Yandex Cloud Security Solution Library&lt;/a&gt; is a public repo on GitHub with a set of examples and recommendations on how to build a secure infrastructure in Yandex Cloud.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;This solution contains the source codes of a Python function and a Terraform script that configures all the required Yandex Cloud components.&lt;/p&gt;\n&lt;h2 id=\"whats-next\"&gt;&lt;a href=\"en/tutorials/serverless/logging-functions.html#whats-next\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;What's next&lt;/span&gt;&lt;/a&gt;What's next&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Learn more about the &lt;a href=\"en/audit-trails/concepts/format.html\"&gt;audit log format&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;Learn about existing solutions to &lt;a href=\"en/audit-trails/concepts/export-siem.html\"&gt;export audit logs to SIEM&lt;/a&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Follow this guide to customize responses in Yandex Cloud Logging and Yandex Cloud Functions."}],"title":"Configuring responses in Yandex Cloud Logging and Yandex Cloud Functions","description":"Follow this guide to customize responses in Yandex Cloud Logging and Yandex Cloud Functions."},"headings":[{"title":"How it works","href":"en/tutorials/serverless/logging-functions.html#scheme","level":2},{"title":"Implementation example","href":"en/tutorials/serverless/logging-functions.html#example","level":2},{"title":"What's next","href":"en/tutorials/serverless/logging-functions.html#whats-next","level":2}],"title":"Configuring responses in Yandex Cloud Logging and Yandex Cloud Functions"},"router":{"pathname":"en/tutorials/serverless/logging-functions","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/tutorials/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

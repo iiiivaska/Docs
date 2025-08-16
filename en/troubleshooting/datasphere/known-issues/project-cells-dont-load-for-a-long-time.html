@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Resolving issues with long code execution within DataSphere project cells | All solutions</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"issue-description\"&gt;&lt;a href=\"en/troubleshooting/datasphere/known-issues/project-cells-dont-load-for-a-long-time.html#issue-description\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Issue description&lt;/span&gt;&lt;/a&gt;Issue description&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;When you try to execute the code from the Jupyter notebook cells within the DataSphere project, you see the &lt;code&gt;Preparing $CONF_NAME instance&lt;/code&gt; message, where &lt;code&gt;$CONF_NAME&lt;/code&gt; is the name of the &lt;a href=\"en/datasphere/concepts/configurations.html\"&gt;DataSphere computing resource configuration&lt;/a&gt; you are using.&lt;/li&gt;\n&lt;li&gt;Allocating a VM instance with the computing resource configuration selected in the DataSphere project properties takes a long time.&lt;/li&gt;\n&lt;li&gt;Code execution in the DataSphere project cells takes a very long time.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"issue-resolution\"&gt;&lt;a href=\"en/troubleshooting/datasphere/known-issues/project-cells-dont-load-for-a-long-time.html#issue-resolution\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Solution&lt;/span&gt;&lt;/a&gt;Solution&lt;/h2&gt;\n&lt;p&gt;Here are possible reasons for the long code execution time in the DataSphere project cells:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;\n&lt;p&gt;The slow start of the code in the cells may be related to the number of cells and the amount of code in them.&lt;br /&gt;\nLoading a full project with many cells can take a considerable amount of time. For loading large-scale projects with hundreds of cells, the loading time can exceed 10 minutes.&lt;br /&gt;\nIf possible, try to reduce the number of cells in the project or use a better performing configuration of computing resources.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;When launching code in project cells for the first time, VM instances with the relevant resource configuration are allocated and started. This operation also requires some time.&lt;br /&gt;\nYou can use a more productive configuration of computing resources to accelerate code launch in project cells.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ol&gt;\n&lt;h2 id=\"if-issue-still-persists\"&gt;&lt;a href=\"en/troubleshooting/datasphere/known-issues/project-cells-dont-load-for-a-long-time.html#if-issue-still-persists\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;If the issue persists&lt;/span&gt;&lt;/a&gt;If the issue persists&lt;/h2&gt;\n&lt;p&gt;If the above recommendations did not help solve the issue, &lt;a href=\"https://console.cloud.yandex.ru/support?section=contact\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;create a request for technical support&lt;/a&gt;.&lt;br /&gt;\nIn the request, specify the following information:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;Link to the project in DataSphere from the address bar of your browser.&lt;/li&gt;\n&lt;li&gt;Screenshots of the error and the piece of code that causes the error.&lt;/li&gt;\n&lt;li&gt;Approximate date and time when the issue occurred.&lt;/li&gt;\n&lt;li&gt;Information about third-party Docker images used in the project.&lt;/li&gt;\n&lt;li&gt;Typical project loading time.&lt;/li&gt;\n&lt;/ol&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Issue description","href":"en/troubleshooting/datasphere/known-issues/project-cells-dont-load-for-a-long-time.html#issue-description","level":2},{"title":"Solution","href":"en/troubleshooting/datasphere/known-issues/project-cells-dont-load-for-a-long-time.html#issue-resolution","level":2},{"title":"If the issue persists","href":"en/troubleshooting/datasphere/known-issues/project-cells-dont-load-for-a-long-time.html#if-issue-still-persists","level":2}],"title":"Resolving issues with long code execution within DataSphere project cells"},"router":{"pathname":"en/troubleshooting/datasphere/known-issues/project-cells-dont-load-for-a-long-time","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/troubleshooting/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>FAQ about data storage in Managed Service for Kubernetes | Yandex Managed Service for Kubernetes</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="This article provides answers to FAQs about data storage in Managed Service for Kubernetes.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;a href=\"en/managed-kubernetes/qa/volumes.html#bd\"&gt;What are the features of disk storage when a database (e.g., MySQL® or PostgreSQL) is located in a Kubernetes cluster?&lt;/a&gt;&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;a href=\"en/managed-kubernetes/qa/volumes.html#mdb\"&gt;How do I connect to managed Yandex Cloud databases?&lt;/a&gt;&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;a href=\"en/managed-kubernetes/qa/volumes.html#persistent-volume\"&gt;What is the right way to add a persistent volume to a container?&lt;/a&gt;&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;a href=\"en/managed-kubernetes/qa/volumes.html#supported-volumes\"&gt;What types of volumes does Managed Service for Kubernetes support?&lt;/a&gt;&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h4 id=\"bd\"&gt;&lt;a href=\"en/managed-kubernetes/qa/volumes.html#bd\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;What are the features of disk storage when a database (for example, MySQL® or PostgreSQL) is located in a Kubernetes cluster?&lt;/span&gt;&lt;/a&gt;What are the features of disk storage when a database (for example, MySQL® or PostgreSQL) is located in a Kubernetes cluster?&lt;/h4&gt;\n&lt;p&gt;For a database located in a Kubernetes cluster, use &lt;a href=\"https://kubernetes.io/docs/concepts/workloads/controllers/statefulset/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;StatefulSet&lt;/a&gt; controllers. We do not recommend running stateful services with persistent volumes in Kubernetes. To work with databases of stateful applications, use &lt;a href=\"/services#data-platform\"&gt;Yandex Cloud managed databases&lt;/a&gt;, e.g., Managed Service for MySQL® or Managed Service for PostgreSQL.&lt;/p&gt;\n&lt;h4 id=\"mdb\"&gt;&lt;a href=\"en/managed-kubernetes/qa/volumes.html#mdb\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;How do I connect a pod to managed Yandex Cloud databases?&lt;/span&gt;&lt;/a&gt;How do I connect a pod to managed Yandex Cloud databases?&lt;/h4&gt;\n&lt;p&gt;To connect to a &lt;a href=\"/services#data-platform\"&gt;Yandex Cloud managed database&lt;/a&gt; located in the same &lt;a href=\"en/vpc/concepts/network.html#network\"&gt;network&lt;/a&gt;, specify its &lt;a href=\"en/compute/concepts/network.html#hostname\"&gt;host name and FQDN&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;To connect a database certificate to a &lt;a href=\"en/managed-kubernetes/concepts/index.html#pod\"&gt;pod&lt;/a&gt;, use the &lt;code&gt;secret&lt;/code&gt; or &lt;code&gt;configmap&lt;/code&gt; objects.&lt;/p&gt;\n&lt;h4 id=\"persistent-volume\"&gt;&lt;a href=\"en/managed-kubernetes/qa/volumes.html#persistent-volume\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;What's the right way to add a persistent volume to a container?&lt;/span&gt;&lt;/a&gt;What's the right way to add a persistent volume to a container?&lt;/h4&gt;\n&lt;p&gt;You can select connection mode for Compute Cloud &lt;a href=\"en/compute/concepts/disk.html\"&gt;disks&lt;/a&gt; depending on your needs:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;If you want Kubernetes to automatically provision a &lt;code&gt;PersistentVolume&lt;/code&gt; object and configure a new disk, create a pod with a &lt;a href=\"en/managed-kubernetes/operations/volumes/dynamic-create-pv.html\"&gt;dynamically provisioned&lt;/a&gt; volume.&lt;/li&gt;\n&lt;li&gt;To use existing Compute Cloud volumes, create a pod with a &lt;a href=\"en/managed-kubernetes/operations/volumes/static-create-pv.html\"&gt;statically provisioned&lt;/a&gt; pod.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;For more information, see &lt;a href=\"en/managed-kubernetes/concepts/volume.html#persistent-volume\"&gt;Working with persistent volumes&lt;/a&gt;.&lt;/p&gt;\n&lt;h4 id=\"supported-volumes\"&gt;&lt;a href=\"en/managed-kubernetes/qa/volumes.html#supported-volumes\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;What types of volumes does Managed Service for Kubernetes support?&lt;/span&gt;&lt;/a&gt;What types of volumes does Managed Service for Kubernetes support?&lt;/h4&gt;\n&lt;p&gt;Managed Service for Kubernetes supports temporary (&lt;code&gt;Volume&lt;/code&gt;) and persistent (&lt;code&gt;PersistentVolume&lt;/code&gt;) volumes. For more information, see &lt;a href=\"en/managed-kubernetes/concepts/volume.html\"&gt;Volume&lt;/a&gt;.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"This article provides answers to FAQs about data storage in Managed Service for Kubernetes."}],"title":"FAQ about data storage in Managed Service for Kubernetes","description":"This article provides answers to FAQs about data storage in Managed Service for Kubernetes."},"headings":[],"title":"Data storage"},"router":{"pathname":"en/managed-kubernetes/qa/volumes","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/managed-kubernetes/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

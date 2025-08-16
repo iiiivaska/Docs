@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../../" />
+        <title>Работа с AWS CLI. Обзор | Yandex Managed Service for YDB</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="В разделе описано, как с использованием AWS CLI выполнить создание, добавление, чтение и обновление данных в таблице. Приведены примеры выполнения простых запросов.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+        <link type="text/css" rel="stylesheet" href="_assets/cut-extension.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;В разделе описано, как с использованием AWS CLI выполнить следующие операции в YDB:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/ydb/docapi/tools/aws-cli/create-table.html\"&gt;Создание&lt;/a&gt; таблицы.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/ydb/docapi/tools/aws-cli/put-item.html\"&gt;Добавление&lt;/a&gt;, &lt;a href=\"ru/ydb/docapi/tools/aws-cli/get-item.html\"&gt;чтение&lt;/a&gt; и &lt;a href=\"ru/ydb/docapi/tools/aws-cli/update-item.html\"&gt;обновление&lt;/a&gt; данных в таблице.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/ydb/docapi/tools/aws-cli/query.html\"&gt;Выполнение&lt;/a&gt; простых запросов.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"before-you-begin\"&gt;&lt;a href=\"ru/ydb/docapi/tools/aws-cli/index.html#before-you-begin\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Перед началом работы&lt;/span&gt;&lt;/a&gt;Перед началом работы&lt;/h2&gt;\n&lt;ol&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;a href=\"ru/ydb/docapi/tools/aws-setup.html\"&gt;Настройте окружение AWS&lt;/a&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Подготовьте Document API эндпоинт &lt;a href=\"ru/ydb/operations/manage-databases.html\"&gt;созданной БД&lt;/a&gt;.&lt;/p&gt;\n&lt;details class=\"yfm-cut\"&gt;&lt;summary class=\"yfm-cut-title\"&gt;Как узнать Document API эндпоинт базы данных&lt;/summary&gt;&lt;div class=\"yfm-cut-content\"&gt;&lt;ol&gt;\n&lt;li&gt;\n&lt;p&gt;Перейдите в &lt;a href=\"https://console.yandex.cloud\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;консоль управления&lt;/a&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Выберите нужный каталог и перейдите в сервис &lt;strong&gt;Managed Service for YDB&lt;/strong&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Выберите БД, к которой планируете сделать запрос.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;В меню слева перейдите в раздел &lt;strong&gt;Обзор&lt;/strong&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Значение эндпоинта указано в строке &lt;strong&gt;Document API эндпоинт&lt;/strong&gt;.&lt;/p&gt;\n&lt;blockquote&gt;\n&lt;p&gt;Пример значения эндпоинта:&lt;/p&gt;\n\n    &lt;div class=\"yfm-clipboard\"&gt;\n        &lt;pre&gt;&lt;code class=\"hljs text\"&gt;https://docapi.serverless.yandexcloud.net/ru-central1/b1gia87mbaom********/etnudu2n9ri3********\n&lt;/code&gt;&lt;/pre&gt;\n\n        &lt;button class=\"yfm-clipboard-button\"&gt;\n            &lt;svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" class=\"yfm-clipboard-icon\" data-animation=\"67\"&gt;\n                &lt;path fill=\"currentColor\" d=\"M19,21H8V7H19M19,5H8A2,2 0 0,0 6,7V21A2,2 0 0,0 8,23H19A2,2 0 0,0 21,21V7A2,2 0 0,0 19,5M16,1H4A2,2 0 0,0 2,3V17H4V3H16V1Z\"&gt;&lt;/path&gt;\n                &lt;path stroke=\"currentColor\" fill=\"transparent\" stroke-width=\"1.5\" d=\"M9.5 13l3 3l5 -5\" visibility=\"hidden\"&gt;\n                    &lt;animate id=\"visibileAnimation-67\" attributeName=\"visibility\" from=\"hidden\" to=\"visible\" dur=\"0.2s\" fill=\"freeze\" begin&gt;&lt;/animate&gt;\n                    &lt;animate id=\"hideAnimation-67\" attributeName=\"visibility\" from=\"visible\" to=\"hidden\" dur=\"1s\" begin=\"visibileAnimation-67.end+1\" fill=\"freeze\"&gt;&lt;/animate&gt;\n                &lt;/path&gt;\n            &lt;/svg&gt;\n        &lt;/button&gt;\n    &lt;/div&gt;\n&lt;/blockquote&gt;\n&lt;/li&gt;\n&lt;/ol&gt;\n&lt;/div&gt;&lt;/details&gt;&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Для работы в режиме совместимости с Amazon DynamoDB используйте бессерверную (Serverless) конфигурацию БД.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;/li&gt;\n&lt;/ol&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"В разделе описано, как с использованием AWS CLI выполнить создание, добавление, чтение и обновление данных в таблице. Приведены примеры выполнения простых запросов."}],"style":["_assets/cut-extension.css"],"script":["_assets/cut-extension.js"],"title":"Работа с AWS CLI. Обзор","description":"В разделе описано, как с использованием AWS CLI выполнить создание, добавление, чтение и обновление данных в таблице. Приведены примеры выполнения простых запросов."},"headings":[{"title":"Перед началом работы","href":"ru/ydb/docapi/tools/aws-cli/index.html#before-you-begin","level":2}],"title":"Работа с AWS CLI в Managed Service for YDB. Обзор"},"router":{"pathname":"ru/ydb/docapi/tools/aws-cli/index","depth":6,"base":"../../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/ydb/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        <script type="application/javascript" defer src="_assets/cut-extension.js"></script>
+        
+    </body>
+</html>

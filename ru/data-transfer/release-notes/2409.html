@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>История изменений в Yandex Data Transfer в сентябре 2024 | Yandex Data Transfer</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="В разделе представлены изменения, которые произошли в сервисе Data Transfer в сентябре 2024 года.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"new-features\"&gt;&lt;a href=\"ru/data-transfer/release-notes/2409.html#new-features\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Новые возможности&lt;/span&gt;&lt;/a&gt;Новые возможности&lt;/h2&gt;\n&lt;ol&gt;\n&lt;li&gt;\n&lt;p&gt;Добавлена возможность указывать идентификатор подключения Connection Manager для настройки авторизации эндпоинта &lt;a href=\"ru/data-transfer/operations/endpoint/source/postgresql.html\"&gt;Managed Service for PostgreSQL&lt;/a&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Для &lt;a href=\"https://debezium.io/documentation/reference/stable/transformations/applying-transformations-selectively.html#ignoring-tombstone-events\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;сериализатора Debezium&lt;/a&gt; поддержана настройка &lt;code&gt;tombstones.on.delete&lt;/code&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Поддержана работа с &lt;a href=\"ru/managed-clickhouse/operations/shard-groups.html\"&gt;группами шардов&lt;/a&gt; в эндпоинтах &lt;a href=\"ru/data-transfer/operations/endpoint/source/clickhouse.html\"&gt;ClickHouse®&lt;/a&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ol&gt;\n&lt;h2 id=\"problems-solved\"&gt;&lt;a href=\"ru/data-transfer/release-notes/2409.html#problems-solved\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Решенные проблемы&lt;/span&gt;&lt;/a&gt;Решенные проблемы&lt;/h2&gt;\n&lt;ol&gt;\n&lt;li&gt;\n&lt;p&gt;Устранена проблема дублирования данных при репликации &lt;code&gt;UPDATE&lt;/code&gt; для таблиц без первичного ключа в PostgreSQL.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Улучшены сообщения об ошибках операций активации: вместо &lt;code&gt;context canceled&lt;/code&gt; выводится конкретная ошибка.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Улучшено поведение трансфера при передаче данных в &lt;a href=\"ru/data-transfer/operations/endpoint/target/clickhouse.html\"&gt;приемник ClickHouse®&lt;/a&gt; в ситуации, когда таблица недоступна на некоторых хостах одного шарда.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ol&gt;\n&lt;p&gt;&lt;em&gt;ClickHouse® является зарегистрированным товарным знаком &lt;a href=\"https://clickhouse.com\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;ClickHouse, Inc&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"В разделе представлены изменения, которые произошли в сервисе Data Transfer в сентябре 2024 года."}],"title":"История изменений в Yandex Data Transfer в сентябре 2024","description":"В разделе представлены изменения, которые произошли в сервисе Data Transfer в сентябре 2024 года."},"headings":[{"title":"Новые возможности","href":"ru/data-transfer/release-notes/2409.html#new-features","level":2},{"title":"Решенные проблемы","href":"ru/data-transfer/release-notes/2409.html#problems-solved","level":2}],"title":"История изменений Data Transfer в сентябре 2024"},"router":{"pathname":"ru/data-transfer/release-notes/2409","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/data-transfer/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

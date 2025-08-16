@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Шардирование и репликация в Elasticsearch | Yandex Managed Service for Elasticsearch</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="В кластере Elasticsearch с помощью шардирования можно обеспечить возможность масштабирования при росте объема данных в индексах. С помощью репликации можно повысить отказоустойчивость кластера и сохранность данных в индексах">
+        <meta name="keywords" content="шардирование Elasticsearch,репликация Elasticsearch,Elasticsearch">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;div class=\"yfm-note yfm-accent-warning\" note-type=\"warning\"&gt;&lt;p class=\"yfm-note-title\"&gt;Важно&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Сервис Yandex Managed Service for Elasticsearch недоступен с 11 апреля 2024 года.&lt;/p&gt;\n&lt;p&gt;Вы можете &lt;a href=\"managed-opensearch/operations/cluster-create.html\"&gt;создать кластер OpenSearch&lt;/a&gt; в Yandex Cloud в качестве альтернативы Elasticsearch.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;В кластере Elasticsearch:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;С помощью &lt;a href=\"ru/glossary/sharding.html\"&gt;шардирования&lt;/a&gt; можно обеспечить возможность масштабирования при росте объема данных в индексах.&lt;/li&gt;\n&lt;li&gt;С помощью репликации можно повысить отказоустойчивость кластера и сохранность данных в индексах (только для многохостовых конфигураций кластера).&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Подробнее о шардах, масштабировании и отказоусточивости см. в &lt;a href=\"https://www.elastic.co/guide/en/elasticsearch/reference/current/scalability.html\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;документации Elasticsearch&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"sharding\"&gt;&lt;a href=\"ru/managed-elasticsearch/concepts/scalability-and-resilience.html#sharding\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Шардирование индексов&lt;/span&gt;&lt;/a&gt;Шардирование индексов&lt;/h2&gt;\n&lt;p&gt;Yandex Managed Service for Elasticsearch использует стандартный механизм шардирования индексов Elasticsearch. Для каждого индекса вы можете создать один или несколько первичных шардов (primary shards), между которыми распределяются запросы на запись в индекс. Количество первичных шардов можно задать только при создании индекса, потом их число нельзя будет изменить.&lt;/p&gt;\n&lt;p&gt;Elasticsearch равномерно распределяет первичные шарды по хостам кластера. Это снижает нагрузку на каждый отдельный хост и позволяет легко отмасштабировать кластер, если нагрузка вдруг возрастет.&lt;/p&gt;\n&lt;h2 id=\"replication\"&gt;&lt;a href=\"ru/managed-elasticsearch/concepts/scalability-and-resilience.html#replication\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Репликация индексов&lt;/span&gt;&lt;/a&gt;Репликация индексов&lt;/h2&gt;\n&lt;p&gt;Yandex Managed Service for Elasticsearch использует стандартный механизм репликации индексов Elasticsearch. Чтобы включить его, при создании индекса укажите фактор репликации — число реплик для каждого первичного шарда индекса. В результате будет создано нужное количество шардов-реплик (replica shard) для каждого первичного шарда.&lt;/p&gt;\n&lt;p&gt;При настроенной репликации:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Запись в индекс идет только через первичные шарды.&lt;/li&gt;\n&lt;li&gt;Чтение из индекса может выполняться одновременно и с первичных шардов, и с шардов-реплик.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Elasticsearch автоматически управляет шардами-репликами, перемещая их между хостами кластера при изменении размера кластера.&lt;/p&gt;\n&lt;p&gt;Количество шардов-реплик можно регулировать: в отличие от первичных шардов, их количество не фиксируется при создании индекса.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"В кластере Elasticsearch с помощью шардирования можно обеспечить возможность масштабирования при росте объема данных в индексах. С помощью репликации можно повысить отказоустойчивость кластера и сохранность данных в индексах"}],"title":"Шардирование и репликация в Elasticsearch","description":"В кластере Elasticsearch с помощью шардирования можно обеспечить возможность масштабирования при росте объема данных в индексах. С помощью репликации можно повысить отказоустойчивость кластера и сохранность данных в индексах","keywords":["шардирование Elasticsearch","репликация Elasticsearch","Elasticsearch"]},"headings":[{"title":"Шардирование индексов","href":"ru/managed-elasticsearch/concepts/scalability-and-resilience.html#sharding","level":2},{"title":"Репликация индексов","href":"ru/managed-elasticsearch/concepts/scalability-and-resilience.html#replication","level":2}],"title":"Шардирование и репликация"},"router":{"pathname":"ru/managed-elasticsearch/concepts/scalability-and-resilience","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/managed-elasticsearch/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

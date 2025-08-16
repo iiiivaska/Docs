@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Compute maintenance policies | Yandex Compute Cloud</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="In this tutorial, you will learn about compute maintenance policies.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;&lt;em&gt;Compute Maintenance Policies&lt;/em&gt; provide the ability to report the planned impact on the user VM by the cloud infrastructure using the &lt;a href=\"en/compute/concepts/vm-metadata.html\"&gt;metadata service&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;A planned impact means the occurrence of one of the following VM maintenance events:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;code&gt;TERMINATE_ON_HOST_MAINTENANCE&lt;/code&gt;: User VM restart is scheduled.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;MIGRATE_ON_HOST_MAINTENANCE&lt;/code&gt;: &lt;a href=\"en/compute/concepts/live-migration.html\"&gt;Live migration&lt;/a&gt; of user VM to another host (server) is scheduled.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;You can use these criteria to set the VM maintenance policy:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Maintenance policy type: &lt;code&gt;maintenance_policy&lt;/code&gt;.&lt;/li&gt;\n&lt;li&gt;Maintenance grace period: &lt;code&gt;maintenance_grace_period&lt;/code&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;The following maintenance policy types are supported:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;code&gt;RESTART&lt;/code&gt;: When a maintenance event occurs, the &lt;code&gt;TERMINATE_ON_HOST_MAINTENANCE&lt;/code&gt; line appears in the metadata. After the &lt;code&gt;maintenance_grace_period&lt;/code&gt; ends, the VM will be migrated to another host using the VM stop and run procedures.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;MIGRATE&lt;/code&gt;: When a maintenance event occurs, the &lt;code&gt;MIGRATE_ON_HOST_MAINTENANCE&lt;/code&gt; line appears in the VM metadata. After the &lt;code&gt;maintenance_grace_period&lt;/code&gt; ends, the VM will be migrated to another host using the live migration procedure.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;MAINTENANCE_POLICY_UNSPECIFIED&lt;/code&gt;: No policy is specified. Nothing is supplied to the metadata service; there is no wait time before maintenance.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;When setting the maintenance grace period, keep in mind that you can delay the start of maintenance by the following maximum period after the maintenance event occurs:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;code&gt;Up to one minute&lt;/code&gt; for VMs without GPUs.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;Up to 24 hours&lt;/code&gt; for VMs with GPUs.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h3 id=\"preemptible-vm\"&gt;&lt;a href=\"en/compute/concepts/vm-policies.html#preemptible-vm\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Features for preemptible VMs&lt;/span&gt;&lt;/a&gt;Features for preemptible VMs&lt;/h3&gt;\n&lt;p&gt;When maintenance events occur, &lt;a href=\"en/compute/concepts/preemptible-vm.html\"&gt;preemptible VMs&lt;/a&gt; simply stop instead of migrating. No maintenance events appear in the VM metadata in this case.&lt;/p&gt;\n&lt;h3 id=\"vm-with-gpu\"&gt;&lt;a href=\"en/compute/concepts/vm-policies.html#vm-with-gpu\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Features for VMs with GPUs&lt;/span&gt;&lt;/a&gt;Features for VMs with GPUs&lt;/h3&gt;\n&lt;p&gt;If the &lt;code&gt;RESTART&lt;/code&gt; policy is set for VMs with GPUs (non-preemptible), &lt;a href=\"en/resource-manager/concepts/notify.html#technical\"&gt;email notifications&lt;/a&gt; about scheduled maintenance works on such VMs are disabled. During scheduled works, the VM will automatically restart following a &lt;code&gt;maintenance_grace_period&lt;/code&gt; after a maintenance event appears in the metadata.&lt;/p&gt;\n&lt;h3 id=\"apply\"&gt;&lt;a href=\"en/compute/concepts/vm-policies.html#apply\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;How to enable&lt;/span&gt;&lt;/a&gt;How to enable&lt;/h3&gt;\n&lt;p&gt;You can &lt;a href=\"en/compute/operations/vm-control/vm-update-policies.html\"&gt;enable and configure&lt;/a&gt; VM maintenance policies using the &lt;a href=\"en/cli/index.html\"&gt;CLI&lt;/a&gt; and &lt;a href=\"en/tutorials/infrastructure-management/terraform-quickstart.html\"&gt;Terraform&lt;/a&gt;. Currently you cannot configure maintenance policies from the management console.&lt;/p&gt;\n&lt;h3 id=\"limits\"&gt;&lt;a href=\"en/compute/concepts/vm-policies.html#limits\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Limitations&lt;/span&gt;&lt;/a&gt;Limitations&lt;/h3&gt;\n&lt;p&gt;A maintenance event can only be generated in the case of planned impact on a VM. If a VM fails, it may be restarted on another physical host. In this case, nothing appears in the VM metadata service. You will receive a &lt;a href=\"en/resource-manager/concepts/notify.html#infra\"&gt;failure&lt;/a&gt; notification by email.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"In this tutorial, you will learn about compute maintenance policies."}],"title":"Compute maintenance policies","description":"In this tutorial, you will learn about compute maintenance policies."},"headings":[],"title":"Compute maintenance policies"},"router":{"pathname":"en/compute/concepts/vm-policies","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/compute/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

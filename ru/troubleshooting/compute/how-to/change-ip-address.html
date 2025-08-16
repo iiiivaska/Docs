@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Как сменить внутренний IP-адрес | Все решения</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+        <link type="text/css" rel="stylesheet" href="_assets/tabs-extension.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"case-description\"&gt;&lt;a href=\"ru/troubleshooting/compute/how-to/change-ip-address.html#case-description\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Описание сценария&lt;/span&gt;&lt;/a&gt;Описание сценария&lt;/h2&gt;\n&lt;p&gt;Необходимо сменить внутренний IP-адрес виртуальной машины.&lt;/p&gt;\n&lt;h2 id=\"case-resolution\"&gt;&lt;a href=\"ru/troubleshooting/compute/how-to/change-ip-address.html#case-resolution\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Решение&lt;/span&gt;&lt;/a&gt;Решение&lt;/h2&gt;\n&lt;p&gt;Изменить внутренний адрес виртуальной машины можно с помощью CLI, Terraform и API.&lt;/p&gt;\n&lt;div class=\"yfm-tabs\" data-diplodoc-group=\"defaultTabsGroup-44v0ikgo\" data-diplodoc-variant=\"regular\"&gt;\n&lt;div class=\"yfm-tab-list\" role=\"tablist\"&gt;\n&lt;div data-diplodoc-id=\"cli\" data-diplodoc-key=\"cli\" class=\"yfm-tab yfm-tab-group active\" role=\"tab\" tabindex=\"0\" data-diplodoc-is-active=\"true\"&gt;CLI&lt;/div&gt;\n&lt;div data-diplodoc-id=\"terraform\" data-diplodoc-key=\"terraform\" class=\"yfm-tab yfm-tab-group\" role=\"tab\" tabindex=\"-1\" data-diplodoc-is-active=\"false\"&gt;Terraform&lt;/div&gt;\n&lt;div data-diplodoc-id=\"api\" data-diplodoc-key=\"api\" class=\"yfm-tab yfm-tab-group\" role=\"tab\" tabindex=\"-1\" data-diplodoc-is-active=\"false\"&gt;API&lt;/div&gt;\n&lt;/div&gt;\n&lt;div id=\"expgzlzl\" class=\"yfm-tab-panel active\" role=\"tabpanel\" data-title=\"CLI\"&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/cli/quickstart.html\"&gt;Установка и настройка CLI&lt;/a&gt;;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/cli/cli-ref/compute/cli-ref/instance/update-network-interface\"&gt;Команда&lt;/a&gt; &lt;code&gt;yc compute instance update-network-interface&lt;/code&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Пример команды:&lt;/p&gt;\n\n    &lt;div class=\"yfm-clipboard\"&gt;\n        &lt;pre&gt;&lt;code class=\"hljs\"&gt;yc compute instance update-network-interface &amp;lt;ID ВМ&amp;gt; --network-interface-index=0 --ipv4-address=&amp;lt;новый IP из диапазона подсети&amp;gt;\n&lt;/code&gt;&lt;/pre&gt;\n\n        &lt;button class=\"yfm-clipboard-button\"&gt;\n            &lt;svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" class=\"yfm-clipboard-icon\" data-animation=\"40\"&gt;\n                &lt;path fill=\"currentColor\" d=\"M19,21H8V7H19M19,5H8A2,2 0 0,0 6,7V21A2,2 0 0,0 8,23H19A2,2 0 0,0 21,21V7A2,2 0 0,0 19,5M16,1H4A2,2 0 0,0 2,3V17H4V3H16V1Z\"&gt;&lt;/path&gt;\n                &lt;path stroke=\"currentColor\" fill=\"transparent\" stroke-width=\"1.5\" d=\"M9.5 13l3 3l5 -5\" visibility=\"hidden\"&gt;\n                    &lt;animate id=\"visibileAnimation-40\" attributeName=\"visibility\" from=\"hidden\" to=\"visible\" dur=\"0.2s\" fill=\"freeze\" begin&gt;&lt;/animate&gt;\n                    &lt;animate id=\"hideAnimation-40\" attributeName=\"visibility\" from=\"visible\" to=\"hidden\" dur=\"1s\" begin=\"visibileAnimation-40.end+1\" fill=\"freeze\"&gt;&lt;/animate&gt;\n                &lt;/path&gt;\n            &lt;/svg&gt;\n        &lt;/button&gt;\n    &lt;/div&gt;\n&lt;p&gt;Параметр &lt;code&gt;--network-interface-index&lt;/code&gt; отвечает за номер обновляемого сетевого интерфейса, нумерация начинается с нуля.&lt;/p&gt;\n&lt;/div&gt;\n&lt;div id=\"kqu51vcc\" class=\"yfm-tab-panel\" role=\"tabpanel\" data-title=\"Terraform\"&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"https://registry.tfpla.net/providers/yandex-cloud/yandex/latest/docs/resources/compute_instance#ip_address\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Параметр &lt;code&gt;ip_address&lt;/code&gt;, блок &lt;code&gt;network_interface&lt;/code&gt;, ресурс &lt;code&gt;yandex_compute_instance&lt;/code&gt;&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/div&gt;\n&lt;div id=\"66c8rjnj\" class=\"yfm-tab-panel\" role=\"tabpanel\" data-title=\"API\"&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/compute/api-ref/Instance/updateNetworkInterface\"&gt;REST&lt;/a&gt;;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/compute/api-ref/grpc/Instance/updateNetworkInterface\"&gt;gRPC&lt;/a&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Выполните команду &lt;code&gt;yc compute instance update-network-interface &amp;lt;идентификатор_вм&amp;gt; --network-interface-index=0 --ipv4-address=&amp;lt;новый_IP_адрес&amp;gt;&lt;/code&gt;.&lt;/p&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;div class=\"yfm-note yfm-accent-alert\" note-type=\"alert\"&gt;&lt;p class=\"yfm-note-title\"&gt;Внимание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Сменить адрес можно только на остановленной машине.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}],"style":["_assets/tabs-extension.css"],"script":["_assets/tabs-extension.js"]},"headings":[{"title":"Описание сценария","href":"ru/troubleshooting/compute/how-to/change-ip-address.html#case-description","level":2},{"title":"Решение","href":"ru/troubleshooting/compute/how-to/change-ip-address.html#case-resolution","level":2}],"title":"Как сменить внутренний IP-адрес"},"router":{"pathname":"ru/troubleshooting/compute/how-to/change-ip-address","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/troubleshooting/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        <script type="application/javascript" defer src="_assets/tabs-extension.js"></script>
+        
+    </body>
+</html>

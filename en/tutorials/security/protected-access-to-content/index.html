@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Providing secure access to content in Yandex Cloud CDN | Tutorials</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Follow this guide to provide secure access to your content by limiting the link lifetime and the IP address from which access is allowed.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;In this tutorial, you will create a website to generate &lt;a href=\"en/tutorials/cdn/concepts/secure-tokens.html#protected-link\"&gt;signed links&lt;/a&gt; with a &lt;a href=\"en/tutorials/cdn/concepts/secure-tokens.html\"&gt;secure token&lt;/a&gt; to a CDN resource in Cloud CDN. The referenced content will only be available for five minutes after link reception and only to the user the link was generated for.&lt;/p&gt;\n&lt;p&gt;The website will be deployed on a &lt;a href=\"en/tutorials/compute/concepts/vm.html\"&gt;VM&lt;/a&gt; created from a public &lt;a href=\"/marketplace/products/yc/lamp\"&gt;LAMP&lt;/a&gt; image with a pre-installed &lt;a href=\"https://httpd.apache.org/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Apache HTTP server&lt;/a&gt;. The website will be available via the domain name delegated in Yandex Cloud DNS, for which a &lt;a href=\"en/tutorials/certificate-manager/concepts/managed-certificate.html\"&gt;TLS certificate&lt;/a&gt; will be issued in Yandex Certificate Manager.&lt;/p&gt;\n&lt;p&gt;You can create the infrastructure for your website using one of these tools:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/tutorials/security/protected-access-to-content/console.html\"&gt;Management console, CLI, API&lt;/a&gt;: Use the Yandex Cloud management console, CLI, or API to create your infrastructure step by step.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/tutorials/security/protected-access-to-content/terraform.html\"&gt;Terraform&lt;/a&gt;: Streamline creating and managing your resources using the &lt;em&gt;infrastructure as code&lt;/em&gt; (IaC) approach. Download a Terraform configuration example from the GitHub repository and then deploy the infrastructure using the &lt;a href=\"https://terraform-provider.yandexcloud.net\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Yandex Cloud Terraform provider&lt;/a&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Follow this guide to provide secure access to your content by limiting the link lifetime and the IP address from which access is allowed."}],"title":"Providing secure access to content in Yandex Cloud CDN","description":"Follow this guide to provide secure access to your content by limiting the link lifetime and the IP address from which access is allowed."},"headings":[],"title":"Providing secure access to content in Cloud CDN"},"router":{"pathname":"en/tutorials/security/protected-access-to-content/index","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/tutorials/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

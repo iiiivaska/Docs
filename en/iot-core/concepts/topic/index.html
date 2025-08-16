@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Topic | Yandex IoT Core</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;A &lt;em&gt;topic&lt;/em&gt; is a channel for messaging between devices, registries, and broker clients.&lt;/p&gt;\n&lt;p&gt;Using the broker, you can send and receive messages in any topics allowed by the MQTT specification, except for topics starting with &lt;code&gt;$&lt;/code&gt;.&lt;/p&gt;\n&lt;p&gt;When using device registries, the service provides &lt;a href=\"en/iot-core/concepts/topic/devices-topic.html\"&gt;device topics&lt;/a&gt; and &lt;a href=\"en/iot-core/concepts/topic/registries-topic.html\"&gt;registry topics&lt;/a&gt;. Device topics identify messages intended for a specific device, and registry topics identify messages intended for all devices in that registry.&lt;br /&gt;\nBoth topic types can have &lt;a href=\"en/iot-core/concepts/topic/subtopic.html\"&gt;subtopics&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;If you have devices with sensor readings that you need to quickly respond to and you may face network communication problems and a broken connection between your devices and the MQTT server, you can subscribe your devices and registries to permanent topics.&lt;br /&gt;\nFor example, use permanent topics for temperature sensors on devices that need to be turned off quickly when heated to a certain temperature.&lt;/p&gt;\n&lt;p&gt;A &lt;em&gt;permanent topic&lt;/em&gt; is a topic that stores the last message sent to this topic so that you can see the current state of the topic when you reconnect your device or registry to the MQTT server.&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/iot-core/concepts/topic/devices-topic.html\"&gt;Device topics&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/iot-core/concepts/topic/registries-topic.html\"&gt;Registry topics&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/iot-core/concepts/topic/subtopic.html\"&gt;Subtopic&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/iot-core/concepts/topic/usage.html\"&gt;Using topics&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"examples\"&gt;&lt;a href=\"en/iot-core/concepts/topic/index.html#examples\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Use cases&lt;/span&gt;&lt;/a&gt;Use cases&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/iot-core/tutorials/data-recording.html\"&gt;Writing data from a device into a database&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/iot-core/tutorials/datalens.html\"&gt;Status monitoring of geographically distributed devices&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/iot-core/tutorials/message-delivery-check.html\"&gt;Testing message delivery&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/iot-core/tutorials/monitoring.html\"&gt;Sensor reading monitoring and event notifications&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/iot-core/tutorials/mosquitto/mosquitto-publish.html\"&gt;Sending a message using Mosquitto&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Use cases","href":"en/iot-core/concepts/topic/index.html#examples","level":2}],"title":"Topic"},"router":{"pathname":"en/iot-core/concepts/topic/index","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/iot-core/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

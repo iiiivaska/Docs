@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Группы узлов с GPU | Yandex Managed Service for Kubernetes</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Из статьи вы узнаете про группы узлов с GPU, требования к ним и ознакомитесь с особенностями тарификации.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Вы можете создавать &lt;a href=\"ru/managed-kubernetes/concepts/index.html#node-group\"&gt;группы узлов&lt;/a&gt; &lt;a href=\"ru/managed-kubernetes/concepts/index.html#kubernetes-cluster\"&gt;кластера Managed Service for Kubernetes&lt;/a&gt; с &lt;a href=\"ru/compute/concepts/gpus.html\"&gt;графическими ускорителями&lt;/a&gt; (&lt;a href=\"ru/glossary/gpu.html\"&gt;GPU&lt;/a&gt;). Узел создается из &lt;a href=\"ru/compute/concepts/image.html\"&gt;образа&lt;/a&gt; &lt;a href=\"ru/compute/concepts/vm.html\"&gt;виртуальной машины&lt;/a&gt;, совместимой с GPU, — на ней установлены драйверы NVIDIA и &lt;a href=\"https://developer.nvidia.com/gpu-accelerated-libraries\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;библиотеки CUDA&lt;/a&gt; для GPU-ускорения.&lt;/p&gt;\n&lt;h2 id=\"requirements\"&gt;&lt;a href=\"ru/managed-kubernetes/concepts/node-group/node-group-gpu.html#requirements\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Требования&lt;/span&gt;&lt;/a&gt;Требования&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;В облаке должна быть ненулевая квота GPU.&lt;/p&gt;\n&lt;p&gt;По умолчанию в облаке установлена нулевая &lt;a href=\"ru/managed-kubernetes/compute/concepts/limits.html#compute-quotas\"&gt;квота&lt;/a&gt; на создание виртуальных машин с GPU. Вы можете запросить увеличение квоты в &lt;a href=\"https://console.yandex.cloud/cloud?section=quotas\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;консоли управления&lt;/a&gt;. Для этого нужна &lt;a href=\"ru/managed-kubernetes/iam/roles-reference.html#quota-manager-requestoperator\"&gt;роль&lt;/a&gt; &lt;code&gt;quota-manager.requestOperator&lt;/code&gt; или выше.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Группа узлов должна находиться в &lt;a href=\"ru/overview/concepts/geo-scope.html\"&gt;зоне доступности&lt;/a&gt; &lt;code&gt;ru-central1-a&lt;/code&gt;, &lt;code&gt;ru-central1-b&lt;/code&gt; или в обеих зонах. ВМ с GPU доступны только в этих зонах.&lt;/p&gt;\n&lt;p&gt;Запрашивая квоту GPU, учитывайте, в каких зонах вы собираетесь запускать кластеры Kubernetes.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"pricing\"&gt;&lt;a href=\"ru/managed-kubernetes/concepts/node-group/node-group-gpu.html#pricing\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Тарификация&lt;/span&gt;&lt;/a&gt;Тарификация&lt;/h2&gt;\n&lt;p&gt;Чтобы запустить группы узлов с GPU, необходимы кластер Managed Service for Kubernetes, ВМ с GPU и трафик. Поэтому тарификация состоит из следующих частей:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Использование &lt;a href=\"ru/managed-kubernetes/concepts/index.html#master\"&gt;мастера Managed Service for Kubernetes&lt;/a&gt; оплачивается по &lt;a href=\"ru/managed-kubernetes/pricing.html\"&gt;правилам Managed Service for Kubernetes&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;ВМ с GPU — по &lt;a href=\"ru/compute/pricing.html#prices-instance-resources\"&gt;правилам Yandex Compute Cloud&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;Исходящий трафик — по &lt;a href=\"ru/vpc/pricing.html\"&gt;правилам Yandex Virtual Private Cloud&lt;/a&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"examples\"&gt;&lt;a href=\"ru/managed-kubernetes/concepts/node-group/node-group-gpu.html#examples\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Примеры использования&lt;/span&gt;&lt;/a&gt;Примеры использования&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/managed-kubernetes/tutorials/driverless-gpu.html\"&gt;Использование групп узлов c GPU без предустановленных драйверов&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Из статьи вы узнаете про группы узлов с GPU, требования к ним и ознакомитесь с особенностями тарификации."}],"title":"Группы узлов с GPU","description":"Из статьи вы узнаете про группы узлов с GPU, требования к ним и ознакомитесь с особенностями тарификации."},"headings":[{"title":"Требования","href":"ru/managed-kubernetes/concepts/node-group/node-group-gpu.html#requirements","level":2},{"title":"Тарификация","href":"ru/managed-kubernetes/concepts/node-group/node-group-gpu.html#pricing","level":2},{"title":"Примеры использования","href":"ru/managed-kubernetes/concepts/node-group/node-group-gpu.html#examples","level":2}],"title":"Группы узлов с GPU"},"router":{"pathname":"ru/managed-kubernetes/concepts/node-group/node-group-gpu","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/managed-kubernetes/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

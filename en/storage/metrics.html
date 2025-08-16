@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../" />
+        <title>Reference for Yandex Object Storage metrics in Yandex Monitoring | Yandex Object Storage</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="This page is a reference for Object Storage metrics delivered to Yandex Monitoring.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;This section describes Object Storage metrics delivered to &lt;a href=\"en/monitoring/concepts/index.html\"&gt;Monitoring&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;The &lt;code&gt;name&lt;/code&gt; label contains the metric name.&lt;/p&gt;\n&lt;p&gt;Labels shared by all Object Storage metrics:&lt;/p&gt;\n&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th&gt;Label&lt;/th&gt;\n&lt;th&gt;Value&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;service&lt;/td&gt;\n&lt;td&gt;Service ID: &lt;code&gt;storage&lt;/code&gt;&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;resource_id&lt;/td&gt;\n&lt;td&gt;&lt;a href=\"../storage/concepts/bucket.html\"&gt;Bucket&lt;/a&gt; name&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;resource_type&lt;/td&gt;\n&lt;td&gt;Resource type: &lt;code&gt;bucket&lt;/code&gt;&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n&lt;p&gt;Service metrics:&lt;/p&gt;\n&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th&gt;Name&lt;br /&gt;Type, units&lt;/th&gt;\n&lt;th&gt;Description&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;max_size&lt;/code&gt;&lt;br /&gt;&lt;code&gt;DGAUGE&lt;/code&gt;, bytes&lt;/td&gt;\n&lt;td&gt;Maximum bucket size. The metric is available if a maximum size is configured for the bucket.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;object_count&lt;/code&gt;&lt;br /&gt;&lt;code&gt;DGAUGE&lt;/code&gt;, count&lt;/td&gt;\n&lt;td&gt;Number of bucket &lt;a href=\"../storage/concepts/object.html\"&gt;objects&lt;/a&gt;. This metric features the &lt;code&gt;object_type&lt;/code&gt; label containing the object type.&lt;br /&gt;The possible values include:&lt;br /&gt;&lt;ul&gt;&lt;li&gt;&lt;code&gt;MultiPart&lt;/code&gt;: Objects uploaded using &lt;a href=\"../storage/concepts/multipart.html\"&gt;multipart&lt;/a&gt; upload.&lt;/li&gt;&lt;li&gt;&lt;code&gt;Parts&lt;/code&gt;: Parts of objects uploaded using multipart upload.&lt;/li&gt;&lt;li&gt;&lt;code&gt;Simple&lt;/code&gt;: Objects uploaded using single-part upload.&lt;/li&gt;&lt;/ul&gt;&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;rps&lt;/code&gt;&lt;br /&gt;&lt;code&gt;DGAUGE&lt;/code&gt;, requests per second&lt;/td&gt;\n&lt;td&gt;Number of requests per second. This metric features the &lt;code&gt;method&lt;/code&gt; special label containing the operation type.&lt;br /&gt;The possible values include:&lt;br /&gt;&lt;ul&gt;&lt;li&gt;&lt;code&gt;GetRequests&lt;/code&gt;: &lt;code&gt;GET&lt;/code&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;HeadRequests&lt;/code&gt;: &lt;code&gt;HEAD&lt;/code&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;ListRequests&lt;/code&gt;: &lt;code&gt;LIST&lt;/code&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;OptionsRequests&lt;/code&gt;: &lt;code&gt;OPTIONS&lt;/code&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;PutRequests&lt;/code&gt;: &lt;code&gt;PUT&lt;/code&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;PostRequests&lt;/code&gt;: &lt;code&gt;POST&lt;/code&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;DeleteRequests&lt;/code&gt;: &lt;code&gt;DELETE&lt;/code&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;space_usage&lt;/code&gt;&lt;br /&gt;&lt;code&gt;DGAUGE&lt;/code&gt;, bytes&lt;/td&gt;\n&lt;td&gt;Storage used.&lt;br /&gt;Special labels:&lt;br /&gt;&lt;ul&gt;&lt;li&gt;&lt;code&gt;object_type&lt;/code&gt;: Object type, which can have the following values:&lt;ul&gt;&lt;li&gt;&lt;code&gt;MultiPart&lt;/code&gt;: Objects uploaded using multipart upload.&lt;/li&gt;&lt;li&gt;&lt;code&gt;Parts&lt;/code&gt;: Parts of objects uploaded using multipart upload.&lt;/li&gt;&lt;li&gt;&lt;code&gt;Simple&lt;/code&gt;: Objects uploaded using single-part upload.&lt;/li&gt;&lt;/ul&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;storage_type&lt;/code&gt;: &lt;a href=\"../storage/concepts/storage-class.html\"&gt;Storage class&lt;/a&gt;. The possible values are:&lt;ul&gt;&lt;li&gt;&lt;code&gt;All&lt;/code&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;ColdStorage&lt;/code&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;IceStorage&lt;/code&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;StandardStorage&lt;/code&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;traffic&lt;/code&gt;&lt;br /&gt;&lt;code&gt;DGAUGE&lt;/code&gt;, bytes&lt;/td&gt;\n&lt;td&gt;Traffic size. This metric features the &lt;code&gt;bytes&lt;/code&gt; special label containing traffic direction relative to the storage.&lt;br /&gt;The possible values include:&lt;br /&gt;&lt;ul&gt;&lt;li&gt;&lt;code&gt;BytesDownloaded&lt;/code&gt;: Outbound.&lt;/li&gt;&lt;li&gt;&lt;code&gt;BytesUploaded&lt;/code&gt;: Inbound.&lt;/li&gt;&lt;/ul&gt;&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"This page is a reference for Object Storage metrics delivered to Yandex Monitoring."}],"title":"Reference for Yandex Object Storage metrics in Yandex Monitoring","description":"This page is a reference for Object Storage metrics delivered to Yandex Monitoring."},"headings":[],"title":"Yandex Monitoring metric reference"},"router":{"pathname":"en/storage/metrics","depth":3,"base":"../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/storage/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

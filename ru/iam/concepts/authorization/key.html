@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Авторизованные ключи | Yandex Identity and Access Management</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Из статьи вы узнаете, что такое авторизованные ключи, зачем они нужны и какие сервисы поддерживают этот способ аутентификации.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;&lt;em&gt;Авторизованные ключи&lt;/em&gt; — это ключи с алгоритмом шифрования RSA-2048 или RSA-4096 с неограниченным сроком жизни. Такие ключи используются при &lt;a href=\"ru/iam/operations/iam-token/create-for-sa.html#via-cli\"&gt;запросе&lt;/a&gt; на получение &lt;a href=\"ru/iam/concepts/authorization/iam-token.html\"&gt;IAM-токена&lt;/a&gt; для сервисного аккаунта. При этом использовать авторизованные ключи непосредственно для аутентификации в &lt;a href=\"ru/api-design-guide/index.html\"&gt;API Yandex Cloud&lt;/a&gt; нельзя.&lt;/p&gt;\n&lt;p&gt;В результате &lt;a href=\"ru/iam/operations/authentication/manage-authorized-keys.html#create-authorized-key\"&gt;запроса&lt;/a&gt; на получение авторизованного ключа вы получите JSON-файл, содержащий открытую и закрытую части ключа. Сохраните этот файл — повторно получить его будет невозможно.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-warning\" note-type=\"warning\"&gt;&lt;p class=\"yfm-note-title\"&gt;Важно&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Закрытая часть ключа — это секретная информация, позволяющая выполнять операции в Yandex Cloud. Защитите ее при хранении.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;Открытую часть ключа можно получить повторно с помощью метода REST API &lt;a href=\"ru/iam/api-ref/Key/get.html\"&gt;get&lt;/a&gt; для ресурса &lt;a href=\"ru/iam/api-ref/Key/index.html\"&gt;Key&lt;/a&gt; или вызова gRPC API &lt;a href=\"ru/iam/api-ref/grpc/Key/get.html\"&gt;KeyService/Get&lt;/a&gt;. Закрытая часть авторизованного ключа хранится только на стороне пользователя и повторно запросить ее нельзя. В случае утери закрытой части ключа, создайте новый авторизованный ключ.&lt;/p&gt;\n&lt;p&gt;Чтобы обеспечивать безопасность и контроль над доступом к ресурсам, отслеживать случаи несанкционированного использования ключей, а также удалять неиспользуемые ключи без риска нарушить работу сервисов Yandex Cloud, вы можете отслеживать даты последнего использования ключей доступа сервисных аккаунтов. Информация доступна на странице сервисного аккаунта в &lt;a href=\"https://console.yandex.cloud\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;консоли управления&lt;/a&gt;, а также в поле &lt;code&gt;last_used_at&lt;/code&gt; при вызове методов управления ключами доступа через API.&lt;/p&gt;\n&lt;p&gt;Закрытая часть авторизованного ключа Yandex Cloud начинается со строки &lt;code&gt;PLEASE DO NOT REMOVE THIS LINE! Yandex.Cloud SA Key ID…&lt;/code&gt; согласно стандарту &lt;a href=\"https://datatracker.ietf.org/doc/html/rfc7468#section-2\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;RFC 7468&lt;/a&gt;. Данная строка предназначена для облегчения &lt;a href=\"ru/security/operations/search-secrets.html\"&gt;обнаружения секретов&lt;/a&gt; в случае их утечки.&lt;/p&gt;\n&lt;h2 id=\"examples\"&gt;&lt;a href=\"ru/iam/concepts/authorization/key.html#examples\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Примеры использования&lt;/span&gt;&lt;/a&gt;Примеры использования&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/tutorials/infrastructure-management/autoscale-monitoring.html\"&gt;Автоматическое масштабирование группы виртуальных машин для обработки сообщений из очереди {{ message-queue-full-name }}&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h4 id=\"see-also\"&gt;&lt;a href=\"ru/iam/concepts/authorization/key.html#see-also\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;См. также&lt;/span&gt;&lt;/a&gt;См. также&lt;/h4&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/iam/operations/authentication/manage-authorized-keys.html#create-authorized-key\"&gt;Создать авторизованный ключ&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/iam/operations/authentication/manage-authorized-keys.html#delete-authorized-key\"&gt;Удалить авторизованный ключ&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/cli/operations/authentication/service-account.html\"&gt;Аутентификация от имени сервисного аккаунта&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/iam/operations/iam-token/create-for-sa.html\"&gt;Получение IAM-токена для сервисного аккаунта&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Из статьи вы узнаете, что такое авторизованные ключи, зачем они нужны и какие сервисы поддерживают этот способ аутентификации."}],"title":"Авторизованные ключи","description":"Из статьи вы узнаете, что такое авторизованные ключи, зачем они нужны и какие сервисы поддерживают этот способ аутентификации."},"headings":[{"title":"Примеры использования","href":"ru/iam/concepts/authorization/key.html#examples","level":2}],"title":"Авторизованные ключи"},"router":{"pathname":"ru/iam/concepts/authorization/key","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/iam/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

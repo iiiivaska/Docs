@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Разработка на Python в Yandex Cloud Functions. Обзор | Yandex Cloud Functions</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="С помощью сервиса Cloud Functions вы можете запускать приложения написанные на Python. Сервис предоставляет несколько сред выполнения с различными версиями окружения.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;С помощью сервиса Cloud Functions вы можете запускать приложения написанные на &lt;a href=\"https://python.org/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Python&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Сервис предоставляет несколько &lt;a href=\"ru/functions/functions/concepts/runtime/index.html\"&gt;сред выполнения&lt;/a&gt; с различными версиями. Версии, которые больше не поддерживаются сервисом, не рекомендуются к использованию.&lt;/p&gt;\n&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th&gt;Название&lt;/th&gt;\n&lt;th&gt;Версия Python&lt;/th&gt;\n&lt;th&gt;Операционная &lt;br /&gt;система&lt;/th&gt;\n&lt;th&gt;Предзагружаемая&lt;/th&gt;\n&lt;th&gt;Поддерживается сервисом&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;python37&lt;/td&gt;\n&lt;td&gt;3.7.13&lt;/td&gt;\n&lt;td&gt;Ubuntu 18.04&lt;/td&gt;\n&lt;td&gt;Нет&lt;/td&gt;\n&lt;td&gt;Нет&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;python38&lt;/td&gt;\n&lt;td&gt;3.8.13&lt;/td&gt;\n&lt;td&gt;Ubuntu 18.04&lt;/td&gt;\n&lt;td&gt;Нет&lt;/td&gt;\n&lt;td&gt;Нет&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;python39&lt;/td&gt;\n&lt;td&gt;3.9.11&lt;/td&gt;\n&lt;td&gt;Ubuntu 18.04&lt;/td&gt;\n&lt;td&gt;Нет&lt;/td&gt;\n&lt;td&gt;Нет&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;python311&lt;/td&gt;\n&lt;td&gt;3.11.0&lt;/td&gt;\n&lt;td&gt;Ubuntu 18.04&lt;/td&gt;\n&lt;td&gt;Да&lt;/td&gt;\n&lt;td&gt;Нет&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;python312&lt;/td&gt;\n&lt;td&gt;3.12.0&lt;/td&gt;\n&lt;td&gt;Ubuntu 22.04 LTS&lt;/td&gt;\n&lt;td&gt;Да&lt;/td&gt;\n&lt;td&gt;Да&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Поведение функции в предзагружаемой и обычной средах выполнения может отличаться. Ознакомьтесь с особенностями поведения функции в разделе &lt;a href=\"ru/functions/functions/concepts/runtime/preload-runtime.html\"&gt;Предзагружаемая среда выполнения&lt;/a&gt;.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;В среды выполнения &lt;code&gt;python37&lt;/code&gt; и &lt;code&gt;python38&lt;/code&gt; по умолчанию установлена SDK-библиотека для работы с API Yandex Cloud. Подробнее о способах использования SDK читайте в разделе &lt;a href=\"ru/functions/lang/python/sdk.html\"&gt;Использование SDK&lt;/a&gt;. В другие версии среды установить SDK-библиотеку можно, указав зависимость в файле &lt;code&gt;requirements.txt&lt;/code&gt;.&lt;/p&gt;\n&lt;p&gt;Cloud Functions автоматически устанавливает все объявленные зависимости, необходимые для работы функции. Установка зависимостей происходит при создании новой &lt;a href=\"ru/functions/operations/function/version-manage.html\"&gt;версии функции&lt;/a&gt;. Подробнее в разделе &lt;a href=\"ru/functions/lang/python/dependencies.html\"&gt;Управление зависимостями функции на Python&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Среда выполнения автоматически загружает ваш код и вызывает указанный вами &lt;a href=\"ru/functions/lang/python/handler.html\"&gt;обработчик запросов&lt;/a&gt;. В качестве аргументов он получает входящий запрос и &lt;a href=\"ru/functions/lang/python/context.html\"&gt;контекст вызова&lt;/a&gt;, который содержит дополнительную информацию о параметрах функции.&lt;/p&gt;\n&lt;p&gt;Сервис Cloud Functions автоматически захватывает потоки стандартного вывода приложения и отправляет их в централизованную систему журналирования, доступную в Yandex Cloud. Туда же сохраняются служебные записи о начале и окончании выполнения функции и обо всех ошибках, которые произошли во время выполнения. Подробнее о формате журналов читайте в разделе &lt;a href=\"ru/functions/lang/python/logging.html\"&gt;Журналирование выполнения функции на Python&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Если вы хотите больше узнать о том, как писать на языке программирования Python или как работают те или иные конструкции, ознакомьтесь с &lt;a href=\"https://docs.python.org/3.12/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Официальной документацией по языку Python&lt;/a&gt;.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"С помощью сервиса Cloud Functions вы можете запускать приложения написанные на Python. Сервис предоставляет несколько сред выполнения с различными версиями окружения."}],"title":"Разработка на Python в Yandex Cloud Functions. Обзор","description":"С помощью сервиса Cloud Functions вы можете запускать приложения написанные на Python. Сервис предоставляет несколько сред выполнения с различными версиями окружения."},"headings":[],"title":"Разработка на Python. Обзор"},"router":{"pathname":"ru/functions/lang/python/index","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/functions/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

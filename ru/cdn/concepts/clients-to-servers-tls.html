@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Настройка TLS-сертификатов для HTTPS-соединений между клиентами и CDN | Yandex Cloud CDN</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Чтобы клиенты могли запрашивать файлы по HTTPS (например, если вы используете в сервисе URI со схемой &lt;code&gt;https&lt;/code&gt; или включили переадресацию с HTTP на HTTPS в настройках &lt;a href=\"ru/cdn/concepts/resource.html\"&gt;CDN-ресурса&lt;/a&gt;), для &lt;a href=\"ru/cdn/concepts/resource.html#hostnames\"&gt;доменного имени для раздачи контента&lt;/a&gt;, указанного в ресурсе, нужно настроить TLS-сертификат.&lt;/p&gt;\n&lt;p&gt;Поддерживаются сертификаты из &lt;a href=\"ru/certificate-manager/\"&gt;Yandex Certificate Manager&lt;/a&gt;. Вы можете &lt;a href=\"ru/certificate-manager/operations/managed/cert-create.html\"&gt;выпустить новый сертификат Let's Encrypt®&lt;/a&gt; или &lt;a href=\"ru/certificate-manager/operations/import/cert-create.html\"&gt;загрузить собственный&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Сертификат должен находиться в том же &lt;a href=\"ru/resource-manager/concepts/resources-hierarchy.html#folder\"&gt;каталоге&lt;/a&gt;, в котором расположен ваш CDN-ресурс.&lt;/p&gt;\n&lt;p&gt;Сертификат настраивается при создании ресурса. После этого сертификат можно изменить вместе с другими основными настройками ресурса. Подробнее см. в инструкциях:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/cdn/operations/resources/create-resource.html\"&gt;Создание ресурса&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/cdn/operations/resources/configure-basics.html\"&gt;Изменение основных настроек ресурса&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"domain-name-challenge\"&gt;&lt;a href=\"ru/cdn/concepts/clients-to-servers-tls.html#domain-name-challenge\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Проверка прав на домен&lt;/span&gt;&lt;/a&gt;Проверка прав на домен&lt;/h2&gt;\n&lt;p&gt;Если вы &lt;a href=\"ru/certificate-manager/concepts/managed-certificate.html\"&gt;выпустили сертификат Let's Encrypt в Certificate Manager&lt;/a&gt; и используете его в CDN-ресурсе, вам нужно пройти &lt;a href=\"ru/certificate-manager/concepts/challenges.html\"&gt;проверку прав на домен&lt;/a&gt;. Cloud CDN поддерживает только проверку прав типа &lt;code&gt;DNS&lt;/code&gt;, с помощью DNS-записи типа &lt;code&gt;TXT&lt;/code&gt; или &lt;code&gt;CNAME&lt;/code&gt;. На запросы к файлам по путям вида &lt;code&gt;/.well-known/acme-challenge/&amp;lt;имя_файла&amp;gt;&lt;/code&gt;, которые используются в проверке прав типа &lt;code&gt;HTTP&lt;/code&gt;, CDN-балансировщик будет отвечать кодом состояния &lt;code&gt;404&lt;/code&gt;.&lt;/p&gt;\n&lt;p&gt;Если вы используете в CDN-ресурсе собственный сертификат, загруженный в Certificate Manager, проходить проверку не требуется.&lt;/p&gt;\n&lt;h2 id=\"examples\"&gt;&lt;a href=\"ru/cdn/concepts/clients-to-servers-tls.html#examples\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Примеры использования&lt;/span&gt;&lt;/a&gt;Примеры использования&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/cdn/tutorials/migrate-to-yc-cdn.html\"&gt;Миграция в {{ cdn-full-name }} из стороннего CDN-провайдера&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/cdn/tutorials/protected-access-to-content/index.html\"&gt;Организация защищенного доступа к контенту в {{ cdn-name }}&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Проверка прав на домен","href":"ru/cdn/concepts/clients-to-servers-tls.html#domain-name-challenge","level":2},{"title":"Примеры использования","href":"ru/cdn/concepts/clients-to-servers-tls.html#examples","level":2}],"title":"Настройка TLS-сертификатов для HTTPS-соединений между клиентами и CDN"},"router":{"pathname":"ru/cdn/concepts/clients-to-servers-tls","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/cdn/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

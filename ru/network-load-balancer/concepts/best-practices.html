@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Рекомендации по использованию сервиса Yandex Network Load Balancer | Yandex Network Load Balancer</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="На странице представлены рекомендации по использованию сервиса Network Load Balancer.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h3 id=\"place-resources-in-different-zones\"&gt;&lt;a href=\"ru/network-load-balancer/concepts/best-practices.html#place-resources-in-different-zones\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Используйте разные зоны доступности&lt;/span&gt;&lt;/a&gt;Используйте разные зоны доступности&lt;/h3&gt;\n&lt;p&gt;Создавайте облачные ресурсы в нескольких зонах доступности. Так можно сохранить доступность ваших приложений при выходе из строя одной из зон.&lt;/p&gt;\n&lt;h3 id=\"distribute-resources\"&gt;&lt;a href=\"ru/network-load-balancer/concepts/best-practices.html#distribute-resources\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Равномерно распределяйте ресурсы по зонам&lt;/span&gt;&lt;/a&gt;Равномерно распределяйте ресурсы по зонам&lt;/h3&gt;\n&lt;p&gt;В каждой зоне доступности следует размещать одинаковое количество облачных ресурсов. Если в зоне доступности &lt;code&gt;ru-central1-a&lt;/code&gt; находятся три &lt;a href=\"ru/glossary/vm.html\"&gt;виртуальных машины&lt;/a&gt;, то и в зонах доступности &lt;code&gt;ru-central1-b&lt;/code&gt; и &lt;code&gt;ru-central1-d&lt;/code&gt; следует разместить по три виртуальных машины.&lt;/p&gt;\n&lt;h3 id=\"create-reserves\"&gt;&lt;a href=\"ru/network-load-balancer/concepts/best-practices.html#create-reserves\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Создавайте облачные ресурсы с запасом&lt;/span&gt;&lt;/a&gt;Создавайте облачные ресурсы с запасом&lt;/h3&gt;\n&lt;p&gt;Если одна из виртуальных машин в зоне доступности выйдет из строя, трафик продолжит поступать в зону доступности в том же объеме, увеличивая нагрузку на оставшиеся рабочие машины. Чтобы избежать выхода из строя всех ВМ, помимо ресурсов, необходимых для обслуживания расчетной нагрузки, рекомендуется иметь дополнительные ресурсы в каждой зоне доступности.&lt;/p&gt;\n&lt;h3 id=\"one-balancer-one-app\"&gt;&lt;a href=\"ru/network-load-balancer/concepts/best-practices.html#one-balancer-one-app\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Каждому приложению свой балансировщик&lt;/span&gt;&lt;/a&gt;Каждому приложению свой балансировщик&lt;/h3&gt;\n&lt;p&gt;При развертывании нескольких приложений в Yandex Cloud создавайте отдельный балансировщик для каждого приложения.&lt;/p&gt;\n&lt;h3 id=\"multi-level-infrastructure\"&gt;&lt;a href=\"ru/network-load-balancer/concepts/best-practices.html#multi-level-infrastructure\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Организуйте многоуровневую инфраструктуру&lt;/span&gt;&lt;/a&gt;Организуйте многоуровневую инфраструктуру&lt;/h3&gt;\n&lt;p&gt;Для увеличения надежности организуйте многоуровневую архитектуру с балансировщиками L3 и L7. L3-балансировщик будет принимать трафик и передавать его целевой группе L7-балансировщиков, которые будут распределять трафик по виртуальным машинам с приложениями. В качестве L7-балансировщиков можно использовать &lt;a href=\"ru/application-load-balancer/\"&gt;Application Load Balancer&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"examples\"&gt;&lt;a href=\"ru/network-load-balancer/concepts/best-practices.html#examples\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Примеры использования&lt;/span&gt;&lt;/a&gt;Примеры использования&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/network-load-balancer/tutorials/web-service.html\"&gt;Архитектура и защита базового интернет-сервиса&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/network-load-balancer/tutorials/route-switcher.html\"&gt;Реализация отказоустойчивых сценариев для сетевых виртуальных машин&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/network-load-balancer/tutorials/vm-autoscale/index.html\"&gt;Работа с группой виртуальных машин с автоматическим масштабированием&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/network-load-balancer/tutorials/migration-from-nlb-to-alb/index.html\"&gt;Миграция сервисов с балансировщика NLB на L7-балансировщик ALB для защиты от DDoS-атак с помощью Yandex Smart Web Security&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"На странице представлены рекомендации по использованию сервиса Network Load Balancer."}],"title":"Рекомендации по использованию сервиса Yandex Network Load Balancer","description":"На странице представлены рекомендации по использованию сервиса Network Load Balancer."},"headings":[{"title":"Примеры использования","href":"ru/network-load-balancer/concepts/best-practices.html#examples","level":2}],"title":"Рекомендации по применению"},"router":{"pathname":"ru/network-load-balancer/concepts/best-practices","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/network-load-balancer/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

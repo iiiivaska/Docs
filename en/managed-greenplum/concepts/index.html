@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Resource relationships | Yandex Managed Service for Greenplum®</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="In this article, you will learn about the Managed Service for Greenplum® resource relationships.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;The main entity used in Managed Service for Greenplum® is a &lt;em&gt;database cluster&lt;/em&gt;.&lt;/p&gt;\n&lt;p&gt;Each cluster consists of database hosts, which are virtual machines with DBMS servers deployed on them. A Managed Service for Greenplum® cluster contains:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Two &lt;em&gt;master hosts&lt;/em&gt;.&lt;/li&gt;\n&lt;li&gt;Two or more &lt;em&gt;segment hosts&lt;/em&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;The &lt;em&gt;primary&lt;/em&gt; master host (&lt;code&gt;PRIMARY&lt;/code&gt;) accepts client connections and SQL queries and distributes them to the segment hosts for processing.&lt;/p&gt;\n&lt;p&gt;The &lt;em&gt;standby&lt;/em&gt; master host (&lt;code&gt;STANDBY&lt;/code&gt;) continuously replicates the primary one's data but accepts no user connections.&lt;/p&gt;\n&lt;p&gt;If the primary master fails, the standby one takes over. This way, a cluster with two master hosts continues handling queries if a single master fails.&lt;/p&gt;\n&lt;p&gt;Segment hosts have standalone DBMS's (&lt;em&gt;segments&lt;/em&gt;) deployed on them. They store data fragments and perform most operations for handling queries. Each cluster segment has a replica, i.e., a mirror segment that is located on another host and stores a copy of the data from the main segment.&lt;/p&gt;\n&lt;p&gt;The number of segments is the same for each host. When &lt;a href=\"en/managed-greenplum/operations/cluster-expand.html\"&gt;expanding a cluster&lt;/a&gt;, you can increase the number of segments. They will be added to all hosts — both new and existing ones. You cannot add segments to existing hosts without expanding the cluster.&lt;/p&gt;\n&lt;p&gt;Managed Service for Greenplum® cluster hosts are cloud VMs. Such VMs can reside on:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;em&gt;Regular Yandex Cloud hosts&lt;/em&gt;:&lt;/p&gt;\n&lt;p&gt;These are physical servers for hosting cluster VMs. They are randomly selected from a pool of available hosts that meet the selected cluster configuration.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;em&gt;Dedicated Yandex Cloud hosts&lt;/em&gt;:&lt;/p&gt;\n&lt;p&gt;These are physical servers reserved exclusively for your VMs. VMs on dedicated hosts have all the features of regular VMs. In addition, they are physically isolated from other users' VMs and have access to the whole volume of the physical server's local disks.&lt;/p&gt;\n&lt;p&gt;Dedicated hosts are selected from &lt;em&gt;dedicated host groups&lt;/em&gt; specified when creating a cluster. You must first &lt;a href=\"en/compute/operations/dedicated-host/create-host-group.html\"&gt;create&lt;/a&gt; a group of dedicated hosts in Yandex Compute Cloud.&lt;/p&gt;\n&lt;p&gt;To learn more, see &lt;a href=\"en/compute/concepts/dedicated-host.html\"&gt;Dedicated host&lt;/a&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;All Managed Service for Greenplum® cluster hosts are placed in the same availability zone, &lt;code&gt;ru-central1-a&lt;/code&gt;, &lt;code&gt;ru-central1-b&lt;/code&gt;, or &lt;code&gt;ru-central1-d&lt;/code&gt;.&lt;/p&gt;\n&lt;p&gt;When creating a cluster, specify:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;em&gt;Host class&lt;/em&gt;: Template for deploying cluster hosts. For a list of available host classes and their characteristics, see &lt;a href=\"en/managed-greenplum/concepts/instance-types.html\"&gt;Host classes&lt;/a&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;em&gt;Environment&lt;/em&gt;: Environment where the cluster will be deployed:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;code&gt;PRODUCTION&lt;/code&gt;: For stable versions of your apps.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;PRESTABLE&lt;/code&gt;: For testing purposes. The prestable environment is similar to the production environment and likewise covered by the SLA, but it is the first to get new functionalities, improvements, and bug fixes. In the prestable environment, you can test compatibility of new versions with your application.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;div class=\"yfm-note yfm-accent-alert\" note-type=\"alert\"&gt;&lt;p class=\"yfm-note-title\"&gt;Внимание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;The service can automatically access the system and diagnostic information of your databases to build monitoring charts and maintain your cluster health. The service never queries or uses the data you saved to the database.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;&lt;em&gt;Greenplum® and Greenplum Database® are registered trademarks or trademarks of Broadcom Inc. in the United States and/or other countries.&lt;/em&gt;&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"In this article, you will learn about the Managed Service for Greenplum® resource relationships."}],"title":"Resource relationships","description":"In this article, you will learn about the Managed Service for Greenplum® resource relationships."},"headings":[],"title":"Resource relationships"},"router":{"pathname":"en/managed-greenplum/concepts/index","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/managed-greenplum/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

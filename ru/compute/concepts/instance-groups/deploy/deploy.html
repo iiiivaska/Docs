@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../../" />
+        <title>Алгоритм развертывания | Yandex Compute Cloud</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Алгоритм развертывания переводит группу виртуальных машин из одного состояния в другое короткими итеративными изменениями. В каждой итерации учитываются ограничения, заданные пользователем.&lt;/p&gt;\n&lt;p&gt;Одна из особенностей алгоритма развертывания — перед удалением и обновлением через вызов &lt;a href=\"ru/compute/api-ref/grpc/Instance/update.html\"&gt;update&lt;/a&gt; виртуальная машина всегда сначала останавливается отдельным вызовом &lt;a href=\"ru/compute/api-ref/grpc/Instance/stop.html\"&gt;stop&lt;/a&gt;. Удаление или обновление выполняется следующей итерацией.&lt;/p&gt;\n&lt;p&gt;Обновление атрибутов, не требующих остановки виртуальной машины (например, поля &lt;code&gt;description&lt;/code&gt;), производится одновременно для всех запущенных машин, так как это не нарушает никаких ограничений.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Если во время остановки виртуальной машины пользователь откатит настройки группы к предыдущим значениям, алгоритм может перезапустить виртуальную машину.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;h2 id=\"example\"&gt;&lt;a href=\"ru/compute/concepts/instance-groups/deploy/deploy.html#example\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Пример работы алгоритма&lt;/span&gt;&lt;/a&gt;Пример работы алгоритма&lt;/h2&gt;\n&lt;p&gt;Предположим, что есть группа из двух машин. Нужно расширить ее до трех, обновив при этом две старые машины на новую спецификацию. Ограничение &lt;code&gt;max_expansion = 1&lt;/code&gt; позволяет создавать дополнительную машину во время развертывания.&lt;/p&gt;\n&lt;p&gt;Поведение алгоритма:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;\n&lt;p&gt;Создаются и запускаются две новые виртуальные машины.&lt;/p&gt;\n&lt;p&gt;В этот момент в группе будут находиться две старые работающие машины и две новые.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Останавливается одна из старых машин вызовом &lt;code&gt;stop&lt;/code&gt; в &lt;strong&gt;Compute Cloud&lt;/strong&gt;. Одна старая машина и две новых запущены, одна старая остановлена.&lt;/p&gt;\n&lt;p&gt;Целевой размер группы — 3, значит одновременно должны работать не менее трех машин. Поэтому вторую старую машину в этот момент останавливать нельзя.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Старая машина обновляется вызовом &lt;code&gt;update&lt;/code&gt; в &lt;strong&gt;Compute Cloud&lt;/strong&gt;, если это допустимо, или удаляется и создается заново.&lt;/p&gt;\n&lt;p&gt;Будем считать, что отработал более простой сценарий — вызов &lt;code&gt;update&lt;/code&gt;. Когда обновление завершится, в группе будет одна старая работающая машина, одна новая остановленная и две новых работающих.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Запускается обновленная остановленная машина. Теперь в группе одна старая работающая машина и три новых работающих машины.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Удаляется оставшаяся старая машина.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ol&gt;\n&lt;p&gt;Алгоритм отработал в соответствии с ограничениями: в группе всегда было три работающих виртуальные машины.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Пример работы алгоритма","href":"ru/compute/concepts/instance-groups/deploy/deploy.html#example","level":2}],"title":"Алгоритм развертывания"},"router":{"pathname":"ru/compute/concepts/instance-groups/deploy/deploy","depth":6,"base":"../../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/compute/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

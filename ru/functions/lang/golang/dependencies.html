@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Сборка и управление зависимостями функции на Go | Yandex Cloud Functions</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Сервис Cloud Functions на этапе сборки автоматически устанавливает зависимости, необходимые для работы функции на Go, во время создания новой &lt;a href=\"ru/functions/operations/function/version-manage.html\"&gt;версии функции&lt;/a&gt;.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Для сборки устанавливается build tag &lt;code&gt;ycf&lt;/code&gt;.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;Для этого Cloud Functions поддерживает два способа автоматического управления зависимостями - модули и утилита &lt;code&gt;dep&lt;/code&gt;.&lt;/p&gt;\n&lt;h3 id=\"mod\"&gt;&lt;a href=\"ru/functions/lang/golang/dependencies.html#mod\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;mod&lt;/span&gt;&lt;/a&gt;mod&lt;/h3&gt;\n&lt;p&gt;&lt;a href=\"https://github.com/golang/go/wiki/Modules\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Модули&lt;/a&gt; — встроенный механизм управления зависимостями для языка &lt;code&gt;Go&lt;/code&gt;. Они являются основным и рекомендуемым способом управления зависимостями в сервисе Cloud Functions.&lt;/p&gt;\n&lt;p&gt;Для поставки зависимостей при помощи модулей следует загрузить файл &lt;code&gt;go.mod&lt;/code&gt; вместе с исходным кодом функции. При этом установятся последние версии указанных в этом файле пакетов, для явного указания версий следует также загрузить файл &lt;code&gt;go.sum&lt;/code&gt;.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-warning\" note-type=\"warning\"&gt;&lt;p class=\"yfm-note-title\"&gt;Важно&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Название модуля в файле &lt;code&gt;go.mod&lt;/code&gt; не должно быть &lt;code&gt;main&lt;/code&gt;.&lt;/p&gt;\n&lt;p&gt;В файле &lt;code&gt;go.mod&lt;/code&gt; не должна быть указана версия языка &lt;code&gt;Go&lt;/code&gt;, поскольку версия &lt;code&gt;Go&lt;/code&gt; в сгенерированном &lt;a href=\"ru/functions/functions/concepts/builder.html\"&gt;сборщиком&lt;/a&gt; плагине должна в точности соответствовать версии &lt;code&gt;Go&lt;/code&gt;, используемой в &lt;a href=\"ru/functions/functions/concepts/runtime/index.html\"&gt;среде выполнения&lt;/a&gt;.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;h3 id=\"dep\"&gt;&lt;a href=\"ru/functions/lang/golang/dependencies.html#dep\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;dep&lt;/span&gt;&lt;/a&gt;dep&lt;/h3&gt;\n&lt;div class=\"yfm-note yfm-accent-warning\" note-type=\"warning\"&gt;&lt;p class=\"yfm-note-title\"&gt;Важно&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Данный способ управления зависимостями устарел и не поддерживается для версии языка 1.16.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;&lt;a href=\"https://golang.github.io/dep/docs/introduction.html\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Dep&lt;/a&gt; — система управления зависимостями для языка &lt;code&gt;Go&lt;/code&gt;.&lt;/p&gt;\n&lt;p&gt;Для поставки зависимостей при помощи утилиты &lt;code&gt;dep&lt;/code&gt; следует загрузить файлы &lt;code&gt;Gopkg.toml&lt;/code&gt; и &lt;code&gt;Gopkg.lock&lt;/code&gt; вместе с исходным кодом функции. В этом случае непосредственно перед сборкой кода вызовется команда &lt;code&gt;dep ensure&lt;/code&gt;.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Если среди файлов присутствует одновременно и &lt;code&gt;go.mod&lt;/code&gt;, и &lt;code&gt;Gopkg.toml&lt;/code&gt;, то работоспособность сборщика не гарантируется. &lt;strong&gt;Не рекомендуется&lt;/strong&gt; использовать эти два файла одновременно.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;Процесс установки зависимостей имеет ограничения по ресурсам и времени исполнения. Подробнее об этом читайте в разделе &lt;a href=\"ru/functions/concepts/limits.html\"&gt;Квоты и лимиты в Cloud Functions&lt;/a&gt;. Ознакомиться с журналом установки зависимостей можно по ссылке, которая отображается в списке операций.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[],"title":"Сборка и управление зависимостями функции на Go"},"router":{"pathname":"ru/functions/lang/golang/dependencies","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/functions/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

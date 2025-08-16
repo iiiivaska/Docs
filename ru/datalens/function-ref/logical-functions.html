@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Логические функции | Yandex DataLens</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="editable" content="false">
+        <meta name="sourcePath" content="ru/_api-ref/datalens/function-ref/logical-functions.md">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"case\"&gt;&lt;a href=\"ru/datalens/function-ref/logical-functions.html#case\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;CASE&lt;/span&gt;&lt;/a&gt;&lt;a href=\"ru/datalens/function-ref/CASE.html\"&gt;CASE&lt;/a&gt;&lt;/h2&gt;\n&lt;p&gt;&lt;strong&gt;Синтаксис:&lt;/strong&gt;&lt;br /&gt;&lt;code&gt;CASE expression     WHEN value_1 THEN result_1     [ WHEN value_2 THEN result_2       ... ]     ELSE default_result END&lt;/code&gt;&lt;br /&gt;или&lt;br /&gt;&lt;code&gt;CASE(     expression,     value_1, result_1,   [ value_2, result_2,     ... ]     default_result )&lt;/code&gt;&lt;/p&gt;\n&lt;p&gt;Сравнивает выражение &lt;code&gt;expression&lt;/code&gt; с последовательностью значений &lt;code&gt;value_1&lt;/code&gt;, &lt;code&gt;value_2&lt;/code&gt;, ... и возвращает результат для первого совпадения.&lt;br /&gt;\nЕсли совпадений не найдено, то возвращает &lt;code&gt;default_result&lt;/code&gt;.&lt;/p&gt;\n&lt;h2 id=\"if\"&gt;&lt;a href=\"ru/datalens/function-ref/logical-functions.html#if\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;IF&lt;/span&gt;&lt;/a&gt;&lt;a href=\"ru/datalens/function-ref/IF.html\"&gt;IF&lt;/a&gt;&lt;/h2&gt;\n&lt;p&gt;&lt;strong&gt;Синтаксис:&lt;/strong&gt;&lt;br /&gt;&lt;code&gt;IF condition_1     THEN result_1 [ ELSEIF condition_2     THEN result_2   ... ] ELSE     default_result END&lt;/code&gt;&lt;br /&gt;или&lt;br /&gt;&lt;code&gt;IF(     condition_1, result_1,   [ condition_2, result_2,     ... ]     default_result )&lt;/code&gt;&lt;/p&gt;\n&lt;p&gt;Проверяет последовательно логические выражения &lt;code&gt;condition_1&lt;/code&gt;, &lt;code&gt;condition_2&lt;/code&gt;, ... и возвращает соответствующий результат для первого выполнения.&lt;br /&gt;\nЕсли все &lt;code&gt;condition_1&lt;/code&gt;, &lt;code&gt;condition_2&lt;/code&gt;, ... возвращают &lt;code&gt;FALSE&lt;/code&gt;, то блок возвращает &lt;code&gt;default_result&lt;/code&gt;. Проверяемые выражения задаются с помощью логических операторов.&lt;/p&gt;\n&lt;h2 id=\"ifnull\"&gt;&lt;a href=\"ru/datalens/function-ref/logical-functions.html#ifnull\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;IFNULL&lt;/span&gt;&lt;/a&gt;&lt;a href=\"ru/datalens/function-ref/IFNULL.html\"&gt;IFNULL&lt;/a&gt;&lt;/h2&gt;\n&lt;p&gt;&lt;strong&gt;Синтаксис:&lt;/strong&gt;&lt;code&gt;IFNULL( check_value, alt_value )&lt;/code&gt;&lt;/p&gt;\n&lt;p&gt;Возвращает &lt;code&gt;check_value&lt;/code&gt;, если оно не &lt;code&gt;NULL&lt;/code&gt;. В противном случае возвращает &lt;code&gt;alt_value&lt;/code&gt;.&lt;/p&gt;\n&lt;h2 id=\"isnull\"&gt;&lt;a href=\"ru/datalens/function-ref/logical-functions.html#isnull\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;ISNULL&lt;/span&gt;&lt;/a&gt;&lt;a href=\"ru/datalens/function-ref/ISNULL.html\"&gt;ISNULL&lt;/a&gt;&lt;/h2&gt;\n&lt;p&gt;&lt;strong&gt;Синтаксис:&lt;/strong&gt;&lt;br /&gt;&lt;code&gt;ISNULL( expression )&lt;/code&gt;&lt;br /&gt;или&lt;br /&gt;&lt;code&gt;expression IS [ NOT ] NULL&lt;/code&gt;&lt;/p&gt;\n&lt;p&gt;Возвращает &lt;code&gt;TRUE&lt;/code&gt;, если &lt;code&gt;expression&lt;/code&gt; является &lt;code&gt;NULL&lt;/code&gt;. В противном случае возвращает &lt;code&gt;FALSE&lt;/code&gt;.&lt;/p&gt;\n&lt;p&gt;Вариант &lt;code&gt;expression IS NOT NULL&lt;/code&gt; возвращает противоположное значение.&lt;/p&gt;\n&lt;h2 id=\"zn\"&gt;&lt;a href=\"ru/datalens/function-ref/logical-functions.html#zn\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;ZN&lt;/span&gt;&lt;/a&gt;&lt;a href=\"ru/datalens/function-ref/ZN.html\"&gt;ZN&lt;/a&gt;&lt;/h2&gt;\n&lt;p&gt;&lt;strong&gt;Синтаксис:&lt;/strong&gt;&lt;code&gt;ZN( expression )&lt;/code&gt;&lt;/p&gt;\n&lt;p&gt;Возвращает значение выражения &lt;code&gt;expression&lt;/code&gt;, если оно не &lt;code&gt;NULL&lt;/code&gt;. В противном случае возвращает 0.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}],"title":"Логические функции","editable":false,"sourcePath":"ru/_api-ref/datalens/function-ref/logical-functions.md"},"headings":[{"title":"CASE","href":"ru/datalens/function-ref/logical-functions.html#case","level":2},{"title":"IF","href":"ru/datalens/function-ref/logical-functions.html#if","level":2},{"title":"IFNULL","href":"ru/datalens/function-ref/logical-functions.html#ifnull","level":2},{"title":"ISNULL","href":"ru/datalens/function-ref/logical-functions.html#isnull","level":2},{"title":"ZN","href":"ru/datalens/function-ref/logical-functions.html#zn","level":2}],"title":"Логические функции"},"router":{"pathname":"ru/datalens/function-ref/logical-functions","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/datalens/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Прерываемые виртуальные машины в Yandex Compute Cloud | Yandex Compute Cloud</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Из статьи вы узнаете, что такое прерываемые виртуальные машины, как с ними работать и ознакомитесь с их ограничениями.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;&lt;em&gt;Прерываемые виртуальные машины&lt;/em&gt; — это виртуальные машины, которые могут быть принудительно остановлены в любой момент. Это может произойти в двух случаях:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Если с момента запуска виртуальной машины прошло 24 часа.&lt;/li&gt;\n&lt;li&gt;Если возникнет нехватка ресурсов для запуска обычной виртуальной машины в той же &lt;a href=\"ru/overview/concepts/geo-scope.html\"&gt;зоне доступности&lt;/a&gt;. Вероятность такого события низкая, но может меняться изо дня в день.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Прерываемые виртуальные машины доступны по &lt;a href=\"ru/compute/pricing.html#prices-instance-resources\"&gt;более низкой цене&lt;/a&gt; в сравнении с обычными, однако не обеспечивают отказоустойчивости.&lt;/p&gt;\n&lt;p&gt;Вы можете &lt;a href=\"ru/compute/operations/vm-create/create-preemptible-vm.html#create-preemptible\"&gt;создать&lt;/a&gt; прерываемую ВМ или &lt;a href=\"ru/compute/operations/vm-create/create-preemptible-vm.html#preemptible-to-regular\"&gt;сменить тип&lt;/a&gt; существующей.&lt;/p&gt;\n&lt;p&gt;Тарификация виртуальной машины после этого изменится. Подробнее о &lt;a href=\"ru/compute/pricing.html\"&gt;правилах тарификации&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"restrictions\"&gt;&lt;a href=\"ru/compute/concepts/preemptible-vm.html#restrictions\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Ограничения&lt;/span&gt;&lt;/a&gt;Ограничения&lt;/h2&gt;\n&lt;p&gt;Помимо того, что прерываемые виртуальные машины могут быть принудительно остановлены, они имеют следующие ограничения:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Если в указанной зоне доступности недостаточно ресурсов для запуска прерываемой виртуальной машины, она не будет запущена.&lt;/li&gt;\n&lt;li&gt;Для прерываемых машин не действует &lt;a href=\"ru/overview/sla.html\"&gt;соглашение об уровне обслуживания (SLA)&lt;/a&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"work-with-preemptible-vm\"&gt;&lt;a href=\"ru/compute/concepts/preemptible-vm.html#work-with-preemptible-vm\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Как работать с прерываемыми ВМ&lt;/span&gt;&lt;/a&gt;Как работать с прерываемыми ВМ&lt;/h2&gt;\n&lt;p&gt;После остановки виртуальная машина не удаляется, все ее данные сохраняются. Когда виртуальная машина снова понадобится, повторно &lt;a href=\"ru/compute/operations/vm-control/vm-stop-and-start#start\"&gt;запустите ее&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;С помощью функции &lt;a href=\"ru/functions/\"&gt;Yandex Cloud Functions&lt;/a&gt; вы можете &lt;a href=\"ru/compute/tutorials/nodejs-cron-restart-vm.html\"&gt;настроить&lt;/a&gt; автоматический запуск остановленной прерываемой ВМ.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;В &lt;a href=\"ru/compute/concepts/instance-groups/index.html\"&gt;Instance Groups&lt;/a&gt; остановленные виртуальные машины запускаются сами благодаря &lt;a href=\"ru/compute/concepts/instance-groups/autohealing.html\"&gt;автоматическому восстановлению&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Instance Groups останавливает прерываемые ВМ в группе не ровно через 24 часа, а через случайный момент времени — от 22 до 24 часов. Это позволяет исключить ситуацию, когда все ВМ в группе перезапустятся одновременно и перестанут обслуживать нагрузку запущенных приложений.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;h2 id=\"examples\"&gt;&lt;a href=\"ru/compute/concepts/preemptible-vm.html#examples\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Примеры использования&lt;/span&gt;&lt;/a&gt;Примеры использования&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/compute/tutorials/nodejs-cron-restart-vm.html\"&gt;Развертывание отказоустойчивой архитектуры с прерываемыми виртуальными машинами&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/compute/tutorials/hpc-on-preemptible.html\"&gt;Высокопроизводительные вычисления (HPC) на прерываемых виртуальных машинах&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Из статьи вы узнаете, что такое прерываемые виртуальные машины, как с ними работать и ознакомитесь с их ограничениями."}],"title":"Прерываемые виртуальные машины в Yandex Compute Cloud","description":"Из статьи вы узнаете, что такое прерываемые виртуальные машины, как с ними работать и ознакомитесь с их ограничениями."},"headings":[{"title":"Ограничения","href":"ru/compute/concepts/preemptible-vm.html#restrictions","level":2},{"title":"Как работать с прерываемыми ВМ","href":"ru/compute/concepts/preemptible-vm.html#work-with-preemptible-vm","level":2},{"title":"Примеры использования","href":"ru/compute/concepts/preemptible-vm.html#examples","level":2}],"title":"Прерываемые виртуальные машины"},"router":{"pathname":"ru/compute/concepts/preemptible-vm","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/compute/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

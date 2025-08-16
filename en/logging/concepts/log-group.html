@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Log group in Yandex Cloud Logging | Yandex Cloud Logging</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="A log group is a way of grouping logs of services and custom messages.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;A &lt;em&gt;log group&lt;/em&gt; is a way of grouping logs of services and custom messages. There are two types of groups:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;Default.&lt;/p&gt;\n&lt;p&gt;The name of the default log group is &lt;code&gt;default&lt;/code&gt;. The group is created automatically when a &lt;a href=\"en/logging/concepts/log-group.html#services\"&gt;service&lt;/a&gt; or application writes logs with the folder ID specified for destination. A user can &lt;a href=\"en/logging/operations/write-logs.html\"&gt;add records&lt;/a&gt; to it manually. If you &lt;a href=\"en/logging/operations/create-group.html\"&gt;create a log group&lt;/a&gt; named &lt;code&gt;default&lt;/code&gt;, it will be the default log group for the folder it was created in.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Custom.&lt;/p&gt;\n&lt;p&gt;A user can create a log group and add records to it manually.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;When adding a record to a log group, you can specify its creation &lt;code&gt;timestamp&lt;/code&gt;. The record creation timestamp may differ from the time it was added to the log group. It must satisfy the following conditions:&lt;/p&gt;\n\n    &lt;div class=\"yfm-clipboard\"&gt;\n        &lt;pre&gt;&lt;code class=\"hljs text\"&gt;Current date – 30 days &amp;lt; Record creation timestamp &amp;lt; Current date + 1 day\n&lt;/code&gt;&lt;/pre&gt;\n\n        &lt;button class=\"yfm-clipboard-button\"&gt;\n            &lt;svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" class=\"yfm-clipboard-icon\" data-animation=\"24\"&gt;\n                &lt;path fill=\"currentColor\" d=\"M19,21H8V7H19M19,5H8A2,2 0 0,0 6,7V21A2,2 0 0,0 8,23H19A2,2 0 0,0 21,21V7A2,2 0 0,0 19,5M16,1H4A2,2 0 0,0 2,3V17H4V3H16V1Z\"&gt;&lt;/path&gt;\n                &lt;path stroke=\"currentColor\" fill=\"transparent\" stroke-width=\"1.5\" d=\"M9.5 13l3 3l5 -5\" visibility=\"hidden\"&gt;\n                    &lt;animate id=\"visibileAnimation-24\" attributeName=\"visibility\" from=\"hidden\" to=\"visible\" dur=\"0.2s\" fill=\"freeze\" begin&gt;&lt;/animate&gt;\n                    &lt;animate id=\"hideAnimation-24\" attributeName=\"visibility\" from=\"visible\" to=\"hidden\" dur=\"1s\" begin=\"visibileAnimation-24.end+1\" fill=\"freeze\"&gt;&lt;/animate&gt;\n                &lt;/path&gt;\n            &lt;/svg&gt;\n        &lt;/button&gt;\n    &lt;/div&gt;\n&lt;h2 id=\"services\"&gt;&lt;a href=\"en/logging/concepts/log-group.html#services\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Services capable of logging in Cloud Logging&lt;/span&gt;&lt;/a&gt;Services capable of logging in Cloud Logging&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/application-load-balancer/\"&gt;Application Load Balancer&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/api-gateway/\"&gt;API Gateway&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/audit-trails/\"&gt;Audit Trails&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/functions/\"&gt;Cloud Functions&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/container-registry/\"&gt;Container Registry&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/postbox/\"&gt;Yandex Cloud Postbox&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/data-proc/\"&gt;Yandex Data Processing&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/datasphere/\"&gt;DataSphere&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/managed-airflow/\"&gt;Managed Service for Apache Airflow™&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/managed-kubernetes/\"&gt;Managed Service for Kubernetes®&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/serverless-containers/\"&gt;Serverless Containers&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/serverless-integrations/\"&gt;Serverless Integrations&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/iot-core/\"&gt;Yandex IoT Core&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"A log group is a way of grouping logs of services and custom messages."}],"title":"Log group in Yandex Cloud Logging","description":"A log group is a way of grouping logs of services and custom messages."},"headings":[{"title":"Services capable of logging in Cloud Logging","href":"en/logging/concepts/log-group.html#services","level":2}],"title":"Log group in Cloud Logging"},"router":{"pathname":"en/logging/concepts/log-group","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/logging/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

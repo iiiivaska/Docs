@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../../" />
+        <title>Deployment algorithm | Yandex Compute Cloud</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;The deployment algorithm switches an instance group from one state to another using short iterative changes. Each iteration takes into account the restrictions set by the user.&lt;/p&gt;\n&lt;p&gt;A feature of the deployment algorithm is that before deleting and updating an instance using &lt;a href=\"en/compute/api-ref/grpc/Instance/update.html\"&gt;update&lt;/a&gt;, the algorithm always stops the instance using a separate &lt;a href=\"en/compute/api-ref/grpc/Instance/stop.html\"&gt;stop&lt;/a&gt; call. Delete or update is run during the next iteration.&lt;/p&gt;\n&lt;p&gt;The attributes that do not require the instance to stop (such as the &lt;code&gt;description&lt;/code&gt; fields) are updated simultaneously for all running instances, because this does not violate any restrictions.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;If the user rolls back the group settings to their previous values while the instance is stopped, the algorithm may restart the instance.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;h2 id=\"example\"&gt;&lt;a href=\"en/compute/concepts/instance-groups/deploy/deploy.html#example\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Algorithm example&lt;/span&gt;&lt;/a&gt;Algorithm example&lt;/h2&gt;\n&lt;p&gt;Let's say you have a group of two instances. You need to expand it to three instances and update the two old instances based on a new specification. By setting &lt;code&gt;max_expansion = 1&lt;/code&gt;, you can create an additional instance during deployment.&lt;/p&gt;\n&lt;p&gt;Algorithm behavior:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;\n&lt;p&gt;Two new instances are created and started.&lt;/p&gt;\n&lt;p&gt;At this point, the group will contain two old instances running and two new instances.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;One of the old instances is stopped by calling &lt;code&gt;stop&lt;/code&gt; in &lt;strong&gt;Compute Cloud&lt;/strong&gt;. One old instance and two new instances are running, one old instance is stopped.&lt;/p&gt;\n&lt;p&gt;The target group size is 3, i.e., at least three instances must be running at the same time. Therefore, you cannot stop the second old instance at this point.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;You should update the old instance using the &lt;code&gt;update&lt;/code&gt; call in &lt;strong&gt;Compute Cloud&lt;/strong&gt; (if allowed), or delete and create it again.&lt;/p&gt;\n&lt;p&gt;Let's assume that a simpler scenario with the &lt;code&gt;update&lt;/code&gt; call came into action. When the update is complete, the group will contain one old instance, one new instance stopped, and two new instances running.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;The updated stopped instance starts. Now the group contains one old running instance and three new running instances.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;The last old instance is deleted.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ol&gt;\n&lt;p&gt;The algorithm met the restrictions: three instances were running in the group at any given time.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Algorithm example","href":"en/compute/concepts/instance-groups/deploy/deploy.html#example","level":2}],"title":"Deployment algorithm"},"router":{"pathname":"en/compute/concepts/instance-groups/deploy/deploy","depth":6,"base":"../../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/compute/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

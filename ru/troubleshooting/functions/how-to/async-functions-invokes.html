@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Как работать с облачными функциями асинхронно | Все решения</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"case-description\"&gt;&lt;a href=\"ru/troubleshooting/functions/how-to/async-functions-invokes.html#case-description\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Описание сценария&lt;/span&gt;&lt;/a&gt;Описание сценария&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Необходимо реализовать асинхронный вызов облачной функции;&lt;/li&gt;\n&lt;li&gt;Необходимо закрыть соединение и отдать ответ функции, не дожидаясь окончания работы облачной функции;&lt;/li&gt;\n&lt;li&gt;Необходимо сделать так, чтобы функция работала более 10 минут.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"case-resolution\"&gt;&lt;a href=\"ru/troubleshooting/functions/how-to/async-functions-invokes.html#case-resolution\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Решение&lt;/span&gt;&lt;/a&gt;Решение&lt;/h2&gt;\n&lt;p&gt;Напрямую реализовать асинхронные вызовы в Cloud Functions не получится - пока контейнер Serverless Containers или облачная функция выполняются, они не могут вернуть HTTP-ответ. Как только контейнер или функция вернут ответ, их выполнение завершается.&lt;/p&gt;\n&lt;p&gt;В качестве альтернативного сценария реализовать такой пайплайн возможно при помощи сервисов API Gateway и Data Streams.&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;Cоздайте шлюз API Gateway в качестве обработчика вебхука, к которому будет &lt;a href=\"ru/api-gateway/concepts/extensions/datastreams.html\"&gt;подключен поток данных Data Streams&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;Настройте &lt;a href=\"ru/functions/concepts/trigger/data-streams-trigger.html\"&gt;триггер для потока данных&lt;/a&gt;, который будет вызывать контейнер или функцию.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;p&gt;В этом случае шлюз API Gateway вернет код ответа &lt;code&gt;HTTP 200 OK&lt;/code&gt;, а контейнер или функция асинхронно обработают вызов.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-warning\" note-type=\"warning\"&gt;&lt;p class=\"yfm-note-title\"&gt;Важно&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Выполнение кода внутри контейнера Serverless Containers или облачной функции не может выполняться дольше 10 минут, в том числе с использованием триггеров. Мы пишем об этом &lt;a href=\"ru/serverless-containers/concepts/limits.html\"&gt;в документации сервисов&lt;/a&gt;.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;Если есть возможность разбить вычисление на несколько вызовов, вы можете собрать асинхронный конвейер: когда первый вызов производит вычисления и вызывает следующую стадию через тот же самый поток данных Data Streams. Однако следует учитывать, что в этом случае второй вызов может быть обработан в другом экземпляре контейнера или облачной функции.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Описание сценария","href":"ru/troubleshooting/functions/how-to/async-functions-invokes.html#case-description","level":2},{"title":"Решение","href":"ru/troubleshooting/functions/how-to/async-functions-invokes.html#case-resolution","level":2}],"title":"Как работать с облачными функциями асинхронно"},"router":{"pathname":"ru/troubleshooting/functions/how-to/async-functions-invokes","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/troubleshooting/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

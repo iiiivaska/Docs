@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Deleting expired metrics (TTL) | Yandex Monitoring</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="In this article, you will learn how to delete expired metrics (TTL).">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;In Yandex Monitoring, there are two types of metrics:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Custom metrics.&lt;/li&gt;\n&lt;li&gt;System metrics automatically collected from all active Yandex Cloud resources.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Metrics for which no new values have been received for 30 days are considered expired and automatically deleted from Yandex Monitoring. Automatic deletion of expired metrics is run once a day.&lt;/p&gt;\n&lt;p&gt;After you delete a resource, the collection of its metrics stops. The metrics data of deleted resources continues to be available for 30 days. After this period, metrics are automatically deleted.&lt;/p&gt;\n&lt;p&gt;Some services have special conditions:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;For Yandex Managed Service for Prometheus®, there is a separate retention period &lt;a href=\"en/monitoring/operations/prometheus/index.html#quotas-per-endpoint\"&gt;quota&lt;/a&gt; for expired metrics.&lt;/li&gt;\n&lt;li&gt;For Yandex Compute Cloud, expired metrics are stored for 7 days. For example, if your folder hosts a VM and you delete or stop it on &lt;code&gt;August 1, 2020&lt;/code&gt;, its metrics will be available in Yandex Monitoring until &lt;code&gt;August 8, 2020&lt;/code&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;To set a shorter retention period, contact &lt;a href=\"https://center.yandex.cloud/support\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;support&lt;/a&gt;.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"In this article, you will learn how to delete expired metrics (TTL)."}],"title":"Deleting expired metrics (TTL)","description":"In this article, you will learn how to delete expired metrics (TTL)."},"headings":[],"title":"Deleting expired metrics (TTL)"},"router":{"pathname":"en/monitoring/concepts/ttl","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/monitoring/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

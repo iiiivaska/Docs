@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Как уменьшить объем диска виртуальной машины | Все решения</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"case-description\"&gt;&lt;a href=\"ru/troubleshooting/compute/how-to/shrink-instance-disk.html#case-description\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Описание задачи&lt;/span&gt;&lt;/a&gt;Описание задачи&lt;/h2&gt;\n&lt;p&gt;Необходимо уменьшить объем ранее созданного диска, снимка или образа ВМ Compute Cloud.&lt;/p&gt;\n&lt;h2 id=\"case-resolution\"&gt;&lt;a href=\"ru/troubleshooting/compute/how-to/shrink-instance-disk.html#case-resolution\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Решение&lt;/span&gt;&lt;/a&gt;Решение&lt;/h2&gt;\n&lt;p&gt;Изменение размера диска возможно только в бо́льшую сторону — это архитектурная особенность технологий, используемых Yandex Cloud. Подробнее об этом пишем в &lt;a href=\"ru/compute/operations/disk-control/update.html#change-disk-size\"&gt;документации&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Чтобы уменьшить объем загрузочного диска виртуальной машины, целевую ВМ понадобится создать заново, указав требуемый размер диска.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-warning\" note-type=\"warning\"&gt;&lt;p class=\"yfm-note-title\"&gt;Важно&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Создать из снимка диск меньшего размера, чем родительский диск, не получится.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;Если необходимо уменьшить объем дополнительных дисков виртуальной машины, которые не являются загрузочными, то вы можете выполнить следующие действия:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Создать пустой диск требуемого размера;&lt;/li&gt;\n&lt;li&gt;Не пересоздавая ВМ, перенести данные со старого диска на новый;&lt;/li&gt;\n&lt;li&gt;Удалить старый диск по завершении переноса данных.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Также вы можете воспользоваться сервисом Object Storage для хранения данных. Бакет можно монтировать в качестве каталога &lt;a href=\"ru/storage/tools/geesefs.html\"&gt;с помощью FUSE и GeeseFS&lt;/a&gt;.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Описание задачи","href":"ru/troubleshooting/compute/how-to/shrink-instance-disk.html#case-description","level":2},{"title":"Решение","href":"ru/troubleshooting/compute/how-to/shrink-instance-disk.html#case-resolution","level":2}],"title":"Как уменьшить объем диска виртуальной машины"},"router":{"pathname":"ru/troubleshooting/compute/how-to/shrink-instance-disk","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/troubleshooting/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

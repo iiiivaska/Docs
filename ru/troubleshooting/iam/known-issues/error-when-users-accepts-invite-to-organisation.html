@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Устранение ошибок при работе с приглашениями в облачную организацию | Все решения</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"issue-description\"&gt;&lt;a href=\"ru/troubleshooting/iam/known-issues/error-when-users-accepts-invite-to-organisation.html#issue-description\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Описание проблемы&lt;/span&gt;&lt;/a&gt;Описание проблемы&lt;/h2&gt;\n&lt;p&gt;При попытке принять приглашение в облачную организацию отображается одно следующих из сообщений об ошибке:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;code&gt;No valid emails. Or all specified emails have been invited before&lt;/code&gt;;&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;Invitation ‘Invitation.Id(value=*************) has 'ACCEPTED' status. But 'PENDING' status is expected&lt;/code&gt;;&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;Invitation ‘Invitation.Id(value=*************)’ has been expired after YYYY-MM-DDTHH:MM:SSZ&lt;/code&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"issue-diagnostics-and-reproduction\"&gt;&lt;a href=\"ru/troubleshooting/iam/known-issues/error-when-users-accepts-invite-to-organisation.html#issue-diagnostics-and-reproduction\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Диагностика и воспроизведение&lt;/span&gt;&lt;/a&gt;Диагностика и воспроизведение&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;Ошибка &lt;code&gt;No valid emails. Or all specified emails have been invited before;&lt;/code&gt; означает, что при отправке приглашения были неправильно указаны адреса почтовых ящиков, либо пользователи с указанными в приглашении почтовыми ящиками уже являются членами организации;&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Ошибка &lt;code&gt;Invitation ‘Invitation.Id(value=*************)' has 'ACCEPTED' status. But 'PENDING' status is expected.&lt;/code&gt; означает, что приглашение уже было принято ранее. Повторные попытки принять это приглашение приводят ее возникновению;&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Ошибка &lt;code&gt;Invitation ‘Invitation.Id(value=*************)’ has been expired after YYYY-MM-DDTHH:MM:SSZ&lt;/code&gt; означает, что срок действия приглашения истек в указанное в тексте ошибки время.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"issue-resolution\"&gt;&lt;a href=\"ru/troubleshooting/iam/known-issues/error-when-users-accepts-invite-to-organisation.html#issue-resolution\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Решение&lt;/span&gt;&lt;/a&gt;Решение&lt;/h2&gt;\n&lt;p&gt;Удалите текущее приглашение, затем создайте новое и отправьте его пользователю повторно.&lt;/p&gt;\n&lt;p&gt;Подробнее о порядке действий по удалению и созданию нового приглашения мы пишем в разделе &lt;a href=\"ru/organization/operations/add-account.html#useraccount\"&gt;&lt;strong&gt;Пользователи с аккаунтом на Яндексе&lt;/strong&gt;&lt;/a&gt; в документации сервиса Yandex Identity Hub.&lt;/p&gt;\n&lt;h2 id=\"if-issue-still-persists\"&gt;&lt;a href=\"ru/troubleshooting/iam/known-issues/error-when-users-accepts-invite-to-organisation.html#if-issue-still-persists\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Если проблема осталась&lt;/span&gt;&lt;/a&gt;Если проблема осталась&lt;/h2&gt;\n&lt;p&gt;Если вышеописанные действия не помогли решить проблему, &lt;a href=\"https://center.yandex.cloud/support\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;создайте запрос в техническую поддержку&lt;/a&gt;. При создании запроса укажите следующую информацию:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;Описание ошибки, отображаемое после нажатия на кнопку &lt;strong&gt;Сведения об ошибке&lt;/strong&gt; после перехода по ссылке из письма на страницу с приглашением.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/support/create-har.html\"&gt;HAR-файл&lt;/a&gt; с сохраненными результатами взаимодействия браузера с серверами Yandex Cloud.&lt;/li&gt;\n&lt;/ol&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Описание проблемы","href":"ru/troubleshooting/iam/known-issues/error-when-users-accepts-invite-to-organisation.html#issue-description","level":2},{"title":"Диагностика и воспроизведение","href":"ru/troubleshooting/iam/known-issues/error-when-users-accepts-invite-to-organisation.html#issue-diagnostics-and-reproduction","level":2},{"title":"Решение","href":"ru/troubleshooting/iam/known-issues/error-when-users-accepts-invite-to-organisation.html#issue-resolution","level":2},{"title":"Если проблема осталась","href":"ru/troubleshooting/iam/known-issues/error-when-users-accepts-invite-to-organisation.html#if-issue-still-persists","level":2}],"title":"Устранение ошибок при работе с приглашениями в облачную организацию"},"router":{"pathname":"ru/troubleshooting/iam/known-issues/error-when-users-accepts-invite-to-organisation","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/troubleshooting/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Connectors | Yandex Managed Service for Apache Kafka®</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Connectors are Kafka Connect components &lt;a href=\"en/managed-kafka/concepts/connectors.html#supported\"&gt;built into Managed Service for Apache Kafka®&lt;/a&gt; for streaming data between Apache Kafka® and other data systems. You can use a connector for continuous data migration to and from Managed Service for Apache Kafka® clusters. Data in connectors is handled through separate Kafka Connect &lt;em&gt;worker threads&lt;/em&gt;. You can learn more about Kafka Connect in the &lt;a href=\"https://kafka.apache.org/documentation/#connect\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Apache Kafka® documentation&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Connectors perform the following functions:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Connecting to Managed Service for Apache Kafka® clusters and other data stores.&lt;/li&gt;\n&lt;li&gt;Reading and writing data.&lt;/li&gt;\n&lt;li&gt;Managing data streaming.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;For any type of connector, you can specify:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Task limit that determines the number of workers running concurrently.&lt;/li&gt;\n&lt;li&gt;Additional properties.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;For step-by-step guides on using connectors, see &lt;a href=\"en/managed-kafka/operations/cluster-connector.html\"&gt;Managing connectors&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"supported-connectors\"&gt;&lt;a href=\"en/managed-kafka/concepts/connectors.html#supported-connectors\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Supported connectors&lt;/span&gt;&lt;/a&gt;Supported connectors&lt;/h2&gt;\n&lt;h3 id=\"mirrormaker\"&gt;&lt;a href=\"en/managed-kafka/concepts/connectors.html#mirrormaker\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;MirrorMaker&lt;/span&gt;&lt;/a&gt;MirrorMaker&lt;/h3&gt;\n&lt;p&gt;&lt;strong&gt;MirrorMaker&lt;/strong&gt; is used for replicating Apache Kafka® topics between clusters.&lt;/p&gt;\n&lt;p&gt;A worker accesses the broker hosts of a Managed Service for Apache Kafka® cluster and replicates the topics specified in the connector filtering template. Depending on the connector's replication factor, it connects to one or more brokers.&lt;/p&gt;\n&lt;p&gt;Topic names in the target cluster are the same as in the source.&lt;/p&gt;\n&lt;p&gt;For more information about how MirrorMaker transfers data, see the &lt;a href=\"https://kafka.apache.org/documentation/#georeplication\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Apache Kafka® documentation&lt;/a&gt;.&lt;/p&gt;\n&lt;h3 id=\"s3-sink\"&gt;&lt;a href=\"en/managed-kafka/concepts/connectors.html#s3-sink\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;S3 Sink&lt;/span&gt;&lt;/a&gt;S3 Sink&lt;/h3&gt;\n&lt;p&gt;The &lt;strong&gt;S3 Sink&lt;/strong&gt; connector is only used as a target for data export from Apache Kafka® topics to S3 storage.&lt;/p&gt;\n&lt;p&gt;The connector requests data from Apache Kafka® on a regular basis and uploads it to S3 storage. The data is split into chunks, which are S3 file objects. The size of each data chunk depends on the specified maximum number of records it contains.&lt;/p&gt;\n&lt;p&gt;For more information about how S3 transfers data, see the &lt;a href=\"https://github.com/aiven/s3-connector-for-apache-kafka\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;connector documentation&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"examples\"&gt;&lt;a href=\"en/managed-kafka/concepts/connectors.html#examples\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Use cases&lt;/span&gt;&lt;/a&gt;Use cases&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/managed-kafka/tutorials/kafka-connect.html\"&gt;Configuring Kafka Connect for Managed Service for Apache Kafka® clusters&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/managed-kafka/tutorials/kafka-connectors.html\"&gt;Migrating a database from a third-party Apache Kafka® cluster&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/managed-kafka/tutorials/mkf-to-mkf-transfer.html\"&gt;Moving data between Managed Service for Apache Kafka® clusters using Yandex Data Transfer&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Supported connectors","href":"en/managed-kafka/concepts/connectors.html#supported-connectors","level":2,"items":[{"title":"MirrorMaker","href":"en/managed-kafka/concepts/connectors.html#mirrormaker","level":3},{"title":"S3 Sink","href":"en/managed-kafka/concepts/connectors.html#s3-sink","level":3}]},{"title":"Use cases","href":"en/managed-kafka/concepts/connectors.html#examples","level":2}],"title":"Connectors"},"router":{"pathname":"en/managed-kafka/concepts/connectors","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/managed-kafka/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

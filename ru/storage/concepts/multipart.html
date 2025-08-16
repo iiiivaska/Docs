@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Составная (multipart) загрузка | Yandex Object Storage</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Object Storage позволяет сохранять объекты размером в несколько терабайт (смотрите раздел &lt;a href=\"ru/storage/concepts/limits.html\"&gt;Квоты и лимиты в Object Storage&lt;/a&gt;). Чем больше объект, тем больше вероятность, что загрузка прервется ошибкой сети. Поэтому большие объекты эффективнее загружать частями меньшего размера. Такой способ сохранения объектов в Object Storage называется составная загрузка. Подробнее про поддержку составной загрузки читайте в разделе &lt;a href=\"ru/storage/s3/api-ref/multipart.html\"&gt;Общий порядок составной (multipart) загрузки&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Составную загрузку поддерживают многие из инструментов, перечисленных в разделе &lt;a href=\"ru/storage/tools/index.html\"&gt;Поддерживаемые инструменты&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;В консоли управления Yandex Cloud при обзоре бакета вы можете увидеть сообщения следующего содержания:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;«N незавершенных загрузок..»&lt;/li&gt;\n&lt;li&gt;«Дождитесь завершения загрузок или завершите/удалите их любым удобным для вас инструментом..»&lt;/li&gt;\n&lt;li&gt;«Есть незавершенные составные загрузки..»&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Любое из этих сообщений говорит о том, что в вашем бакете есть незавершенные составные загрузки. Не оставляйте эти сообщения без внимания, поскольку хранение не полностью загруженного объекта тарифицируется стандартным образом. Читайте раздел &lt;a href=\"ru/storage/pricing.html\"&gt;Правила тарификации для Object Storage&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Удалить незавершенную загрузку вручную можно по &lt;a href=\"ru/storage/operations/objects/deleting-multipart.html\"&gt;инструкции&lt;/a&gt;. Также вы можете настроить для бакета автоматическое удаление незавершенных загрузок в определенный момент времени — для этого создайте &lt;a href=\"ru/storage/concepts/lifecycles.html\"&gt;жизненный цикл&lt;/a&gt; (действие &lt;code&gt;AbortIncompleteMultipartUpload&lt;/code&gt;, подробнее см. в &lt;a href=\"ru/storage/operations/buckets/lifecycles.html\"&gt;инструкции&lt;/a&gt;).&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[],"title":"Составная (multipart) загрузка"},"router":{"pathname":"ru/storage/concepts/multipart","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/storage/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

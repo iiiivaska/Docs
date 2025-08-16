@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Yandex Cloud Notification Service quotas and limits | Yandex Cloud Notification Service</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Yandex Cloud Notification Service has quotas and limits. For more information about the service limitations, read this article.">
+        <meta name="editable" content="false">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;In Cloud Notification Service, there are certain &lt;em&gt;limits&lt;/em&gt;, i.e., technical constraints of the Yandex Cloud architecture. You cannot change the limits.&lt;/p&gt;\n&lt;h4 id=\"limits\"&gt;&lt;a href=\"en/notifications/concepts/limits.html#limits\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Limits&lt;/span&gt;&lt;/a&gt;Limits&lt;/h4&gt;\n&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th&gt;&lt;strong&gt;Type of limit&lt;/strong&gt;&lt;/th&gt;\n&lt;th&gt;&lt;strong&gt;Value&lt;/strong&gt;&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;Maximum number of &lt;a href=\"en/notifications/notifications/concepts/push.html#mobile-channel\"&gt;mobile push notification channels&lt;/a&gt; per cloud&lt;/td&gt;\n&lt;td&gt;20&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Maximum number of &lt;a href=\"en/notifications/notifications/concepts/browser.html\"&gt;in-browser push notification channels&lt;/a&gt; per cloud&lt;/td&gt;\n&lt;td&gt;10&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Maximum number of &lt;a href=\"en/notifications/notifications/concepts/sms.html\"&gt;SMS notification&lt;/a&gt; channels per cloud&lt;/td&gt;\n&lt;td&gt;10&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Maximum number of SMS notification channels with a &lt;a href=\"en/notifications/notifications/concepts/sms.html#common-sender\"&gt;shared sender&lt;/a&gt; per cloud&lt;/td&gt;\n&lt;td&gt;1&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Maximum number of SMS notification channels with an &lt;a href=\"en/notifications/notifications/concepts/sms.html#individual-sender\"&gt;individual sender&lt;/a&gt; per cloud&lt;/td&gt;\n&lt;td&gt;10&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Maximum number of &lt;a href=\"en/notifications/notifications/concepts/sms.html#sandbox\"&gt;test phone numbers&lt;/a&gt; per SMS notification channel&lt;/td&gt;\n&lt;td&gt;10&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Maximum number of SMS messages per cloud&lt;sup&gt;1&lt;/sup&gt;&lt;/td&gt;\n&lt;td&gt;100 per month&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Maximum &lt;a href=\"en/notifications/notifications/concepts/push.html\"&gt;mobile push notification&lt;/a&gt; message size&lt;/td&gt;\n&lt;td&gt;4 KB&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Maximum &lt;a href=\"en/notifications/notifications/concepts/browser.html\"&gt;browser push notification&lt;/a&gt; message size&lt;/td&gt;\n&lt;td&gt;3 KB&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Maximum SMS message length&lt;/td&gt;\n&lt;td&gt;1,600 characters (10 segments)&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Maximum name length for a push notification channel&lt;/td&gt;\n&lt;td&gt;40 characters&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Maximum length for user data (&lt;code&gt;CustomUserData&lt;/code&gt;) per mobile endpoint&lt;/td&gt;\n&lt;td&gt;256 characters&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Maximum length for a device ID per mobile endpoint&lt;/td&gt;\n&lt;td&gt;256 characters&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Maximum rate of requests to create or update notification channel attributes per cloud&lt;/td&gt;\n&lt;td&gt;30 requests per second&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Maximum rate of requests to send an SMS message per cloud&lt;/td&gt;\n&lt;td&gt;20 requests per second&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Maximum number of SMS messages to verify one test number&lt;/td&gt;\n&lt;td&gt;5 per day for one number&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Maximum number of SMS messages to verify test numbers per cloud&lt;/td&gt;\n&lt;td&gt;20 per day&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n&lt;p&gt;&lt;sup&gt;1&lt;/sup&gt; Moving forward, the limit on the maximum number of SMS messages per cloud will become a &lt;a href=\"en/notifications/concepts/limits.html#quotas\"&gt;quota&lt;/a&gt;. You will be able to increase it by contacting support.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Yandex Cloud Notification Service has quotas and limits. For more information about the service limitations, read this article."}],"title":"Yandex Cloud Notification Service quotas and limits","description":"Yandex Cloud Notification Service has quotas and limits. For more information about the service limitations, read this article.","editable":false},"headings":[],"title":"Yandex Cloud Notification Service quotas and limits"},"router":{"pathname":"en/notifications/concepts/limits","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/notifications/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

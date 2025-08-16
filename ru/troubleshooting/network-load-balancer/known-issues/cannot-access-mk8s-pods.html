@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Устранение проблем с доступом к подам Managed Service for Kubernetes через Network Load Balancer | Все решения</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"issue-description\"&gt;&lt;a href=\"ru/troubleshooting/network-load-balancer/known-issues/cannot-access-mk8s-pods.html#issue-description\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Описание проблемы&lt;/span&gt;&lt;/a&gt;Описание проблемы&lt;/h2&gt;\n&lt;p&gt;Не удается получить доступ к приложениям внутри кластера Managed Service for Kubernetes через эндпоинты Network Load Balancer.&lt;/p&gt;\n&lt;h2 id=\"issue-resolution\"&gt;&lt;a href=\"ru/troubleshooting/network-load-balancer/known-issues/cannot-access-mk8s-pods.html#issue-resolution\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Решение&lt;/span&gt;&lt;/a&gt;Решение&lt;/h2&gt;\n&lt;p&gt;Если вы используете балансировщик, для которого создана группа безопасности, то внутри этой группы следует создать правило, разрешаюшее трафик от балансировщика до узлов кластера Managed Service for Kubernetes на порты из диапазона &lt;code&gt;30000&lt;/code&gt;—&lt;code&gt;32767&lt;/code&gt;.&lt;/p&gt;\n&lt;p&gt;&lt;/p&gt;\n&lt;p&gt;Балансировщик при передаче трафика меняет только порт назначения, при этом исходный IP-адрес запроса остается прежним. По этой причине в разрешающем правиле следует указать диапазон адресов &lt;code&gt;0.0.0.0/0&lt;/code&gt;.&lt;/p&gt;\n&lt;p&gt;&lt;/p&gt;\n&lt;p&gt;Подробнее о сервисах с типом &lt;code&gt;NodePort&lt;/code&gt; вы можете узнать из &lt;a href=\"https://kubernetes.io/docs/concepts/services-networking/service/#type-nodeport\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;официальной документации Kubernetes&lt;/a&gt;&lt;/p&gt;\n&lt;h2 id=\"if-issue-still-persists\"&gt;&lt;a href=\"ru/troubleshooting/network-load-balancer/known-issues/cannot-access-mk8s-pods.html#if-issue-still-persists\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Если проблема осталась&lt;/span&gt;&lt;/a&gt;Если проблема осталась&lt;/h2&gt;\n&lt;p&gt;Если вышеописанные действия не помогли решить проблему, &lt;a href=\"https://center.yandex.cloud/support\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;создайте запрос в техническую поддержку&lt;/a&gt;. При создании запроса просим указать следующую информацию:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;Идентификатор балансировщика Network Load Balancer.&lt;/li&gt;\n&lt;li&gt;Идентификатор кластера Managed Service for Kubernetes.&lt;/li&gt;\n&lt;li&gt;Информацию о том, в каких подах работают приложения, к которым нужно разрешить сетевой доступ через балансировщик, а также на каких портах они принимают трафик.&lt;/li&gt;\n&lt;/ol&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Описание проблемы","href":"ru/troubleshooting/network-load-balancer/known-issues/cannot-access-mk8s-pods.html#issue-description","level":2},{"title":"Решение","href":"ru/troubleshooting/network-load-balancer/known-issues/cannot-access-mk8s-pods.html#issue-resolution","level":2},{"title":"Если проблема осталась","href":"ru/troubleshooting/network-load-balancer/known-issues/cannot-access-mk8s-pods.html#if-issue-still-persists","level":2}],"title":"Устранение проблем с доступом к подам Managed Service for Kubernetes через Network Load Balancer"},"router":{"pathname":"ru/troubleshooting/network-load-balancer/known-issues/cannot-access-mk8s-pods","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/troubleshooting/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

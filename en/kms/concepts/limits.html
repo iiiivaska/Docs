@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Quotas and limits in Yandex Key Management Service | Yandex Key Management Service</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Key Management Service has limits and quotas for the number of keys per cloud, the number of versions for a single key, and the maximum amount of data that can be encrypted with the encrypt operation. For more information about such restrictions, read this article.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Key Management Service has the following limits:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"https://console.yandex.cloud/cloud?section=quotas\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;&lt;em&gt;Quotas&lt;/em&gt;&lt;/a&gt; are organizational constraints that can be changed by support on request.&lt;/li&gt;\n&lt;li&gt;&lt;em&gt;Limits&lt;/em&gt; are technical constraints of the Yandex Cloud architecture. You cannot change the limits.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;If you need more resources, you can increase your quotas in one of the following ways:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"https://console.yandex.cloud/cloud?section=quotas\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Make a request to increase your quotas&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;Contact &lt;a href=\"https://center.yandex.cloud/support\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;support&lt;/a&gt; and specify which quotas you want increased and by how much.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;To have your request processed, you must have the &lt;code&gt;quota-manager.requestOperator&lt;/code&gt; &lt;a href=\"en/kms/iam/roles-reference.html#quota-manager-requestoperator\"&gt;role&lt;/a&gt; or higher, e.g., &lt;code&gt;editor&lt;/code&gt; or &lt;code&gt;admin&lt;/code&gt;.&lt;/p&gt;\n&lt;p&gt;You can manage your quotas with &lt;a href=\"en/kms/quota-manager/quickstart.html\"&gt;Cloud Quota Manager&lt;/a&gt;.&lt;/p&gt;\n&lt;h4 id=\"kms-quotas\"&gt;&lt;a href=\"en/kms/concepts/limits.html#kms-quotas\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Quotas&lt;/span&gt;&lt;/a&gt;Quotas&lt;/h4&gt;\n&lt;table&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;Type of limitation&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;Value&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;Number of &lt;a href=\"en/kms/concepts/key.html\"&gt;symmetric keys&lt;/a&gt;&lt;br /&gt;\n&lt;code&gt;kms.keys.count&lt;/code&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;100&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;Number of asymmetric &lt;a href=\"en/kms/concepts/asymmetric-encryption-key.html\"&gt;encryption&lt;/a&gt; keys&lt;br /&gt;\n&lt;code&gt;kms.asymmetricEncryptionKeys.count&lt;/code&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;100&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;Number of asymmetric &lt;a href=\"en/kms/concepts/asymmetric-signature-key.html\"&gt;signature&lt;/a&gt; keys&lt;br /&gt;\n&lt;code&gt;kms.asymmetricSignatureKeys.count&lt;/code&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;100&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n&lt;h4 id=\"kms-limits\"&gt;&lt;a href=\"en/kms/concepts/limits.html#kms-limits\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Limits&lt;/span&gt;&lt;/a&gt;Limits&lt;/h4&gt;\n&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th&gt;Type of limitation&lt;/th&gt;\n&lt;th&gt;Value&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;Number of versions per key&lt;/td&gt;\n&lt;td&gt;100&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Maximum amount of data to encrypt with the &lt;a href=\"en/kms/api-ref/SymmetricCrypto/encrypt\"&gt;encrypt&lt;/a&gt; operation&lt;/td&gt;\n&lt;td&gt;32 KB&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Key Management Service has limits and quotas for the number of keys per cloud, the number of versions for a single key, and the maximum amount of data that can be encrypted with the encrypt operation. For more information about such restrictions, read this article."}],"title":"Quotas and limits in Yandex Key Management Service","description":"Key Management Service has limits and quotas for the number of keys per cloud, the number of versions for a single key, and the maximum amount of data that can be encrypted with the encrypt operation. For more information about such restrictions, read this article."},"headings":[],"title":"Quotas and limits in Key Management Service"},"router":{"pathname":"en/kms/concepts/limits","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/kms/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

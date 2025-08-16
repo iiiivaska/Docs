@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Creating VMs having multiple network interfaces | All solutions</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"case-description\"&gt;&lt;a href=\"en/troubleshooting/compute/how-to/creating-instances-with-multiple-network-interfaces.html#case-description\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Issue description&lt;/span&gt;&lt;/a&gt;Issue description&lt;/h2&gt;\n&lt;p&gt;You need to create a VM with more than one network interface.&lt;/p&gt;\n&lt;h2 id=\"case-resolution\"&gt;&lt;a href=\"en/troubleshooting/compute/how-to/creating-instances-with-multiple-network-interfaces.html#case-resolution\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Solution&lt;/span&gt;&lt;/a&gt;Solution&lt;/h2&gt;\n&lt;p&gt;To create a VM with multiple network interfaces, use images from the &lt;a href=\"https://cloud.yandex.ru/marketplace?categories=network\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Network infrastructure category&lt;/a&gt; in Yandex Cloud Marketplace. Images from this category allow you to create instances with multiple interfaces used to connect to different cloud networks.&lt;/p&gt;\n&lt;p&gt;As an option, you can use the &lt;a href=\"https://cloud.yandex.ru/marketplace/products/yc/nat-instance-ubuntu-18-04-lts\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;NAT instance image&lt;/a&gt; based on an LTS release of Ubuntu Linux. In the &lt;a href=\"en/tutorials/routing/nat-instance/index.html\"&gt;documentation section&lt;/a&gt;, you can find a scenario for setting up egress traffic routing on a VM instance based on this image.&lt;/p&gt;\n&lt;p&gt;If you are familiar with to Cisco or Mikrotik solutions, you can use them as virtual routers: images for such products are also available in Yandex Cloud Marketplace, but you need to purchase a license to use them.&lt;br /&gt;\nYou can find more details about these products here:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/vpc/tutorials/cisco.html\"&gt;Installing a Cisco CSR 1000v virtual router&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/vpc/tutorials/mikrotik.html\"&gt;Installing a Mikrotik CHR virtual router&lt;/a&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Maximum number of network interfaces depends on the platform and vCPU on your VM.&lt;br /&gt;\nHere are the current limits on the number of network interfaces for hardware platforms used in Yandex Cloud:&lt;/p&gt;\n&lt;p&gt;Broadwell (&lt;code&gt;standard-v1&lt;/code&gt;):&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;2 to 16 vCPUs: 8 interfaces&lt;/li&gt;\n&lt;li&gt;20 to 32 vCPUs: 16 interfaces&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Cascade Lake (&lt;code&gt;standard-v2&lt;/code&gt;):&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;2 to 16 vCPUs: 8 interfaces&lt;/li&gt;\n&lt;li&gt;20 to 80 vCPUs: 16 interfaces&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;For Ice Lake (&lt;code&gt;standard-v3&lt;/code&gt;):&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;2 to 32 vCPUs: 8 interfaces&lt;/li&gt;\n&lt;li&gt;36 to 96 vCPUs: 16 interfaces&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Note that when a VM is starting, a maximum of 14 devices, including the boot disk and a NIC, can be connected to it. A VM will not start if it has more than 14 connected devices. Keep this in mind when creating the VM. More devices should be connected to a running VM, if needed.&lt;br /&gt;\nFor more information, see the &lt;a href=\"en/compute/concepts/limits.html#compute-limits-vm\"&gt;documentation article&lt;/a&gt;.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-alert\" note-type=\"alert\"&gt;&lt;p class=\"yfm-note-title\"&gt;Внимание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;If you restart a VM with more than 14 connected devices, it will not start up.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Issue description","href":"en/troubleshooting/compute/how-to/creating-instances-with-multiple-network-interfaces.html#case-description","level":2},{"title":"Solution","href":"en/troubleshooting/compute/how-to/creating-instances-with-multiple-network-interfaces.html#case-resolution","level":2}],"title":"Creating VMs having multiple network interfaces"},"router":{"pathname":"en/troubleshooting/compute/how-to/creating-instances-with-multiple-network-interfaces","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/troubleshooting/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

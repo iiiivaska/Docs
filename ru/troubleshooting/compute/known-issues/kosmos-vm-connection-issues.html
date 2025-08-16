@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Устранение проблем при подключении к Kosmos VM | Все решения</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"issue-description\"&gt;&lt;a href=\"ru/troubleshooting/compute/known-issues/kosmos-vm-connection-issues.html#issue-description\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Описание проблемы&lt;/span&gt;&lt;/a&gt;Описание проблемы&lt;/h2&gt;\n&lt;p&gt;Не удается подключиться к виртуальной машине, созданной на основе образа Kosmos VM.&lt;/p&gt;\n&lt;h2 id=\"issue-resolution\"&gt;&lt;a href=\"ru/troubleshooting/compute/known-issues/kosmos-vm-connection-issues.html#issue-resolution\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Решение&lt;/span&gt;&lt;/a&gt;Решение&lt;/h2&gt;\n&lt;p&gt;Проверьте, пингуется ли Kosmos VM с других виртуальных машин внутри той же облачной сети, после чего попробуйте подключиться к консоли SAC и проверить статусы сервисов.&lt;/p&gt;\n&lt;p&gt;Если консоль SAC на проблемной ВМ недоступна — при попытке подключения к ней отображается сообщение &lt;code&gt;Unable to launch a Command Prompt. The service responsible for launching is not available&lt;/code&gt;, то следует выполнить следующие действия:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;Создать образ диска проблемной ВМ.&lt;/li&gt;\n&lt;li&gt;Подключить этот образ в качестве дополнительного диска к другой ВМ на базе образа Kosmos.&lt;/li&gt;\n&lt;li&gt;Запустить команды в command prompt:&lt;/li&gt;\n&lt;/ol&gt;\n\n    &lt;div class=\"yfm-clipboard\"&gt;\n        &lt;pre&gt;&lt;code class=\"hljs\"&gt;        bcdedit /store &amp;lt;mountedvolume&amp;gt;\\boot\\bcd /ems {default} on\n        bcdedit /store &amp;lt;mountedvolume&amp;gt;\\boot\\bcd /emssettings EMSPORT:1 EMSBAUDRATE:115200\n&lt;/code&gt;&lt;/pre&gt;\n\n        &lt;button class=\"yfm-clipboard-button\"&gt;\n            &lt;svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" class=\"yfm-clipboard-icon\" data-animation=\"32\"&gt;\n                &lt;path fill=\"currentColor\" d=\"M19,21H8V7H19M19,5H8A2,2 0 0,0 6,7V21A2,2 0 0,0 8,23H19A2,2 0 0,0 21,21V7A2,2 0 0,0 19,5M16,1H4A2,2 0 0,0 2,3V17H4V3H16V1Z\"&gt;&lt;/path&gt;\n                &lt;path stroke=\"currentColor\" fill=\"transparent\" stroke-width=\"1.5\" d=\"M9.5 13l3 3l5 -5\" visibility=\"hidden\"&gt;\n                    &lt;animate id=\"visibileAnimation-32\" attributeName=\"visibility\" from=\"hidden\" to=\"visible\" dur=\"0.2s\" fill=\"freeze\" begin&gt;&lt;/animate&gt;\n                    &lt;animate id=\"hideAnimation-32\" attributeName=\"visibility\" from=\"visible\" to=\"hidden\" dur=\"1s\" begin=\"visibileAnimation-32.end+1\" fill=\"freeze\"&gt;&lt;/animate&gt;\n                &lt;/path&gt;\n            &lt;/svg&gt;\n        &lt;/button&gt;\n    &lt;/div&gt;\n&lt;pre&gt;&lt;code&gt;Где `&amp;lt;mountedvolume&amp;gt;` – буква дополнительного диска, примонтированного к другой ВМ на базе образа Kosmos.\n&lt;/code&gt;&lt;/pre&gt;\n&lt;ol&gt;\n&lt;li&gt;Отключить дополнительный диск от ВМ.&lt;/li&gt;\n&lt;li&gt;Создать ВМ, используя модифицированный образ в качестве загрузочного диска.&lt;/li&gt;\n&lt;li&gt;Подключиться к вновь созданной ВМ.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;h2 id=\"if-issue-still-persists\"&gt;&lt;a href=\"ru/troubleshooting/compute/known-issues/kosmos-vm-connection-issues.html#if-issue-still-persists\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Если проблема осталась&lt;/span&gt;&lt;/a&gt;Если проблема осталась&lt;/h2&gt;\n&lt;p&gt;Если вышеописанные действия не помогли решить проблему, &lt;a href=\"https://center.yandex.cloud/support\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;создайте запрос в техническую поддержку&lt;/a&gt;. При создании запроса укажите следующую информацию:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;Идентификатор виртуальной машины.&lt;/li&gt;\n&lt;li&gt;Диапазон времени, в течение которого вы пытались подключиться к ВМ.&lt;/li&gt;\n&lt;/ol&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Описание проблемы","href":"ru/troubleshooting/compute/known-issues/kosmos-vm-connection-issues.html#issue-description","level":2},{"title":"Решение","href":"ru/troubleshooting/compute/known-issues/kosmos-vm-connection-issues.html#issue-resolution","level":2},{"title":"Если проблема осталась","href":"ru/troubleshooting/compute/known-issues/kosmos-vm-connection-issues.html#if-issue-still-persists","level":2}],"title":"Устранение проблем при подключении к Kosmos VM"},"router":{"pathname":"ru/troubleshooting/compute/known-issues/kosmos-vm-connection-issues","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/troubleshooting/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

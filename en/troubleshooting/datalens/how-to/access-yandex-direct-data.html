@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Connecting to Yandex Direct from DataLens | All solutions</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"case-description\"&gt;&lt;a href=\"en/troubleshooting/datalens/how-to/access-yandex-direct-data.html#case-description\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Issue description&lt;/span&gt;&lt;/a&gt;Issue description&lt;/h2&gt;\n&lt;p&gt;You need to set up a connection to Yandex Direct data from DataLens.&lt;/p&gt;\n&lt;h2 id=\"case-resolution\"&gt;&lt;a href=\"en/troubleshooting/datalens/how-to/access-yandex-direct-data.html#case-resolution\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Solution&lt;/span&gt;&lt;/a&gt;Solution&lt;/h2&gt;\n&lt;p&gt;You can use &lt;a href=\"en/functions/quickstart/index.html\"&gt;Cloud Functions&lt;/a&gt; to request data from the &lt;a href=\"https://yandex.ru/dev/direct/#start\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Yandex Direct API&lt;/a&gt;.&lt;br /&gt;\nFor this, create a function that will save Yandex Direct data to an intermediate database, for example, to a &lt;a href=\"en/managed-clickhouse/quickstart.html\"&gt;Managed Service for ClickHouse&lt;/a&gt; cluster. After that, &lt;a href=\"en/datalens/operations/connection/create-clickhouse.html\"&gt;set up a connection&lt;/a&gt; to this database from DataLens.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Issue description","href":"en/troubleshooting/datalens/how-to/access-yandex-direct-data.html#case-description","level":2},{"title":"Solution","href":"en/troubleshooting/datalens/how-to/access-yandex-direct-data.html#case-resolution","level":2}],"title":"Connecting to Yandex Direct from DataLens"},"router":{"pathname":"en/troubleshooting/datalens/how-to/access-yandex-direct-data","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/troubleshooting/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Сборщик | Yandex Cloud Functions</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;&lt;em&gt;Сборщик&lt;/em&gt; — это механизм, который используется для сборки функции во время создания новой версии. Он занимается загрузкой необходимых зависимостей и, в случае использования компилируемого языка программирования, компиляцией исходных файлов в исполняемый.&lt;/p&gt;\n&lt;p&gt;Добавить &lt;a href=\"ru/functions/concepts/runtime/environment-variables.html#dynamic-library\"&gt;динамические библиотеки&lt;/a&gt; можно, загрузив их в ZIP-архиве.&lt;/p&gt;\n&lt;h3 id=\"logging\"&gt;&lt;a href=\"ru/functions/concepts/builder.html#logging\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Журналирование&lt;/span&gt;&lt;/a&gt;Журналирование&lt;/h3&gt;\n&lt;p&gt;Выходные данные сборщика как в случае успешного создания версии, так и в случае ошибки записываются:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;в &lt;a href=\"ru/logging/concepts/log-group.html\"&gt;лог-группу по умолчанию&lt;/a&gt;, где каждая запись содержит параметр &lt;code&gt;json_payload&lt;/code&gt; со значением &lt;code&gt;source=builder&lt;/code&gt;;&lt;/li&gt;\n&lt;li&gt;в файл, ссылку на который можно найти в разделе операций.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Если сборщик сигнализирует об ошибке сборки проекта, &lt;a href=\"ru/functions/concepts/runtime/index.html\"&gt;среда выполнения&lt;/a&gt; автоматически перехватывает ошибку и записывает подробную информацию о типе, тексте и месте ее возникновения. Версия функции при этом не создается.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[],"title":"Сборщик"},"router":{"pathname":"ru/functions/concepts/builder","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/functions/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

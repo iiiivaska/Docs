@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Developing in Java in Yandex Cloud Functions. Overview | Yandex Cloud Functions</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="With Cloud Functions, you can run applications written in Java. The service provides the runtime environment with Java 11 and Ubuntu 18.04.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;With Cloud Functions, you can run applications written in &lt;a href=\"https://docs.oracle.com/en/java/javase/11/docs/api/index.html\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Java&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;The service provides several &lt;a href=\"en/functions/functions/concepts/runtime/index.html\"&gt;runtime environments&lt;/a&gt; with different versions. We do not recommend using obsolete versions of runtime environments.&lt;/p&gt;\n&lt;table&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;strong&gt;Name&lt;/strong&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;strong&gt;Java version&lt;/strong&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;strong&gt;Operating system&lt;/strong&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;strong&gt;Preloaded&lt;/strong&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;strong&gt;Supported by&lt;/strong&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;java11&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;11&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;Ubuntu 18.04&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;No&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;No&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;java17&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;17&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;Ubuntu 18.04&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;No&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;No&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;java21&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;21&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;Ubuntu 22.04 LTS&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;No&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;Yes&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n&lt;p&gt;You can connect the &lt;a href=\"https://github.com/yandex-cloud/java-sdk\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;SDK library&lt;/a&gt; to the runtime to work with the Yandex Cloud API. For more information about how to use the SDK, see &lt;a href=\"en/functions/lang/java/sdk.html\"&gt;Using the SDK&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;When creating a function version, the &lt;a href=\"en/functions/concepts/builder.html\"&gt;builder&lt;/a&gt; will automatically install all declared dependencies required for the function to run. To learn more about the requirements for declaring dependencies, see &lt;a href=\"en/functions/lang/java/dependencies.html\"&gt;Building and managing Java function dependencies&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;The runtime environment automatically loads your code and invokes the &lt;a href=\"en/functions/lang/java/handler.html\"&gt;request handler&lt;/a&gt; you specified. It receives an incoming request and the &lt;a href=\"en/functions/lang/java/context.html\"&gt;invocation context&lt;/a&gt; as arguments. The context contains additional information about the function parameters.&lt;/p&gt;\n&lt;p&gt;Cloud Functions automatically captures an application's standard output streams and sends them to the centralized logging system available in Yandex Cloud. This system also logs service records about the start and end of each function and any errors that occur during its execution. For more information about the log format, see &lt;a href=\"en/functions/lang/java/logging.html\"&gt;Java function runtime logging&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;If you want to learn more about how to write in Java or how certain statements work, we recommend taking a basic &lt;a href=\"https://stepik.org/course/187/promo\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;course on Stepik&lt;/a&gt;.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"With Cloud Functions, you can run applications written in Java. The service provides the runtime environment with Java 11 and Ubuntu 18.04."}],"title":"Developing in Java in Yandex Cloud Functions. Overview","description":"With Cloud Functions, you can run applications written in Java. The service provides the runtime environment with Java 11 and Ubuntu 18.04."},"headings":[],"title":"Developing in Java. Overview"},"router":{"pathname":"en/functions/lang/java/index","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/functions/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Migrating a lightweight Yandex Data Processing cluster to a different availability zone | Yandex Data Processing</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Follow this guide to migrate a lightweight Yandex Data Processing cluster to another availability zone.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Subclusters of each Yandex Data Processing cluster reside in the same &lt;a href=\"en/vpc/concepts/network.html#network\"&gt;cloud network&lt;/a&gt; and &lt;a href=\"en/overview/concepts/geo-scope.html\"&gt;availability zone&lt;/a&gt;. You can migrate a cluster to a different availability zone. The migration process depends on the cluster type:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;The following describes how to migrate &lt;a href=\"en/data-proc/concepts/index.html#light-weight-clusters\"&gt;lightweight clusters&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;For more information about migrating HDFS clusters, see &lt;a href=\"en/data-proc/tutorials/hdfs-cluster-migration.html\"&gt;this guide&lt;/a&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;To migrate a lightweight cluster to a different availability zone:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;Make sure &lt;a href=\"en/data-proc/operations/cluster-create.html#change-security-groups\"&gt;security groups are configured&lt;/a&gt; in your network.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/vpc/operations/subnet-create.html\"&gt;Create a subnet&lt;/a&gt; in the availability zone you are migrating you cluster to.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/vpc/operations/create-nat-gateway.html\"&gt;Set up a NAT gateway and link a route table&lt;/a&gt; to the new subnet.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/data-proc/operations/cluster-create.html#create\"&gt;Create a cluster&lt;/a&gt; in the appropriate availability zone.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/data-proc/operations/cluster-delete.html\"&gt;Delete the cluster&lt;/a&gt; in the source availability zone.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;The Intel Broadwell platform is not available for clusters with hosts residing in the &lt;code&gt;ru-central1-d&lt;/code&gt; &lt;a href=\"en/overview/concepts/geo-scope.html\"&gt;availability zone&lt;/a&gt;.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Follow this guide to migrate a lightweight Yandex Data Processing cluster to another availability zone."}],"title":"Migrating a lightweight Yandex Data Processing cluster to a different availability zone","description":"Follow this guide to migrate a lightweight Yandex Data Processing cluster to another availability zone."},"headings":[],"title":"Migrating a lightweight Yandex Data Processing cluster to a different availability zone"},"router":{"pathname":"en/data-proc/operations/migration-to-an-availability-zone","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/data-proc/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

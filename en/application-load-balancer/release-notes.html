@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../" />
+        <title>Yandex Application Load Balancer release notes | Yandex Application Load Balancer</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="This section contains Application Load Balancer release notes.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"q4-2024\"&gt;&lt;a href=\"en/application-load-balancer/release-notes.html#q4-2024\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Q4 2024&lt;/span&gt;&lt;/a&gt;Q4 2024&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;Added the Global RateLimit module to limit HTTP and gRPC requests per virtual host. The limit can be applied to the entire virtual host or individual routes.&lt;/p&gt;\n&lt;p&gt;This feature is currently in &lt;a href=\"en/overview/concepts/launch-stages.html\"&gt;preview&lt;/a&gt;. To enable it, contact &lt;a href=\"https://center.yandex.cloud/support\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;support&lt;/a&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Added support for custom HTTP status codes (100-599) as valid responses for &lt;a href=\"en/application-load-balancer/concepts/backend-group.html#health-checks\"&gt;backend health checks&lt;/a&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Added an option to maintain connections even when health checks fail. This option is only available for &lt;a href=\"en/application-load-balancer/concepts/backend-group.html#health-checks\"&gt;Stream health checks&lt;/a&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Added configurable idle timeout settings for Stream and SNI &lt;a href=\"en/application-load-balancer/concepts/application-load-balancer#listener\"&gt;listeners&lt;/a&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Added a description for the &lt;a href=\"en/application-load-balancer/logs-ref.html\"&gt;x_forwarded_for&lt;/a&gt; field in load balancer logs.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;All new features are now available through CLI, API, and Terraform interfaces.&lt;/p&gt;\n&lt;h2 id=\"q2-2024\"&gt;&lt;a href=\"en/application-load-balancer/release-notes.html#q2-2024\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Q2 2024&lt;/span&gt;&lt;/a&gt;Q2 2024&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Added validation for internal IPv4 addresses during load balancer creation and updates.&lt;/li&gt;\n&lt;li&gt;Fixed the validation issue causing mixing weighted and non-weighted backends in target groups during their creation and updates.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"q1-2024\"&gt;&lt;a href=\"en/application-load-balancer/release-notes.html#q1-2024\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Q1 2024&lt;/span&gt;&lt;/a&gt;Q1 2024&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Improved data plane stability for more reliable service data processing and transmission.&lt;/li&gt;\n&lt;li&gt;Implemented integration with &lt;a href=\"en/smartwebsecurity/\"&gt;Yandex Smart Web Security&lt;/a&gt;:\n&lt;ul&gt;\n&lt;li&gt;Associating &lt;a href=\"en/application-load-balancer/concepts/http-router.html#virtual-host\"&gt;virtual hosts&lt;/a&gt; with &lt;a href=\"en/smartwebsecurity/concepts/profiles.html\"&gt;security profiles&lt;/a&gt; using the management console, CLI, Terraform, or API.&lt;/li&gt;\n&lt;li&gt;Smart Web Security event log forwarding to theYandex Cloud Logging &lt;a href=\"en/logging/concepts/log-group.html\"&gt;log group&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;Smart Web Security metric forwarding to &lt;a href=\"en/monitoring/\"&gt;Yandex Monitoring&lt;/a&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;li&gt;Changed behavior for &lt;code&gt;Stream&lt;/code&gt; &lt;a href=\"en/application-load-balancer/concepts/backend-group.html\"&gt;backend groups&lt;/a&gt;: The &lt;a href=\"en/application-load-balancer/concepts/application-load-balancer.html\"&gt;load balancer&lt;/a&gt; now terminates connections to backends that fail &lt;a href=\"en/application-load-balancer/concepts/backend-group.html#health-checks\"&gt;health checks&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;Optimized work with the service resource operation list.&lt;/li&gt;\n&lt;li&gt;Added support for searching load balancers by internal IP address in the management console.&lt;/li&gt;\n&lt;li&gt;Added granular availability zone selection for load balancer nodes in the management console.&lt;/li&gt;\n&lt;li&gt;Resolved validation errors when changing load balancer listener types between &lt;code&gt;TLS&lt;/code&gt; and &lt;code&gt;Stream&lt;/code&gt; in the Terraform provider.&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"This section contains Application Load Balancer release notes."}],"title":"Yandex Application Load Balancer release notes","description":"This section contains Application Load Balancer release notes."},"headings":[{"title":"Q4 2024","href":"en/application-load-balancer/release-notes.html#q4-2024","level":2},{"title":"Q2 2024","href":"en/application-load-balancer/release-notes.html#q2-2024","level":2},{"title":"Q1 2024","href":"en/application-load-balancer/release-notes.html#q1-2024","level":2}],"title":"Yandex Application Load Balancer release notes"},"router":{"pathname":"en/application-load-balancer/release-notes","depth":3,"base":"../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/application-load-balancer/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

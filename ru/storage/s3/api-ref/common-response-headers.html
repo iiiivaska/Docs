@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Какие заголовки ответов существуют в S3 API Yandex Object Storage | Yandex Object Storage</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Из статьи вы узнаете, какие заголовки ответов существуют в S3 API.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Помимо &lt;a href=\"https://en.wikipedia.org/wiki/List_of_HTTP_header_fields\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;стандартных HTTP-заголовков&lt;/a&gt; Yandex Object Storage использует дополнительные заголовки, которые могут присутствовать в ответах.&lt;/p&gt;\n&lt;p&gt;В таблице ниже описаны дополнительные заголовки, а также стандартные заголовки, к которым необходимы дополнительные пояснения.&lt;/p&gt;\n&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th&gt;Заголовок&lt;/th&gt;\n&lt;th&gt;Описание&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;ETag&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;&lt;a href=\"https://ru.wikipedia.org/wiki/MD5\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;MD5-хэш&lt;/a&gt; объекта, если объект загружен единым файлом. Если объект загружен с помощью &lt;a href=\"ru/storage/concepts/multipart.html\"&gt;составной загрузки&lt;/a&gt;, то для вычисления &lt;code&gt;ETag&lt;/code&gt; необходимо получить MD5-хэш от суммы MD5-хэшей загруженных частей (назовем ее &lt;code&gt;MD5_sum&lt;/code&gt;) и присоединить к полученной строке количество частей (&lt;code&gt;N&lt;/code&gt;): &lt;code&gt;\"MD5_sum-N\"&lt;/code&gt;.&lt;br /&gt;&lt;br /&gt;Не включает метаданные объекта.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;X-Amz-Request-Id&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Уникальный идентификатор запроса.&lt;br /&gt;&lt;br /&gt;Может понадобиться при обращении в поддержку Yandex Cloud при возникновении проблем.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n&lt;p&gt;Если запрос был отправлен с CORS-заголовками, то ответ может содержать &lt;a href=\"ru/storage/s3/api-ref/object/options.html#response-headers\"&gt;заголовки ответа&lt;/a&gt; на предварительный запрос &lt;code&gt;options&lt;/code&gt;.&lt;/p&gt;\n&lt;h4 id=\"see-also\"&gt;&lt;a href=\"ru/storage/s3/api-ref/common-response-headers.html#see-also\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;См. также&lt;/span&gt;&lt;/a&gt;См. также&lt;/h4&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;a href=\"ru/storage/storage/s3/s3-api-quickstart.html\"&gt;Начало работы с AWS S3 API в Yandex Object Storage&lt;/a&gt;&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;a href=\"ru/storage/storage/s3/signing-requests.html#debugging\"&gt;Отладка запросов с помощью утилиты AWS CLI&lt;/a&gt;&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;a href=\"ru/storage/storage/api-ref/authentication.html#s3-api-example\"&gt;Пример отправки подписанного запроса с помощью утилиты curl&lt;/a&gt;&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;a href=\"ru/storage/storage/concepts/pre-signed-urls.html#code-examples\"&gt;Пример кода для генерации подписи&lt;/a&gt;&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Из статьи вы узнаете, какие заголовки ответов существуют в S3 API."}],"title":"Какие заголовки ответов существуют в S3 API Yandex Object Storage","description":"Из статьи вы узнаете, какие заголовки ответов существуют в S3 API."},"headings":[],"title":"Общие заголовки ответов"},"router":{"pathname":"ru/storage/s3/api-ref/common-response-headers","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/storage/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Operations on transfers in Yandex Data Transfer | Yandex Data Transfer</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="An operation is an action performed on a transfer that can be initiated by users, the transfer itself, or Yandex Cloud administrators.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;An operation is an action performed on a transfer that can be initiated by:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Users, e.g., when activating or deactivating a transfer.&lt;/li&gt;\n&lt;li&gt;Transfer itself, e.g., in the event of an error in the transfer.&lt;/li&gt;\n&lt;li&gt;Yandex Cloud administrators, e.g., when upgrading the transfer version.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;The history of transfer operations is available on the operations page.&lt;/p&gt;\n&lt;h2 id=\"user-operations\"&gt;&lt;a href=\"en/data-transfer/concepts/operations.html#user-operations\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Operations initiated by users&lt;/span&gt;&lt;/a&gt;Operations initiated by users&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;strong&gt;Activate&lt;/strong&gt; when &lt;a href=\"en/data-transfer/operations/transfer.html#activate\"&gt;activating&lt;/a&gt; a transfer.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Deactivate&lt;/strong&gt; when &lt;a href=\"en/data-transfer/operations/transfer.html#deactivate\"&gt;deactivating&lt;/a&gt; a transfer.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Restart&lt;/strong&gt; when editing the settings of an endpoint of the transfer in the &lt;strong&gt;Replicating&lt;/strong&gt; status.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;UpdateTransfer&lt;/strong&gt; when editing the settings of the transfer in the &lt;strong&gt;Replicating&lt;/strong&gt; status.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"transfer-operations\"&gt;&lt;a href=\"en/data-transfer/concepts/operations.html#transfer-operations\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Operations initiated by a transfer&lt;/span&gt;&lt;/a&gt;Operations initiated by a transfer&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;strong&gt;Termination&lt;/strong&gt; if a fatal error occurs during the transfer that terminates it (for example, when deleting a replication slot if data is delivered from PostgreSQL).&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;CleanupResource&lt;/strong&gt; to delete external resources created by the transfer. Takes place if the transfer shuts down due to an error or deactivation.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"administrator-operations\"&gt;&lt;a href=\"en/data-transfer/concepts/operations.html#administrator-operations\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Operations initiated by administrators&lt;/span&gt;&lt;/a&gt;Operations initiated by administrators&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;strong&gt;Update version&lt;/strong&gt; when a new Data Transfer version is released or the transfer version is updated.&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"An operation is an action performed on a transfer that can be initiated by users, the transfer itself, or Yandex Cloud administrators."}],"title":"Operations on transfers in Yandex Data Transfer","description":"An operation is an action performed on a transfer that can be initiated by users, the transfer itself, or Yandex Cloud administrators."},"headings":[{"title":"Operations initiated by users","href":"en/data-transfer/concepts/operations.html#user-operations","level":2},{"title":"Operations initiated by a transfer","href":"en/data-transfer/concepts/operations.html#transfer-operations","level":2},{"title":"Operations initiated by administrators","href":"en/data-transfer/concepts/operations.html#administrator-operations","level":2}],"title":"Operations on transfers"},"router":{"pathname":"en/data-transfer/concepts/operations","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/data-transfer/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

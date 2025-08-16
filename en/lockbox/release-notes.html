@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../" />
+        <title>Yandex Lockbox release notes | Yandex Lockbox</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="This section contains Yandex Lockbox release notes.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"q3-2024\"&gt;&lt;a href=\"en/lockbox/release-notes.html#q3-2024\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Q3 2024&lt;/span&gt;&lt;/a&gt;Q3 2024&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Added the ability to generate secrets automatically. For &lt;a href=\"en/lockbox/concepts/secret.html#secret-type\"&gt;generated secrets&lt;/a&gt; you can customize the length and specify the character composition.&lt;/li&gt;\n&lt;li&gt;Added a new &lt;code&gt;yandex_lockbox_secret_version_hashed&lt;/code&gt; resource, which allows storing a secret value in the Terraform state in encrypted form. This resource is used when &lt;a href=\"en/lockbox/operations/secret-version-manage.html#create-version\"&gt;creating a new version of the secret&lt;/a&gt; and is recommended instead of &lt;code&gt;yandex_lockbox_secret_version&lt;/code&gt;. We also continue supporting &lt;code&gt;yandex_lockbox_secret_version&lt;/code&gt;.&lt;/li&gt;\n&lt;li&gt;It is now possible to schedule &lt;a href=\"en/lockbox/operations/secret-version-manage.html#set-deleting-time\"&gt;secret version deletion&lt;/a&gt; via Terraform for the &lt;code&gt;yandex_lockbox_secret_version_hashed&lt;/code&gt; and &lt;code&gt;yandex_lockbox_secret_version&lt;/code&gt; resources.&lt;/li&gt;\n&lt;li&gt;Added the ability to store keys for IAM service accounts in the Terraform state in a secure form. To do this, place them in Yandex Lockbox using the &lt;code&gt;output_to_lockbox&lt;/code&gt; parameter. You can specify this parameter for the &lt;code&gt;yandex_iam_service_account_key&lt;/code&gt;, &lt;code&gt;yandex_iam_service_account_api_key&lt;/code&gt;, and &lt;code&gt;yandex_iam_service_account_static_access_key&lt;/code&gt; resources.&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"This section contains Yandex Lockbox release notes."}],"title":"Yandex Lockbox release notes","description":"This section contains Yandex Lockbox release notes."},"headings":[{"title":"Q3 2024","href":"en/lockbox/release-notes.html#q3-2024","level":2}],"title":"Yandex Lockbox release notes"},"router":{"pathname":"en/lockbox/release-notes","depth":3,"base":"../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/lockbox/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

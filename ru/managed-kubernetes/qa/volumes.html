@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Вопросы и ответы о хранилище данных в Managed Service for Kubernetes | Yandex Managed Service for Kubernetes</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="В этой статье даются ответы на частые вопросы о хранилище данных в Managed Service for Kubernetes.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;a href=\"ru/managed-kubernetes/qa/volumes.html#bd\"&gt;Какие существуют особенности работы с дисковым хранилищем при размещении БД (MySQL®, PostgreSQL и т. д.) в кластере Kubernetes?&lt;/a&gt;&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;a href=\"ru/managed-kubernetes/qa/volumes.html#mdb\"&gt;Как подключить под к управляемым базам данных Yandex Cloud?&lt;/a&gt;&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;a href=\"ru/managed-kubernetes/qa/volumes.html#persistent-volume\"&gt;Как правильно подключить постоянный том к контейнеру?&lt;/a&gt;&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;a href=\"ru/managed-kubernetes/qa/volumes.html#supported-volumes\"&gt;Какие типы томов поддерживает Managed Service for Kubernetes?&lt;/a&gt;&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h4 id=\"bd\"&gt;&lt;a href=\"ru/managed-kubernetes/qa/volumes.html#bd\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Какие существуют особенности работы с дисковым хранилищем при размещении БД (MySQL®, PostgreSQL и т. д.) в кластере Kubernetes?&lt;/span&gt;&lt;/a&gt;Какие существуют особенности работы с дисковым хранилищем при размещении БД (MySQL®, PostgreSQL и т. д.) в кластере Kubernetes?&lt;/h4&gt;\n&lt;p&gt;При размещении БД в кластере Kubernetes используйте контроллеры &lt;a href=\"https://kubernetes.io/docs/concepts/workloads/controllers/statefulset/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;StatefullSet&lt;/a&gt;. Мы не рекомендуем запускать в Kubernetes statefull-сервисы в постоянными томами. Для работы с базами данных statefull-сервисов используйте &lt;a href=\"/services#data-platform\"&gt;управляемые базы данных Yandex Cloud&lt;/a&gt;, например Managed Service for MySQL® или Managed Service for PostgreSQL.&lt;/p&gt;\n&lt;h4 id=\"mdb\"&gt;&lt;a href=\"ru/managed-kubernetes/qa/volumes.html#mdb\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Как подключить под к управляемым базам данных Yandex Cloud?&lt;/span&gt;&lt;/a&gt;Как подключить под к управляемым базам данных Yandex Cloud?&lt;/h4&gt;\n&lt;p&gt;Чтобы подключиться к &lt;a href=\"/services#data-platform\"&gt;управляемой базе данных Yandex Cloud&lt;/a&gt;, расположенной в той же &lt;a href=\"ru/vpc/concepts/network.html#network\"&gt;сети&lt;/a&gt;, укажите &lt;a href=\"ru/compute/concepts/network.html#hostname\"&gt;имя ее хоста и FQDN&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Для подключения сертификата базы данных к &lt;a href=\"ru/managed-kubernetes/concepts/index.html#pod\"&gt;поду&lt;/a&gt; используйте объекты типа &lt;code&gt;secret&lt;/code&gt; или &lt;code&gt;configmap&lt;/code&gt;.&lt;/p&gt;\n&lt;h4 id=\"persistent-volume\"&gt;&lt;a href=\"ru/managed-kubernetes/qa/volumes.html#persistent-volume\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Как правильно подключить постоянный том к контейнеру?&lt;/span&gt;&lt;/a&gt;Как правильно подключить постоянный том к контейнеру?&lt;/h4&gt;\n&lt;p&gt;Вы можете выбрать режим для подключения &lt;a href=\"ru/compute/concepts/disk.html\"&gt;дисков&lt;/a&gt; Compute Cloud в зависимости от ваших нужд:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Чтобы Kubernetes автоматически подготовил объект &lt;code&gt;PersistentVolume&lt;/code&gt; и настроил новый диск, создайте под с &lt;a href=\"ru/managed-kubernetes/operations/volumes/dynamic-create-pv.html\"&gt;динамически подготовленным&lt;/a&gt; томом.&lt;/li&gt;\n&lt;li&gt;Чтобы использовать уже существующие диски Compute Cloud, создайте под со &lt;a href=\"ru/managed-kubernetes/operations/volumes/static-create-pv.html\"&gt;статически подготовленным&lt;/a&gt; томом.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Подробнее читайте в разделе &lt;a href=\"ru/managed-kubernetes/concepts/volume.html#persistent-volume\"&gt;Работа с постоянными томами&lt;/a&gt;.&lt;/p&gt;\n&lt;h4 id=\"supported-volumes\"&gt;&lt;a href=\"ru/managed-kubernetes/qa/volumes.html#supported-volumes\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Какие типы томов поддерживает Managed Service for Kubernetes?&lt;/span&gt;&lt;/a&gt;Какие типы томов поддерживает Managed Service for Kubernetes?&lt;/h4&gt;\n&lt;p&gt;Managed Service for Kubernetes поддерживает работу с временными (&lt;code&gt;Volume&lt;/code&gt;) и постоянными (&lt;code&gt;PersistentVolume&lt;/code&gt;) томами. Подробнее читайте в разделе &lt;a href=\"ru/managed-kubernetes/concepts/volume.html\"&gt;Том&lt;/a&gt;.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"В этой статье даются ответы на частые вопросы о хранилище данных в Managed Service for Kubernetes."}],"title":"Вопросы и ответы о хранилище данных в Managed Service for Kubernetes","description":"В этой статье даются ответы на частые вопросы о хранилище данных в Managed Service for Kubernetes."},"headings":[],"title":"Хранилище данных"},"router":{"pathname":"ru/managed-kubernetes/qa/volumes","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/managed-kubernetes/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

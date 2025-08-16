@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>YandexART overview | Yandex Foundation Models</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;YandexART is a generative neural network that creates images based on a text request. YandexART uses the cascaded diffusion method to iteratively refine images from noise.&lt;/p&gt;\n&lt;p&gt;To generate an image, apart from a text description, you need to provide a special parameter called &lt;em&gt;seed&lt;/em&gt;. A seed is any number from 0 to 2&lt;sup&gt;63&lt;/sup&gt;-1. It serves as a starting point for image generation from noise and allows to achieve repeatability. Thus, with the same prompt and seed, the generation result will be the same. To change the generated image, change the seed value or the description.&lt;/p&gt;\n&lt;p&gt;You can also specify the format of the final image in the &lt;code&gt;mime_type&lt;/code&gt; parameter. Currently, the supported value is &lt;code&gt;image/jpeg&lt;/code&gt;.&lt;/p&gt;\n&lt;p&gt;By default, YandexART generates an image of 1024 × 1024 pixels. This size may increase or decrease based on the specified aspect ratio, but by no more than 10%.&lt;/p&gt;\n&lt;p&gt;To use the YandexART image generation models, you need the &lt;code&gt;ai.imageGeneration.user&lt;/code&gt; &lt;a href=\"en/foundation-models/security/index.html#imageGeneration-user\"&gt;role&lt;/a&gt; or higher for the &lt;a href=\"en/resource-manager/concepts/resources-hierarchy.html#folder\"&gt;folder&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"tips\"&gt;&lt;a href=\"en/foundation-models/concepts/yandexart/index.html#tips\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Recommendations on creating prompts for YandexART&lt;/span&gt;&lt;/a&gt;Recommendations on creating prompts for YandexART&lt;/h2&gt;\n&lt;p&gt;To get a usable image, follow these tips:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;Use vivid imagery, e.g., the following:\n&lt;ul&gt;\n&lt;li&gt;Winter forest&lt;/li&gt;\n&lt;li&gt;Sea sunset&lt;/li&gt;\n&lt;li&gt;Medieval castle&lt;/li&gt;\n&lt;li&gt;Futuristic car&lt;/li&gt;\n&lt;li&gt;Fall tree&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;li&gt;Provide more details for objects, such as color, shape, location, and others.&lt;/li&gt;\n&lt;li&gt;Specify styles if you want to get a certain type of image. For example:\n&lt;ul&gt;\n&lt;li&gt;Aesthetic, beautiful, realistic, close-up.&lt;/li&gt;\n&lt;li&gt;Professional photo, 4k, high resolution, high detail.&lt;/li&gt;\n&lt;li&gt;Dali style, Monet style, Repin style.&lt;/li&gt;\n&lt;li&gt;Pixel graphics, Minecraft style, anime style.&lt;/li&gt;\n&lt;li&gt;Bright lighting, dim lighting, soft lighting, neon lighting.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;li&gt;Use descriptions instead of rare and complex concepts. For example, instead of using a little-known holiday name, you can write that people eat candies and stroll in the city square.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;h2 id=\"examples\"&gt;&lt;a href=\"en/foundation-models/concepts/yandexart/index.html#examples\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Use cases&lt;/span&gt;&lt;/a&gt;Use cases&lt;/h2&gt;\n&lt;p&gt;&lt;a href=\"en/foundation-models/operations/yandexart/request.html\"&gt;Generating an image using YandexART&lt;/a&gt;&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Recommendations on creating prompts for YandexART","href":"en/foundation-models/concepts/yandexart/index.html#tips","level":2},{"title":"Use cases","href":"en/foundation-models/concepts/yandexart/index.html#examples","level":2}],"title":"YandexART overview"},"router":{"pathname":"en/foundation-models/concepts/yandexart/index","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/foundation-models/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

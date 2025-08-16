@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>FAQ about Yandex Cloud DNS | Yandex Cloud DNS</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="This page covers FAQ about Cloud DNS.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h4 id=\"dns-fee-without-usage\"&gt;&lt;a href=\"en/dns/qa/index.html#dns-fee-without-usage\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Why am I being charged for Cloud DNS even though I have no DNS zones in my cloud?&lt;/span&gt;&lt;/a&gt;Why am I being charged for Cloud DNS even though I have no DNS zones in my cloud?&lt;/h4&gt;\n&lt;p&gt;&lt;a href=\"en/dns/concepts/dns-zone.html#public-zones\"&gt;Public DNS requests&lt;/a&gt; from VMs to Yandex Cloud DNS servers are also &lt;a href=\"en/dns/pricing.html#public-dns-requests\"&gt;charged&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Thus, Cloud DNS may still be used even if your cloud does not contain any DNS zones other than service ones.&lt;/p&gt;\n&lt;p&gt;We recommend using &lt;a href=\"en/dns/tutorials/local-dns-cache.html\"&gt;caching resolvers&lt;/a&gt;, such as &lt;code&gt;systemd-resolved&lt;/code&gt;, &lt;code&gt;dnsmasq&lt;/code&gt;, or &lt;code&gt;unbound&lt;/code&gt;. These reduce the number of public DNS requests, and thereby, your costs.&lt;/p&gt;\n&lt;h4 id=\"logs\"&gt;&lt;a href=\"en/dns/qa/index.html#logs\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Can I get logs of my operations in Yandex Cloud?&lt;/span&gt;&lt;/a&gt;Can I get logs of my operations in Yandex Cloud?&lt;/h4&gt;\n&lt;p&gt;Yes, you can request information about operations with your resources from Yandex Cloud logs. For more information, see &lt;a href=\"en/dns/support/request.html\"&gt;Data requests&lt;/a&gt;.&lt;/p&gt;\n&lt;h4 id=\"dns-create-rf-zone\"&gt;&lt;a href=\"en/dns/qa/index.html#dns-create-rf-zone\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;How do I register a domain name using non-Latin characters?&lt;/span&gt;&lt;/a&gt;How do I register a domain name using non-Latin characters?&lt;/h4&gt;\n&lt;p&gt;Cloud DNS supports any domain names, including those with local characters. To create a domain name with non-Latin characters, use &lt;a href=\"https://en.wikipedia.org/wiki/Punycode\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Punycode&lt;/a&gt;.&lt;/p&gt;\n&lt;h4 id=\"dns-reverse-zone\"&gt;&lt;a href=\"en/dns/qa/index.html#dns-reverse-zone\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;How do I delegate reverse zone management to Cloud DNS?&lt;/span&gt;&lt;/a&gt;How do I delegate reverse zone management to Cloud DNS?&lt;/h4&gt;\n&lt;p&gt;To delegate reverse zone management to Cloud DNS:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;Confirm that you own the domain zone (dedicated IP). To do this, just provide a copy of the document confirming ownership right transfer and registration information from the RIPE database that identifies IP ownership.&lt;/li&gt;\n&lt;li&gt;The Yandex Cloud information security team will verify the data you provide and notify you of the results.&lt;/li&gt;\n&lt;li&gt;After your data has been successfully verified, &lt;a href=\"en/support/overview.html\"&gt;contact support&lt;/a&gt;.&lt;/li&gt;\n&lt;/ol&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"This page covers FAQ about Cloud DNS."}],"title":"FAQ about Yandex Cloud DNS","description":"This page covers FAQ about Cloud DNS."},"headings":[],"title":"General questions about Cloud DNS"},"router":{"pathname":"en/dns/qa/index","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/dns/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

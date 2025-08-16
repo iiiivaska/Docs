@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Lists | Yandex Smart Web Security</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;The IP lists feature is at the &lt;a href=\"en/overview/concepts/launch-stages.html\"&gt;Preview&lt;/a&gt; stage.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;With lists, you can create traffic filtering rules for IP address groups. You can add a list as a &lt;a href=\"en/smartwebsecurity/concepts/conditions.html\"&gt;condition&lt;/a&gt; when creating &lt;a href=\"en/smartwebsecurity/operations/rule-add.html\"&gt;rules in the security profile&lt;/a&gt;, &lt;a href=\"en/smartwebsecurity/operations/exclusion-rule-add.html\"&gt;WAF&lt;/a&gt;, or &lt;a href=\"en/smartwebsecurity/operations/arl-rule-add.html\"&gt;ARL&lt;/a&gt;. Thus, you can block some traffic, allow it through, or direct it to SmartCaptcha at the IP check step.&lt;/p&gt;\n&lt;p&gt;There are two types of lists:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/smartwebsecurity/concepts/lists.html#yc-rules\"&gt;Provided by Yandex Cloud&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/smartwebsecurity/concepts/lists.html#user-rules\"&gt;Custom&lt;/a&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"yc-rules\"&gt;&lt;a href=\"en/smartwebsecurity/concepts/lists.html#yc-rules\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Yandex Cloud lists&lt;/span&gt;&lt;/a&gt;Yandex Cloud lists&lt;/h2&gt;\n&lt;p&gt;Yandex Cloud lists are preset groups of IP addresses selected based on a particular attribute. These lists are regularly updated and provided as a part of the Smart Web Security feature set. Their purpose is to create an individual security strategy and automatically block potentially malicious traffic.&lt;/p&gt;\n&lt;p&gt;Description of preset lists:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;code&gt;is_ddoser&lt;/code&gt;: IP addresses used in DDoS attacks. This list is based on data provided by different research organizations and security departments.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;is_hosting&lt;/code&gt;: IP addresses of hosting providers.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;is_hosting&lt;/code&gt;: IP addresses of mobile providers.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;is_tor&lt;/code&gt;: IP addresses of the Tor network used for traffic anonymization.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;is_proxy&lt;/code&gt;: IP addresses of public proxy servers. Access via a proxy can be used to hide the real IP address and potentially malicious activities.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;is_vpn&lt;/code&gt;: IP addresses of VPN providers. VPN is used for private access and spoofing IP addresses.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;is_ml_vpn&lt;/code&gt;: VPN provider IP addresses detected using machine learning algorithms.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;is_anonimous&lt;/code&gt;: IP addresses of anonymous networks. People often use such networks to hide their identity.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;You cannot change or delete the preset lists.&lt;/p&gt;\n&lt;h2 id=\"user-rules\"&gt;&lt;a href=\"en/smartwebsecurity/concepts/lists.html#user-rules\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Custom lists&lt;/span&gt;&lt;/a&gt;Custom lists&lt;/h2&gt;\n&lt;p&gt;In addition to preset lists, you can create your custom IP lists.&lt;/p&gt;\n&lt;p&gt;We recommend grouping them into these categories:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;strong&gt;IP blacklist&lt;/strong&gt;: IP addresses used for attacks against your infrastructure or other undesirable actions, e.g., spam. You can block queries from these IP addresses automatically without applying the Smart Web Security rules to them.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;strong&gt;IP whitelist&lt;/strong&gt;: IP addresses that are trusted within your organization. For example, branch office, partner, or contractor addresses. Queries you get from these can be let through automatically without additional checks on the Smart Web Security side.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Smart Web Security allows creating IP lists manually or by uploading ready-made files in &lt;code&gt;txt&lt;/code&gt; or &lt;code&gt;csv&lt;/code&gt; formats.&lt;/p&gt;\n&lt;h4 id=\"see-also\"&gt;&lt;a href=\"en/smartwebsecurity/concepts/lists.html#see-also\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;See also&lt;/span&gt;&lt;/a&gt;See also&lt;/h4&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/smartwebsecurity/operations/list-create.html\"&gt;Managing IP lists&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/smartwebsecurity/concepts/conditions.html\"&gt;Conditions&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Yandex Cloud lists","href":"en/smartwebsecurity/concepts/lists.html#yc-rules","level":2},{"title":"Custom lists","href":"en/smartwebsecurity/concepts/lists.html#user-rules","level":2}],"title":"Lists"},"router":{"pathname":"en/smartwebsecurity/concepts/lists","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/smartwebsecurity/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

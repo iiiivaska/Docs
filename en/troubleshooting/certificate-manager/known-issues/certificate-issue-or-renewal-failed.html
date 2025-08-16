@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Resolving issues with obtaining and renewing certificates from Let's Encrypt | All solutions</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"issue-description\"&gt;&lt;a href=\"en/troubleshooting/certificate-manager/known-issues/certificate-issue-or-renewal-failed.html#issue-description\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Issue description&lt;/span&gt;&lt;/a&gt;Issue description&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;When trying to issue a new or update an existing certificate from Let's Encrypt in the Certificate Manager interface, the domain rights verification process fails.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;When trying to issue a new or update an existing certificate from Let's Encrypt in the Certificate Manager interface, the certificate switches to one of the following statuses:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;code&gt;Invalid&lt;/code&gt;&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;Renewal_failed&lt;/code&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;The certificate remains in the &lt;code&gt;Validating&lt;/code&gt; status for a long time (from several hours to several days).&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Certificate Manager does not support automatic renewal of previously created certificates.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"issue-resolution\"&gt;&lt;a href=\"en/troubleshooting/certificate-manager/known-issues/certificate-issue-or-renewal-failed.html#issue-resolution\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Solution&lt;/span&gt;&lt;/a&gt;Solution&lt;/h2&gt;\n&lt;p&gt;Verification of domain rights when issuing a new certificate can take up to one day from the date of creation of the certificate. The service periodically checks for the relevant &lt;a href=\"en/certificate-manager/concepts/challenges.html#dns\"&gt;DNS records of the CNAME or TXT&lt;/a&gt; type or the presence of &lt;a href=\"en/certificate-manager/concepts/challenges.html#http\"&gt;files with a certain name and contents on your domain's web server&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;If the repeat checks do not complete successfully within one week, the certificate will change to the &lt;code&gt;Invalid&lt;/code&gt; status when issuing a new certificate or to the &lt;code&gt;Renewal_failed&lt;/code&gt; status when updating an existing certificate.&lt;/p&gt;\n&lt;p&gt;In this case, you need to &lt;a href=\"en/certificate-manager/operations/managed/cert-create.html\"&gt;create a new certificate request&lt;/a&gt;.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-alert\" note-type=\"alert\"&gt;&lt;p class=\"yfm-note-title\"&gt;Внимание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Make sure that only one of the resource records, &lt;code&gt;cname&lt;/code&gt; or &lt;code&gt;txt&lt;/code&gt;, is specified in the DNS registrar settings. Trying to use both record types will result in domain validation conflict.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Issue description","href":"en/troubleshooting/certificate-manager/known-issues/certificate-issue-or-renewal-failed.html#issue-description","level":2},{"title":"Solution","href":"en/troubleshooting/certificate-manager/known-issues/certificate-issue-or-renewal-failed.html#issue-resolution","level":2}],"title":"Resolving issues with obtaining and renewing certificates from Let's Encrypt"},"router":{"pathname":"en/troubleshooting/certificate-manager/known-issues/certificate-issue-or-renewal-failed","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/troubleshooting/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

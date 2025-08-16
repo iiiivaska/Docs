@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Отправка событий в шину Yandex EventRouter | Yandex Serverless Integrations</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="В разделе описаны способы отправки событий в шину EventRouter напрямую и с помощью коннекторов.">
+        <meta name="keywords" content="eventrouter,event router,шина,Bus,Event Bus,шина событий,коннектор,правило">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;События могут отправляться в &lt;a href=\"ru/serverless-integrations/concepts/eventrouter/bus.html\"&gt;шину&lt;/a&gt; следующими способами:&lt;/p&gt;\n&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th&gt;Способ отправки в шину&lt;/th&gt;\n&lt;th&gt;Способ формирования событий&lt;/th&gt;\n&lt;th&gt;Группирование сообщений&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;a href=\"ru/serverless-integrations/operations/eventrouter/bus/data-put.html\"&gt;Отправка&lt;/a&gt; напрямую с помощью метода API &lt;a href=\"ru/serverless-integrations/eventrouter/api-ref/grpc/Event/put.html\"&gt;put&lt;/a&gt;&lt;/td&gt;\n&lt;td&gt;Пользователь самостоятельно подготавливает отправляемые события&lt;/td&gt;\n&lt;td&gt;Нет&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Отправка через &lt;a href=\"ru/serverless-integrations/concepts/eventrouter/connector.html\"&gt;коннектор&lt;/a&gt; с типом источника &lt;code&gt;Таймер&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Пользователь указывает данные, которые будут передаваться в шину, в настройках коннектора&lt;/td&gt;\n&lt;td&gt;Нет&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;a href=\"ru/serverless-integrations/operations/eventrouter/bus/data-send.html\"&gt;Отправка&lt;/a&gt; через коннектор с типом источника &lt;code&gt;API EventRouter&lt;/code&gt; с помощью метода API &lt;a href=\"ru/serverless-integrations/eventrouter/api-ref/grpc/Event/send.html\"&gt;send&lt;/a&gt;&lt;/td&gt;\n&lt;td&gt;Пользователь самостоятельно подготавливает отправляемые события&lt;/td&gt;\n&lt;td&gt;Да&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Отправка через коннектор с типом источника &lt;code&gt;Yandex Data Streams&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;События поступают из &lt;a href=\"ru/data-streams/concepts/glossary.html#stream-concepts\"&gt;потока данных&lt;/a&gt;&lt;/td&gt;\n&lt;td&gt;Нет&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Отправка через коннектор с типом источника &lt;code&gt;Yandex Message Queue&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;События поступают из &lt;a href=\"ru/message-queue/concepts/queue.html\"&gt;очереди сообщений&lt;/a&gt;&lt;/td&gt;\n&lt;td&gt;Да&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n&lt;h2 id=\"see-also\"&gt;&lt;a href=\"ru/serverless-integrations/concepts/eventrouter/sending-events.html#see-also\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;См. также&lt;/span&gt;&lt;/a&gt;См. также&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/serverless-integrations/operations/eventrouter/bus/data-put.html\"&gt;Отправить события в шину напрямую&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/serverless-integrations/operations/eventrouter/bus/data-send.html\"&gt;Отправить события в шину с помощью коннектора&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"В разделе описаны способы отправки событий в шину EventRouter напрямую и с помощью коннекторов."}],"title":"Отправка событий в шину Yandex EventRouter","description":"В разделе описаны способы отправки событий в шину EventRouter напрямую и с помощью коннекторов.","keywords":["eventrouter","event router","шина","Bus","Event Bus","шина событий","коннектор","правило"]},"headings":[{"title":"См. также","href":"ru/serverless-integrations/concepts/eventrouter/sending-events.html#see-also","level":2}],"title":"Отправка событий в шину"},"router":{"pathname":"ru/serverless-integrations/concepts/eventrouter/sending-events","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/serverless-integrations/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

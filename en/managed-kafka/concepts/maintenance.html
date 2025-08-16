@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Maintenance in Yandex Managed Service for Apache Kafka® | Yandex Managed Service for Apache Kafka®</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="In Managed Service for Apache Kafka®, maintenance means automatic installation of DBMS updates and fixes for hosts (including disabled clusters), changing host class and storage size, and other maintenance activities.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Maintenance means:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Automatic installation of Apache Kafka® updates and revisions for hosts (including disabled clusters).&lt;/li&gt;\n&lt;li&gt;Scheduled &lt;a href=\"en/managed-kafka/concepts/storage.html#auto-rescale\"&gt;automatic increase&lt;/a&gt; of storage size.&lt;/li&gt;\n&lt;li&gt;Other maintenance activities.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Maintenance includes changes within one Apache Kafka® major version. For information about migrating between major versions, see &lt;a href=\"en/managed-kafka/operations/cluster-version-update.html\"&gt;Apache Kafka® version upgrade&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"maintenance-window\"&gt;&lt;a href=\"en/managed-kafka/concepts/maintenance.html#maintenance-window\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Maintenance window&lt;/span&gt;&lt;/a&gt;Maintenance window&lt;/h2&gt;\n&lt;p&gt;You can set the preferred maintenance time when &lt;a href=\"en/managed-kafka/operations/cluster-create.html\"&gt;creating a cluster&lt;/a&gt; or &lt;a href=\"en/managed-kafka/operations/cluster-update.html\"&gt;updating its settings&lt;/a&gt;:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;The &lt;strong&gt;arbitrary&lt;/strong&gt; option (default) allows performing maintenance at any time.&lt;/li&gt;\n&lt;li&gt;The &lt;strong&gt;by schedule&lt;/strong&gt; option allows setting the preferred maintenance start day and time (UTC). For example, you can choose a time when the cluster is least loaded.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"maintenance-order\"&gt;&lt;a href=\"en/managed-kafka/concepts/maintenance.html#maintenance-order\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Maintenance procedure&lt;/span&gt;&lt;/a&gt;Maintenance procedure&lt;/h2&gt;\n&lt;p&gt;In single-host Managed Service for Apache Kafka® clusters, a single &lt;a href=\"en/managed-kafka/concepts/brokers.html\"&gt;broker host&lt;/a&gt; undergoes maintenance. This means, if a cluster needs to be restarted during maintenance, it will become unavailable.&lt;/p&gt;\n&lt;p&gt;In multi-host clusters, broker hosts undergo maintenance one by one. The hosts are queued randomly. A broker host becomes unavailable while it is being restarted during maintenance.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"In Managed Service for Apache Kafka®, maintenance means automatic installation of DBMS updates and fixes for hosts (including disabled clusters), changing host class and storage size, and other maintenance activities."}],"title":"Maintenance in Yandex Managed Service for Apache Kafka®","description":"In Managed Service for Apache Kafka®, maintenance means automatic installation of DBMS updates and fixes for hosts (including disabled clusters), changing host class and storage size, and other maintenance activities."},"headings":[{"title":"Maintenance window","href":"en/managed-kafka/concepts/maintenance.html#maintenance-window","level":2},{"title":"Maintenance procedure","href":"en/managed-kafka/concepts/maintenance.html#maintenance-order","level":2}],"title":"Maintenance in Managed Service for Apache Kafka®"},"router":{"pathname":"en/managed-kafka/concepts/maintenance","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/managed-kafka/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

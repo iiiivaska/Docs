@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Replication and fault tolerance MongoDB | Yandex Managed Service for MongoDB</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Managed Service for MongoDB supports replication by default: if a cluster has multiple active hosts, they automatically select a primary replica to process write queries.&lt;/p&gt;\n&lt;p&gt;When &lt;a href=\"en/managed-mongodb/operations/stepdown.html\"&gt;changing the primary replica&lt;/a&gt; manually, MongoDB will automatically select a new primary replica from the available hosts.&lt;/p&gt;\n&lt;p&gt;For more information about how replication works in MongoDB, read the &lt;a href=\"https://docs.mongodb.com/manual/replication/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;relevant documentation&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"Fault-tolerance\"&gt;&lt;a href=\"en/managed-mongodb/concepts/replication.html#Fault-tolerance\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Fault tolerance&lt;/span&gt;&lt;/a&gt;Fault tolerance&lt;/h2&gt;\n&lt;p&gt;For cluster hosts to be able to automatically select the primary replica when needed, the absolute majority of hosts need to be healthy. This makes clusters with an odd number of hosts more cost-efficient to deploy. For example, a cluster with three hosts can lose one host and keep working. At the same time, a cluster with four hosts can also lose only one host: if a second host is lost, the remaining hosts will not be enough to select a new primary replica.&lt;/p&gt;\n&lt;p&gt;A cluster with two hosts does not ensure full fault tolerance for the same reason: a single remaining host cannot select itself as primary replica. In this situation, the cluster can only handle read queries.&lt;/p&gt;\n&lt;h3 id=\"master-failover\"&gt;&lt;a href=\"en/managed-mongodb/concepts/replication.html#master-failover\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Assigning a different host as a master if the primary master fails&lt;/span&gt;&lt;/a&gt;Assigning a different host as a master if the primary master fails&lt;/h3&gt;\n&lt;p&gt;If the master host fails, MongoDB will automatically select a new master from among the available hosts.&lt;/p&gt;\n&lt;p&gt;You can influence master selection in a MongoDB cluster by &lt;a href=\"en/managed-mongodb/operations/hosts.html#update\"&gt;configuring priorities&lt;/a&gt; for cluster hosts. The host with the highest priority will become a new master.&lt;/p&gt;\n&lt;p&gt;You can set the host priority using the YC CLI, API, or Terraform:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;When &lt;a href=\"en/managed-mongodb/operations/cluster-create.html\"&gt;creating a cluster&lt;/a&gt; or &lt;a href=\"en/managed-mongodb/operations/hosts.html#add\"&gt;a host in a cluster&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;When &lt;a href=\"en/managed-mongodb/operations/hosts.html#update\"&gt;changing the host settings&lt;/a&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Minimum value (lowest priority): &lt;code&gt;0&lt;/code&gt;. A host with such priority value can become a master only if there are no other hosts suitable for the role. Default priority value: &lt;code&gt;1&lt;/code&gt;. You can specify a value higher than &lt;code&gt;100&lt;/code&gt;.&lt;/p&gt;\n&lt;h2 id=\"examples\"&gt;&lt;a href=\"en/managed-mongodb/concepts/replication.html#examples\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Use cases&lt;/span&gt;&lt;/a&gt;Use cases&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/managed-mongodb/tutorials/mongodb-versions.html\"&gt;Migrating a Managed Service for MongoDB cluster from version 4.4 to 6.0 using Yandex Data Transfer&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Fault tolerance","href":"en/managed-mongodb/concepts/replication.html#Fault-tolerance","level":2,"items":[{"title":"Assigning a different host as a master if the primary master fails","href":"en/managed-mongodb/concepts/replication.html#master-failover","level":3}]},{"title":"Use cases","href":"en/managed-mongodb/concepts/replication.html#examples","level":2}],"title":"Replication and fault tolerance MongoDB"},"router":{"pathname":"en/managed-mongodb/concepts/replication","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/managed-mongodb/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

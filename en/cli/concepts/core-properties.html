@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>CLI configuration | Command line interface</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;You can &lt;a href=\"en/cli/operations/profile/manage-properties.html\"&gt;set the parameters&lt;/a&gt; in the profile to quickly switch the command execution context. Use global parameters to run the command once with a specific parameter value.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-warning\" note-type=\"warning\"&gt;&lt;p class=\"yfm-note-title\"&gt;Важно&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Note that some parameters cannot be used simultaneously. The value of one of the parameters is reset to zero after the other is set.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th&gt;Global parameter&lt;/th&gt;\n&lt;th&gt;Profile parameter&lt;/th&gt;\n&lt;th&gt;Description&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;--debug&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;—&lt;/td&gt;\n&lt;td&gt;Output the debug log when executing the command.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;--debug-grpc&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;—&lt;/td&gt;\n&lt;td&gt;Output the gRPC debug log when executing the command. This is a very detailed log that is useful for debugging connection issues.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;--cloud-id&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;&lt;code&gt;cloud-id&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;&lt;a href=\"en/resource-manager/operations/cloud/get-id.html\"&gt;ID of the cloud&lt;/a&gt; to use when executing the command. It is only used in the &lt;a href=\"en/cli/cli-ref/resource-manager/cli-ref/folder/list.html\"&gt;yc resource-manager folder list&lt;/a&gt; command or together with the &lt;code&gt;folder-name&lt;/code&gt; parameter. In all other cases, this parameter is ignored.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;--folder-id&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;&lt;code&gt;folder-id&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;ID of the folder to use when executing the command. When this profile parameter is set, the &lt;code&gt;folder-name&lt;/code&gt; parameter is reset to zero.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;--folder-name&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;&lt;code&gt;folder-name&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Name of the folder to use when executing the command. When this profile parameter is set, the &lt;code&gt;folder-id&lt;/code&gt; parameter is reset to zero.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;--format&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;&lt;code&gt;format&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;Format for the output: &lt;code&gt;text&lt;/code&gt; (default), &lt;code&gt;yaml&lt;/code&gt;, &lt;code&gt;json&lt;/code&gt;, &lt;code&gt;json-rest&lt;/code&gt;.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;-h&lt;/code&gt;, &lt;code&gt;--help&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;—&lt;/td&gt;\n&lt;td&gt;Output the command help.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;--no-user-output&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;—&lt;/td&gt;\n&lt;td&gt;Exclude the output intended for the user from the &lt;code&gt;stderr&lt;/code&gt; error output stream.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;--profile&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;—&lt;/td&gt;\n&lt;td&gt;The name of the profile whose parameters will be used when executing the command.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;—&lt;/td&gt;\n&lt;td&gt;&lt;code&gt;service-account-key&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;The authorized key of a &lt;a href=\"en/iam/concepts/users/service-accounts.html\"&gt;service account&lt;/a&gt; in Yandex Cloud. It is set from the file where the key is stored. When this profile parameter is set, the &lt;code&gt;token&lt;/code&gt; parameter is reset to zero.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;--token&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;&lt;code&gt;token&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;The OAuth token that is used for authentication in Yandex Cloud. When this profile parameter is set, the &lt;code&gt;service-account-key&lt;/code&gt; parameter is reset to zero.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[],"title":"CLI configuration"},"router":{"pathname":"en/cli/concepts/core-properties","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/cli/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

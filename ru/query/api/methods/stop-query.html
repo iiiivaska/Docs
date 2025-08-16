@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>stop-query | Yandex Query</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Метод останавливает запрос.&lt;/p&gt;\n&lt;p&gt;При использовании HTTP API необходимо &lt;a href=\"ru/query/api/api/auth.html\"&gt;аутентифицироваться&lt;/a&gt;, указав для этого &lt;a href=\"ru/query/api/api/index.html#mandatory-headers\"&gt;обязательные заголовки&lt;/a&gt;. Кроме того, можно задать &lt;a href=\"ru/query/api/api/index.html#optional-headers\"&gt;необязательные заголовки&lt;/a&gt; для настройки исполнения запросов. При работе с HTTP API могут возвращаться &lt;a href=\"ru/query/api/api/index.html#errors\"&gt;ошибки&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"request\"&gt;&lt;a href=\"ru/query/api/methods/stop-query.html#request\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Запрос&lt;/span&gt;&lt;/a&gt;Запрос&lt;/h2&gt;\n&lt;p&gt;&lt;code&gt;POST&lt;/code&gt;-запрос на адрес &lt;code&gt;/queries/{query_id}/stop?project={folder_id}&lt;/code&gt;, где &lt;code&gt;{folder_id}&lt;/code&gt; — идентификатор каталога, а &lt;code&gt;{query_id}&lt;/code&gt; — идентификатор запроса.&lt;/p&gt;\n&lt;h2 id=\"response\"&gt;&lt;a href=\"ru/query/api/methods/stop-query.html#response\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Ответ&lt;/span&gt;&lt;/a&gt;Ответ&lt;/h2&gt;\n&lt;p&gt;В случае успеха возвращается HTTP-ответ с кодом 204 без содержимого.&lt;/p&gt;\n&lt;h2 id=\"example\"&gt;&lt;a href=\"ru/query/api/methods/stop-query.html#example\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Пример&lt;/span&gt;&lt;/a&gt;Пример&lt;/h2&gt;\n&lt;p&gt;Запрос:&lt;/p&gt;\n\n    &lt;div class=\"yfm-clipboard\"&gt;\n        &lt;pre&gt;&lt;code class=\"hljs json\"&gt;curl \\\n  --request 'POST' \\\n  'https&lt;span class=\"hljs-punctuation\"&gt;:&lt;/span&gt;&lt;span class=\"hljs-comment\"&gt;//api.yandex-query.cloud.yandex.net/api/fq/v1/queries/cseugn35bc3r********/stop?project=b1gaue5b382m********' \\&lt;/span&gt;\n  --header 'accept&lt;span class=\"hljs-punctuation\"&gt;:&lt;/span&gt; *&lt;span class=\"hljs-comment\"&gt;/*' \\\n  --data ''\n&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;\n\n        &lt;button class=\"yfm-clipboard-button\"&gt;\n            &lt;svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" class=\"yfm-clipboard-icon\" data-animation=\"24\"&gt;\n                &lt;path fill=\"currentColor\" d=\"M19,21H8V7H19M19,5H8A2,2 0 0,0 6,7V21A2,2 0 0,0 8,23H19A2,2 0 0,0 21,21V7A2,2 0 0,0 19,5M16,1H4A2,2 0 0,0 2,3V17H4V3H16V1Z\"&gt;&lt;/path&gt;\n                &lt;path stroke=\"currentColor\" fill=\"transparent\" stroke-width=\"1.5\" d=\"M9.5 13l3 3l5 -5\" visibility=\"hidden\"&gt;\n                    &lt;animate id=\"visibileAnimation-24\" attributeName=\"visibility\" from=\"hidden\" to=\"visible\" dur=\"0.2s\" fill=\"freeze\" begin&gt;&lt;/animate&gt;\n                    &lt;animate id=\"hideAnimation-24\" attributeName=\"visibility\" from=\"visible\" to=\"hidden\" dur=\"1s\" begin=\"visibileAnimation-24.end+1\" fill=\"freeze\"&gt;&lt;/animate&gt;\n                &lt;/path&gt;\n            &lt;/svg&gt;\n        &lt;/button&gt;\n    &lt;/div&gt;\n&lt;p&gt;Ответ: HTTP 204.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Запрос","href":"ru/query/api/methods/stop-query.html#request","level":2},{"title":"Ответ","href":"ru/query/api/methods/stop-query.html#response","level":2},{"title":"Пример","href":"ru/query/api/methods/stop-query.html#example","level":2}],"title":"stop-query"},"router":{"pathname":"ru/query/api/methods/stop-query","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/query/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

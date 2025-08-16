@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Шлюзы в Yandex Virtual Private Cloud | Yandex Virtual Private Cloud</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Из статьи вы узнаете, какие шлюзы используются в сервисе Yandex Virtual Private Cloud.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h2 id=\"nat-gateway\"&gt;&lt;a href=\"ru/vpc/concepts/gateways.html#nat-gateway\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;NAT-шлюз&lt;/span&gt;&lt;/a&gt;NAT-шлюз&lt;/h2&gt;\n&lt;p&gt;&lt;em&gt;NAT-шлюз&lt;/em&gt; позволяет предоставлять доступ в интернет облачным ресурсам, не назначая им публичные IP-адреса. Вместо этого они будут выходить в интернет через NAT-шлюз, который получит адрес из отдельного диапазона публичных IP-адресов. Шлюз — региональный ресурс, который присутствует во всех зонах доступности. &lt;a href=\"ru/vpc/operations/create-nat-gateway.html\"&gt;Управлять шлюзами&lt;/a&gt; можно через консоль управления, с помощью CLI, Terraform или &lt;a href=\"ru/glossary/rest-api.html\"&gt;API&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Чтобы направить трафик через шлюз, нужно указать его в &lt;a href=\"ru/vpc/concepts/routing.html\"&gt;таблице маршрутизации&lt;/a&gt; в качестве next hop. Сейчас с NAT-шлюзом можно использовать только маршрут с префиксом назначения &lt;code&gt;0.0.0.0/0&lt;/code&gt;: весь трафик за пределы сети будет направляться через шлюз.&lt;/p&gt;\n&lt;p&gt;Если сетевому интерфейсу &lt;a href=\"ru/glossary/vm.html\"&gt;ВМ&lt;/a&gt; назначен &lt;a href=\"ru/vpc/concepts/address.html#public-addresses\"&gt;публичный IP-адрес&lt;/a&gt;, а в подсети, к которой этот интерфейс подключен, есть таблица маршрутизации с настроенным шлюзом, то выходить в интернет ВМ будет через публичный IP-адрес, а не через шлюз. Использовать зарезервированные публичные IP-адреса для шлюзов сейчас нельзя.&lt;/p&gt;\n&lt;h2 id=\"examples\"&gt;&lt;a href=\"ru/vpc/concepts/gateways.html#examples\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Примеры использования&lt;/span&gt;&lt;/a&gt;Примеры использования&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/vpc/tutorials/nat-instance/index.html\"&gt;Маршрутизация через NAT-инстанс&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/vpc/tutorials/route-switcher.html\"&gt;Реализация отказоустойчивых сценариев для сетевых виртуальных машин&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/vpc/tutorials/data-processing-nat-instance.html\"&gt;Настройка сети для {{ dataproc-name }}&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/vpc/tutorials/storage-vpc-access.html\"&gt;Подключение к {{ objstorage-name }} из {{ vpc-name }}&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/vpc/tutorials/airflow-auto-tasks.html\"&gt;Автоматизация задач {{ yq-full-name }} с помощью {{ maf-full-name }}&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Из статьи вы узнаете, какие шлюзы используются в сервисе Yandex Virtual Private Cloud."}],"title":"Шлюзы в Yandex Virtual Private Cloud","description":"Из статьи вы узнаете, какие шлюзы используются в сервисе Yandex Virtual Private Cloud."},"headings":[{"title":"NAT-шлюз","href":"ru/vpc/concepts/gateways.html#nat-gateway","level":2},{"title":"Примеры использования","href":"ru/vpc/concepts/gateways.html#examples","level":2}],"title":"Шлюзы"},"router":{"pathname":"ru/vpc/concepts/gateways","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/vpc/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

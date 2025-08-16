@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Как распознать речь из аудиофайла через интерфейс Yandex SpeechKit Playground | Yandex SpeechKit</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Следуя данной инструкции, вы сможете распознать аудиофайл через интерфейс SpeechKit Playground.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Чтобы распознать речь из аудиофайла через интерфейс SpeechKit Playground:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;В &lt;a href=\"https://console.yandex.cloud\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;консоли управления&lt;/a&gt; выберите &lt;a href=\"ru/resource-manager/concepts/resources-hierarchy.html#folder\"&gt;каталог&lt;/a&gt;, в котором вы будете работать с сервисом.&lt;/li&gt;\n&lt;li&gt;В списке сервисов выберите &lt;strong&gt;SpeechKit&lt;/strong&gt;.&lt;/li&gt;\n&lt;li&gt;Перейдите на вкладку &lt;strong&gt;Распознавание речи&lt;/strong&gt;.&lt;/li&gt;\n&lt;li&gt;В поле &lt;strong&gt;Язык&lt;/strong&gt; выберите нужный язык или оставьте значение &lt;code&gt;Автоматически&lt;/code&gt;.&lt;/li&gt;\n&lt;li&gt;Нажмите &lt;strong&gt;Выбрать файл&lt;/strong&gt; или перетащите аудиофайл в зону загрузки.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;div class=\"yfm-note yfm-accent-tip\" note-type=\"tip\"&gt;&lt;p class=\"yfm-note-title\"&gt;Совет&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Заранее конвертируйте файл в поддерживаемый &lt;a href=\"ru/speechkit/formats.html\"&gt;аудиоформат&lt;/a&gt;: MP3, WAV или OGG с аудиокодеком OPUS. Максимальный размер файла — 60 МБ.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;ol&gt;\n&lt;li&gt;\n&lt;p&gt;Нажмите кнопку &lt;svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" fill=\"none\" viewBox=\"0 0 16 16\"&gt;&lt;path fill=\"currentColor\" fill-rule=\"evenodd\" d=\"M13.005 7.134 4.5 2.217a1 1 0 0 0-1.5.866v9.834a1 1 0 0 0 1.5.866l8.505-4.917a1 1 0 0 0 0-1.732m.751 3.03c1.665-.962 1.665-3.366 0-4.329L5.251.918C3.584-.045 1.5 1.158 1.5 3.083v9.834c0 1.925 2.084 3.128 3.751 2.164z\" clip-rule=\"evenodd\"&gt;&lt;/path&gt;&lt;/svg&gt; &lt;strong&gt;Распознать&lt;/strong&gt;, чтобы распознать речь в аудиофайле.&lt;/p&gt;\n&lt;p&gt;Распознавание может занять от нескольких секунд до нескольких минут в зависимости от размера аудиофайла.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Нажмите кнопку &lt;svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" fill=\"none\" viewBox=\"0 0 16 16\"&gt;&lt;path fill=\"currentColor\" fill-rule=\"evenodd\" d=\"M12 2.5H8A1.5 1.5 0 0 0 6.5 4v1H8a3 3 0 0 1 3 3v1.5h1A1.5 1.5 0 0 0 13.5 8V4A1.5 1.5 0 0 0 12 2.5M11 11h1a3 3 0 0 0 3-3V4a3 3 0 0 0-3-3H8a3 3 0 0 0-3 3v1H4a3 3 0 0 0-3 3v4a3 3 0 0 0 3 3h4a3 3 0 0 0 3-3zM4 6.5h4A1.5 1.5 0 0 1 9.5 8v4A1.5 1.5 0 0 1 8 13.5H4A1.5 1.5 0 0 1 2.5 12V8A1.5 1.5 0 0 1 4 6.5\" clip-rule=\"evenodd\"&gt;&lt;/path&gt;&lt;/svg&gt; &lt;strong&gt;Скопировать текст&lt;/strong&gt;, чтобы скопировать распознанный текст.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ol&gt;\n&lt;p&gt;SpeechKit Playground предоставляет базовые возможности распознавания речи. Более гибкие настройки распознавания доступны только через &lt;a href=\"ru/speechkit/stt/index.html\"&gt;API&lt;/a&gt;.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Следуя данной инструкции, вы сможете распознать аудиофайл через интерфейс SpeechKit Playground."}],"title":"Как распознать речь из аудиофайла через интерфейс Yandex SpeechKit Playground","description":"Следуя данной инструкции, вы сможете распознать аудиофайл через интерфейс SpeechKit Playground."},"headings":[],"title":"Распознавание речи с помощью Playground"},"router":{"pathname":"ru/speechkit/operations/stt-playground","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/speechkit/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

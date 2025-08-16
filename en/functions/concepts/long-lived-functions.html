@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Long-lived functions in Yandex Cloud Functions | Yandex Cloud Functions</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="This page describes some aspects related to long-lived functions in Cloud Functions, i.e., functions that can run for up to an hour before timing out.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;A &lt;em&gt;long-lived function&lt;/em&gt; is one with a timeout of over ten minutes in its &lt;a href=\"en/functions/concepts/function.html#version\"&gt;version&lt;/a&gt; settings. For the maximum possible timeout value, see &lt;a href=\"en/functions/concepts/limits.html#functions-limits\"&gt;Limits&lt;/a&gt;.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;This feature is in the &lt;a href=\"en/functions/overview/concepts/launch-stages.html\"&gt;Preview&lt;/a&gt; stage. To get access, contact &lt;a href=\"https://center.yandex.cloud/support\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;tech support&lt;/a&gt; or your account manager.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;The longer the function runs, the higher is the probability of related network failures. When invoking long-lived functions, we recommend using &lt;a href=\"en/functions/concepts/function-invoke-async.html\"&gt;asynchronous invocation&lt;/a&gt;.&lt;/p&gt;\n&lt;h3 id=\"possible-termination\"&gt;&lt;a href=\"en/functions/concepts/long-lived-functions.html#possible-termination\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Forced termination of a long-lived function instance&lt;/span&gt;&lt;/a&gt;Forced termination of a long-lived function instance&lt;/h3&gt;\n&lt;p&gt;In some cases, the service may forcibly terminate a long-lived function &lt;a href=\"en/functions/concepts/function.html#scaling\"&gt;instance&lt;/a&gt; processing a call before the timeout specified in the function version settings is reached.&lt;/p&gt;\n&lt;p&gt;In such cases, the custom code of the function will receive a &lt;a href=\"en/functions/concepts/termination-notifications.html#notify-when-active\"&gt;notification&lt;/a&gt; about the upcoming forced termination of the function instance. Such a notification is sent to the function ten minutes before the actual forced termination.&lt;/p&gt;\n&lt;p&gt;Once the notification about the upcoming forced termination of the function instance is sent:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;The function instance has up to ten minutes to complete processing the current calls.&lt;/li&gt;\n&lt;li&gt;The function instance will no longer be receiving new calls.&lt;/li&gt;\n&lt;li&gt;The function instance will be forcibly stopped as soon as it completes processing all the current calls or after ten minutes, whichever comes first.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;div class=\"yfm-note yfm-accent-warning\" note-type=\"warning\"&gt;&lt;p class=\"yfm-note-title\"&gt;Важно&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;If there are less than ten minutes left before the timeout specified in the function version settings expires, no notification about the forced termination of the function instance will be sent to the function custom code.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"This page describes some aspects related to long-lived functions in Cloud Functions, i.e., functions that can run for up to an hour before timing out."}],"title":"Long-lived functions in Yandex Cloud Functions","description":"This page describes some aspects related to long-lived functions in Cloud Functions, i.e., functions that can run for up to an hour before timing out."},"headings":[],"title":"Long-lived functions"},"router":{"pathname":"en/functions/concepts/long-lived-functions","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/functions/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

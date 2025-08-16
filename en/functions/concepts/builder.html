@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Builder | Yandex Cloud Functions</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;A &lt;em&gt;builder&lt;/em&gt; is a mechanism used to build a function when creating a new version. It loads the necessary dependencies and, if a compiled programming language is used, compiles the source files into an executable file.&lt;/p&gt;\n&lt;p&gt;You can add &lt;a href=\"en/functions/concepts/runtime/environment-variables.html#dynamic-library\"&gt;dynamic libraries&lt;/a&gt; by adding them to the ZIP archive.&lt;/p&gt;\n&lt;h3 id=\"logging\"&gt;&lt;a href=\"en/functions/concepts/builder.html#logging\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Logging&lt;/span&gt;&lt;/a&gt;Logging&lt;/h3&gt;\n&lt;p&gt;Whether the version is successfully created or there is an error, the builder's output data is written to:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/logging/concepts/log-group.html\"&gt;Default log group&lt;/a&gt;, where each record has a &lt;code&gt;json_payload&lt;/code&gt; parameter set to &lt;code&gt;source=builder&lt;/code&gt;.&lt;/li&gt;\n&lt;li&gt;File the link to which is specified in the operations section.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;If the builder reports a project build error, the &lt;a href=\"en/functions/concepts/runtime/index.html\"&gt;runtime environment&lt;/a&gt; automatically captures the error and writes detailed information about the error type, text, and location. As a result, the function version creation fails.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[],"title":"Builder"},"router":{"pathname":"en/functions/concepts/builder","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/functions/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

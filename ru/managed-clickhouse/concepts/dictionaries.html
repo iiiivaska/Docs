@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Словари ClickHouse® | Yandex Managed Service for ClickHouse®</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;&lt;em&gt;Словарь&lt;/em&gt; в ClickHouse® — это хранилище данных типа «ключ-значение», которое полностью или частично хранится в оперативной памяти сервера ClickHouse®.&lt;br /&gt;\nДоступ к данным словаря осуществляется с помощью &lt;a href=\"https://clickhouse.com/docs/ru/sql-reference/functions/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;набора функций&lt;/a&gt;, которые выполняются быстрее стандартных SQL-запросов. Доступ к словарям осуществляется только на чтение, записать данные в словарь с помощью ClickHouse® невозможно.&lt;/p&gt;\n&lt;p&gt;Основное преимущество словарей — высокая скорость работы по сравнению с JOIN-операциями. Словари будут полезны в тех случаях, когда вам приходится часто обращаться к справочнику для получения набора значений по ключу.&lt;/p&gt;\n&lt;p&gt;В качестве источников данных словарей могут выступать &lt;a href=\"https://clickhouse.com/docs/ru/sql-reference/dictionaries/internal-dicts/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;встроенные словари ClickHouse®&lt;/a&gt; или &lt;a href=\"https://clickhouse.com/docs/ru/sql-reference/dictionaries/external-dictionaries/external-dicts\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;внешние источники&lt;/a&gt;: HTTP(s) ресурс или другая СУБД: MySQL®, ClickHouse®, MongoDB, PostgreSQL.&lt;/p&gt;\n&lt;h2 id=\"internal-dicts\"&gt;&lt;a href=\"ru/managed-clickhouse/concepts/dictionaries.html#internal-dicts\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Встроенные словари&lt;/span&gt;&lt;/a&gt;Встроенные словари&lt;/h2&gt;\n&lt;p&gt;Managed Service for ClickHouse® содержит встроенный словарь-геобазу и набор функций для работы с ним. Словарь позволяет:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;получить имя региона на нужном языке по идентификатору региона;&lt;/li&gt;\n&lt;li&gt;получить идентификатор города, области, федерального округа, страны, континента по идентификатору региона;&lt;/li&gt;\n&lt;li&gt;проверить, входит ли один регион в другой;&lt;/li&gt;\n&lt;li&gt;получить цепочку родительских регионов.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Подробнее о функциях для работы со встроенными словарями читайте в &lt;a href=\"https://clickhouse.com/docs/ru/sql-reference/functions/ym-dict-functions\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;документации ClickHouse®&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Если встроенная геобаза вам не подходит, подключите к ClickHouse® &lt;a href=\"ru/managed-clickhouse/operations/geobase.html\"&gt;собственную геобазу&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"external-dicts\"&gt;&lt;a href=\"ru/managed-clickhouse/concepts/dictionaries.html#external-dicts\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Внешние словари&lt;/span&gt;&lt;/a&gt;Внешние словари&lt;/h2&gt;\n&lt;p&gt;Источниками данных для внешних словарей могут быть HTTP(s) ресурс или другая СУБД: MySQL®, ClickHouse®, MongoDB, PostgreSQL.&lt;/p&gt;\n&lt;p&gt;В зависимости от настроек словаря, ClickHouse® полностью или частично хранит словари в оперативной памяти, периодически их обновляет и динамически подгружает отсутствующие значения.&lt;/p&gt;\n&lt;p&gt;О том, как подключить и настроить словарь с помощью Yandex Managed Service for ClickHouse®, читайте в разделе &lt;a href=\"ru/managed-clickhouse/operations/dictionaries.html\"&gt;Подключение внешних словарей&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"examples\"&gt;&lt;a href=\"ru/managed-clickhouse/concepts/dictionaries.html#examples\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Примеры использования&lt;/span&gt;&lt;/a&gt;Примеры использования&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/managed-clickhouse/operations/dictionaries.html\"&gt;Подключение внешних словарей в Managed Service for ClickHouse®&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;em&gt;ClickHouse® является зарегистрированным товарным знаком &lt;a href=\"https://clickhouse.com\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;ClickHouse, Inc&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Встроенные словари","href":"ru/managed-clickhouse/concepts/dictionaries.html#internal-dicts","level":2},{"title":"Внешние словари","href":"ru/managed-clickhouse/concepts/dictionaries.html#external-dicts","level":2},{"title":"Примеры использования","href":"ru/managed-clickhouse/concepts/dictionaries.html#examples","level":2}],"title":"Словари ClickHouse®"},"router":{"pathname":"ru/managed-clickhouse/concepts/dictionaries","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/managed-clickhouse/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

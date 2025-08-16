@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Работа с операциями с помощью API | Концепции API Yandex Cloud</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Из статьи вы узнаете про асинхронные операции, какой объект они возвращают и как с ним работать, а также узнаете про механизм идемпотентности.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Все операции, изменяющие состояние ресурса, имеют &lt;a href=\"ru/api-design-guide/concepts/async.html\"&gt;асинхронную сигнатуру&lt;/a&gt;. При вызове таких операций сервер возвращает объект &lt;code&gt;Operation&lt;/code&gt;. Используйте этот объект, чтобы &lt;a href=\"ru/api-design-guide/concepts/operation.html#monitoring\"&gt;отслеживать статус операций&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Все асинхронные операции поддерживают &lt;em&gt;механизм идемпотентности&lt;/em&gt;. Это означает, что при многократном вызове одной и той же операции сервер выполнит эту операцию один раз. Работа механизма и примеры его использования описаны в разделе &lt;a href=\"ru/api-design-guide/concepts/idempotency.html\"&gt;Идемпотентность&lt;/a&gt;.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Сервисы искусственного интеллекта Yandex Foundation Models, Yandex SpeechKit, Yandex Translate и Yandex Vision OCR не поддерживают идемпотентность.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Из статьи вы узнаете про асинхронные операции, какой объект они возвращают и как с ним работать, а также узнаете про механизм идемпотентности."}],"title":"Работа с операциями с помощью API","description":"Из статьи вы узнаете про асинхронные операции, какой объект они возвращают и как с ним работать, а также узнаете про механизм идемпотентности."},"headings":[],"title":"Работа с операциями"},"router":{"pathname":"ru/api-design-guide/concepts/about-async","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/api-design-guide/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Authorized keys | Yandex Identity and Access Management</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="In this article, you will learn what authorized keys are, why we need them, and what services support this authentication method.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;&lt;em&gt;Authorized keys&lt;/em&gt; are keys with the RSA-2048 or RSA-4096 encryption algorithm and unlimited validity. These keys are used when &lt;a href=\"en/iam/operations/iam-token/create-for-sa.html#via-cli\"&gt;requesting&lt;/a&gt; an &lt;a href=\"en/iam/concepts/authorization/iam-token.html\"&gt;IAM token&lt;/a&gt; for a service account. At the same time, you cannot use authorized keys directly for authentication in the &lt;a href=\"en/api-design-guide/index.html\"&gt;Yandex Cloud API&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;The &lt;a href=\"en/iam/operations/authentication/manage-authorized-keys.html#create-authorized-key\"&gt;request&lt;/a&gt; for an authorized key will provide you with a JSON file containing the public and private parts of the key. Save this file, as you will not be able to get it again.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-warning\" note-type=\"warning\"&gt;&lt;p class=\"yfm-note-title\"&gt;Важно&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;The private part of the key is confidential information that allows you to perform operations in Yandex Cloud. It is important to store it securely.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;You can get the public part of the key again using the &lt;a href=\"en/iam/api-ref/Key/get.html\"&gt;get&lt;/a&gt; REST API method for the &lt;a href=\"en/iam/api-ref/Key/index.html\"&gt;Key&lt;/a&gt; resource or the &lt;a href=\"en/iam/api-ref/grpc/Key/get.html\"&gt;KeyService/Get&lt;/a&gt; gRPC API call. The private part of the authorized key is stored on the user end only, so you cannot request it again. In case the private part of the key is lost, create a new authorized key.&lt;/p&gt;\n&lt;p&gt;To ensure security and control over access to resources, monitor cases of unauthorized use of keys, and delete unused keys without the risk of disrupting Yandex Cloud services, you can track the dates of last use of service account access keys. You can find this info on the service account page in the &lt;a href=\"https://console.yandex.cloud\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;management console&lt;/a&gt; or in the &lt;code&gt;last_used_at&lt;/code&gt; field when using the API to invoke access key management methods.&lt;/p&gt;\n&lt;p&gt;The private part of an authorized Yandex Cloud key starts with &lt;code&gt;PLEASE DO NOT REMOVE THIS LINE! Yandex.Cloud SA Key ID…&lt;/code&gt; according to the &lt;a href=\"https://datatracker.ietf.org/doc/html/rfc7468#section-2\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;RFC 7468&lt;/a&gt; standard. This string makes it easy to &lt;a href=\"en/security/operations/search-secrets.html\"&gt;locate secrets&lt;/a&gt; in case of a leak.&lt;/p&gt;\n&lt;h2 id=\"examples\"&gt;&lt;a href=\"en/iam/concepts/authorization/key.html#examples\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Use cases&lt;/span&gt;&lt;/a&gt;Use cases&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/tutorials/infrastructure-management/autoscale-monitoring.html\"&gt;Autoscaling an instance group to process messages in {{ message-queue-full-name }}&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h4 id=\"see-also\"&gt;&lt;a href=\"en/iam/concepts/authorization/key.html#see-also\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;See also&lt;/span&gt;&lt;/a&gt;See also&lt;/h4&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/iam/operations/authentication/manage-authorized-keys.html#create-authorized-key\"&gt;Creating an authorized key&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/iam/operations/authentication/manage-authorized-keys.html#delete-authorized-key\"&gt;Deleting an authorized key&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/cli/operations/authentication/service-account.html\"&gt;Authenticating as a service account&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/iam/operations/iam-token/create-for-sa.html\"&gt;Getting an IAM token for a service account&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"In this article, you will learn what authorized keys are, why we need them, and what services support this authentication method."}],"title":"Authorized keys","description":"In this article, you will learn what authorized keys are, why we need them, and what services support this authentication method."},"headings":[{"title":"Use cases","href":"en/iam/concepts/authorization/key.html#examples","level":2}],"title":"Authorized keys"},"router":{"pathname":"en/iam/concepts/authorization/key","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/iam/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

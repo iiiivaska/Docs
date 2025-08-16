@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Compatibility policies | Yandex MetaData Hub</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;A &lt;em&gt;compatibility policy&lt;/em&gt; consists of rules Yandex Schema Registry uses to check the compatibility of the new schema with earlier versions at the &lt;a href=\"en/metadata-hub/concepts/schema-registry.html#namespace\"&gt;namespace&lt;/a&gt; level.&lt;/p&gt;\n&lt;p&gt;You can select a compatibility policy when &lt;a href=\"en/metadata-hub/operations/create-name-space.html\"&gt;creating&lt;/a&gt; or &lt;a href=\"en/metadata-hub/operations/update-name-space.html\"&gt;updating&lt;/a&gt; the namespace. Compatibility policies are available for &lt;a href=\"https://protobuf.dev/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Protobuf&lt;/a&gt; and &lt;a href=\"https://json-schema.org/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;JSON Schema&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"protobuf-compatibility-policy\"&gt;&lt;a href=\"en/metadata-hub/concepts/compatibility-check-policy.html#protobuf-compatibility-policy\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Protobuf schema compatibility policies&lt;/span&gt;&lt;/a&gt;Protobuf schema compatibility policies&lt;/h2&gt;\n&lt;p&gt;The following policies are available for Protobuf schemas:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;code&gt;Confluent&lt;/code&gt;: Based on the best practices for the evolution of Protobuf schemas. For more info on schema evolution, see &lt;a href=\"https://protobuf.dev/programming-guides/proto3/#updating\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;this Protobuf guide&lt;/a&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;code&gt;buf&lt;/code&gt;: Based on the Buf v1 standards. For more info on the applicable checks, see &lt;a href=\"https://github.com/bufbuild/buf/blob/main/private/bufpkg/bufcheck/bufcheckserver/bufcheckserver.go#L156\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;this specification&lt;/a&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"json-compatibility-policy\"&gt;&lt;a href=\"en/metadata-hub/concepts/compatibility-check-policy.html#json-compatibility-policy\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;JSON schema compatibility policies&lt;/span&gt;&lt;/a&gt;JSON schema compatibility policies&lt;/h2&gt;\n&lt;p&gt;The following policies are available for JSON schemas:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;code&gt;Confluent&lt;/code&gt;: Follows the Confluent Schema Registry standards and implements mathematically accurate compatibility checks. This policy does not allow adding or removing optional parameters in &lt;code&gt;object&lt;/code&gt; fields. In certain cases, such as when working with queues, this limitation may be excessive.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;code&gt;Optional Friendly&lt;/code&gt;: Based on a &lt;a href=\"en/metadata-hub/concepts/compatibility-check-policy.html#optional-parameters-compatibility-solution\"&gt;solution&lt;/a&gt; using various content models for the producer and the consumer. This option only involves registering the producer schema. The compatibility check involves converting the consumer schema from an open content model to a closed one and comparing it with the registered producer schemas. This enables you to add or remove optional parameters while maintaining full transitive compatibility.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Protobuf schema compatibility policies","href":"en/metadata-hub/concepts/compatibility-check-policy.html#protobuf-compatibility-policy","level":2},{"title":"JSON schema compatibility policies","href":"en/metadata-hub/concepts/compatibility-check-policy.html#json-compatibility-policy","level":2}],"title":"Compatibility policies"},"router":{"pathname":"en/metadata-hub/concepts/compatibility-check-policy","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/metadata-hub/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

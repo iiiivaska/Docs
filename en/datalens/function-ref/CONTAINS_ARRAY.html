@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>CONTAINS (array) | Yandex DataLens</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="editable" content="false">
+        <meta name="sourcePath" content="en/_api-ref/datalens/function-ref/CONTAINS_ARRAY.md">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;&lt;em&gt;Function &lt;code&gt;CONTAINS&lt;/code&gt; is also found in the following categories: &lt;a href=\"en/datalens/function-ref/CONTAINS.html\"&gt;String functions&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;\n&lt;h4 id=\"syntax\"&gt;&lt;a href=\"en/datalens/function-ref/CONTAINS_ARRAY.html#syntax\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Syntax&lt;/span&gt;&lt;/a&gt;Syntax&lt;/h4&gt;\n\n    &lt;div class=\"yfm-clipboard\"&gt;\n        &lt;pre&gt;&lt;code class=\"hljs\"&gt;CONTAINS( array, value )\n&lt;/code&gt;&lt;/pre&gt;\n\n        &lt;button class=\"yfm-clipboard-button\"&gt;\n            &lt;svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" class=\"yfm-clipboard-icon\" data-animation=\"6\"&gt;\n                &lt;path fill=\"currentColor\" d=\"M19,21H8V7H19M19,5H8A2,2 0 0,0 6,7V21A2,2 0 0,0 8,23H19A2,2 0 0,0 21,21V7A2,2 0 0,0 19,5M16,1H4A2,2 0 0,0 2,3V17H4V3H16V1Z\"&gt;&lt;/path&gt;\n                &lt;path stroke=\"currentColor\" fill=\"transparent\" stroke-width=\"1.5\" d=\"M9.5 13l3 3l5 -5\" visibility=\"hidden\"&gt;\n                    &lt;animate id=\"visibileAnimation-6\" attributeName=\"visibility\" from=\"hidden\" to=\"visible\" dur=\"0.2s\" fill=\"freeze\" begin&gt;&lt;/animate&gt;\n                    &lt;animate id=\"hideAnimation-6\" attributeName=\"visibility\" from=\"visible\" to=\"hidden\" dur=\"1s\" begin=\"visibileAnimation-6.end+1\" fill=\"freeze\"&gt;&lt;/animate&gt;\n                &lt;/path&gt;\n            &lt;/svg&gt;\n        &lt;/button&gt;\n    &lt;/div&gt;\n&lt;h4 id=\"description\"&gt;&lt;a href=\"en/datalens/function-ref/CONTAINS_ARRAY.html#description\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Description&lt;/span&gt;&lt;/a&gt;Description&lt;/h4&gt;\n&lt;p&gt;Returns &lt;code&gt;TRUE&lt;/code&gt; if &lt;code&gt;array&lt;/code&gt; contains &lt;code&gt;value&lt;/code&gt;.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Argument types:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;code&gt;array&lt;/code&gt; — &lt;code&gt;Array of fractional numbers | Array of integers | Array of strings&lt;/code&gt;&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;value&lt;/code&gt; — &lt;code&gt;Fractional number | Integer | String&lt;/code&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Return type&lt;/strong&gt;: &lt;code&gt;Boolean&lt;/code&gt;&lt;/p&gt;\n&lt;h4 id=\"examples\"&gt;&lt;a href=\"en/datalens/function-ref/CONTAINS_ARRAY.html#examples\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Example&lt;/span&gt;&lt;/a&gt;Example&lt;/h4&gt;\n&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th style=\"text-align:left\"&gt;&lt;strong&gt;[array]&lt;/strong&gt;&lt;/th&gt;\n&lt;th style=\"text-align:left\"&gt;&lt;strong&gt;[value]&lt;/strong&gt;&lt;/th&gt;\n&lt;th style=\"text-align:left\"&gt;&lt;strong&gt;CONTAINS([array], [value])&lt;/strong&gt;&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td style=\"text-align:left\"&gt;&lt;code&gt;'[1,2,3]'&lt;/code&gt;&lt;/td&gt;\n&lt;td style=\"text-align:left\"&gt;&lt;code&gt;2&lt;/code&gt;&lt;/td&gt;\n&lt;td style=\"text-align:left\"&gt;&lt;code&gt;True&lt;/code&gt;&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td style=\"text-align:left\"&gt;&lt;code&gt;'[1,2,3]'&lt;/code&gt;&lt;/td&gt;\n&lt;td style=\"text-align:left\"&gt;&lt;code&gt;4&lt;/code&gt;&lt;/td&gt;\n&lt;td style=\"text-align:left\"&gt;&lt;code&gt;False&lt;/code&gt;&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n&lt;h4 id=\"data-source-support\"&gt;&lt;a href=\"en/datalens/function-ref/CONTAINS_ARRAY.html#data-source-support\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Data source support&lt;/span&gt;&lt;/a&gt;Data source support&lt;/h4&gt;\n&lt;p&gt;&lt;code&gt;ClickHouse 21.8&lt;/code&gt;, &lt;code&gt;Files&lt;/code&gt;, &lt;code&gt;Google Sheets&lt;/code&gt;, &lt;code&gt;PostgreSQL 9.3&lt;/code&gt;, &lt;code&gt;Yandex Documents&lt;/code&gt;.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}],"editable":false,"sourcePath":"en/_api-ref/datalens/function-ref/CONTAINS_ARRAY.md"},"headings":[],"title":"CONTAINS (array)"},"router":{"pathname":"en/datalens/function-ref/CONTAINS_ARRAY","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/datalens/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

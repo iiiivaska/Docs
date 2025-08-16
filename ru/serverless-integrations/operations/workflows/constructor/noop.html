@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../../" />
+        <title>Добавить шаг No op в рабочий процесс Workflows | Yandex Serverless Integrations</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Следуя данной инструкции, вы сможете добавить шаг No op, не выполняющий никаких операций, в рабочий процесс Yandex Workflows с помощью конструктора шагов рабочего процесса.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+        <link type="text/css" rel="stylesheet" href="_assets/tabs-extension.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Управляющий шаг No op не выполняет никаких действий. Этот шаг нужен, например, чтобы успешно завершить пайплайн, если в шаге &lt;a href=\"ru/serverless-integrations/operations/workflows/constructor/switch.html\"&gt;Switch&lt;/a&gt; было выполнено условие по умолчанию, или если требуется сделать заглушку на месте одного из шагов на этапе прототипирования.&lt;/p&gt;\n&lt;div class=\"yfm-tabs\" data-diplodoc-group=\"defaultTabsGroup-mveu87vj\" data-diplodoc-variant=\"regular\"&gt;\n&lt;div class=\"yfm-tab-list\" role=\"tablist\"&gt;\n&lt;div data-diplodoc-id=\"console\" data-diplodoc-key=\"console\" class=\"yfm-tab yfm-tab-group active\" role=\"tab\" tabindex=\"0\" data-diplodoc-is-active=\"true\"&gt;Консоль управления&lt;/div&gt;\n&lt;/div&gt;\n&lt;div id=\"sgu3lbsg\" class=\"yfm-tab-panel active\" role=\"tabpanel\" data-title=\"Консоль управления\"&gt;\n&lt;ol&gt;\n&lt;li&gt;\n&lt;p&gt;В процессе &lt;a href=\"ru/serverless-integrations/serverless-integrations/operations/workflows/workflow/create-constructor.html\"&gt;создания&lt;/a&gt; нового рабочего процесса или &lt;a href=\"ru/serverless-integrations/serverless-integrations/operations/workflows/workflow/update.html\"&gt;изменения&lt;/a&gt; существующего в консоли управления в блоке &lt;strong&gt;Создание рабочего процесса&lt;/strong&gt; / &lt;strong&gt;Изменение рабочего процесса&lt;/strong&gt; выберите &lt;code&gt;Конструктор&lt;/code&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Из секции &lt;strong&gt;Управляющие шаги&lt;/strong&gt; в левой части экрана перетащите элемент &lt;svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" fill=\"none\" viewBox=\"0 0 16 16\"&gt;&lt;path fill=\"currentColor\" fill-rule=\"evenodd\" d=\"M7.25 1.75v2.32a4.001 4.001 0 0 0 0 7.86v2.32a.75.75 0 0 0 1.5 0v-2.32a4.001 4.001 0 0 0 0-7.86V1.75a.75.75 0 0 0-1.5 0M8 10.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5\" clip-rule=\"evenodd\"&gt;&lt;/path&gt;&lt;/svg&gt; &lt;strong&gt;No op&lt;/strong&gt; в нужное место рабочего процесса в окне конструктора.&lt;/p&gt;\n&lt;p&gt;Перетаскивать шаги можно в обозначенные пунктирной линией блоки на графической схеме рабочего процесса, такие как &lt;strong&gt;Добавить шаг&lt;/strong&gt; и т.п.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;В окне со схемой рабочего процесса нажмите на добавленный блок &lt;strong&gt;No op&lt;/strong&gt;, чтобы выбрать его.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;В правой части окна на вкладке &lt;strong&gt;Настройки&lt;/strong&gt;:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;\n&lt;p&gt;В поле &lt;strong&gt;Имя шага&lt;/strong&gt; задайте имя шага рабочего процесса.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ol&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;(Опционально) Перейдите на вкладку &lt;strong&gt;Выход&lt;/strong&gt; и задайте &lt;a href=\"ru/serverless-integrations/serverless-integrations/concepts/workflows/templating.html\"&gt;jq-шаблон&lt;/a&gt; для фильтрации выходных данных шага, которые добавляются в &lt;a href=\"ru/serverless-integrations/serverless-integrations/concepts/workflows/workflow.html#state\"&gt;состояние рабочего процесса&lt;/a&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ol&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;h2 id=\"see-also\"&gt;&lt;a href=\"ru/serverless-integrations/operations/workflows/constructor/noop.html#see-also\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;См. также&lt;/span&gt;&lt;/a&gt;См. также&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/serverless-integrations/concepts/workflows/yawl/management/noop.html\"&gt;Спецификация YaWL&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/serverless-integrations/operations/workflows/workflow/create-constructor.html\"&gt;Создать рабочий процесс с помощью конструктора&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/serverless-integrations/operations/workflows/workflow/update.html\"&gt;Изменить рабочий процесс&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Следуя данной инструкции, вы сможете добавить шаг No op, не выполняющий никаких операций, в рабочий процесс Yandex Workflows с помощью конструктора шагов рабочего процесса."}],"style":["_assets/tabs-extension.css"],"script":["_assets/tabs-extension.js"],"title":"Добавить шаг No op в рабочий процесс Workflows","description":"Следуя данной инструкции, вы сможете добавить шаг No op, не выполняющий никаких операций, в рабочий процесс Yandex Workflows с помощью конструктора шагов рабочего процесса."},"headings":[{"title":"См. также","href":"ru/serverless-integrations/operations/workflows/constructor/noop.html#see-also","level":2}],"title":"Добавить шаг No op"},"router":{"pathname":"ru/serverless-integrations/operations/workflows/constructor/noop","depth":6,"base":"../../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/serverless-integrations/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        <script type="application/javascript" defer src="_assets/tabs-extension.js"></script>
+        
+    </body>
+</html>

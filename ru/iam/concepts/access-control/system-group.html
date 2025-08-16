@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Системные группы | Yandex Identity and Access Management</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Из статьи вы узнаете, что такое системные группы и каких они бывают типов.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;&lt;em&gt;Системная группа&lt;/em&gt; — группа пользователей (субъектов), на которую можно назначать &lt;a href=\"ru/iam/concepts/access-control/roles.html\"&gt;роли&lt;/a&gt;. В Yandex Cloud существует два типа системных групп: &lt;code&gt;All users in organization X&lt;/code&gt; и &lt;code&gt;All users in federation N&lt;/code&gt;. Эти группы позволяют предоставить доступ к вашим ресурсам для заданной группы пользователей, но только на те операции, которые позволяет выполнять назначенная роль. В системные группы не входят &lt;a href=\"ru/iam/concepts/users/service-accounts.html\"&gt;сервисные аккаунты&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Системные группы являются динамическими: при добавлении в организацию или федерацию нового пользователя он автоматически получает все права, назначенные на соответствующую организацию или федерацию. При удалении пользователя из организации или федерации, пользователь автоматически такие права теряет.&lt;/p&gt;\n&lt;p&gt;Небезопасно назначать системным группам роли с широким набором разрешений, такие как &lt;code&gt;editor&lt;/code&gt; или &lt;code&gt;admin&lt;/code&gt;.&lt;/p&gt;\n&lt;h3 id=\"allOrganizationUsers\"&gt;&lt;a href=\"ru/iam/concepts/access-control/system-group.html#allOrganizationUsers\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;All users in organization X&lt;/span&gt;&lt;/a&gt;All users in organization X&lt;/h3&gt;\n&lt;p&gt;Системная группа &lt;code&gt;All users in organization X&lt;/code&gt; — это все пользователи &lt;a href=\"ru/organization/quickstart.html\"&gt;организации&lt;/a&gt; &lt;code&gt;X&lt;/code&gt;, к которой относится группа.&lt;/p&gt;\n&lt;p&gt;При назначении роли системной группе &lt;code&gt;All users in organization X&lt;/code&gt; с помощью &lt;a href=\"ru/cli/quickstart.html\"&gt;CLI&lt;/a&gt;, &lt;a href=\"https://terraform-provider.yandexcloud.net/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Terraform&lt;/a&gt; и &lt;a href=\"ru/api-design-guide/concepts/general.html\"&gt;API&lt;/a&gt; используйте идентификатор &lt;a href=\"ru/iam/concepts/access-control/index.html#subject\"&gt;субъекта&lt;/a&gt; &lt;code&gt;group:organization:&amp;lt;идентификатор_организации&amp;gt;:users&lt;/code&gt;, где &lt;code&gt;&amp;lt;идентификатор_организации&amp;gt;&lt;/code&gt; — уникальный идентификатор, присвоенный &lt;a href=\"ru/organization/quickstart.html\"&gt;организации&lt;/a&gt; &lt;code&gt;X&lt;/code&gt;.&lt;/p&gt;\n&lt;h3 id=\"allFederationUsers\"&gt;&lt;a href=\"ru/iam/concepts/access-control/system-group.html#allFederationUsers\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;All users in federation N&lt;/span&gt;&lt;/a&gt;All users in federation N&lt;/h3&gt;\n&lt;p&gt;Системная группа &lt;code&gt;All users in federation N&lt;/code&gt; — это все пользователи &lt;a href=\"ru/organization/concepts/add-federation.html\"&gt;федерации удостоверений&lt;/a&gt; &lt;code&gt;N&lt;/code&gt;, к которой относится группа.&lt;/p&gt;\n&lt;p&gt;При назначении роли системной группе &lt;code&gt;All users in federation N&lt;/code&gt; с помощью &lt;a href=\"ru/cli/quickstart.html\"&gt;CLI&lt;/a&gt;, &lt;a href=\"https://terraform-provider.yandexcloud.net/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Terraform&lt;/a&gt; и &lt;a href=\"ru/api-design-guide/concepts/general.html\"&gt;API&lt;/a&gt; используйте идентификатор &lt;a href=\"ru/iam/concepts/access-control/index.html#subject\"&gt;субъекта&lt;/a&gt; &lt;code&gt;group:federation:&amp;lt;идентификатор_федерации&amp;gt;:users&lt;/code&gt;, где &lt;code&gt;&amp;lt;идентификатор_федерации&amp;gt;&lt;/code&gt; — уникальный идентификатор, присвоенный &lt;a href=\"ru/organization/concepts/add-federation.html\"&gt;федерации удостоверений&lt;/a&gt; &lt;code&gt;N&lt;/code&gt;.&lt;/p&gt;\n&lt;h2 id=\"examples\"&gt;&lt;a href=\"ru/iam/concepts/access-control/system-group.html#examples\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Примеры использования&lt;/span&gt;&lt;/a&gt;Примеры использования&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/tutorials/security/integration-adfs.html\"&gt;Аутентификация с помощью {{ microsoft-idp.ad-short }}&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/tutorials/security/integration-azure.html\"&gt;Аутентификация с помощью {{ microsoft-idp.entra-id-full }}&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Из статьи вы узнаете, что такое системные группы и каких они бывают типов."}],"title":"Системные группы","description":"Из статьи вы узнаете, что такое системные группы и каких они бывают типов."},"headings":[{"title":"Примеры использования","href":"ru/iam/concepts/access-control/system-group.html#examples","level":2}],"title":"Системные группы"},"router":{"pathname":"ru/iam/concepts/access-control/system-group","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/iam/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

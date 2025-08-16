@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Протокол Apache Kafka® Raft в кластерах Managed Service for Apache Kafka® | Yandex Managed Service for Apache Kafka®</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;&lt;em&gt;&lt;a href=\"https://docs.confluent.io/platform/current/kafka-metadata/kraft.html\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Apache Kafka® Raft&lt;/a&gt;&lt;/em&gt; (сокращенно KRaft) — протокол согласования, который позволяет хранить метаданные и управлять ими внутри Apache Kafka®. KRaft устраняет зависимость Apache Kafka® от внешнего сервиса синхронизации метаданных ZooKeeper.&lt;/p&gt;\n&lt;p&gt;KRaft поддержан в кластерах Managed Service for Apache Kafka® с версией Apache Kafka® 3.6 и выше.&lt;/p&gt;\n&lt;p&gt;&lt;a href=\"ru/managed-kafka/concepts/index.html#zookeeper\"&gt;ZooKeeper поддержан&lt;/a&gt; в кластерах с версиями Apache Kafka® 3.5 и ниже. Для таких кластеров доступно обновление до версии Apache Kafka® 3.9 (включительно).&lt;/p&gt;\n&lt;p&gt;Причины замены ZooKeeper на KRaft:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;ZooKeeper устарел в версиях Apache Kafka® 3.5 и выше;&lt;/li&gt;\n&lt;li&gt;с версией Apache Kafka® 4.0 поддержка ZooKeeper прекратится.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"cluster-topology\"&gt;&lt;a href=\"ru/managed-kafka/concepts/kraft.html#cluster-topology\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Топология кластера Managed Service for Apache Kafka®&lt;/span&gt;&lt;/a&gt;Топология кластера Managed Service for Apache Kafka®&lt;/h2&gt;\n&lt;p&gt;В кластерах Managed Service for Apache Kafka® с протоколом KRaft применяется только &lt;em&gt;комбинированный режим&lt;/em&gt;, когда на одном хосте Apache Kafka® одновременно размещается &lt;a href=\"managed-kafka/concepts/brokers.html\"&gt;брокер&lt;/a&gt; и контроллер метаданных KRaft. При этом в кластере создаются только три хоста Apache Kafka® в одной из конфигураций:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;либо все три находятся в одной &lt;a href=\"overview/concepts/geo-scope.html\"&gt;зоне доступности&lt;/a&gt;;&lt;/li&gt;\n&lt;li&gt;либо каждый хост расположен в отдельной зоне доступности.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Подробнее о создании кластера Managed Service for Apache Kafka® с протоколом KRaft см. в &lt;a href=\"managed-kafka/operations/cluster-create.html#create-cluster\"&gt;инструкции&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"pros-and-cons\"&gt;&lt;a href=\"ru/managed-kafka/concepts/kraft.html#pros-and-cons\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Преимущества и недостатки Apache Kafka® Raft&lt;/span&gt;&lt;/a&gt;Преимущества и недостатки Apache Kafka® Raft&lt;/h2&gt;\n&lt;p&gt;Преимущества KRaft связаны с тем, что Apache Kafka® больше не зависит от внешней системы ZooKeeper:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Не нужно доплачивать за хосты ZooKeeper.&lt;/li&gt;\n&lt;li&gt;Для информационной безопасности используется один механизм вместо нескольких.&lt;/li&gt;\n&lt;li&gt;Управлять кластером с KRaft проще, так как в кластере нет хостов ZooKeeper.&lt;/li&gt;\n&lt;li&gt;Повышается отказоустойчивость кластера, в случае сбоя кластер восстанавливается почти мгновенно.&lt;/li&gt;\n&lt;li&gt;Можно создавать бо́льшее количество партиций в кластере.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Подробнее см. на &lt;a href=\"https://developer.confluent.io/learn/kraft/#benefits-of-kafkas-new-quorum-controller\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;сайте&lt;/a&gt; и в &lt;a href=\"https://docs.confluent.io/platform/current/kafka-metadata/kraft.html\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;документации&lt;/a&gt; Confluent.&lt;/p&gt;\n&lt;p&gt;Недостатки KRaft объясняются &lt;a href=\"ru/managed-kafka/concepts/kraft.html#cluster-topology\"&gt;особенностями топологии кластеров&lt;/a&gt;:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;В комбинированном режиме контроллеры метаданных KRaft не изолированы от Apache Kafka® настолько же хорошо, как хосты ZooKeeper. Поэтому &lt;a href=\"https://kafka.apache.org/documentation/#kraft_role\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Apache Kafka® не рекомендует&lt;/a&gt; использовать комбинированный режим в критически важных средах разработки. Комбинированный режим больше подходит для локальной разработки и тестирования.&lt;/li&gt;\n&lt;li&gt;В кластере с KRaft нельзя гибко управлять количеством хостов, допускается ровно три хоста.&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Топология кластера Managed Service for Apache Kafka®","href":"ru/managed-kafka/concepts/kraft.html#cluster-topology","level":2},{"title":"Преимущества и недостатки Apache Kafka® Raft","href":"ru/managed-kafka/concepts/kraft.html#pros-and-cons","level":2}],"title":"Протокол Apache Kafka® Raft в кластерах Managed Service for Apache Kafka®"},"router":{"pathname":"ru/managed-kafka/concepts/kraft","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/managed-kafka/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

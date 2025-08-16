@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Задания в Yandex Data Processing | Yandex Data Processing</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;В кластере Yandex Data Processing можно создавать и выполнять задания (jobs). Это позволяет, например, на регулярной основе загружать набор данных из &lt;a href=\"ru/storage/concepts/bucket.html\"&gt;бакета Object Storage&lt;/a&gt;, использовать их в расчетах и формировать &lt;a href=\"ru/glossary/data-analytics.html\"&gt;аналитику&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Поддерживаются задания следующих типов:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"https://cwiki.apache.org/confluence/display/HIVE#Home-HiveDocumentation\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Hive&lt;/a&gt;,&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"https://hadoop.apache.org/docs/stable/hadoop-mapreduce-client/hadoop-mapreduce-client-core/MapReduceTutorial.html\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;MapReduce&lt;/a&gt;,&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"https://spark.apache.org/docs/latest/api/python/index.html\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;PySpark&lt;/a&gt;,&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"https://spark.apache.org/docs/latest/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Spark&lt;/a&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;При создании задания указываются:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;em&gt;Аргументы&lt;/em&gt; — значения, используемые основным исполняемым файлом задания.&lt;/li&gt;\n&lt;li&gt;&lt;em&gt;Свойства&lt;/em&gt; — пары &lt;q&gt;ключ:значение&lt;/q&gt;, задающие настройки &lt;a href=\"ru/data-proc/concepts/environment.html\"&gt;компонентов образа&lt;/a&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Для размещения и &lt;a href=\"ru/data-proc/operations/running-jobs.html\"&gt;запуска задания&lt;/a&gt;:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;Воспользуйтесь интерфейсами Yandex Cloud. Подробнее см. в &lt;a href=\"ru/data-proc/tutorials/job-overview.html#jobs-basic-tutorials\"&gt;базовых примерах&lt;/a&gt; работы с заданиями.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Подключитесь напрямую к узлу кластера. Подробнее см. пример в разделе &lt;a href=\"ru/data-proc/tutorials/remote-run-job.html\"&gt;Запуск заданий с удаленных хостов, не входящих в кластер&lt;/a&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Для успешного выполнения задания:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;Предоставьте доступ к нужным бакетам Object Storage для сервисного аккаунта кластера.&lt;/p&gt;\n&lt;p&gt;Рекомендуется использовать минимум два бакета:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Бакет с правами только на чтение для хранения исходных данных и файлов, необходимых для запуска задания.&lt;/li&gt;\n&lt;li&gt;Бакет с правами на чтение и запись для хранения результатов выполнения заданий. Укажите его при создании кластера.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Передайте при создании задания все необходимые для его работы файлы.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Если в кластере достаточно вычислительных ресурсов, несколько созданных заданий будут выполняться параллельно. В противном случае из заданий будет сформирована очередь.&lt;/p&gt;\n&lt;h2 id=\"logs\"&gt;&lt;a href=\"ru/data-proc/concepts/jobs.html#logs\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Логи заданий&lt;/span&gt;&lt;/a&gt;Логи заданий&lt;/h2&gt;\n&lt;p&gt;Логи заданий сохраняются в сервисе Yandex Cloud Logging. Подробнее см. в разделе &lt;a href=\"ru/data-proc/operations/logging.html\"&gt;Работа с логами&lt;/a&gt;.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Логи заданий","href":"ru/data-proc/concepts/jobs.html#logs","level":2}],"title":"Задания в Yandex Data Processing"},"router":{"pathname":"ru/data-proc/concepts/jobs","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/data-proc/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

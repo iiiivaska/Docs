@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>How to get authenticated in DataSphere Jobs | Yandex DataSphere</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="This article describes DataSphere Jobs authentication methods.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+        <link type="text/css" rel="stylesheet" href="_assets/tabs-extension.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;To use DataSphere Jobs, you need to get authenticated as a user account.&lt;/p&gt;\n&lt;div class=\"yfm-tabs\" data-diplodoc-group=\"authentication\" data-diplodoc-variant=\"regular\"&gt;\n&lt;div class=\"yfm-tab-list\" role=\"tablist\"&gt;\n&lt;div data-diplodoc-id=\"yandex-account\" data-diplodoc-key=\"yandex-account\" class=\"yfm-tab yfm-tab-group active\" role=\"tab\" tabindex=\"0\" data-diplodoc-is-active=\"true\"&gt;Yandex account&lt;/div&gt;\n&lt;div data-diplodoc-id=\"federated-account\" data-diplodoc-key=\"federated-account\" class=\"yfm-tab yfm-tab-group\" role=\"tab\" tabindex=\"-1\" data-diplodoc-is-active=\"false\"&gt;Federated account&lt;/div&gt;\n&lt;/div&gt;\n&lt;div id=\"f3mau514\" class=\"yfm-tab-panel active\" role=\"tabpanel\" data-title=\"Yandex account\"&gt;\n&lt;ol&gt;\n&lt;li&gt;\n&lt;p&gt;Get an &lt;a href=\"en/iam/concepts/authorization/oauth-token.html\"&gt;OAuth token&lt;/a&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Provide the OAuth token in one of the following ways:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;Using the &lt;code&gt;YC_TOKEN&lt;/code&gt; or &lt;code&gt;YC_OAUTH_TOKEN&lt;/code&gt; environment variables in the &lt;code&gt;~/.bash_profile&lt;/code&gt; configuration file (&lt;code&gt;~/.bashrc&lt;/code&gt; for Linux).&lt;/p&gt;\n&lt;p&gt;The OAuth token will be saved in the profile configuration, enabling automatic authentication.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Using &lt;a href=\"en/datasphere/concepts/jobs/cli.html\"&gt;DataSphere CLI&lt;/a&gt; and the &lt;code&gt;-t&lt;/code&gt; option. Here is an example:&lt;/p&gt;\n\n    &lt;div class=\"yfm-clipboard\"&gt;\n        &lt;pre&gt;&lt;code class=\"hljs bash\"&gt;datasphere -t &amp;lt;OAuth_token&amp;gt; project job get --&lt;span class=\"hljs-built_in\"&gt;id&lt;/span&gt; &amp;lt;project_ID&amp;gt;\n&lt;/code&gt;&lt;/pre&gt;\n\n        &lt;button class=\"yfm-clipboard-button\"&gt;\n            &lt;svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" class=\"yfm-clipboard-icon\" data-animation=\"36\"&gt;\n                &lt;path fill=\"currentColor\" d=\"M19,21H8V7H19M19,5H8A2,2 0 0,0 6,7V21A2,2 0 0,0 8,23H19A2,2 0 0,0 21,21V7A2,2 0 0,0 19,5M16,1H4A2,2 0 0,0 2,3V17H4V3H16V1Z\"&gt;&lt;/path&gt;\n                &lt;path stroke=\"currentColor\" fill=\"transparent\" stroke-width=\"1.5\" d=\"M9.5 13l3 3l5 -5\" visibility=\"hidden\"&gt;\n                    &lt;animate id=\"visibileAnimation-36\" attributeName=\"visibility\" from=\"hidden\" to=\"visible\" dur=\"0.2s\" fill=\"freeze\" begin&gt;&lt;/animate&gt;\n                    &lt;animate id=\"hideAnimation-36\" attributeName=\"visibility\" from=\"visible\" to=\"hidden\" dur=\"1s\" begin=\"visibileAnimation-36.end+1\" fill=\"freeze\"&gt;&lt;/animate&gt;\n                &lt;/path&gt;\n            &lt;/svg&gt;\n        &lt;/button&gt;\n    &lt;/div&gt;\n&lt;p&gt;To copy the project ID, select the project on the DataSphere &lt;a href=\"https://datasphere.yandex.cloud\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;homepage&lt;/a&gt; and click &lt;strong&gt;ID&lt;/strong&gt; &lt;svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" fill=\"none\" viewBox=\"0 0 16 16\"&gt;&lt;path fill=\"currentColor\" fill-rule=\"evenodd\" d=\"M12 2.5H8A1.5 1.5 0 0 0 6.5 4v1H8a3 3 0 0 1 3 3v1.5h1A1.5 1.5 0 0 0 13.5 8V4A1.5 1.5 0 0 0 12 2.5M11 11h1a3 3 0 0 0 3-3V4a3 3 0 0 0-3-3H8a3 3 0 0 0-3 3v1H4a3 3 0 0 0-3 3v4a3 3 0 0 0 3 3h4a3 3 0 0 0 3-3zM4 6.5h4A1.5 1.5 0 0 1 9.5 8v4A1.5 1.5 0 0 1 8 13.5H4A1.5 1.5 0 0 1 2.5 12V8A1.5 1.5 0 0 1 4 6.5\" clip-rule=\"evenodd\"&gt;&lt;/path&gt;&lt;/svg&gt;.&lt;/p&gt;\n&lt;p&gt;In this case, you will have to provide the OAuth token in each command.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;/ol&gt;\n&lt;/div&gt;\n&lt;div id=\"4ajv4j8k\" class=\"yfm-tab-panel\" role=\"tabpanel\" data-title=\"Federated account\"&gt;\n&lt;p&gt;To authenticate federated accounts, install and configure the &lt;a href=\"en/cli/quickstart.html\"&gt;Yandex CLI&lt;/a&gt;. You cannot run a job as a federated account on a local computer without a graphical shell: the Yandex CLI will redirect your request to the browser for authentication.&lt;/p&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"This article describes DataSphere Jobs authentication methods."}],"style":["_assets/tabs-extension.css"],"script":["_assets/tabs-extension.js"],"title":"How to get authenticated in DataSphere Jobs","description":"This article describes DataSphere Jobs authentication methods."},"headings":[],"title":"Authentication in DataSphere Jobs"},"router":{"pathname":"en/datasphere/operations/projects/authentication","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/datasphere/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        <script type="application/javascript" defer src="_assets/tabs-extension.js"></script>
+        
+    </body>
+</html>

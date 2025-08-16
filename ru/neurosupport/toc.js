@@ -1,0 +1,1 @@
+window.__DATA__.data.toc = {"title":"Yandex Neurosupport","href":"ru/neurosupport/index.html","items":[{"name":"Правила тарификации","href":"ru/neurosupport/pricing.html","id":"4596770a-c2ab-4de0-afbb-91fe2fea32ff"}],"path":"ru/neurosupport/toc.yaml","id":"e8e6da88-9457-479b-b11a-f9dd0254062b"};

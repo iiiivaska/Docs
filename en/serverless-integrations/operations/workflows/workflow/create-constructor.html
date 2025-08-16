@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../../" />
+        <title>How to create a workflow using the constructor | Yandex Serverless Integrations</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Follow this guide to create a workflow using the constructor.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+        <link type="text/css" rel="stylesheet" href="_assets/tabs-extension.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;div class=\"yfm-tabs\" data-diplodoc-group=\"instructions\" data-diplodoc-variant=\"regular\"&gt;\n&lt;div class=\"yfm-tab-list\" role=\"tablist\"&gt;\n&lt;div data-diplodoc-id=\"console\" data-diplodoc-key=\"console\" class=\"yfm-tab yfm-tab-group active\" role=\"tab\" tabindex=\"0\" data-diplodoc-is-active=\"true\"&gt;Management console&lt;/div&gt;\n&lt;/div&gt;\n&lt;div id=\"ett8fzms\" class=\"yfm-tab-panel active\" role=\"tabpanel\" data-title=\"Management console\"&gt;\n&lt;ol&gt;\n&lt;li&gt;In the &lt;a href=\"https://console.yandex.cloud\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;management console&lt;/a&gt;, select the folder where you want to create a &lt;a href=\"en/serverless-integrations/concepts/workflows/workflow.html\"&gt;workflow&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;Select &lt;strong&gt;Serverless Integrations&lt;/strong&gt;.&lt;/li&gt;\n&lt;li&gt;In the left-hand panel, click &lt;svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" fill=\"none\" viewBox=\"0 0 16 16\"&gt;&lt;path fill=\"currentColor\" fill-rule=\"evenodd\" d=\"M5.75 2.5h4.5a1.5 1.5 0 0 1 1.269.7 2.5 2.5 0 0 0 .231 4.686V12a1.5 1.5 0 0 1-1.5 1.5h-4.5c-.534 0-1.003-.28-1.269-.7a2.5 2.5 0 0 0-.231-4.686v-.228A2.501 2.501 0 0 0 4.481 3.2c.266-.42.735-.7 1.269-.7m-3 5.614v-.228a2.501 2.501 0 0 1 .146-4.812A3 3 0 0 1 5.75 1h4.5a3 3 0 0 1 2.854 2.074 2.501 2.501 0 0 1 .146 4.812V12a3 3 0 0 1-3 3h-4.5a3 3 0 0 1-2.854-2.073 2.501 2.501 0 0 1-.146-4.813M3.5 11.5a1 1 0 1 0 0-2 1 1 0 0 0 0 2m-1-6a1 1 0 1 1 2 0 1 1 0 0 1-2 0m10-1a1 1 0 1 0 0 2 1 1 0 0 0 0-2\" clip-rule=\"evenodd\"&gt;&lt;/path&gt;&lt;/svg&gt; &lt;strong&gt;Workflows&lt;/strong&gt;.&lt;/li&gt;\n&lt;li&gt;In the top-right corner, click &lt;strong&gt;Create workflow&lt;/strong&gt;.&lt;/li&gt;\n&lt;li&gt;Choose the &lt;code&gt;Constructor&lt;/code&gt; method.&lt;/li&gt;\n&lt;li&gt;Add the required workflow steps. For more information about configuring workflow steps using the constructor, see &lt;a href=\"en/serverless-integrations/operations/workflows/constructor/index.html\"&gt;Workflows workflow step constructor overview&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Expand &lt;strong&gt;Additional parameters&lt;/strong&gt;:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;\n&lt;p&gt;Enter a name and description for the workflow. The naming requirements are as follows:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;It must be from 2 to 63 characters long.&lt;/li&gt;\n&lt;li&gt;It can only contain lowercase Latin letters, numbers, and hyphens.&lt;/li&gt;\n&lt;li&gt;It must start with a letter and cannot end with a hyphen.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Optionally, &lt;a href=\"en/serverless-integrations/operations/serverless-integrations/operations/workflows/workflow/label-add.html\"&gt;add&lt;/a&gt; labels.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Optionally, &lt;a href=\"en/serverless-integrations/operations/serverless-integrations/operations/workflows/workflow/network-add.html\"&gt;specify&lt;/a&gt; a cloud network.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Select a &lt;a href=\"en/serverless-integrations/operations/iam/concepts/users/service-accounts.html\"&gt;service account&lt;/a&gt; or &lt;a href=\"en/serverless-integrations/operations/iam/operations/sa/create.html\"&gt;create&lt;/a&gt; a new one.&lt;/p&gt;\n&lt;p&gt;Make sure to assign the service account roles to access private resources used in the workflow steps.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Optionally, &lt;a href=\"en/serverless-integrations/operations/serverless-integrations/operations/workflows/workflow/logs-write.html\"&gt;set up&lt;/a&gt; logging.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ol&gt;\n&lt;/li&gt;\n&lt;li&gt;Click &lt;strong&gt;Create&lt;/strong&gt;.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Follow this guide to create a workflow using the constructor."}],"style":["_assets/tabs-extension.css"],"script":["_assets/tabs-extension.js"],"title":"How to create a workflow using the constructor","description":"Follow this guide to create a workflow using the constructor."},"headings":[],"title":"Creating a workflow using the constructor"},"router":{"pathname":"en/serverless-integrations/operations/workflows/workflow/create-constructor","depth":6,"base":"../../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/serverless-integrations/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        <script type="application/javascript" defer src="_assets/tabs-extension.js"></script>
+        
+    </body>
+</html>

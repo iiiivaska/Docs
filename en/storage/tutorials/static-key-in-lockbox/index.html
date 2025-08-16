@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Using a Yandex Lockbox secret to store a static access key | Yandex Object Storage</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="canonical" content="https://yandex.cloud/en/docs/tutorials/security/static-key-in-lockbox/">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;If you frequently use services with an AWS-compatible API, such as &lt;a href=\"en/storage/storage/index.html\"&gt;Yandex Object Storage&lt;/a&gt;, &lt;a href=\"en/storage/data-streams/index.html\"&gt;Yandex Data Streams&lt;/a&gt;, or &lt;a href=\"en/storage/message-queue/index.html\"&gt;Yandex Message Queue&lt;/a&gt;, it is up to you to ensure safe storage of your &lt;a href=\"en/storage/iam/concepts/authorization/access-key.html\"&gt;static access keys&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;This tutorial covers a scenario where a Yandex Lockbox &lt;a href=\"en/storage/lockbox/concepts/secret.html\"&gt;secret&lt;/a&gt; serves as the static access key storage. In this configuration, the access key value is neither stored locally on the user's computer nor displayed on the screen.&lt;/p&gt;\n&lt;p&gt;When accessing a resource of an AWS-compatible service (Object Storage), the static access key and its ID will be extracted from the Yandex Lockbox secret into special environment variables, which will be used for request authentication.&lt;/p&gt;\n&lt;p&gt;This approach will ensure safe storage and use of your key when accessing the services.&lt;/p&gt;\n&lt;p&gt;You can use the following tools to create an infrastructure:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/storage/tutorials/static-key-in-lockbox/console.html\"&gt;CLI&lt;/a&gt;: Use this method to create an infrastructure step-by-step via the CLI.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/storage/tutorials/static-key-in-lockbox/terraform.html\"&gt;Terraform&lt;/a&gt;: Streamline creating and managing your resources using the &lt;em&gt;Infrastructure as Code&lt;/em&gt; (IaC) approach. Download a Terraform configuration example from the GitHub repository and then deploy your infrastructure using the &lt;a href=\"https://terraform-provider.yandexcloud.net\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Yandex Cloud Terraform provider&lt;/a&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}],"canonical":"https://yandex.cloud/en/docs/tutorials/security/static-key-in-lockbox/"},"headings":[],"title":"Using a Yandex Lockbox secret to store a static access key"},"router":{"pathname":"en/storage/tutorials/static-key-in-lockbox/index","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/storage/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

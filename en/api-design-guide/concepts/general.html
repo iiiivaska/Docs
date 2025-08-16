@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Basic principles of the Yandex Cloud API | Yandex Cloud API concepts</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="In this article, you will learn about the basic principles of the Yandex Cloud API and resource oriented approach.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Yandex Cloud APIs are based on the &lt;a href=\"https://grpc.io/docs/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;gRPC&lt;/a&gt; mechanism. The API methods and data structures are described using &lt;a href=\"https://developers.google.com/protocol-buffers/docs/proto3\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Protocol Buffers&lt;/a&gt; (proto 3).&lt;/p&gt;\n&lt;p&gt;Yandex Cloud services provide a JSON REST interface that you can access directly. REST is supported via the &lt;a href=\"https://www.envoyproxy.io/docs/envoy/latest/configuration/http/http_filters/grpc_json_transcoder_filter\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;gRPC-JSON transcoder&lt;/a&gt;. Yandex Cloud services use this mechanism to translate incoming HTTP requests into gRPC calls. The service translates the results of request handling into an HTTP response and returns it to the client.&lt;/p&gt;\n&lt;h4 id=\"resource-oriented-design\"&gt;&lt;a href=\"en/api-design-guide/concepts/general.html#resource-oriented-design\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Resource-based approach&lt;/span&gt;&lt;/a&gt;Resource-based approach&lt;/h4&gt;\n&lt;p&gt;APIs of most Yandex Cloud services use a resource-based approach. How it works:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;In APIs, resources are VMs, disks, images, etc. Each resource has a &lt;a href=\"en/api-design-guide/concepts/resources-identification.html\"&gt;unique ID&lt;/a&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Two sets of methods are defined for managing resources in APIs:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/api-design-guide/concepts/standard-methods.html\"&gt;Standard API methods&lt;/a&gt; allow you to perform CRUD operations: create, retrieve, update, and delete resources. Standard methods have the same signature and work in the same way for all APIs they are used in.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/api-design-guide/concepts/custom-methods.html\"&gt;Additional API methods&lt;/a&gt; enhance the functionality of standard methods. You can use them to attach a disk, restart a VM, and perform other operations. The signature of additional methods differs from that of standard ones.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;All operations that change the state of a resource are asynchronous signature operations. When these operations are called, the server returns the &lt;a href=\"en/api-design-guide/concepts/operation.html\"&gt;Operation&lt;/a&gt; object. This object contains the state of the operation and the ID of the resource the operation is being performed on.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Operations for creating, updating, and deleting resources support &lt;a href=\"en/api-design-guide/concepts/idempotency.html\"&gt;idempotency&lt;/a&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h4 id=\"exceptions\"&gt;&lt;a href=\"en/api-design-guide/concepts/general.html#exceptions\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Exceptions for the resource-based approach&lt;/span&gt;&lt;/a&gt;Exceptions for the resource-based approach&lt;/h4&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/storage/s3/index.html\"&gt;Yandex Object Storage API&lt;/a&gt;. Its architecture is compatible with the Amazon S3 API, so the Object Storage API operating principles do not always match those of the resource-based approach. For more information, see the documentation on the service.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/foundation-models/concepts/api.html\"&gt;Yandex Foundation Models&lt;/a&gt;, &lt;a href=\"en/speechkit/concepts/api.html\"&gt;Yandex SpeechKit&lt;/a&gt;, &lt;a href=\"en/translate/api-ref/grpc/\"&gt;Yandex Translate&lt;/a&gt;, and &lt;a href=\"en/vision/vision/api-ref/grpc/\"&gt;Yandex Vision OCR&lt;/a&gt; AI service API. The API of these services does not use Yandex Cloud resources and API requests are not idempotent.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h4 id=\"see-also\"&gt;&lt;a href=\"en/api-design-guide/concepts/general.html#see-also\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;See also&lt;/span&gt;&lt;/a&gt;See also&lt;/h4&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"https://github.com/yandex-cloud/cloudapi\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Link to the .proto specifications of the Yandex Cloud API&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"In this article, you will learn about the basic principles of the Yandex Cloud API and resource oriented approach."}],"title":"Basic principles of the Yandex Cloud API","description":"In this article, you will learn about the basic principles of the Yandex Cloud API and resource oriented approach."},"headings":[],"title":"Basic principles"},"router":{"pathname":"en/api-design-guide/concepts/general","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/api-design-guide/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Резервные копии в Managed Service for GitLab | Yandex Managed Service for GitLab</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Managed Service for GitLab обеспечивает автоматическое и ручное резервное копирование &lt;a href=\"ru/managed-gitlab/concepts/index.html#instance\"&gt;инстанса&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Помимо содержимого базы данных, репозиториев и вложений в резервную копию попадают секреты: SSH-ключи, токены и т. д.&lt;/p&gt;\n&lt;p&gt;Чтобы восстановить инстанс из резервной копии, обратитесь в &lt;a href=\"https://center.yandex.cloud/support\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;техническую поддержку&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"size\"&gt;&lt;a href=\"ru/managed-gitlab/concepts/backup.html#size\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Создание резервной копии&lt;/span&gt;&lt;/a&gt;Создание резервной копии&lt;/h2&gt;\n&lt;p&gt;Резервная копия автоматически создается раз в день. Отключить создание резервных копий нельзя.&lt;/p&gt;\n&lt;p&gt;Как вручную создать резервную копию, читайте в разделе &lt;a href=\"ru/managed-gitlab/operations/instance/instance-backups.html\"&gt;Управление резервными копиями&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Если создание резервных копий завершается ошибкой (статус &lt;code&gt;Failed&lt;/code&gt;), &lt;a href=\"ru/managed-gitlab/operations/configure-security-group.html\"&gt;настройте отдельную группу безопасности&lt;/a&gt; и привяжите ее к инстансу GitLab.&lt;/p&gt;\n&lt;p&gt;После создания резервная копия сжимается для дальнейшего хранения. Отображение точного размера резервной копии недоступно.&lt;/p&gt;\n&lt;p&gt;Резервные копии создаются только на работающих инстансах.&lt;/p&gt;\n&lt;h2 id=\"storage\"&gt;&lt;a href=\"ru/managed-gitlab/concepts/backup.html#storage\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Хранение резервной копии&lt;/span&gt;&lt;/a&gt;Хранение резервной копии&lt;/h2&gt;\n&lt;p&gt;Резервные копии данных содержатся в объектном хранилище и не занимают место в хранилище инстанса.&lt;/p&gt;\n&lt;p&gt;По умолчанию резервные копии хранятся семь дней. Срок хранения задается при &lt;a href=\"ru/managed-gitlab/operations/instance/instance-create.html#create\"&gt;создании инстанса&lt;/a&gt; в диапазоне от семи до 60 дней. Изменить срок хранения резервных копий после создания инстанса нельзя. Остановленный инстанс всегда содержит хотя бы одну резервную копию, даже после окончания срока ее хранения.&lt;/p&gt;\n&lt;p&gt;При удалении инстанса автоматически создается резервная копия, которая хранится в течение двух недель.&lt;/p&gt;\n&lt;p&gt;Объем резервных копий, которые хранятся в Yandex Object Storage, тарифицируется в соответствии с &lt;a href=\"ru/managed-gitlab/pricing.html#prices-storage\"&gt;Правилами тарификации&lt;/a&gt;.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Создание резервной копии","href":"ru/managed-gitlab/concepts/backup.html#size","level":2},{"title":"Хранение резервной копии","href":"ru/managed-gitlab/concepts/backup.html#storage","level":2}],"title":"Резервные копии в Managed Service for GitLab"},"router":{"pathname":"ru/managed-gitlab/concepts/backup","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/managed-gitlab/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

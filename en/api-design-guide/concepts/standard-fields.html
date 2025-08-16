@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Standard fields in the API | Yandex Cloud API concepts</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="In this article, you will learn what standard fields a Yandex Cloud resource view may have.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;This section lists standard fields that can be found in Yandex Cloud resource views. These fields are unified for all services.&lt;/p&gt;\n&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th&gt;Field name&lt;/th&gt;\n&lt;th&gt;Description&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;cloud_id&lt;/code&gt;*&lt;/td&gt;\n&lt;td&gt;&lt;b&gt;string&lt;/b&gt; &lt;br /&gt; ID of the cloud where the folder is located. The field is included in the &lt;q&gt;folder&lt;/q&gt; resource view. &lt;br /&gt;&lt;br /&gt;The &lt;code&gt;cloud_id&lt;/code&gt; and &lt;code&gt;folder_id&lt;/code&gt; fields are mutually exclusive.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;folder_id&lt;/code&gt;*&lt;/td&gt;\n&lt;td&gt;&lt;b&gt;string&lt;/b&gt; &lt;br /&gt; ID of the folder where the resource is located. This field is only available in the views of cloud resources, such as disks and VMs.&lt;br /&gt;&lt;br /&gt;The &lt;code&gt;cloud_id&lt;/code&gt; and &lt;code&gt;folder_id&lt;/code&gt; fields are mutually exclusive.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;id&lt;/code&gt;*&lt;/td&gt;\n&lt;td&gt;&lt;b&gt;string&lt;/b&gt; &lt;br /&gt; Resource ID. Generated on the service side. Maximum ID length: 50 characters.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;created_at&lt;/code&gt;*&lt;/td&gt;\n&lt;td&gt;&lt;a href=\"https://github.com/protocolbuffers/protobuf/blob/master/src/google/protobuf/timestamp.proto\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;google.protobuf.Timestamp&lt;/a&gt;&lt;br /&gt;Resource creation time in &lt;a href=\"https://www.ietf.org/rfc/rfc3339.txt\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;RFC3339 (Timestamps)&lt;/a&gt; format.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;name&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;&lt;b&gt;string&lt;/b&gt; &lt;br /&gt;Resource name. Specified by the user. Maximum name length: 64 characters.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;description&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;&lt;b&gt;string&lt;/b&gt; &lt;br /&gt; Resource description. Specified by the user. Maximum description length: 256 characters.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;zone_id&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;&lt;b&gt;string&lt;/b&gt; &lt;br /&gt; ID of the availability zone the resource belongs to.&lt;br /&gt;This field is omitted if the resource does not belong to any zone.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;status&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;&lt;b&gt;enum&lt;/b&gt; &lt;br /&gt; Resource state. For example: READY, CREATING.&lt;br /&gt;This field is used for resources that take a long time to update. For example, VMs or disks.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;code&gt;labels&lt;/code&gt;&lt;/td&gt;\n&lt;td&gt;&lt;b&gt;map&amp;lt;string, string&amp;gt;&lt;/b&gt; &lt;br /&gt; Resource labels in &lt;code&gt;key:value&lt;/code&gt; format. Specified by the user. Metadata or other arbitrary data can be used as resource labels.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n&lt;p&gt;* Required field which is always included in any resource view.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"In this article, you will learn what standard fields a Yandex Cloud resource view may have."}],"title":"Standard fields in the API","description":"In this article, you will learn what standard fields a Yandex Cloud resource view may have."},"headings":[],"title":"Standard fields"},"router":{"pathname":"en/api-design-guide/concepts/standard-fields","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/api-design-guide/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

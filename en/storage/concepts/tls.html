@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>What is TLS? Transport Layer Security overview | Yandex Object Storage</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="TLS (Transport Layer Security) is a protocol that supports secure client-server data exchange. To ensure robust protection of your data exchange, use TLS version 1.2 or higher.">
+        <meta name="keywords" content="tls protocol,tls,transport layer security">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Object Storage supports secure client-server data exchange via the Transport Layer Security (TLS) protocol. To ensure robust protection of your data exchange, use TLS version 1.2 or higher.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-alert\" note-type=\"alert\"&gt;&lt;p class=\"yfm-note-title\"&gt;Внимание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;As of August 1, 2025, Object Storage no longer supports the TLS protocol versions 1.0 and 1.1.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;We recommend updating the TLS protocol on the client side of the software to version 1.2 or higher.&lt;/p&gt;\n&lt;p&gt;To temporarily continue to use TLS versions 1.0 and 1.1 to work with Object Storage, try the following solutions:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;For website hosting: &lt;a href=\"en/storage/concepts/bucket.html\"&gt;Bucket&lt;/a&gt; configured as &lt;a href=\"en/storage/concepts/hosting.html\"&gt;static website hosting&lt;/a&gt; as a content &lt;a href=\"en/cdn/concepts/origins.html\"&gt;origin&lt;/a&gt; in &lt;a href=\"en/cdn/concepts/index.html\"&gt;Yandex Cloud CDN&lt;/a&gt;. The connection between the client and the CDN server will be over TLS versions 1.0 and 1.1, and between the CDN server and Object Storage, over TLS version 1.2 or higher.&lt;/p&gt;\n&lt;p&gt;For an example of static website hosting in an Object Storage bucket with Cloud CDN access, see &lt;a href=\"en/storage/tutorials/cdn-hosting.html\"&gt;this tutorial&lt;/a&gt;.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;For other cases: Yandex Compute Cloud VM with a web server and &lt;a href=\"en/application-load-balancer/concepts/application-load-balancer.html\"&gt;L7 balancing&lt;/a&gt;, e.g., &lt;a href=\"https://nginx.org/en/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;NGINX&lt;/a&gt;, as a reverse proxy server. The connection between the client and the proxy server will be over TLS versions 1.0 or 1.1, and between the proxy server and Object Storage, over TLS version 1.2 or higher.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Most Amazon S3-compatible Object Storage clients do not allow you to explicitly select the TLS version; instead, they use the version specified at the system level.&lt;/p&gt;\n&lt;p&gt;For more information on configuring clients to work with TLS version 1.2 and higher, see these AWS guides:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"https://docs.aws.amazon.com/sdk-for-java/v1/developer-guide/security-java-tls.html\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;AWS SDK for Java&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"https://docs.aws.amazon.com/sdk-for-net/v3/developer-guide/enforcing-tls.html\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;AWS SDK for .NET&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"https://docs.aws.amazon.com/sdk-for-javascript/v2/developer-guide/enforcing-tls.html\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;AWS SDK for JavaScript&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2 id=\"examples\"&gt;&lt;a href=\"en/storage/concepts/tls.html#examples\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Use cases&lt;/span&gt;&lt;/a&gt;Use cases&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/storage/tutorials/gatsby-static-website.html\"&gt;Hosting a static Gatsby website in {{ objstorage-full-name }}&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/storage/tutorials/cdn-hosting.html\"&gt;Setting up static website hosting in a {{ objstorage-full-name }} bucket with {{ cdn-full-name }} access&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"TLS (Transport Layer Security) is a protocol that supports secure client-server data exchange. To ensure robust protection of your data exchange, use TLS version 1.2 or higher."}],"title":"What is TLS? Transport Layer Security overview","description":"TLS (Transport Layer Security) is a protocol that supports secure client-server data exchange. To ensure robust protection of your data exchange, use TLS version 1.2 or higher.","keywords":["tls protocol","tls","transport layer security"]},"headings":[{"title":"Use cases","href":"en/storage/concepts/tls.html#examples","level":2}],"title":"TLS protocol"},"router":{"pathname":"en/storage/concepts/tls","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/storage/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

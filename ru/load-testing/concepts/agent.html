@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Агент | Yandex Load Testing</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;&lt;em&gt;Агент&lt;/em&gt; — это &lt;a href=\"ru/glossary/vm.html\"&gt;виртуальная машина&lt;/a&gt;, которая предоставляет вычислительные ресурсы для генерации нагрузки на целевое приложение. В качестве нагрузки используются заранее подготовленные тестовые данные — набор запросов, параметров или сценариев.&lt;/p&gt;\n&lt;p&gt;Обратите внимание, что при генерации нагрузки необходимо следить за системными ресурсами агента — vCPU, памятью, дисками и использованием сети. При исчерпании одного из ресурсов правильная подача нагрузки и точные замеры ответов становятся невозможными.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-info\" note-type=\"info\"&gt;&lt;p class=\"yfm-note-title\"&gt;Примечание&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;p&gt;Агенты автоматически очищают место на диске. По умолчанию агент очищает 2 ГБ места. Объемом освобождаемого места можно управлять с помощью параметра &lt;code&gt;disk_limit&lt;/code&gt; &lt;a href=\"ru/load-testing/concepts/resource-check.html\"&gt;плагина Resource Check&lt;/a&gt;.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;На агентах установлен инструмент для нагрузочного тестирования и коннектор для его работы с сервисом Load Testing.&lt;/p&gt;\n&lt;h2 id=\"benchmark\"&gt;&lt;a href=\"ru/load-testing/concepts/agent.html#benchmark\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Производительность агентов&lt;/span&gt;&lt;/a&gt;Производительность агентов&lt;/h2&gt;\n&lt;p&gt;В сервисе предоставлены три типа агентов:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;strong&gt;small: vCPU 2, память 2 ГБ, диск 15 ГБ&lt;/strong&gt; — в простых сценариях позволяет генерировать нагрузку в более чем 10 000 запросов в секунду как с Phantom, так и с Pandora. Этот тип агента подходит для большинства нагрузочных тестов. Если вам не нужно эмулировать очень большой поток запросов или специальные условия (например, создавать большое количество параллельных соединений), то стоит остановиться на этом типе.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;medium: vCPU 4, память 4 ГБ, диск 30 ГБ&lt;/strong&gt; — позволяет устанавливать больше параллельных соединений и дает возможность генерировать нагрузку в более чем 20 000 запросов в секунду. Подходит для более сложных тестов. Этот тип агента следует выбирать, если мощностей &lt;strong&gt;small&lt;/strong&gt; не хватило — за счет большего объема памяти &lt;strong&gt;medium&lt;/strong&gt; позволит установить больше соединений или проводить более длинные тесты.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;large: vCPU 8, память 8 ГБ, диск 60 ГБ&lt;/strong&gt; — генерирует до 40 000 запросов в секунду. Использовать агенты типа &lt;strong&gt;large&lt;/strong&gt; нужно в долгих тестах с большим количеством параллельных соединений.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Конкретные показатели нагрузки сильно зависят от конфигурации теста. Например, вы сможете генерировать больше запросов с заголовком &lt;code&gt;Connection: Keep-Alive&lt;/code&gt;, чем с &lt;code&gt;Connection: Close&lt;/code&gt;; долгие ответы снизят максимально возможное количество запросов в секунду и т.п.&lt;/p&gt;\n&lt;p&gt;Если для ваших задач не хватает агента типа &lt;strong&gt;large&lt;/strong&gt;, обратитесь &lt;a href=\"ru/support/overview.html\"&gt;в поддержку&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"examples\"&gt;&lt;a href=\"ru/load-testing/concepts/agent.html#examples\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Примеры использования&lt;/span&gt;&lt;/a&gt;Примеры использования&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"ru/load-testing/tutorials/loadtesting-grpc.html\"&gt;Нагрузочное тестирование gRPC-сервиса&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/load-testing/tutorials/loadtesting-https-phantom.html\"&gt;HTTPS-тест с постоянной нагрузкой с помощью Phantom&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/load-testing/tutorials/loadtesting-https-pandora.html\"&gt;HTTPS-тест со ступенчатой нагрузкой с помощью Pandora&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/load-testing/tutorials/loadtesting-http-scenario-pandora.html\"&gt;HTTP-тест с нагрузкой по сценарию с помощью Pandora&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/load-testing/tutorials/loadtesting-jmeter.html\"&gt;Нагрузочный тест с помощью JMeter&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/load-testing/tutorials/loadtesting-multiply.html\"&gt;Нагрузочное тестирование с нескольких агентов&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/load-testing/tutorials/loadtesting-external-agent.html\"&gt;Запуск внешних агентов для нагрузочного тестирования&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/load-testing/tutorials/loadtesting-results-compare.html\"&gt;Сравнение результатов нагрузочных тестов&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[{"title":"Производительность агентов","href":"ru/load-testing/concepts/agent.html#benchmark","level":2},{"title":"Примеры использования","href":"ru/load-testing/concepts/agent.html#examples","level":2}],"title":"Агент"},"router":{"pathname":"ru/load-testing/concepts/agent","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/load-testing/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

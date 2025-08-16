@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../" />
+        <title>EventRouter, Workflows, and Data Streams comparison | Yandex Serverless Integrations</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th&gt;&lt;strong&gt;Criterion \\ service&lt;/strong&gt;&lt;/th&gt;\n&lt;th&gt;&lt;strong&gt;EventRouter&lt;/strong&gt;&lt;/th&gt;\n&lt;th&gt;&lt;strong&gt;Workflows&lt;/strong&gt;&lt;/th&gt;\n&lt;th&gt;&lt;strong&gt;Data Streams&lt;/strong&gt;&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;strong&gt;Architecture approaches&lt;/strong&gt;&lt;/td&gt;\n&lt;td&gt;&lt;a href=\"https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/saga-choreography.html\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Choreography&lt;/a&gt;, data bus.&lt;br /&gt;Independent integrations with other services and message processing, quick change of message processing settings&lt;/td&gt;\n&lt;td&gt;&lt;a href=\"https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/saga-orchestration.html\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Orchestration&lt;/a&gt;.&lt;br /&gt;Sequential execution of interconnected workflow steps&lt;/td&gt;\n&lt;td&gt;Message broker&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;strong&gt;What it can help with&lt;/strong&gt;&lt;/td&gt;\n&lt;td&gt;Delivery, routing, filtering, and transforming messages&lt;/td&gt;\n&lt;td&gt;Filtering and processing messages, integration across services, and sequentially executing steps&lt;/td&gt;\n&lt;td&gt;Storing messages, scaling in case of loads&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;strong&gt;Restrictions&lt;/strong&gt;&lt;/td&gt;\n&lt;td&gt;Message delivery timeout, number of message targets, message size&lt;/td&gt;\n&lt;td&gt;Workflow timeout, message size&lt;/td&gt;\n&lt;td&gt;Message retention period&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;strong&gt;Streaming message processing&lt;/strong&gt;&lt;/td&gt;\n&lt;td&gt;Yes&lt;/td&gt;\n&lt;td&gt;No&lt;/td&gt;\n&lt;td&gt;No&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;strong&gt;Batch message processing&lt;/strong&gt;&lt;/td&gt;\n&lt;td&gt;Yes&lt;/td&gt;\n&lt;td&gt;No&lt;/td&gt;\n&lt;td&gt;No&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;strong&gt;Sending messages from multiple sources to multiple targets&lt;/strong&gt;&lt;/td&gt;\n&lt;td&gt;Yes&lt;/td&gt;\n&lt;td&gt;Can be implemented in custom code&lt;/td&gt;\n&lt;td&gt;Yes&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;strong&gt;Interface&lt;/strong&gt;&lt;/td&gt;\n&lt;td&gt;Rules that define where messages are delivered to, how they are processed, and where they are redirected to.&lt;/td&gt;\n&lt;td&gt;Visual constructor for designing workflows or a YAML specification.&lt;/td&gt;\n&lt;td&gt;&lt;a href=\"en/data-streams/kinesisapi/api-ref.html\"&gt;Amazon Kinesis Data Streams API&lt;/a&gt;, AWS CLI, &lt;a href=\"en/data-streams/kafkaapi/index.html\"&gt;Kafka API&lt;/a&gt; (with limitations)&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;strong&gt;Error handling&lt;/strong&gt;&lt;/td&gt;\n&lt;td&gt;You can redirect unprocessed messages to a dead letter queue; processing retry mechanisms are supported.&lt;/td&gt;\n&lt;td&gt;Compatible with processing retry mechanisms and the error handling logic.&lt;/td&gt;\n&lt;td&gt;No&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;&lt;strong&gt;Monitoring and logging&lt;/strong&gt;&lt;/td&gt;\n&lt;td&gt;Compatible with monitoring and logging for message transmission over a bus.&lt;/td&gt;\n&lt;td&gt;Compatible with monitoring and logging for step execution with a visual timescale.&lt;/td&gt;\n&lt;td&gt;Compatible with monitoring and logging for message transmission over a data stream.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[],"title":"EventRouter, Workflows, and Data Streams comparison"},"router":{"pathname":"en/serverless-integrations/service-comparison","depth":3,"base":"../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/serverless-integrations/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

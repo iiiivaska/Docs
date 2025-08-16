@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Роли пользователей кластера Apache Kafka® в Yandex Managed Service for Apache Kafka® | Yandex Managed Service for Apache Kafka®</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Из статьи вы узнаете о типах пользователей Apache Kafka® кластера.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Роль &lt;a href=\"ru/managed-kafka/operations/cluster-accounts.html#grant-permission\"&gt;выдается пользователю&lt;/a&gt; и предоставляет список прав на управление ресурсами кластера Apache Kafka®.&lt;/p&gt;\n&lt;h4 id=\"access-role-consumer\"&gt;&lt;a href=\"ru/managed-kafka/concepts/account-roles.html#access-role-consumer\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;ACCESS_ROLE_CONSUMER&lt;/span&gt;&lt;/a&gt;ACCESS_ROLE_CONSUMER&lt;/h4&gt;\n&lt;p&gt;Роль &lt;code&gt;ACCESS_ROLE_CONSUMER&lt;/code&gt; предоставляет права на управление ресурсами:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;топик — просмотр информации и конфигурации, чтение;&lt;/li&gt;\n&lt;li&gt;кластер — просмотр информации;&lt;/li&gt;\n&lt;li&gt;группа потребителей — чтение.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Роль можно выдать на конкретный топик или группу топиков с общим префиксом в названии (&lt;code&gt;&amp;lt;префикс&amp;gt;*&lt;/code&gt;).&lt;/p&gt;\n&lt;h4 id=\"access-role-producer\"&gt;&lt;a href=\"ru/managed-kafka/concepts/account-roles.html#access-role-producer\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;ACCESS_ROLE_PRODUCER&lt;/span&gt;&lt;/a&gt;ACCESS_ROLE_PRODUCER&lt;/h4&gt;\n&lt;p&gt;Роль &lt;code&gt;ACCESS_ROLE_PRODUCER&lt;/code&gt; предоставляет права на управление ресурсами:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;идентификатор транзакции — запись;&lt;/li&gt;\n&lt;li&gt;топик — просмотр информации и конфигурации, запись в топик, создание топика;&lt;/li&gt;\n&lt;li&gt;кластер — просмотр информации, идемпотентная запись;&lt;/li&gt;\n&lt;li&gt;группа потребителей — просмотр информации, чтение.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Роль можно выдать на конкретный топик или группу топиков с общим префиксом в названии (&lt;code&gt;&amp;lt;префикс&amp;gt;*&lt;/code&gt;).&lt;/p&gt;\n&lt;h4 id=\"access-role-topic-admin\"&gt;&lt;a href=\"ru/managed-kafka/concepts/account-roles.html#access-role-topic-admin\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;ACCESS_ROLE_TOPIC_ADMIN&lt;/span&gt;&lt;/a&gt;ACCESS_ROLE_TOPIC_ADMIN&lt;/h4&gt;\n&lt;p&gt;Роль &lt;code&gt;ACCESS_ROLE_TOPIC_ADMIN&lt;/code&gt; предоставляет права на управление ресурсами:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;топик — чтение из топика, запись в топик, создание/удаление топика;&lt;/li&gt;\n&lt;li&gt;группа потребителей — просмотр информации, чтение.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Роль можно выдать на конкретный топик или группу топиков с общим префиксом в названии (&lt;code&gt;&amp;lt;префикс&amp;gt;*&lt;/code&gt;).&lt;/p&gt;\n&lt;h4 id=\"access-role-admin\"&gt;&lt;a href=\"ru/managed-kafka/concepts/account-roles.html#access-role-admin\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;ACCESS_ROLE_ADMIN&lt;/span&gt;&lt;/a&gt;ACCESS_ROLE_ADMIN&lt;/h4&gt;\n&lt;p&gt;Роль &lt;code&gt;ACCESS_ROLE_ADMIN&lt;/code&gt; предоставляет права на управление ресурсами:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;идентификатор транзакции — запись;&lt;/li&gt;\n&lt;li&gt;топик — просмотр/редактирование информации и конфигурации, чтение из топика, запись в топик, создание/удаление топика;&lt;/li&gt;\n&lt;li&gt;кластер — просмотр информации и конфигурации, идемпотентная запись, создание;&lt;/li&gt;\n&lt;li&gt;группа потребителей — просмотр информации, чтение, удаление.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Роль можно выдать только на все топики сразу (&lt;code&gt;*&lt;/code&gt;).&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Из статьи вы узнаете о типах пользователей Apache Kafka® кластера."}],"title":"Роли пользователей кластера Apache Kafka® в Yandex Managed Service for Apache Kafka®","description":"Из статьи вы узнаете о типах пользователей Apache Kafka® кластера."},"headings":[],"title":"Роли пользователей в Yandex Managed Service for Apache Kafka®"},"router":{"pathname":"ru/managed-kafka/concepts/account-roles","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/managed-kafka/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

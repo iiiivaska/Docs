@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Как изменить организацию платежного аккаунта | Yandex Cloud Billing</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Следуя данной инструкции, вы сможете изменить организацию платежного аккаунта.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+        <link type="text/css" rel="stylesheet" href="_assets/tabs-extension.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;После добавления вашего платежного аккаунта в &lt;a href=\"ru/billing/concepts/organization.html\"&gt;организацию&lt;/a&gt; для привязки в сервисе &lt;a href=\"https://center.yandex.cloud/billing/accounts\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;&lt;strong&gt;Yandex Cloud Billing&lt;/strong&gt;&lt;/a&gt; будут доступны те облака и экземпляры сервисов &lt;a href=\"/services#ml-ai\"&gt;DataSphere&lt;/a&gt;, &lt;a href=\"ru/datalens/\"&gt;Yandex DataLens&lt;/a&gt; или &lt;a href=\"https://yandex.ru/support/tracker/ru\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Yandex Tracker&lt;/a&gt;, которые созданы в вашей организации, и те облака и сущности из других организаций, к которым был &lt;a href=\"ru/resource-manager/security/index.html\"&gt;выдан доступ&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;Чтобы изменить &lt;a href=\"ru/billing/concepts/organization.html\"&gt;организацию&lt;/a&gt; платежного аккаунта, пользователь должен обладать ролью &lt;a href=\"ru/billing/security/index.html#billing-accounts-owner\"&gt;&lt;code&gt;billing.accounts.owner&lt;/code&gt;&lt;/a&gt; на &lt;a href=\"ru/billing/security/index.html#set-role\"&gt;платежный аккаунт&lt;/a&gt; и &lt;a href=\"ru/organization/security/index.html#organization-manager-admin\"&gt;&lt;code&gt;organization-manager.admin&lt;/code&gt;&lt;/a&gt; на &lt;a href=\"ru/organization/security/index.html#add-role\"&gt;организацию&lt;/a&gt;. Для изменения организации:&lt;/p&gt;\n&lt;div class=\"yfm-tabs\" data-diplodoc-group=\"instructions\" data-diplodoc-variant=\"regular\"&gt;\n&lt;div class=\"yfm-tab-list\" role=\"tablist\"&gt;\n&lt;div data-diplodoc-id=\"billing\" data-diplodoc-key=\"billing\" class=\"yfm-tab yfm-tab-group active\" role=\"tab\" tabindex=\"0\" data-diplodoc-is-active=\"true\"&gt;Интерфейс Yandex Cloud Billing&lt;/div&gt;\n&lt;/div&gt;\n&lt;div id=\"v3jqi4t6\" class=\"yfm-tab-panel active\" role=\"tabpanel\" data-title=\"Интерфейс Yandex Cloud Billing\"&gt;\n&lt;ol&gt;\n&lt;li&gt;Перейдите в сервис &lt;a href=\"https://center.yandex.cloud/billing/accounts\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;&lt;strong&gt;Yandex Cloud Billing&lt;/strong&gt;&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;Выберите платежный аккаунт из списка.&lt;/li&gt;\n&lt;li&gt;На странице &lt;strong&gt;Данные аккаунта&lt;/strong&gt; в правом верхнем углу нажмите кнопку &lt;svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" fill=\"none\" viewBox=\"0 0 16 16\"&gt;&lt;path fill=\"currentColor\" fill-rule=\"evenodd\" d=\"M5.5 6a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3m0 1.5a3 3 0 1 0 0-6 3 3 0 0 0 0 6m-3.029 2.886c-.777.54-.971 1.063-.971 1.306 0 .446.362.808.808.808h6.384a.81.81 0 0 0 .808-.808c0-.244-.194-.767-.971-1.306C7.792 9.875 6.719 9.5 5.5 9.5s-2.292.375-3.029.886M0 11.692C0 9.846 2.475 8 5.5 8c1.18 0 2.278.281 3.177.734A5.67 5.67 0 0 1 11.5 8c2.475 0 4.5 1.538 4.5 3.077A1.923 1.923 0 0 1 14.077 13h-3.483c-.416.604-1.113 1-1.902 1H2.308A2.31 2.31 0 0 1 0 11.692m10.991-.192h3.086c.234 0 .423-.19.423-.423 0-.103-.096-.472-.688-.89-.554-.393-1.375-.687-2.312-.687-.517 0-.999.09-1.42.236.526.534.854 1.146.911 1.764M12.5 5a1 1 0 1 1-2 0 1 1 0 0 1 2 0M14 5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0\" clip-rule=\"evenodd\"&gt;&lt;/path&gt;&lt;/svg&gt; &lt;strong&gt;Изменить организацию&lt;/strong&gt;.&lt;/li&gt;\n&lt;li&gt;В появившемся окне выберите организацию из списка (будут показаны только те организации, &lt;a href=\"ru/organization/operations/add-account\"&gt;пользователем&lt;/a&gt; которых вы являетесь), подтвердите смену организации и нажмите &lt;strong&gt;Изменить&lt;/strong&gt;.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Следуя данной инструкции, вы сможете изменить организацию платежного аккаунта."}],"style":["_assets/tabs-extension.css"],"script":["_assets/tabs-extension.js"],"title":"Как изменить организацию платежного аккаунта","description":"Следуя данной инструкции, вы сможете изменить организацию платежного аккаунта."},"headings":[],"title":"Изменить организацию платежного аккаунта"},"router":{"pathname":"ru/billing/operations/change-organization","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/billing/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        <script type="application/javascript" defer src="_assets/tabs-extension.js"></script>
+        
+    </body>
+</html>

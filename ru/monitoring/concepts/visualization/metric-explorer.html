@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Обзор метрик Yandex Monitoring | Yandex Monitoring</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="Обзор метрик в Yandex Monitoring — инструмент для построения и просмотра метрик сервисов и приложений в реальном времени.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;В разделе &lt;strong&gt;Метрики&lt;/strong&gt; можно отслеживать различные показатели вашей инфраструктуры и приложений в реальном времени. Например, использование памяти виртуальной машиной в сервисе Compute Cloud или количество запросов к виртуальному хосту в сервисе Application Load Balancer.&lt;/p&gt;\n&lt;p&gt;Monitoring позволяет:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Гибко настраивать метрики и производные метрики с использованием собственных формул.&lt;/li&gt;\n&lt;li&gt;Отображать на графике одну или несколько разных метрик.&lt;/li&gt;\n&lt;li&gt;Просматривать детализированные данные по каждой метрике.&lt;/li&gt;\n&lt;li&gt;Дублировать графики с метрикой, разделив ее по какому-либо параметру.&lt;/li&gt;\n&lt;li&gt;Отслеживать изменения во времени и сравнивать метрики для схожих элементов вашей инфраструктуры.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;С помощью обзора метрик вы можете выполнять следующие задачи:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;em&gt;Мониторинг производительности&lt;/em&gt; — оценить нагрузку на систему, количество разрешенных и заблокированных запросов к хосту, количество ошибок в работе.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;em&gt;Анализ трендов&lt;/em&gt; — изучить, как менялись метрики со временем, определите время пиковой нагрузки и простоя.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;em&gt;Поиск и устранение проблем&lt;/em&gt; — искать проблемы в работе ваших сервисов, определяя подозрительные показатели.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;em&gt;Расследование инцидентов&lt;/em&gt; — посмотреть, как менялись метрики до инцидента, какие метрики и элементы системы связаны с аномалией.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;em&gt;Настройка графиков для дашборда и добавление алертов&lt;/em&gt; — добавлять графики на дашборд, чтобы сохранить их и регулярно отслеживать. Создавать алерты, чтобы получать уведомления о резких изменениях метрик.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Настройку и работу с графиками см. в разделе &lt;a href=\"ru/monitoring/operations/metric/metric-explorer.html\"&gt;Посмотреть метрики ваших сервисов в Yandex Monitoring&lt;/a&gt;.&lt;/p&gt;\n&lt;h2 id=\"repeated-graphs\"&gt;&lt;a href=\"ru/monitoring/concepts/visualization/metric-explorer.html#repeated-graphs\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Повторение графиков по параметрам&lt;/span&gt;&lt;/a&gt;Повторение графиков по параметрам&lt;/h2&gt;\n&lt;p&gt;Функция повторения графиков по определенному параметру позволяет строить несколько аналогичных графиков, но с разными значениями этого параметра. Это помогает при исследовании аномальных показателей и проблем, поскольку можно разделить одну метрику на несколько и исследовать каждую в отдельности.&lt;/p&gt;\n&lt;p&gt;Например, в вашем облаке развернуто несколько виртуальных машин и наблюдается резкий рост загрузки процессора. Чтобы быстро локализовать проблему:&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;Постройте график загрузки процессора для всех виртуальных машин.&lt;/li&gt;\n&lt;li&gt;Включите повторение графиков по виртуальным машинам — будут построены отдельные графики для каждой ВМ.&lt;/li&gt;\n&lt;li&gt;Для ВМ, у которой обнаружены высокие показатели, постройте графики загрузки по каждому процессору.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;p&gt;Такой способ исследования данных называется Drill Down — переход от более общих данных к более детальным для максимально точной локализации проблемы или аномалии.&lt;/p&gt;\n&lt;p&gt;Настройку повторения графиков см. в разделе &lt;a href=\"ru/monitoring/operations/metric/metric-explorer.html#repeated-graphs\"&gt;Разбить график по определенному параметру&lt;/a&gt;.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"Обзор метрик в Yandex Monitoring — инструмент для построения и просмотра метрик сервисов и приложений в реальном времени."}],"title":"Обзор метрик Yandex Monitoring","description":"Обзор метрик в Yandex Monitoring — инструмент для построения и просмотра метрик сервисов и приложений в реальном времени."},"headings":[{"title":"Повторение графиков по параметрам","href":"ru/monitoring/concepts/visualization/metric-explorer.html#repeated-graphs","level":2}],"title":"Обзор метрик в Monitoring"},"router":{"pathname":"ru/monitoring/concepts/visualization/metric-explorer","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/monitoring/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Расселение подов с узла | Yandex Managed Service for Kubernetes</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;При обновлении группы узлов со старого узла поды расселяются — переносятся на новый узел. Для того чтобы расселение не сказывалось на доступности сервисов, обслуживаемых приложениями в кластере Kubernetes, сконфигурируйте объект API Kubernetes &lt;a href=\"https://kubernetes.io/docs/reference/kubernetes-api/policy-resources/pod-disruption-budget-v1/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;PodDisruptionBudget&lt;/a&gt; для подов приложения.&lt;/p&gt;\n&lt;p&gt;Объект &lt;code&gt;PodDisruptionBudget&lt;/code&gt; описывается тремя полями:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;code&gt;.spec.selector&lt;/code&gt; — Kubernetes-метка селектора для указания набора подов, к которому он применяется. Обязательное поле.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;.spec.minAvailable&lt;/code&gt; — минимальное количество подов из набора, которые должны быть доступны после расселения. Можно указать в процентах.&lt;/li&gt;\n&lt;li&gt;&lt;code&gt;.spec.maxUnavailable&lt;/code&gt; — максимальное количество подов из набора, которые могут быть недоступны после расселения. Можно указать в процентах.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Если не описать &lt;a href=\"https://kubernetes.io/docs/tasks/administer-cluster/safely-drain-node/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;политику PodDisruptionBudget&lt;/a&gt;, поды будут расселяться единовременно, что может привести к проблемам приложения.&lt;/p&gt;\n&lt;div class=\"yfm-note yfm-accent-warning\" note-type=\"warning\"&gt;&lt;p class=\"yfm-note-title\"&gt;Важно&lt;/p&gt;\n&lt;div class=\"yfm-note-content\"&gt;&lt;ul&gt;\n&lt;li&gt;Расселение подов происходит только в том случае, если они были созданы под управлением одного из контроллеров репликаций приложений: &lt;a href=\"https://kubernetes.io/docs/concepts/workloads/controllers/replicaset/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;ReplicaSet&lt;/a&gt;, &lt;a href=\"https://kubernetes.io/docs/concepts/workloads/controllers/deployment/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Deployment&lt;/a&gt; или &lt;a href=\"https://kubernetes.io/docs/concepts/workloads/controllers/statefulset/\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;StatefulSet&lt;/a&gt;. Если под был создан без контроллера, он будет потерян в процессе обновления.&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"ru/managed-kubernetes/concepts/volume.html\"&gt;Постоянные тома&lt;/a&gt; (объекты &lt;code&gt;PersistentVolumes&lt;/code&gt;), которые используются подами под управлением контроллера &lt;code&gt;StatefulSet&lt;/code&gt;, могут быть перенесены между узлами только в пределах одной зоны доступности.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;Особенности расселения подов с узла:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Необходимо настроить политику &lt;code&gt;PodDisruptionBudgets&lt;/code&gt; так, чтобы нельзя было расселить слишком много подов одновременно, но можно было расселить хотя бы один.&lt;/li&gt;\n&lt;li&gt;При расселении есть таймаут до остановки узла (7 минут). Если расселение подов не будет завершено за это время, то узел будет остановлен, несмотря на оставшиеся поды.&lt;/li&gt;\n&lt;li&gt;При уменьшении размера группы узлов для расселения подов и последующего удаления узла в первую очередь расселяются и удаляются узлы без подов. Также вы можете расселить необходимые узлы вручную, используя команду &lt;code&gt;kubectl drain&lt;/code&gt;.&lt;/li&gt;\n&lt;li&gt;Узлы, которые будут расселены и остановлены, помечаются как &lt;code&gt;Unschedulable&lt;/code&gt;. Это позволяет не создавать на них новые поды.&lt;/li&gt;\n&lt;li&gt;Расселение узлов в группе происходит по одному.&lt;/li&gt;\n&lt;li&gt;Узлы не расселяются при удалении группы узлов. Если к подам удаляемых узлов поступают запросы, они не будут обрабатываться, пока Kubernetes не диагностирует неработоспособность узлов и не создаст поды на работающих узлах. Чтобы этого избежать, измените размер группы узлов до нуля, дождитесь завершения операции и удалите группу узлов.&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"}]},"headings":[],"title":"Расселение подов с узла"},"router":{"pathname":"ru/managed-kubernetes/concepts/node-group/node-drain","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/managed-kubernetes/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Best practices for using Yandex Network Load Balancer | Yandex Network Load Balancer</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="This page describes best practices for using Network Load Balancer.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;h3 id=\"place-resources-in-different-zones\"&gt;&lt;a href=\"en/network-load-balancer/concepts/best-practices.html#place-resources-in-different-zones\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Use different availability zones&lt;/span&gt;&lt;/a&gt;Use different availability zones&lt;/h3&gt;\n&lt;p&gt;Create cloud resources in multiple availability zones. This way you can maintain the availability of your applications in case one of the zones becomes unavailable.&lt;/p&gt;\n&lt;h3 id=\"distribute-resources\"&gt;&lt;a href=\"en/network-load-balancer/concepts/best-practices.html#distribute-resources\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Allocate resources across zones uniformly&lt;/span&gt;&lt;/a&gt;Allocate resources across zones uniformly&lt;/h3&gt;\n&lt;p&gt;The same amount of cloud resources should be hosted in each availability zone. If there are three VMs in the &lt;code&gt;ru-central1-a&lt;/code&gt; availability zone, the &lt;code&gt;ru-central1-b&lt;/code&gt; and &lt;code&gt;ru-central1-d&lt;/code&gt; availability zones should also host three VMs each.&lt;/p&gt;\n&lt;h3 id=\"create-reserves\"&gt;&lt;a href=\"en/network-load-balancer/concepts/best-practices.html#create-reserves\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Create cloud resources with redundancy&lt;/span&gt;&lt;/a&gt;Create cloud resources with redundancy&lt;/h3&gt;\n&lt;p&gt;If one of the VMs in a certain availability zone fails, that availability zone will continue receiving the same volume of traffic. This will increase the load on the remaining healthy VMs. To prevent all the VMs from failing, we recommend allocating extra resources in each availability zone in addition to the resources required for supporting the design load.&lt;/p&gt;\n&lt;h3 id=\"one-balancer-one-app\"&gt;&lt;a href=\"en/network-load-balancer/concepts/best-practices.html#one-balancer-one-app\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Assign a dedicated balancer to each app&lt;/span&gt;&lt;/a&gt;Assign a dedicated balancer to each app&lt;/h3&gt;\n&lt;p&gt;When deploying multiple applications in Yandex Cloud, create an independent load balancer for each application.&lt;/p&gt;\n&lt;h3 id=\"multi-level-infrastructure\"&gt;&lt;a href=\"en/network-load-balancer/concepts/best-practices.html#multi-level-infrastructure\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Set up a multi-layer infrastructure&lt;/span&gt;&lt;/a&gt;Set up a multi-layer infrastructure&lt;/h3&gt;\n&lt;p&gt;To increase the reliability, set up a multi-layer architecture with L3 and L7 load balancing. The L3 load balancer will receive traffic and forward it to the target group of the L7 load balancers. They will distribute traffic across VMs with applications. You can use &lt;a href=\"en/application-load-balancer/\"&gt;Application Load Balancer&lt;/a&gt; as L7 load balancers.&lt;/p&gt;\n&lt;h2 id=\"examples\"&gt;&lt;a href=\"en/network-load-balancer/concepts/best-practices.html#examples\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Use cases&lt;/span&gt;&lt;/a&gt;Use cases&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/network-load-balancer/tutorials/web-service.html\"&gt;Architecture and protection of a basic web service&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/network-load-balancer/tutorials/route-switcher.html\"&gt;Implementing fault-tolerant scenarios for NAT VMs&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/network-load-balancer/tutorials/vm-autoscale/index.html\"&gt;Running an autoscaling instance group&lt;/a&gt;&lt;/li&gt;\n&lt;li&gt;&lt;a href=\"en/network-load-balancer/tutorials/migration-from-nlb-to-alb/index.html\"&gt;Migrating services from an NLB to L7 ALB for DDoS protection using Yandex Smart Web Security&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"This page describes best practices for using Network Load Balancer."}],"title":"Best practices for using Yandex Network Load Balancer","description":"This page describes best practices for using Network Load Balancer."},"headings":[{"title":"Use cases","href":"en/network-load-balancer/concepts/best-practices.html#examples","level":2}],"title":"Best practices"},"router":{"pathname":"en/network-load-balancer/concepts/best-practices","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/network-load-balancer/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

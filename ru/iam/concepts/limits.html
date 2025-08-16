@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../" />
+        <title>Квоты и лимиты в Yandex Identity and Access Management | Yandex Identity and Access Management</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="В сервисе Yandex Identity and Access Management действуют квоты на максимальное количество групп в организации, количество субъектов из групп в организации, количество сервисных аккаунтов в одном облаке, количество ключей в одном облаке. Лимиты не определены. Более подробно об ограничениях в сервисе вы узнаете из данной статьи.">
+        <meta name="editable" content="false">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;В сервисе Yandex Identity and Access Management действуют следующие ограничения:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"https://console.yandex.cloud/cloud?section=quotas\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;&lt;em&gt;Квоты&lt;/em&gt;&lt;/a&gt; — организационные ограничения, которые можно изменить по запросу в техническую поддержку.&lt;/li&gt;\n&lt;li&gt;&lt;em&gt;Лимиты&lt;/em&gt; — технические ограничения, обусловленные особенностями архитектуры Yandex Cloud. Изменить лимиты невозможно.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Если вам необходимо больше ресурсов, увеличьте квоты одним из способов:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"https://console.yandex.cloud/cloud?section=quotas\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;Сформируйте запрос на увеличение&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;Обратитесь в &lt;a href=\"https://center.yandex.cloud/support\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;техническую поддержку&lt;/a&gt; и расскажите, какие потребляемые квоты нужно увеличить и на сколько.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Чтобы ваш запрос был рассмотрен, у вас должна быть &lt;a href=\"ru/iam/iam/roles-reference.html#quota-manager-requestoperator\"&gt;роль&lt;/a&gt; &lt;code&gt;quota-manager.requestOperator&lt;/code&gt; или выше (&lt;code&gt;editor&lt;/code&gt; или &lt;code&gt;admin&lt;/code&gt;).&lt;/p&gt;\n&lt;p&gt;Управлять квотами позволяет сервис &lt;a href=\"ru/iam/quota-manager/quickstart.html\"&gt;Cloud Quota Manager&lt;/a&gt;.&lt;/p&gt;\n&lt;h4 id=\"iam-quotas\"&gt;&lt;a href=\"ru/iam/concepts/limits.html#iam-quotas\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Квоты&lt;/span&gt;&lt;/a&gt;Квоты&lt;/h4&gt;\n&lt;table&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;Вид ограничения&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;Значение&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;Количество федераций сервисных аккаунтов&lt;br /&gt;\n&lt;code&gt;iam.oidcWLIFederations.count&lt;/code&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;50&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;Количество сервисных аккаунтов, привязанных к федерациям&lt;br /&gt;\n&lt;code&gt;iam.saFederatedCredentials.count&lt;/code&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;200&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;Максимальное количество сервисных аккаунтов в одном облаке&lt;br /&gt;\n&lt;code&gt;iam.serviceAccounts.count&lt;/code&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;100&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;Максимальное количество API-ключей в одном облаке&lt;br /&gt;\n&lt;code&gt;iam.apiKeys.count&lt;/code&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;1 000&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;Максимальное количество авторизованных ключей в одном облаке&lt;br /&gt;\n&lt;code&gt;iam.authorizedKeys.count&lt;/code&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;1 000&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;Максимальное количество статических ключей доступа в одном облаке&lt;br /&gt;\n&lt;code&gt;iam.accessKeys.count&lt;/code&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;1 000&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n&lt;h4 id=\"iam-limits\"&gt;&lt;a href=\"ru/iam/concepts/limits.html#iam-limits\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;Лимиты&lt;/span&gt;&lt;/a&gt;Лимиты&lt;/h4&gt;\n&lt;p&gt;Лимиты для сервиса Identity and Access Management не определены.&lt;/p&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"В сервисе Yandex Identity and Access Management действуют квоты на максимальное количество групп в организации, количество субъектов из групп в организации, количество сервисных аккаунтов в одном облаке, количество ключей в одном облаке. Лимиты не определены. Более подробно об ограничениях в сервисе вы узнаете из данной статьи."}],"title":"Квоты и лимиты в Yandex Identity and Access Management","description":"В сервисе Yandex Identity and Access Management действуют квоты на максимальное количество групп в организации, количество субъектов из групп в организации, количество сервисных аккаунтов в одном облаке, количество ключей в одном облаке. Лимиты не определены. Более подробно об ограничениях в сервисе вы узнаете из данной статьи.","editable":false},"headings":[],"title":"Квоты и лимиты в Identity and Access Management"},"router":{"pathname":"ru/iam/concepts/limits","depth":4,"base":"../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="ru/iam/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        
+    </body>
+</html>

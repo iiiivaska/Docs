@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <base href="../../../../" />
+        <title>Chart inspector | Yandex DataLens</title>
+        <meta name="generator" content="Diplodoc Platform v5.4.0">
+        <meta name="description" content="In this tutorial, you will learn about the chart inspector and explore its interface.">
+        
+        <style type="text/css">html, body {min-height:100vh; height:100vh;}</style>
+        
+        
+        <link type="text/css" rel="stylesheet" href="_bundle/vendor.css"/>
+        <link type="text/css" rel="stylesheet" href="_bundle/app.css"/>
+        <link type="text/css" rel="stylesheet" href="_assets/cut-extension.css"/>
+    </head>
+    <body class="g-root g-root_theme_light">
+        <div id="root"></div>
+        <script type="application/json" id="diplodoc-state">
+            {"data":{"leading":false,"html":"&lt;p&gt;Multiple charts that are slow to load and process data may slow down the dashboard as a whole. You can analyze chart performance using the inspector.&lt;/p&gt;\n&lt;p&gt;Chart inspector is a DataLens tool that helps you diagnose issues when loading data and rendering them in your browser. You can use it to learn why your chart is slow or optimize data fetching and chart rendering.&lt;/p&gt;\n&lt;p&gt;​To open the chart inspector, click &lt;svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" fill=\"none\" viewBox=\"0 0 16 16\"&gt;&lt;path fill=\"currentColor\" fill-rule=\"evenodd\" d=\"M3 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3M9.5 8a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0m5 0a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0\" clip-rule=\"evenodd\"&gt;&lt;/path&gt;&lt;/svg&gt; in the top-right corner of the chart and select &lt;strong&gt;Inspector&lt;/strong&gt;.&lt;/p&gt;\n&lt;details class=\"yfm-cut\"&gt;&lt;summary class=\"yfm-cut-title\"&gt;Sample chart inspector&lt;/summary&gt;&lt;div class=\"yfm-cut-content\"&gt;&lt;p&gt;&lt;img src=\"en/_assets/datalens/concepts/inspector-message.png\" alt=\"image\" /&gt;&lt;/p&gt;\n&lt;/div&gt;&lt;/details&gt;&lt;p&gt;At the top of the inspector window, you can find the execution speed information for basic operations. Values above the optimal level are highlighted in either orange or red. To get recommendations for optimizing a measure, hover over the question mark next to its name.&lt;/p&gt;\n&lt;p&gt;Basic measures:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;strong&gt;Config resolving&lt;/strong&gt;: Time to load chart configuration and generate a relevant request to the source. This measure is solely influenced by the service's internal logic. If the values are high (red), try reloading the chart or opening it later. If the values remain high, contact Yandex Cloud &lt;a href=\"https://center.yandex.cloud/support\" target=\"_blank\" rel=\"noreferrer noopener\"&gt;support&lt;/a&gt;. In your message,  specify a link to the chart and attach screenshots of the inspector window.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;strong&gt;Data loading&lt;/strong&gt;: Time to execute a request in the source and transfer data to DataLens. Typically, it is the key measure in the overall chart execution time. To improve this measure, consider the following:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Choice of data source: Source DBMS must be calculated to support analytical workloads.&lt;/li&gt;\n&lt;li&gt;Source physical structure: Make efficient use of indexes, partitioning, and sorting, choose optimal table and data types.&lt;/li&gt;\n&lt;li&gt;Resources (RAM/CPU) allocated to the source: These must match the data volume and number of concurrent users.&lt;/li&gt;\n&lt;li&gt;Complexity of analytical computations: In some cases, it makes sense to simplify requests and use pre-processed data in the source.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;strong&gt;Execution&lt;/strong&gt;: Time to process data received from the source in DataLens. Try to transfer data processing from DataLens to the source side as much as possible.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;strong&gt;Rendering&lt;/strong&gt;: Chart data render time. When dealing with large volumes of output data, use filters, groupings, or pagination to limit the displayed dataset.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;For some chart types, additional measures are displayed:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;strong&gt;Columns / Rows&lt;/strong&gt;: Number of table columns and rows (for &lt;strong&gt;Table&lt;/strong&gt; and &lt;strong&gt;Pivot table&lt;/strong&gt; charts).&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Yandex Maps API&lt;/strong&gt;: Time to load modules required by Yandex Maps (for &lt;strong&gt;Map&lt;/strong&gt; charts).&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;The inspector also displays source request IDs and trace IDs.&lt;/p&gt;\n&lt;p&gt;The &lt;strong&gt;Data sources&lt;/strong&gt; section displays information about the sources used in a chart:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Source name.&lt;/li&gt;\n&lt;li&gt;Link to source.&lt;/li&gt;\n&lt;li&gt;Request body in JSON format.&lt;/li&gt;\n&lt;li&gt;SQL query text sent to source (only if the SQL query is successful and its results are rendered in the chart).&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h4 id=\"see-also\"&gt;&lt;a href=\"en/datalens/concepts/chart/inspector.html#see-also\" class=\"yfm-anchor\" aria-hidden=\"true\"&gt;&lt;span class=\"visually-hidden\" data-no-index=\"true\"&gt;See also&lt;/span&gt;&lt;/a&gt;See also&lt;/h4&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;a href=\"en/datalens/concepts/optimization_recommendations.html\"&gt;Optimization best practices&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n","meta":{"metadata":[{"name":"generator","content":"Diplodoc Platform v5.4.0"},{"name":"description","content":"In this tutorial, you will learn about the chart inspector and explore its interface."}],"style":["_assets/cut-extension.css"],"script":["_assets/cut-extension.js"],"title":"Chart inspector","description":"In this tutorial, you will learn about the chart inspector and explore its interface."},"headings":[],"title":"Chart inspector"},"router":{"pathname":"en/datalens/concepts/chart/inspector","depth":5,"base":"../../../../"},"lang":"ru","langs":["ru"],"viewerInterface":{}}
+        </script>
+        <script type="application/javascript">
+            const data = document.querySelector('script#diplodoc-state');
+            window.__DATA__ = JSON.parse((function unescape(string) {
+                return string.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+              })(data.innerText));
+            window.STATIC_CONTENT = false;
+        </script>
+        <script type="application/javascript" defer src="en/datalens/toc.js"></script>
+        <script type="application/javascript" defer src="_bundle/react.js"></script>
+        <script type="application/javascript" defer src="_bundle/app.js"></script>
+        <script type="application/javascript" defer src="_bundle/vendor.js"></script>
+        <script type="application/javascript" defer src="_assets/cut-extension.js"></script>
+        
+    </body>
+</html>
